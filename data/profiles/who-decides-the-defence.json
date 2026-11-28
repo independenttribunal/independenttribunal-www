@@ -1,0 +1,1826 @@
+{
+  "id": "who-decides-the-defence",
+  "category": "legal-study",
+  "title": "Could, Not Would: Who Decides Whether a Defence Reaches the Jury",
+  "subtitle": "Withdrawing a defence, the meaning of “no reasonable jury, properly directed, could”, and the paradox of a trial with no directed conviction but no route to acquittal",
+  "summary": "In England and Wales a judge may never direct a jury to convict, but may withdraw a defence if no reasonable jury, properly directed, could find it made out. This study asks what “could” means in that test, why the law gives the gatekeeping decision to the judge, where legal irrelevance, evidential insufficiency and weight blur into one another, and what is left when a defendant admits the act and the intent and the only defence is withdrawn. It sets out the authorities from Bushell’s Case to the 2026 Court of Appeal decision in Webster, the protest cases, jury equity, Canadian and American comparisons, how appeal courts police withdrawal, and the lawful routes to change. It makes no finding that any judge in any case was wrong.",
+  "checked": "2026-11-28",
+  "jurisdiction": "England and Wales (with comparative notes on Scotland, Canada and the United States)",
+  "tags": [
+    "uk",
+    "juries",
+    "criminal-procedure",
+    "defences",
+    "lawful-excuse",
+    "protest",
+    "appeals",
+    "jury-equity"
+  ],
+  "scope": "A legal study of the boundary between judge and jury over defences in Crown Court trials in England and Wales, with short comparative notes. It relies on judgments, legislation, the Crown Court Compendium, a Law Commission project page and published written evidence. It is not legal advice, does not assess the merits of any individual trial, and does not encourage anyone to invite a jury to disregard the law.",
+  "status_note": "Checked 28 November 2026. The trial rulings and transcripts behind the cases discussed have not been seen, only the appellate judgments that describe them. Reported law report citations for the two Attorney General’s References are not given because they could not be confirmed against the reports; neutral citations are used. Stonehouse, Chandler, Asmeron, Nicholson and Kelleher are described through the later judgments that quote them, not from their own reports. Lord Devlin’s “lamp” line is cited through JUSTICE’s written evidence, not the 1956 book.",
+  "featured_source": "ag23",
+  "related": [
+    {
+      "id": "defences-withdrawn-from-jury",
+      "title": "Defences removed by the judge, not considered by the jury"
+    },
+    {
+      "id": "acquittal-legal-certainty-paradox",
+      "title": "The acquittal–legal certainty paradox"
+    },
+    {
+      "id": "roger-hallam",
+      "title": "Roger Hallam"
+    },
+    {
+      "id": "public-order",
+      "title": "Public order and protest"
+    },
+    {
+      "id": "speech-offences",
+      "title": "Speech offences"
+    },
+    {
+      "id": "collateral-purpose",
+      "title": "Collateral purpose: when a proceeding is brought for the wrong reason"
+    },
+    {
+      "id": "frameworks-of-truth",
+      "title": "Frameworks of truth: what does the system reward?"
+    },
+    {
+      "id": "hypothetical-reader",
+      "title": "The hypothetical reader, the hypothetical society and the real judge"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "The test",
+      "value": "“Could”, not “would”",
+      "detail": "No reasonable jury, properly directed, could find the defence made out",
+      "target": "could"
+    },
+    {
+      "label": "The asymmetry",
+      "value": "No directed conviction",
+      "detail": "Wang: there are no circumstances in which a judge may direct a guilty verdict",
+      "target": "wang-paradox"
+    },
+    {
+      "label": "The grey zone",
+      "value": "Irrelevance, insufficiency, weight",
+      "detail": "Three different questions that can look like one",
+      "target": "grey-zone"
+    },
+    {
+      "label": "The leading statement",
+      "value": "AG’s Reference No 1 of 2023, [64]",
+      "detail": "“Considerable caution”; the judge must not substitute their decision for the jury’s",
+      "target": "protest-cases"
+    },
+    {
+      "label": "Two models",
+      "value": "Gatekeeper or jury-first",
+      "detail": "A side-by-side map, not a recommendation",
+      "target": "two-models"
+    },
+    {
+      "label": "Routes to change",
+      "value": "Appeal, CCRC, Law Commission, Parliament",
+      "detail": "Criminal appeals final report now due early 2027",
+      "target": "lawful-routes"
+    }
+  ],
+  "sections": [
+    {
+      "id": "the-question",
+      "title": "The question this page is asking",
+      "intro": "A defendant may admit what they did and what they intended, and rest everything on an excuse. If the judge decides the excuse cannot go to the jury, the jury still returns the verdict, but on what?",
+      "entries": [
+        {
+          "id": "the-boundary",
+          "title": "Who decides whether a defence reaches the jury?",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "In a Crown Court trial the judge decides the law and the jury decides the facts and the verdict. The House of Lords in Wang (2005) held that “there are no circumstances in which a judge is entitled to direct a jury to return a verdict of guilty”. The Court of Appeal has said, in two Attorney General’s References about protest damage, that a judge may nevertheless withdraw a defence “if no reasonable jury properly directed could reach a particular conclusion”.",
+              "sources": [
+                {
+                  "id": "wang2",
+                  "locator": "Para 18"
+                },
+                {
+                  "id": "ag22",
+                  "locator": "Para 118"
+                },
+                {
+                  "id": "ag23",
+                  "locator": "Para 64"
+                }
+              ]
+            },
+            {
+              "text": "Both statements are settled law. This page looks at the space between them: what the word “could” requires, how a judge avoids treating “I would not accept this defence” as “no reasonable jury could”, and what remains of the jury’s role where the act and the intent are admitted and the only defence is removed. It also asks who, in a constitutional sense, should set that boundary: trial judges case by case, the Court of Appeal, the Supreme Court, the Law Commission or Parliament.",
+              "sources": [
+                {
+                  "id": "wang2",
+                  "locator": "Paras 14–18"
+                },
+                {
+                  "id": "ag23",
+                  "locator": "Paras 56–64"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "method",
+          "title": "How this study was built",
+          "kind": "Research method",
+          "paragraphs": [
+            {
+              "text": "Judgments were read in full text from the National Archives’ Find Case Law service and the House of Lords judgment archive; statutes from legislation.gov.uk in their current revised form; the Crown Court Compendium in its November 2026 edition. Where an older case could not be read in its own report (Stonehouse, Chandler v DPP, Asmeron, Nicholson, Kelleher, Hill and Hall, Hutchinson), it is described only as a later appellate judgment describes it, and the locator says so. Paragraph numbers are those of the neutral-citation judgment. Commentary that the author could not read in full, such as Professor JR Spencer’s Archbold Review article and the Auld Review, is cited only as reported in a judgment.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two-functions",
+      "title": "The two-function division",
+      "intro": "The judge tells the jury the law; the jury applies it to the facts it finds. Every withdrawal question is a question about which side of that line an issue falls on.",
+      "entries": [
+        {
+          "id": "devlin-division",
+          "title": "The classic statement",
+          "kind": "Judgment",
+          "paragraphs": [
+            {
+              "text": "Wang adopts Lord Devlin’s description: “the judge tells the jury the law so that they can apply it to the facts… If a judge wants to apply the law himself, the only way he can do it is by asking for a special verdict.” The House of Lords also relied on Lord Devlin’s speech in Chandler v DPP (1964): “It is the conscience of the jury and not the power of the judge that provides the constitutional safeguard against perverse acquittal”, and “I cannot accept that the judge is entitled to direct the jury how to answer a question of fact, however obvious”.",
+              "sources": [
+                {
+                  "id": "wang1",
+                  "locator": "Paras 8 and 10, quoting Lord Devlin and Chandler v DPP [1964] AC 763"
+                }
+              ]
+            },
+            {
+              "text": "The Crown Court Compendium, the judiciary’s own guidance on directing juries, puts the same division into a model direction: the judge alone is responsible for legal matters and the jury alone are responsible for weighing up the evidence; responsibility for the verdict is theirs and not the judge’s. In Webster (2026), the trial judge’s version told jurors: “when I give you legal directions, you have to accept them… If I get the law wrong, there is another court, it is the Court of Appeal, to set me right.”",
+              "sources": [
+                {
+                  "id": "compendium",
+                  "locator": "Chapter 4, functions of judge and jury, and model direction"
+                },
+                {
+                  "id": "webster",
+                  "locator": "Para 18, quoting the summing up"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "three-levers",
+          "title": "Three different things a judge can do",
+          "kind": "Judgment",
+          "paragraphs": [
+            {
+              "text": "The Court of Appeal in the 2022 Reference distinguished three situations. First, a judge “may not direct a jury to convict”. Second, that prohibition is “to be distinguished from circumstances in which a judge is entitled to withdraw an issue from the jury, or where an issue does not arise on the evidence and so no direction need be given about it”. Third, “a judge may withdraw an issue from the jury if no reasonable jury properly directed could reach a particular conclusion”, giving duress, reasonable excuse and loss of control as examples.",
+              "sources": [
+                {
+                  "id": "ag22",
+                  "locator": "Para 118, citing Wang at [3] and [8]–[14]"
+                }
+              ]
+            },
+            {
+              "text": "A separate, older tool runs in the other direction. At the close of the prosecution case, Galbraith (1981) requires the judge to stop a case where the prosecution evidence, “taken at its highest, is such that a jury properly directed could not properly convict upon it”. That test protects the defendant from a conviction on inadequate evidence. Withdrawing a defence removes a possible route to acquittal. The same grammar (“properly directed… could”) is used for both, but the consequences point in opposite directions.",
+              "sources": [
+                {
+                  "id": "galbraith",
+                  "locator": "p 1042, the two limbs of the test"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "functions-table",
+          "title": "The division in one table",
+          "kind": "Our analysis — not a finding",
+          "table": {
+            "caption": "Who does what in a Crown Court jury trial",
+            "columns": [
+              "Task",
+              "Who decides",
+              "Authority"
+            ],
+            "rows": [
+              [
+                "What the offence and any defence require in law",
+                "Judge",
+                "Wang paras 8–9; Compendium chapter 4"
+              ],
+              [
+                "Whether evidence is admissible",
+                "Judge",
+                "Compendium; Jones (Margaret) para 94 (irrelevant evidence inadmissible)"
+              ],
+              [
+                "Whether a defence has enough evidence to be left at all",
+                "Judge",
+                "AG’s Reference No 1 of 2022 para 118; Compendium chapter 5"
+              ],
+              [
+                "Which evidence is believed and what weight it carries",
+                "Jury",
+                "Galbraith, limb 2(b); Compendium model direction"
+              ],
+              [
+                "Whether the prosecution has disproved a defence that is left",
+                "Jury",
+                "Compendium chapter 5 (burden on the prosecution once raised)"
+              ],
+              [
+                "The verdict",
+                "Jury",
+                "Wang para 18; Bushell’s Case as described in Warner"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "The table is a simplified map. Real cases blur the categories; that blur is the subject of the grey-zone section below.",
+              "sources": [
+                {
+                  "id": "ag22",
+                  "locator": "Para 118"
+                },
+                {
+                  "id": "compendium",
+                  "locator": "Chapters 4 and 5"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "could",
+      "title": "“Could”, not “would”",
+      "intro": "The test asks whether a reasonable jury, properly directed, could find the defence made out, not whether this judge would, and not whether the jury probably will.",
+      "entries": [
+        {
+          "id": "the-words",
+          "title": "What the authorities actually say",
+          "kind": "Judgment",
+          "paragraphs": [
+            {
+              "text": "In our judgment, the principles that are to be applied in determining when a defence ought to be removed from the jury remain those stated at [118] of Attorney General’s Reference (No.1 of 2022). A judge may withdraw a defence from a jury if no reasonable jury properly directed could reach a particular conclusion. We emphasise that a judge must exercise considerable caution before taking that step. It is not for the judge to substitute his or her decision for that of the jury when deciding to withdraw the defence. The judge is only entitled to withdraw the defence from the jury where no reasonable jury, properly directed, could find the defence to be made out.",
+              "sources": [
+                {
+                  "id": "ag23",
+                  "locator": "Para 64 (Lady Carr LCJ)"
+                }
+              ],
+              "quote": true
+            },
+            {
+              "text": "Paragraph 118 of the 2022 Reference states the rule and lists examples; it does not itself analyse whether “could” is a prediction or a normative standard. The clearest textual support for the normative reading is older. Galbraith’s formula is that a jury “properly directed could not properly convict”: the word “properly” appears twice, once for the direction and once for the reasoning. It is a test of what a jury reasoning lawfully on the evidence could do, not a forecast of what twelve particular people will do.",
+              "sources": [
+                {
+                  "id": "ag22",
+                  "locator": "Para 118"
+                },
+                {
+                  "id": "galbraith",
+                  "locator": "p 1042"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "normative-reading",
+          "title": "A normative test, not a forecast",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "Read as a forecast, “could” would ask: is there any chance some jury would acquit? That reading proves too much. Juries can acquit for any reason, and the law accepts that their reasons are unknown (Goncalves, quoted in Warner), so almost no defence would ever be withdrawn. Read as a normative standard, “could” asks: on the most favourable view of the defence evidence, is there a lawful line of reasoning by which a jury following the judge’s directions could find the defence made out, or (where the prosecution must disprove it) fail to be sure it is disproved? That is the reading the authorities’ language supports.",
+              "sources": [
+                {
+                  "id": "warner",
+                  "locator": "Para 18, quoting Goncalves [2011] EWCA Crim 1703 at [38]"
+                },
+                {
+                  "id": "galbraith",
+                  "locator": "p 1042"
+                }
+              ]
+            },
+            {
+              "text": "Wang supplies the other side of the line. Discussing Hill and Hall, where a protester’s claimed connection between damage and the protection of property was “so tenuous, so nebulous”, the House of Lords said the question was one to be left to the jury, “however predictable the outcome”. A predictable conviction is not a reason to remove an issue. The Supreme Court of Canada says the same in terms: the judge does not weigh evidence or assess credibility, and the threshold test is not “intended to assess whether the defence is likely to succeed at the end of the day”.",
+              "sources": [
+                {
+                  "id": "wang2",
+                  "locator": "Para 14"
+                },
+                {
+                  "id": "cinous",
+                  "locator": "Headnote and reasons of McLachlin CJ and Bastarache J"
+                }
+              ]
+            },
+            {
+              "text": "So the question is never “would I acquit on this?” or “will they?”. It is whether the defence, taken at its highest, meets each legal element on some evidence a jury could accept. A judge who finds themselves weighing credibility, sincerity or plausibility has, on this reading, moved from the first question into the jury’s.",
+              "sources": [
+                {
+                  "id": "ag23",
+                  "locator": "Para 64"
+                },
+                {
+                  "id": "cinous",
+                  "locator": "Headnote: no determinations of credibility, no weighing"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "authorities",
+      "title": "From Bushell’s Case to Webster: the line of authority",
+      "intro": "Three and a half centuries of cases, read for one thread: the judge controls the law, the jury controls the verdict, and the hardest cases sit on the join.",
+      "entries": [
+        {
+          "id": "timeline",
+          "title": "Key authorities in order",
+          "kind": "Judgment",
+          "table": {
+            "caption": "The line of authority",
+            "columns": [
+              "Year",
+              "Case",
+              "What it decided or said",
+              "Read through"
+            ],
+            "rows": [
+              [
+                "1670",
+                "Bushell’s Case",
+                "Jurors fined and imprisoned for acquitting against the evidence and the court’s direction were released on habeas corpus; jurors cannot be punished for their verdict",
+                "Warner paras 16–17"
+              ],
+              [
+                "1895",
+                "Sparf and Hansen v United States",
+                "US federal juries must take the law from the court; the majority quotes the view that juries have the physical power to disregard the law but not the moral right",
+                "Sparf (LII text)"
+              ],
+              [
+                "1964 (report)",
+                "Chandler v DPP",
+                "The judge’s refusal to admit evidence of the defendants’ beliefs in an Official Secrets Act case was upheld; Lord Devlin: the conscience of the jury is the safeguard against perverse acquittal",
+                "Wang para 10"
+              ],
+              [
+                "1969",
+                "Jayasena v The Queen (PC)",
+                "An “evidential burden” is a requirement to adduce some evidence before an issue is left to the jury, not a burden of proof",
+                "Jayasena (72 NLR 313)"
+              ],
+              [
+                "1978 (report)",
+                "DPP v Stonehouse",
+                "Majority: a judge has no power to direct a jury to convict; the misdirection was found, but the conviction stood under the proviso",
+                "Wang paras 11–13"
+              ],
+              [
+                "1981",
+                "R v Galbraith",
+                "No case to answer where the prosecution evidence taken at its highest could not properly found a conviction; weight and reliability are for the jury",
+                "Galbraith (WLR text)"
+              ],
+              [
+                "2005",
+                "R v Hasan",
+                "Duress is to be kept within narrow limits; the House inclined towards tightening rather than relaxing it",
+                "Hasan paras 20–22"
+              ],
+              [
+                "2005",
+                "R v Wang",
+                "There are no circumstances in which a judge may direct a guilty verdict, even where the defendant bears a burden",
+                "Wang paras 3, 8–18"
+              ],
+              [
+                "2006",
+                "R v Jones (Margaret)",
+                "Protesters’ belief in the illegality of the Iraq war could not found a justification; the issue should be withdrawn and supporting evidence is irrelevant and inadmissible",
+                "Jones paras 65–94"
+              ],
+              [
+                "2021",
+                "DPP v Ziegler",
+                "Proportionality in an obstruction-of-the-highway case is fact-specific; a judge or jury evaluates it",
+                "Ziegler paras 59–60"
+              ],
+              [
+                "2022",
+                "AG’s Reference No 1 of 2022 (Colston)",
+                "Significant or violent damage falls outside Convention protection; the test for withdrawing an issue is stated at para 118",
+                "AG 2022 paras 115–123"
+              ],
+              [
+                "2022",
+                "Abortion Services (Safe Access Zones) Reference",
+                "Ziegler did not lay down a general rule; proportionality is not a question of fact and need not be decided by the fact-finder",
+                "Abortion Services paras 51–67"
+              ],
+              [
+                "2024",
+                "AG’s Reference No 1 of 2023",
+                "The merits or urgency of a protest cause are not “circumstances” of the damage under section 5(2)(a); para 118 restated with “considerable caution”",
+                "AG 2023 paras 46–65"
+              ],
+              [
+                "2024",
+                "Solicitor General v Warner",
+                "Permission to bring contempt proceedings against a woman holding a jury-equity placard refused",
+                "Warner paras 13–21, 47"
+              ],
+              [
+                "2026",
+                "R v Webster and others",
+                "Convictions safe despite a direction that acquitting on conscience would be an offence; no unsafe conviction from a “speculative loss of a chance of a perverse acquittal”",
+                "Webster paras 69–81"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "Older cases appear as later judgments describe them. Citations are to the neutral or report citation used in the source.",
+              "sources": [
+                {
+                  "id": "warner",
+                  "locator": "Paras 16–18"
+                },
+                {
+                  "id": "wang1",
+                  "locator": "Paras 3, 10–13"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "stonehouse-asymmetry",
+          "title": "The asymmetry, and its limit",
+          "kind": "Judgment",
+          "paragraphs": [
+            {
+              "text": "In Stonehouse the trial judge told the jury that the facts “in law” amounted to an attempt. The majority of the House of Lords held that this was a misdirection: there is no converse of the rule that a judge may direct an acquittal, and a judge “has no power to pre-empt the jury’s verdict by directing them to convict”. Lord Edmund-Davies described a “prevalent… tendency… to withdraw from the jury issues which are solely theirs to determine”. The conviction was nonetheless upheld under the proviso. Wang later treated the principle as decisive and quashed the conviction.",
+              "sources": [
+                {
+                  "id": "wang1",
+                  "locator": "Paras 11–13, describing DPP v Stonehouse [1978] AC 55"
+                },
+                {
+                  "id": "wang2",
+                  "locator": "Para 18"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grey-zone",
+      "title": "The grey zone: irrelevance, insufficiency and weight",
+      "intro": "Three questions can produce the same courtroom result, a defence that does not go to the jury, but only two of them belong to the judge.",
+      "entries": [
+        {
+          "id": "three-questions",
+          "title": "Three questions that look like one",
+          "kind": "Our analysis — not a finding",
+          "table": {
+            "caption": "The grey zone",
+            "columns": [
+              "Question",
+              "Who decides",
+              "Test",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Legal irrelevance: could this matter satisfy the defence at all?",
+                "Judge, as a ruling of law",
+                "Does the defence, as the law defines it, extend to these facts if true?",
+                "Jones (Margaret): belief in the illegality of the Iraq war could not make damage at an airbase justified; AG 2023: the merits of a climate cause are not “circumstances” of the damage"
+              ],
+              [
+                "Evidential insufficiency: is there evidence on every element?",
+                "Judge",
+                "Some evidence, taken at its highest, on which a reasonable jury properly directed could find the defence made out",
+                "Duress, self-defence and automatism need an evidential foundation (Compendium chapters 5 and 18)"
+              ],
+              [
+                "Weight: is the evidence believable and strong?",
+                "Jury",
+                "No test for the judge; the jury assesses reliability and draws inferences",
+                "Webster: five protesters’ claimed belief that JP Morgan shareholders would consent went to the jury, which convicted"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "Legal irrelevance asks whether the matter relied on could satisfy the defence even if every word of it were true. Evidential insufficiency asks whether there is some evidence on each element on which a jury could act. Weight asks how persuasive that evidence is. The first two are for the judge; the third is for the jury. The difficulty is that a weak case can be described as irrelevant, and an unconvincing story as insufficient, and the words used decide who rules.",
+              "sources": [
+                {
+                  "id": "ag22",
+                  "locator": "Para 118"
+                },
+                {
+                  "id": "galbraith",
+                  "locator": "p 1042, limb 2(b)"
+                },
+                {
+                  "id": "jayasena",
+                  "locator": "Lord Devlin on the evidential burden"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "evidential-burden",
+          "title": "What the defence has to show first",
+          "kind": "Judgment",
+          "paragraphs": [
+            {
+              "text": "Lord Devlin, for the Privy Council in Jayasena, warned against calling this a burden of proof: a party may be required to adduce some evidence before an issue is left to the jury, and “it is confusing to call it a burden of proof… when it can be discharged by the production of evidence that falls short of proof”. The Compendium follows that line. It lists alibi, duress, self-defence and non-insane automatism as issues on which the defence bears an evidential burden only, says there must be sufficient evidence to raise the defence, and adds that “the issue cannot simply be raised by the defence advocate”.",
+              "sources": [
+                {
+                  "id": "jayasena",
+                  "locator": "Lord Devlin for the Board"
+                },
+                {
+                  "id": "compendium",
+                  "locator": "Chapter 5, paras 4–5"
+                }
+              ]
+            },
+            {
+              "text": "For automatism the Compendium states that the judge decides first whether there is “a proper evidential foundation”, citing Bratty v Attorney General for Northern Ireland and Burgess. Once a defence is properly raised, the burden of disproving it is on the prosecution, as Lord Bingham confirmed for duress in Hasan.",
+              "sources": [
+                {
+                  "id": "compendium",
+                  "locator": "Chapter 18, sane automatism, citing Bratty [1963] AC 386"
+                },
+                {
+                  "id": "hasan",
+                  "locator": "Para 20"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tenuous-or-hopeless",
+          "title": "“However tenuous” against “considerable caution”",
+          "kind": "Judgment",
+          "paragraphs": [
+            {
+              "text": "The sharpest grey-zone dispute in recent law concerns defences that go to the defendant’s state of mind. In the 2023 Reference, counsel for the acquitted defendant relied on Nicholson, where Auld LJ cited Wang for the proposition that “if there is some evidence, however tenuous or nebulous, the question should be left to the jury”, and on Asmeron, where Toulson LJ said “the fact that a defence might be considered hopeless on the merits is not a good reason for a judge to withdraw it”.",
+              "sources": [
+                {
+                  "id": "ag23",
+                  "locator": "Paras 56–58, quoting R v Nicholson at [9] and R v Asmeron at [22]"
+                }
+              ]
+            },
+            {
+              "text": "The Court of Appeal said Asmeron, “taken at face value”, went further than Wang and Nicholson and was inconsistent with the 2022 Reference. It cited Kelleher, where a man who decapitated a statue of Margaret Thatcher to make a political point had no lawful excuse, and accepted the need for caution “particularly where the defence goes to the defendant’s state of mind”. It then restated paragraph 118 with the emphasis on considerable caution quoted above.",
+              "sources": [
+                {
+                  "id": "ag23",
+                  "locator": "Paras 59–64, discussing R v Kelleher at [61]"
+                }
+              ]
+            },
+            {
+              "text": "Our reading: the court did not abolish the “some evidence” threshold. It rejected a rule that a defence can never be withdrawn because it is a state-of-mind defence. The practical question in each case remains whether the judge is ruling that the belief described could not satisfy the defence in law, or is doubting that the defendant really held it. The first is a ruling of law; the second is a jury question.",
+              "sources": [
+                {
+                  "id": "ag23",
+                  "locator": "Paras 59–65"
+                },
+                {
+                  "id": "wang2",
+                  "locator": "Para 17: nuances that are for the jury"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "circularity",
+      "title": "The circularity risk: “no reasonable jury could disagree with me”",
+      "intro": "Every withdrawal ruling contains a judgment that one view of the evidence is the only reasonable one. Who checks that judgment?",
+      "entries": [
+        {
+          "id": "the-loop",
+          "title": "How the loop could form",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "The withdrawal test puts the judge in the position of imagining a reasonable jury. The risk is that the imagined jury is the judge in twelve seats: if the judge cannot see how the defence could succeed, it is tempting to conclude that no reasonable jury could. The test then measures the judge’s own conviction rather than the range of reasonable views. A similar problem arises wherever the law uses a hypothetical reasonable person, as the hypothetical-reader study on this site explores for speech offences.",
+              "sources": [
+                {
+                  "id": "ag23",
+                  "locator": "Para 64: not for the judge to substitute his or her decision"
+                },
+                {
+                  "id": "wang2",
+                  "locator": "Para 17"
+                }
+              ]
+            },
+            {
+              "text": "The courts name the risk. Galbraith speaks of the balance between “a usurpation by the judge of the jury’s functions” and “the danger of an unjust conviction”. The 2023 Reference says the judge must not “substitute his or her decision for that of the jury”. Wang says the defendant’s account may contain “nuances… not recognised by the judicial mind” that are “pre-eminently matters for evaluation by the jury”.",
+              "sources": [
+                {
+                  "id": "galbraith",
+                  "locator": "p 1042"
+                },
+                {
+                  "id": "ag23",
+                  "locator": "Para 64"
+                },
+                {
+                  "id": "wang2",
+                  "locator": "Para 17"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "safeguards",
+          "title": "What breaks the loop, in principle",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "Four features of the current law work against circularity, at least on paper. The judge must take the defence evidence at its highest, not weigh it. The ruling is made after argument and is a ruling of law, so it can be reviewed on appeal. The legal definitions the judge applies are themselves fixed by appellate courts, so the judge is not inventing the boundary. And the Supreme Court of Canada treats the threshold as a question of law on which error in either direction, putting a defence that should not go or withholding one that should, is reviewable.",
+              "sources": [
+                {
+                  "id": "ag23",
+                  "locator": "Para 64"
+                },
+                {
+                  "id": "caa68-s2",
+                  "locator": "Section 2(1)"
+                },
+                {
+                  "id": "cinous",
+                  "locator": "Reasons of McLachlin CJ and Bastarache J"
+                }
+              ]
+            },
+            {
+              "text": "Whether those safeguards work in practice is an empirical question this page cannot answer. There is no published dataset of withdrawal rulings, and an appeal only arises after a conviction. A ruling that withdraws a defence wrongly may be cured on appeal; a defendant who is convicted after one may never appeal.",
+              "sources": [
+                {
+                  "id": "caa68-s2",
+                  "locator": "Section 2(1): appeal court considers whether the conviction is unsafe"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wang-paradox",
+      "title": "The Wang paradox",
+      "intro": "There is no directed conviction. But if the act and the intent are admitted and the only defence is withdrawn, is there any lawful route to acquittal left?",
+      "entries": [
+        {
+          "id": "paradox-stated",
+          "title": "The paradox stated",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "Wang forbids the judge to direct a guilty verdict in any circumstances. The 2022 and 2023 References allow the judge to withdraw a defence that no reasonable jury, properly directed, could find made out. Put the two together in a case where the defendant admits every element of the offence, and the only contested issue is an excuse that the judge rules cannot go to the jury. The jury must still deliberate and return the verdict. But the directions they receive leave no legal route to “not guilty”.",
+              "sources": [
+                {
+                  "id": "wang2",
+                  "locator": "Para 18"
+                },
+                {
+                  "id": "ag22",
+                  "locator": "Para 118"
+                },
+                {
+                  "id": "ag23",
+                  "locator": "Para 64"
+                }
+              ]
+            },
+            {
+              "text": "The courts have faced versions of this. In Wang the defendant’s answer to a charge of carrying a bladed article was that he had a good reason, religious, for carrying a sword and knife; the trial judge directed the jury to convict, and the House of Lords quashed the conviction. In Webster (2026) the five appellants were filmed causing over £200,000 of damage and admitted it; the Court of Appeal recorded that “the sole issue at trial was whether they had a lawful excuse”. In that case the defence was left to the jury with a written route to verdict, and the jury convicted.",
+              "sources": [
+                {
+                  "id": "wang1",
+                  "locator": "Paras 4–6"
+                },
+                {
+                  "id": "webster",
+                  "locator": "Paras 5–6, 21–22"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "thought-experiment",
+          "title": "A thought experiment: admitted everything but the excuse",
+          "kind": "Thought experiment",
+          "table": {
+            "caption": "What happens next, step by step",
+            "columns": [
+              "Step",
+              "What the law allows",
+              "Authority",
+              "What it leaves open"
+            ],
+            "rows": [
+              [
+                "Withdrawal ruling",
+                "The judge may withdraw the defence if no reasonable jury properly directed could find it made out, after hearing argument",
+                "AG 2023 para 64",
+                "Was it a ruling that the excuse is legally irrelevant, or a judgment that the defendant’s account is implausible?"
+              ],
+              [
+                "Evidence",
+                "Evidence relevant only to the withdrawn defence may be irrelevant and inadmissible",
+                "Jones (Margaret) para 94; AG 2023 para 48",
+                "The jury may never hear why the defendant acted"
+              ],
+              [
+                "Directions",
+                "The judge directs on the elements; the judge may not direct a verdict of guilty",
+                "Wang para 18; Stonehouse as described in Wang",
+                "How strongly may the judge comment on the evidence before the line into a direction is crossed?"
+              ],
+              [
+                "Speeches",
+                "Counsel may not invite the jury to acquit regardless of the law",
+                "Warner para 19 (agreed by counsel)",
+                "A defendant who defies an order limiting what they may say risks contempt, as in the Insulate Britain trial"
+              ],
+              [
+                "Verdict",
+                "The jury retires and returns a verdict; an acquittal cannot be appealed and its reasons are unknown",
+                "Warner paras 14, 18; Bushell’s Case",
+                "The only path to acquittal is one nobody in court may mention"
+              ],
+              [
+                "Afterwards",
+                "Conviction: appeal on the withdrawal ruling. Acquittal: the Attorney General may refer the point of law, without affecting the acquittal",
+                "Criminal Appeal Act 1968 s 2; Criminal Justice Act 1972 s 36(7)",
+                "Neither route asks a jury what it would have done"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "This is a hypothetical, built to test the rules. It is not a description of any real trial or person. A defendant is charged with criminal damage. The prosecution evidence is video; the defendant admits the damage and admits intending it. The defence is lawful excuse. Before speeches, the judge rules that the defence cannot go to the jury because nothing the defendant relies on could satisfy it in law. The table follows what happens next.",
+              "sources": [
+                {
+                  "id": "cda-s5",
+                  "locator": "Section 5(2): lawful excuse"
+                },
+                {
+                  "id": "ag23",
+                  "locator": "Paras 46–48, 65"
+                },
+                {
+                  "id": "wang2",
+                  "locator": "Para 18"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paradox-analysis",
+          "title": "Is it a directed conviction in all but name?",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "The courts’ answer is no, for a structural reason: the jury retains the power to acquit, and an acquittal is final. Warner describes jury equity as “an established feature of our constitutional landscape” and quotes Goncalves: a jury “is entitled to acquit and its reasons for so doing are unknown. It is their right which cannot be questioned.” A judge who directs a conviction removes that power. A judge who withdraws a defence removes a route to acquittal on the law, but leaves the power in place.",
+              "sources": [
+                {
+                  "id": "warner",
+                  "locator": "Paras 14 and 18"
+                },
+                {
+                  "id": "wang2",
+                  "locator": "Para 18"
+                }
+              ]
+            },
+            {
+              "text": "The counter-argument is that a power which no one may tell the jury about, and which the judge may describe as contrary to the oath, is not a route the law offers but a gap it tolerates. In Webster the Court of Appeal held that it was “very hard to see how convictions could be rendered unsafe by the speculative loss of a chance of a perverse acquittal”, and that the section 20C Juries Act offence “cannot relate to the delivery of the verdict”. So the law protects the jury’s power to acquit, but does not treat the loss of a realistic chance of that kind of acquittal as an appeal ground.",
+              "sources": [
+                {
+                  "id": "webster",
+                  "locator": "Paras 71–73"
+                },
+                {
+                  "id": "ja-s20c",
+                  "locator": "Section 20C(1)–(2)"
+                }
+              ]
+            },
+            {
+              "text": "Three Canadian judges, dissenting in Cinous, put the paradox as directly as any court has: the threshold test “was never meant to lead to directed verdicts of conviction”, and “where only one defence is raised and guilt is otherwise admitted, if any real meaning is to be given to the right to a trial by jury”, the test should be strictly limited to a missing technical requirement or a complete absence of evidence. The majority held that the duty to keep from the jury a defence without an air of reality applies even if it is the only defence open to the accused.",
+              "sources": [
+                {
+                  "id": "cinous",
+                  "locator": "Headnote: majority and the dissent of Iacobucci, Major and Arbour JJ"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "protest-cases",
+      "title": "The protest cases",
+      "intro": "Most recent appellate law on withdrawing defences comes from protest prosecutions, where defendants admit the act and contest the excuse.",
+      "entries": [
+        {
+          "id": "jones-and-hutchinson",
+          "title": "Jones (Margaret): the clearest rationale",
+          "kind": "Judgment",
+          "paragraphs": [
+            {
+              "text": "In Jones the protesters said that their actions at military bases were justified to prevent the crime of aggression in Iraq. The House of Lords held that aggression was not a crime in domestic law, so section 3 of the Criminal Law Act 1967 could not apply. Lord Hoffmann recognised that civil disobedience has a “long and honourable history”, citing the suffragettes, and that protesters “vouch the sincerity of their beliefs by accepting the penalties”.",
+              "sources": [
+                {
+                  "id": "jones4",
+                  "locator": "Paras 65–67 and 89"
+                },
+                {
+                  "id": "jones5",
+                  "locator": "Para 105"
+                },
+                {
+                  "id": "cla-s3",
+                  "locator": "Section 3(1)"
+                }
+              ]
+            },
+            {
+              "text": "He then said the justification issue “must first be raised by facts proved or admitted… on which a jury could find that the acts were justified”, and that where the facts cannot support it, however honest or reasonable the defendant’s apprehension, “the issue of justification should be withdrawn from the jury. Evidence to support the opinions of the protesters as to the legality of the acts in question is irrelevant and inadmissible”. He described “litigation as the continuation of protest by other means”, and cited Hutchinson v Newbury Magistrates’ Court, an Aldermaston fence case in which a motive of bringing an issue before the court was treated as fatal to the defence.",
+              "sources": [
+                {
+                  "id": "jones4",
+                  "locator": "Paras 90–94, describing Hutchinson v Newbury Magistrates’ Court (2000) 122 ILR 499"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "colston-and-convention",
+          "title": "Colston, Ziegler and the Convention rights",
+          "kind": "Judgment",
+          "paragraphs": [
+            {
+              "text": "On 5 January 2022 a jury acquitted four defendants of criminal damage to the Colston statue in Bristol. The Court of Appeal later said “it is impossible to know whether the jury acquitted” on the Convention basis left to it, that the Reference had no bearing on the acquittals, and that its conclusions were “not to suggest that the defendants were in fact guilty”. It held that significant or violent damage falls outside Articles 9, 10 and 11, so the proportionality issue “should not be left to the jury” in such cases, while accepting that minor or temporary damage might call for a case-specific assessment in “very limited” cases.",
+              "sources": [
+                {
+                  "id": "ag22",
+                  "locator": "Paras 1–2, 115–116, 120, 122–123"
+                }
+              ]
+            },
+            {
+              "text": "In Ziegler, a road-obstruction case, the Supreme Court majority treated proportionality as fact-specific and said “a judge, as in this case, or a jury” should evaluate the facts. A year later, in the Abortion Services Reference, the Supreme Court said Ziegler did not lay down a general principle, that violent and damage offences are likely defined so that no separate proportionality assessment is needed, and that proportionality “is not a question of fact, and therefore need not necessarily be decided by the body responsible for finding the facts”. It noted that paragraph 118 of the 2022 Reference gave guidance on when a jury need not be directed on proportionality, and flagged, without deciding, whether the issue is appropriate for a jury at all.",
+              "sources": [
+                {
+                  "id": "ziegler",
+                  "locator": "Paras 59–60"
+                },
+                {
+                  "id": "abortion",
+                  "locator": "Paras 51, 55, 57–58, 63 and 67"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ag23-holding",
+          "title": "The 2023 Reference and section 5(2)(a)",
+          "kind": "Judgment",
+          "paragraphs": [
+            {
+              "text": "The 2023 Reference concerned C, a climate protester acquitted of damage to buildings. Section 5(2)(a) of the Criminal Damage Act 1971 gives a lawful excuse where the defendant believed the owner would have consented “if he or they had known of the destruction or damage and its circumstances”. The trial judge withdrew three defences but left this one. The Advocate to the Court submitted that “circumstances” is an objective question of fact and degree; the court held that the circumstances “must belong to the damage, not to the defendant”, that there is an objective element requiring a sufficient connection, and that climate-change evidence lacked that proximity and was inadmissible for this defence.",
+              "sources": [
+                {
+                  "id": "ag23",
+                  "locator": "Paras 10–13, 24, 46–48"
+                },
+                {
+                  "id": "cda-s5",
+                  "locator": "Section 5(2)(a)"
+                }
+              ]
+            },
+            {
+              "text": "The court’s answer was that the circumstances do not include the merits, urgency or importance of the protest cause; they include the fact that the damage was caused as part of a protest. It declined to say whether the trial judge had been right to leave the defence, because a reference cannot affect the acquittal, and said Parliament had not intended to give protesters “free rein”.",
+              "sources": [
+                {
+                  "id": "ag23",
+                  "locator": "Paras 49–50, 53 and 65"
+                },
+                {
+                  "id": "cja72-s36",
+                  "locator": "Section 36(7)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "contempt-and-equity",
+          "title": "Orders, contempt and placards",
+          "kind": "News report",
+          "paragraphs": [
+            {
+              "text": "In February 2023, The Guardian reported that David Nixon, an Insulate Britain supporter, was jailed for eight weeks for contempt by HHJ Silas Reid at Inner London Crown Court after defying an order not to mention climate change as his motivation in his closing speech in a public nuisance trial. He admitted the contempt. This shows how a ruling on relevance is enforced: it binds what the defendant may say to the jury, not only what evidence is admitted.",
+              "sources": [
+                {
+                  "id": "nixon",
+                  "locator": "Report of 7 February 2023"
+                }
+              ]
+            },
+            {
+              "text": "In Solicitor General v Warner (2024), Saini J refused permission to bring contempt proceedings against Trudi Warner, who had held a placard outside Inner London Crown Court reading “JURORS YOU HAVE AN ABSOLUTE RIGHT TO ACQUIT A DEFENDANT ACCORDING TO YOUR CONSCIENCE”. In Webster (2026), the Court of Appeal considered a trial in which the same placard appeared, and held the convictions safe.",
+              "sources": [
+                {
+                  "id": "warner",
+                  "locator": "Paras 2, 11, 47"
+                },
+                {
+                  "id": "webster",
+                  "locator": "Paras 11, 15, 79–81"
+                }
+              ]
+            },
+            {
+              "text": "Roger Hallam and another defendant were acquitted by a jury in 2019 of criminal damage to King’s College London property; Extinction Rebellion described the acquittal as unanimous. No written ruling from that trial has been found, so this page does not say what defences were left or how the jury reasoned.",
+              "sources": [
+                {
+                  "id": "xr-2019",
+                  "locator": "Campaign statement, 10 May 2019"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jury-equity",
+      "title": "Jury equity: the power the law protects but will not invite",
+      "intro": "An acquittal is final and unexplained. That is why a withdrawal ruling never fully closes the door, and why the law is uneasy about saying so.",
+      "entries": [
+        {
+          "id": "equity-history",
+          "title": "From Bushell to Warner",
+          "kind": "Judgment",
+          "paragraphs": [
+            {
+              "text": "Warner traces jury equity to Bushell’s Case (1670), where jurors were fined and imprisoned for acquitting against the evidence and the court’s direction and were released on habeas corpus; a plaque at the Central Criminal Court commemorates it. Saini J called the principle “an established feature of our constitutional landscape”. Counsel for the Solicitor General described it as “a de facto power… but they have no right”. Both sides agreed that participants in a trial cannot lawfully invite a jury to apply it.",
+              "sources": [
+                {
+                  "id": "warner",
+                  "locator": "Paras 14, 16–17 and 19"
+                }
+              ]
+            },
+            {
+              "text": "Wang records that the acquittals of Ponting, and of Randle and Pottle, “have been quite as much welcomed as resented by the public”, and quotes Lord Devlin’s Hamlyn Lectures: the jury is “an insurance that the criminal law will conform to the ordinary man’s idea of what is fair and just”. Lord Devlin’s better-known line, that trial by jury is “the lamp that shows that freedom lives”, comes from his 1956 Hamlyn Lectures, as cited by JUSTICE in written evidence to Parliament in September 2026.",
+              "sources": [
+                {
+                  "id": "wang2",
+                  "locator": "Para 16"
+                },
+                {
+                  "id": "justice-sfj",
+                  "locator": "Para 3 and footnote 3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "equity-tensions",
+          "title": "The tension inside the oath",
+          "kind": "Judgment",
+          "paragraphs": [
+            {
+              "text": "Warner notes the juror’s oath to try the defendant faithfully and “deliver a true verdict according to the evidence”, and cites Professor JR Spencer’s question whether jury equity is a “valuable constitutional safeguard” or an “embarrassing anomaly”. It also notes that the Auld Review (2001) recommended a declaration that juries have no right to acquit in defiance of the law, and that Parliament did not enact it.",
+              "sources": [
+                {
+                  "id": "warner",
+                  "locator": "Paras 13, 20–21"
+                }
+              ]
+            },
+            {
+              "text": "Since 2015 a juror commits an offence by intentionally engaging in conduct from which it may reasonably be concluded that they intend to try the issue “otherwise than on the basis of the evidence”. Webster held that this offence does not touch the verdict itself. The secrecy of deliberations in England and Wales is now protected by section 20D of the Juries Act 1974; section 8 of the Contempt of Court Act 1981, often cited for that rule, now applies in Scotland and Northern Ireland. The combined effect is that no one can find out whether any jury used the power.",
+              "sources": [
+                {
+                  "id": "ja-s20c",
+                  "locator": "Section 20C(1)–(2)"
+                },
+                {
+                  "id": "webster",
+                  "locator": "Paras 72–73"
+                },
+                {
+                  "id": "ja-s20d",
+                  "locator": "Section 20D(1) and amendment note"
+                },
+                {
+                  "id": "coca-s8",
+                  "locator": "Section 8(1), as amended"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comparative",
+      "title": "Comparative notes",
+      "intro": "Other common law systems face the same boundary. They draw it in recognisably similar places, with one sharper dissent.",
+      "entries": [
+        {
+          "id": "canada",
+          "title": "Canada: the “air of reality” test",
+          "kind": "Comparative law",
+          "paragraphs": [
+            {
+              "text": "In Cinous (2002) the Supreme Court of Canada held that a defence goes to the jury if, and only if, there is an evidential foundation: “evidence… upon which a properly instructed jury acting reasonably could acquit if it believed the evidence to be true”. The judge assumes the defence evidence is true, makes no credibility findings and does not ask whether the defence is likely to succeed. The majority held that the judge has a positive duty to keep from the jury defences lacking that foundation, even if it is the only defence open to the accused. Three judges dissented, as set out in the Wang paradox section.",
+              "sources": [
+                {
+                  "id": "cinous",
+                  "locator": "Headnote and reasons of McLachlin CJ and Bastarache J; dissent of Iacobucci, Major and Arbour JJ"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "united-states",
+          "title": "United States: Sparf",
+          "kind": "Comparative law",
+          "paragraphs": [
+            {
+              "text": "In Sparf and Hansen v United States (1895) the US Supreme Court held that federal juries must take the law from the court. The majority quotes, with approval, the proposition that a jury has “the physical power to disregard the law, as laid down to them by the court. But I deny that, in any case, civil or criminal, they have the moral right to decide the law according to their own notions or pleasure.” Warner lists Sparf alongside Canadian and New Zealand authority in its survey of jury equity.",
+              "sources": [
+                {
+                  "id": "sparf",
+                  "locator": "Opinion of Harlan J"
+                },
+                {
+                  "id": "warner",
+                  "locator": "Para 16"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "scotland",
+          "title": "Scotland: sufficiency as a question of law",
+          "kind": "Comparative law",
+          "paragraphs": [
+            {
+              "text": "In Scottish solemn proceedings the accused may submit at the close of the Crown case that there is no case to answer, and the judge must acquit if satisfied that the evidence is “insufficient in law” to justify a conviction. This study has not reviewed how Scottish courts treat the withdrawal of affirmative defences, so it draws no comparison on that point. Lord Hoffmann in Jones listed the Lord Advocate’s Reference No 1 of 2000, the Trident case, among protest litigation.",
+              "sources": [
+                {
+                  "id": "cpsa-s97",
+                  "locator": "Section 97(2)"
+                },
+                {
+                  "id": "jones4",
+                  "locator": "Para 90"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "justifications",
+      "title": "Why judges withdraw defences, and the counterarguments",
+      "intro": "Each reason for judicial gatekeeping is real. Each has a real cost. The table sets them side by side without deciding between them.",
+      "entries": [
+        {
+          "id": "justifications-table",
+          "title": "Justifications and counterarguments",
+          "kind": "Our analysis — not a finding",
+          "table": {
+            "caption": "Justifications for withdrawal and counterarguments",
+            "columns": [
+              "Justification",
+              "Strongest version",
+              "Counterargument",
+              "Where it comes from"
+            ],
+            "rows": [
+              [
+                "Legal certainty",
+                "The content of a defence is a question of law and must be the same in every courtroom; letting juries redefine it makes criminal liability depend on the panel",
+                "Is a defence’s legal definition really at stake, or is the court using a definitional label for what is a question of degree?",
+                "AG 2023 paras 46, 65; AG 2022 para 118"
+              ],
+              [
+                "Jury confusion",
+                "Leaving a defence with no evidential basis invites speculation and makes directions harder",
+                "Written routes to verdict now exist; is confusion still a sufficient reason when the defence is the only issue?",
+                "Compendium chapters 1 and 22; Cinous (Canada)"
+              ],
+              [
+                "Protecting the definition of crimes",
+                "Defences such as duress and necessity must be kept within narrow limits or, in a phrase Lord Bingham quoted, become a “charter for terrorists”",
+                "Strict limits on the definition do not require removing the decision from the jury; the jury can be directed on the strict limits",
+                "Hasan para 22"
+              ],
+              [
+                "Irrelevant evidence",
+                "If a belief cannot in law justify the act, evidence supporting it is irrelevant and inadmissible",
+                "The jury cannot assess sincerity, context or nuance it never hears; is relevance being decided by the answer the court expects?",
+                "Jones (Margaret) para 94; Wang para 17"
+              ],
+              [
+                "Parliament’s intention",
+                "Parliament did not intend to give protesters “free rein” to damage property",
+                "Parliament also chose to make lawful excuse turn on the defendant’s honest belief, and did not enact the Auld recommendation on jury equity",
+                "AG 2023 paras 49–50; Warner para 21"
+              ],
+              [
+                "The jury’s power survives",
+                "Withdrawal is not a directed conviction because the jury can still acquit",
+                "A power no one may mention, and which the judge may describe as contrary to the oath, is not a route the defendant can use",
+                "Wang para 18; Warner paras 14, 19; Webster para 71"
+              ],
+              [
+                "Appeal corrects errors",
+                "A wrong withdrawal is a misdirection and can found an appeal",
+                "An appeal follows conviction, takes time and turns on safety, not on what the jury might have done",
+                "Criminal Appeal Act 1968 s 2; Webster para 71"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "The justifications are drawn from the judgments cited; the counterarguments are this page’s, framed as questions where they are contested.",
+              "sources": [
+                {
+                  "id": "hasan",
+                  "locator": "Para 22"
+                },
+                {
+                  "id": "jones4",
+                  "locator": "Para 94"
+                },
+                {
+                  "id": "ag23",
+                  "locator": "Paras 49–50, 64"
+                },
+                {
+                  "id": "wang2",
+                  "locator": "Paras 16–17"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two-models",
+      "title": "Two models",
+      "intro": "A side-by-side map of two ways to draw the boundary. The first describes the current law in England and Wales; the second is a composite of arguments for leaving more to the jury. Neither column is a recommendation.",
+      "entries": [
+        {
+          "id": "models-table",
+          "title": "Gatekeeper model and jury-first model",
+          "kind": "Our analysis — not a finding",
+          "table": {
+            "caption": "Two models of who decides whether a defence reaches the jury",
+            "columns": [
+              "Question",
+              "Gatekeeper model (current law)",
+              "Jury-first model (composite of critics’ positions)"
+            ],
+            "rows": [
+              [
+                "Who decides whether the defence’s legal elements can be met?",
+                "Judge, as a ruling of law",
+                "Judge, as a ruling of law"
+              ],
+              [
+                "What evidence is enough to leave a defence?",
+                "Evidence on which a reasonable jury, properly directed, could find it made out, applied with considerable caution",
+                "Any evidence, however tenuous or nebulous; withdraw only where there is none or a technical requirement is missing"
+              ],
+              [
+                "What happens to a hopeless-looking defence?",
+                "May be withdrawn if no reasonable jury could find it made out",
+                "Left to the jury: a hopeless defence will fail on its own"
+              ],
+              [
+                "What does the jury hear about motive?",
+                "Only what is relevant to a live issue; the rest may be excluded",
+                "More context, with directions on the strict legal limits"
+              ],
+              [
+                "Main risk",
+                "The judge’s view of plausibility displaces the jury’s",
+                "Verdicts vary with the panel; more acquittals contrary to the law as defined"
+              ],
+              [
+                "How errors are corrected",
+                "Defendant appeals against conviction; Attorney General may refer a point after an acquittal",
+                "The same, plus fewer withdrawal rulings to appeal"
+              ],
+              [
+                "Leading authority",
+                "AG’s Reference No 1 of 2022 para 118; AG’s Reference No 1 of 2023 para 64",
+                "Asmeron and Nicholson as quoted in AG 2023; Cinous dissent; Wang para 17"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "The jury-first column collects positions from the authorities that lean that way, Asmeron, the Nicholson formula and the Cinous dissent, together with the jury-equity tradition; it is not a model any court has adopted wholesale.",
+              "sources": [
+                {
+                  "id": "ag23",
+                  "locator": "Paras 56–64"
+                },
+                {
+                  "id": "cinous",
+                  "locator": "Dissent of Iacobucci, Major and Arbour JJ"
+                },
+                {
+                  "id": "warner",
+                  "locator": "Paras 14–21"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "appellate-policing",
+      "title": "How appeal courts police withdrawal",
+      "intro": "A withdrawal ruling is a ruling of law. The routes to challenge it are real, but they are asymmetric and they come late.",
+      "entries": [
+        {
+          "id": "routes-in-practice",
+          "title": "The machinery",
+          "kind": "Legislation",
+          "paragraphs": [
+            {
+              "text": "After a conviction, the defendant may appeal; the Court of Appeal must allow the appeal if it thinks the conviction is unsafe. A wrongful withdrawal is argued as a misdirection, and the question is safety, not whether the judge was wrong in the abstract. Stonehouse shows that even a clear misdirection may leave a conviction standing; Wang shows that a directed conviction will not.",
+              "sources": [
+                {
+                  "id": "caa68-s2",
+                  "locator": "Section 2(1)"
+                },
+                {
+                  "id": "wang1",
+                  "locator": "Paras 11–13"
+                },
+                {
+                  "id": "wang2",
+                  "locator": "Para 18"
+                }
+              ]
+            },
+            {
+              "text": "After an acquittal, the Attorney General may refer a point of law to the Court of Appeal, but the reference “shall not affect the trial… or any acquittal”. That is why the 2023 Reference declined to say whether the trial judge had been right to leave the defence. The prosecution also has a statutory right to appeal certain rulings before the summing-up, but only if it agrees that the defendant should be acquitted if the appeal fails or is abandoned.",
+              "sources": [
+                {
+                  "id": "cja72-s36",
+                  "locator": "Section 36(1) and (7)"
+                },
+                {
+                  "id": "ag23",
+                  "locator": "Para 53"
+                },
+                {
+                  "id": "cja03-s58",
+                  "locator": "Section 58(1)–(2), (8)–(9) and (13)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "policing-patterns",
+          "title": "What the appellate cases show",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "The cases point in both directions. Wang quashed directed convictions. The 2023 Reference cut back Asmeron and restated the withdrawal test with an emphasis on caution. Webster held that the loss of a chance of a conscience acquittal does not make a conviction unsafe. Most of the leading statements on protest defences come from Attorney General’s References after acquittals, where the court can state the law but cannot change the outcome. The defendant’s side of the asymmetry is that a defence withdrawn at a trial that ends in conviction is reviewed only if the defendant appeals and the court finds the conviction unsafe.",
+              "sources": [
+                {
+                  "id": "wang2",
+                  "locator": "Para 18"
+                },
+                {
+                  "id": "ag23",
+                  "locator": "Paras 53, 59–64"
+                },
+                {
+                  "id": "webster",
+                  "locator": "Para 71"
+                },
+                {
+                  "id": "cja72-s36",
+                  "locator": "Section 36(7)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "question",
+      "title": "The question to the judiciary",
+      "intro": "Put as questions, because the answers are contested and belong to the courts and Parliament.",
+      "entries": [
+        {
+          "id": "questions",
+          "title": "Questions this study cannot answer",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "When a judge withdraws the only defence in a case where the act and intent are admitted, should the ruling explain, in terms, why the matter relied on could not satisfy the defence in law even if every word of the defendant’s evidence were true, so that it is visibly a ruling on legal irrelevance and not a judgment of plausibility?",
+              "sources": [
+                {
+                  "id": "ag23",
+                  "locator": "Para 64"
+                },
+                {
+                  "id": "cinous",
+                  "locator": "Headnote"
+                }
+              ]
+            },
+            {
+              "text": "Is “no reasonable jury, properly directed, could” a normative standard about lawful reasoning, as Galbraith’s double “properly” suggests, or a prediction about juries? If normative, should that be said expressly, so that a judge’s own disbelief is never enough?",
+              "sources": [
+                {
+                  "id": "galbraith",
+                  "locator": "p 1042"
+                },
+                {
+                  "id": "ag22",
+                  "locator": "Para 118"
+                }
+              ]
+            },
+            {
+              "text": "Should withdrawing a state-of-mind defence, such as an honest belief in consent, ever turn on the court’s view of how believable the belief is? After the 2023 Reference, where does the line between “cannot satisfy the defence” and “not credible” now run?",
+              "sources": [
+                {
+                  "id": "ag23",
+                  "locator": "Paras 59–65"
+                },
+                {
+                  "id": "webster",
+                  "locator": "Paras 21–22"
+                }
+              ]
+            },
+            {
+              "text": "Is the question of whether a defence reaches the jury best left to trial judges case by case, settled by appellate restatement, referred to the Law Commission, or decided by Parliament?",
+              "sources": [
+                {
+                  "id": "abortion",
+                  "locator": "Para 67"
+                },
+                {
+                  "id": "lawcom",
+                  "locator": "Project page"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lawful-routes",
+      "title": "Lawful routes to change",
+      "intro": "Anyone who thinks the boundary is in the wrong place has lawful routes to move it. Inviting a jury to ignore the law is not one of them.",
+      "entries": [
+        {
+          "id": "routes",
+          "title": "Appeal points, the CCRC, the Law Commission and Parliament",
+          "kind": "Legislation",
+          "paragraphs": [
+            {
+              "text": "Appeal: a defendant convicted after a withdrawal ruling can argue that the ruling was wrong and the conviction unsafe. The test is safety under section 2 of the Criminal Appeal Act 1968.",
+              "sources": [
+                {
+                  "id": "caa68-s2",
+                  "locator": "Section 2(1)"
+                }
+              ]
+            },
+            {
+              "text": "The Criminal Cases Review Commission: after an appeal has been determined or refused, the Commission may refer a conviction if it considers there is a “real possibility” that it would not be upheld, ordinarily because of an argument or evidence not raised before. The Law Commission has provisionally proposed replacing the “real possibility” test with one based on the Commission’s own view of the case.",
+              "sources": [
+                {
+                  "id": "caa95-s13",
+                  "locator": "Section 13(1)–(2)"
+                },
+                {
+                  "id": "lawcom",
+                  "locator": "Provisional proposals"
+                }
+              ]
+            },
+            {
+              "text": "The Law Commission: its criminal appeals project, begun in 2022, consulted from 27 February to 27 June 2025. Its final report is now scheduled for early 2027, delayed to consider the Courts and Tribunals Bill. Withdrawal of defences is not listed as a separate topic, but the tests applied by appeal courts and prosecution appeals against adverse trial rulings are.",
+              "sources": [
+                {
+                  "id": "lawcom",
+                  "locator": "Project, next steps"
+                }
+              ]
+            },
+            {
+              "text": "Parliament: Parliament defines offences and their defences and can change them. It has previously declined to enact the Auld Review recommendation to declare that juries have no right to acquit in defiance of the law. JUSTICE told a parliamentary inquiry in September 2026 that appellate courts have progressively narrowed protest defences and that juries are often prevented from hearing protesters’ motivation; that is a campaigning organisation’s view, not a finding.",
+              "sources": [
+                {
+                  "id": "warner",
+                  "locator": "Para 21"
+                },
+                {
+                  "id": "justice-sfj",
+                  "locator": "Paras 24–27"
+                }
+              ]
+            },
+            {
+              "text": "The Attorney General’s reference procedure also lets the courts settle a point of law after an acquittal without affecting it, which is how both protest References reached the Court of Appeal.",
+              "sources": [
+                {
+                  "id": "cja72-s36",
+                  "locator": "Section 36(1) and (7)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "where-this-sits",
+      "title": "Where this sits on this site",
+      "intro": "Related studies that look at the same boundary from other angles.",
+      "entries": [
+        {
+          "id": "cross-references",
+          "title": "Related pages",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "Defences removed by the judge sets out the trial procedure, the evidence rules and the criminal-damage defences in more detail, and this page does not repeat it. The acquittal–legal certainty paradox asks what an acquittal tells anyone else about the law, which is the other side of the jury equity question here. Collateral purpose looks at proceedings brought for a purpose other than their own, which echoes Lord Hoffmann’s phrase “litigation as the continuation of protest by other means”.",
+              "sources": [
+                {
+                  "id": "jones4",
+                  "locator": "Para 90"
+                },
+                {
+                  "id": "ag22",
+                  "locator": "Paras 1–2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Limits of this review",
+      "intro": "What this page has not seen, and what it cannot say.",
+      "entries": [
+        {
+          "id": "limits-entry",
+          "title": "What has not been seen",
+          "kind": "Coverage limitation",
+          "paragraphs": [
+            {
+              "text": "No trial ruling, transcript or summing-up was read for any case; the trial history comes from the appellate judgments and, for two events, from a newspaper report and a campaign statement. Stonehouse, Chandler, Hill and Hall, Asmeron, Nicholson, Kelleher, Hutchinson and Bushell’s Case are described through Wang, Jones, Warner or the 2023 Reference, not their own reports. Galbraith and Jayasena were read from third-party hosted copies of the law reports. Bratty is cited only as the Compendium cites it. The Scottish position on withdrawing defences was not researched. The reported law report citations of the 2022 and 2023 References could not be confirmed and are not given. No dataset of withdrawal rulings exists to show how often defences are withdrawn or how often withdrawal is overturned. Nothing here finds that any judge, in any case named, erred.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wang2",
+      "title": "R v Wang [2005] UKHL 9, paragraphs 14–18",
+      "publisher": "House of Lords (publications.parliament.uk)",
+      "type": "Judgment (House of Lords)",
+      "url": "https://publications.parliament.uk/pa/ld200405/ldjudgmt/jd050210/wang-2.htm",
+      "checked": "2026-11-28",
+      "date": "2005-02-10"
+    },
+    {
+      "id": "ag22",
+      "title": "Attorney General’s Reference on a Point of Law (No 1 of 2022) [2022] EWCA Crim 1259",
+      "publisher": "The National Archives (Find Case Law)",
+      "type": "Judgment (Court of Appeal, Criminal Division)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/crim/2022/1259",
+      "checked": "2026-11-28",
+      "date": "2022-09-28"
+    },
+    {
+      "id": "ag23",
+      "title": "Attorney General’s Reference (No 1 of 2023) [2024] EWCA Crim 243",
+      "publisher": "The National Archives (Find Case Law)",
+      "type": "Judgment (Court of Appeal, Criminal Division)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/crim/2024/243",
+      "checked": "2026-11-28",
+      "date": "2024-03-18"
+    },
+    {
+      "id": "wang1",
+      "title": "R v Wang [2005] UKHL 9, paragraphs 1–13",
+      "publisher": "House of Lords (publications.parliament.uk)",
+      "type": "Judgment (House of Lords)",
+      "url": "https://publications.parliament.uk/pa/ld200405/ldjudgmt/jd050210/wang-1.htm",
+      "checked": "2026-11-28",
+      "date": "2005-02-10"
+    },
+    {
+      "id": "compendium",
+      "title": "The Crown Court Compendium, Part I: Jury and Trial Management and Summing Up (November 2026, amended 24 November 2026)",
+      "publisher": "Judicial College (judiciary.uk)",
+      "type": "Judicial guidance",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2022/09/Crown-Court-Compendium-Part-1.pdf",
+      "checked": "2026-11-28",
+      "date": "2026-11-24"
+    },
+    {
+      "id": "webster",
+      "title": "R v Webster and others [2026] EWCA Crim 9",
+      "publisher": "The National Archives (Find Case Law)",
+      "type": "Judgment (Court of Appeal, Criminal Division)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/9",
+      "checked": "2026-11-28",
+      "date": "2026-01-20"
+    },
+    {
+      "id": "galbraith",
+      "title": "R v Galbraith [1981] 1 WLR 1039 (copy of the Weekly Law Reports text)",
+      "publisher": "Drystone Chambers (hosted copy)",
+      "type": "Law report (third-party hosted copy)",
+      "url": "https://www.drystone.com/wp-content/uploads/2026/03/GALBRAITH-1981-1-W.L.R.-1039-copy.pdf.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "warner",
+      "title": "Solicitor General v Warner [2024] EWHC 918 (KB)",
+      "publisher": "The National Archives (Find Case Law)",
+      "type": "Judgment (High Court, King’s Bench Division)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/kb/2024/918",
+      "checked": "2026-11-28",
+      "date": "2024-04-22"
+    },
+    {
+      "id": "cinous",
+      "title": "R v Cinous, 2002 SCC 29",
+      "publisher": "CanLII",
+      "type": "Judgment (Supreme Court of Canada)",
+      "url": "https://www.canlii.org/en/ca/scc/doc/2002/2002scc29/2002scc29.html",
+      "checked": "2026-11-28",
+      "date": "2002-04-18"
+    },
+    {
+      "id": "jayasena",
+      "title": "Jayasena v The Queen [1970] AC 618 (PC), as reported at (1969) 72 NLR 313",
+      "publisher": "LankaLaw (hosted copy of the New Law Reports)",
+      "type": "Law report (third-party hosted copy)",
+      "url": "https://lankalaw.net/wp-content/uploads/2024/12/068-NLR-NLR-V-72-R.-P.-D.-JAYASENA-Appellant-and-THE-QUEEN-Respondent.pdf",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "hasan",
+      "title": "R v Hasan [2005] UKHL 22",
+      "publisher": "House of Lords (publications.parliament.uk)",
+      "type": "Judgment (House of Lords)",
+      "url": "https://publications.parliament.uk/pa/ld200405/ldjudgmt/jd050317/hasan-1.htm",
+      "checked": "2026-11-28",
+      "date": "2005-03-17"
+    },
+    {
+      "id": "caa68-s2",
+      "title": "Criminal Appeal Act 1968, section 2 (grounds for allowing appeal)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1968/19/section/2",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "cda-s5",
+      "title": "Criminal Damage Act 1971, section 5 (“without lawful excuse”)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1971/48/section/5",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "ja-s20c",
+      "title": "Juries Act 1974, section 20C (jurors engaging in other prohibited conduct)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1974/23/section/20C",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "jones4",
+      "title": "R v Jones (Margaret) [2006] UKHL 16, paragraphs 65–94",
+      "publisher": "House of Lords (publications.parliament.uk)",
+      "type": "Judgment (House of Lords)",
+      "url": "https://publications.parliament.uk/pa/ld200506/ldjudgmt/jd060329/jones-4.htm",
+      "checked": "2026-11-28",
+      "date": "2006-03-29"
+    },
+    {
+      "id": "jones5",
+      "title": "R v Jones (Margaret) [2006] UKHL 16, paragraphs 95–106",
+      "publisher": "House of Lords (publications.parliament.uk)",
+      "type": "Judgment (House of Lords)",
+      "url": "https://publications.parliament.uk/pa/ld200506/ldjudgmt/jd060329/jones-5.htm",
+      "checked": "2026-11-28",
+      "date": "2006-03-29"
+    },
+    {
+      "id": "cla-s3",
+      "title": "Criminal Law Act 1967, section 3 (use of force in making arrest, etc.)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1967/58/section/3",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "ziegler",
+      "title": "DPP v Ziegler [2021] UKSC 23",
+      "publisher": "The National Archives (Find Case Law)",
+      "type": "Judgment (UK Supreme Court)",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2021/23",
+      "checked": "2026-11-28",
+      "date": "2021-06-25"
+    },
+    {
+      "id": "abortion",
+      "title": "Reference by the Attorney General for Northern Ireland: Abortion Services (Safe Access Zones) (Northern Ireland) Bill [2022] UKSC 32",
+      "publisher": "The National Archives (Find Case Law)",
+      "type": "Judgment (UK Supreme Court)",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2022/32",
+      "checked": "2026-11-28",
+      "date": "2022-12-07"
+    },
+    {
+      "id": "cja72-s36",
+      "title": "Criminal Justice Act 1972, section 36 (reference of point of law following acquittal)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1972/71/section/36",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "nixon",
+      "title": "Insulate Britain activist David Nixon jailed for eight weeks for contempt of court",
+      "publisher": "The Guardian",
+      "type": "News report",
+      "url": "https://www.theguardian.com/environment/2023/feb/07/insulate-britain-activist-david-nixon-jailed-for-eight-weeks-for-contempt-of-court",
+      "checked": "2026-11-28",
+      "date": "2023-02-07"
+    },
+    {
+      "id": "xr-2019",
+      "title": "Climate activists unanimously acquitted by jury",
+      "publisher": "Extinction Rebellion",
+      "type": "Campaign statement",
+      "url": "https://extinctionrebellion.uk/2019/05/10/climate-activists-unanimously-acquitted-by-jury/",
+      "checked": "2026-11-28",
+      "date": "2019-05-10"
+    },
+    {
+      "id": "justice-sfj",
+      "title": "Written evidence from JUSTICE (SFJ0022), inquiry on support for jurors (September 2026)",
+      "publisher": "JUSTICE, published by UK Parliament committees",
+      "type": "Written evidence (law reform organisation)",
+      "url": "https://committees.parliament.uk/writtenevidence/169253/pdf/",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "ja-s20d",
+      "title": "Juries Act 1974, section 20D (disclosing jury’s deliberations)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1974/23/section/20D",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "coca-s8",
+      "title": "Contempt of Court Act 1981, section 8 (confidentiality of jury’s deliberations)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1981/49/section/8",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "sparf",
+      "title": "Sparf and Hansen v United States, 156 US 51 (1895)",
+      "publisher": "Legal Information Institute, Cornell Law School",
+      "type": "Judgment (US Supreme Court)",
+      "url": "https://www.law.cornell.edu/supremecourt/text/156/51",
+      "checked": "2026-11-28",
+      "date": "1895-01-21"
+    },
+    {
+      "id": "cpsa-s97",
+      "title": "Criminal Procedure (Scotland) Act 1995, section 97 (no case to answer)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1995/46/section/97",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "cja03-s58",
+      "title": "Criminal Justice Act 2003, section 58 (prosecution appeals: general right of appeal in respect of rulings)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2003/44/section/58",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "lawcom",
+      "title": "Criminal appeals (project page)",
+      "publisher": "Law Commission",
+      "type": "Law reform project page",
+      "url": "https://lawcom.gov.uk/project/criminal-appeals/",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "caa95-s13",
+      "title": "Criminal Appeal Act 1995, section 13 (CCRC: conditions for making of references)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1995/35/section/13",
+      "checked": "2026-11-28"
+    }
+  ],
+  "interactive": {
+    "id": "two-models-diagram",
+    "after_section": "two-models",
+    "script": "/two-models-diagram.js",
+    "fallback": "Diagram of the two models. Gatekeeper model: evidence, then the judge asks whether a reasonable jury, properly directed, could find the defence made out; if not, the defence is withdrawn and the jury decides only the elements. Jury-first model: evidence, then the judge withdraws only where there is no evidence at all; otherwise the jury weighs the defence and decides."
+  }
+}

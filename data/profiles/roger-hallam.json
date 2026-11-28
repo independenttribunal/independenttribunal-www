@@ -8,6 +8,10 @@
   "tags": ["uk", "protest", "courts", "sentencing", "climate", "research"],
   "scope": "A selected public-record research profile of Julian Roger Hallam, the climate campaigner. Not a complete criminal record, not a finding by Independent Tribunal, and not an entry in a judges database. Judicial findings, reported outcomes and self-description are identified separately.",
   "status_note": "Read the outcomes, not just the original sentences. A sentence reduction is not an acquittal; refusal of permission to appeal is not a fresh merits judgment. This page does not certify current custody, licence conditions or every subsequent proceeding.",
+  "related": [
+    {"id": "who-decides-the-defence", "title": "Could, Not Would: Who Decides Whether a Defence Reaches the Jury"},
+    {"id": "defences-withdrawn-from-jury", "title": "Defences removed by the judge, not considered by the jury"}
+  ],
   "highlights": [
     {"label": "M25 · sentence appeal", "value": "5 years → 4 years", "detail": "7 March 2025 · conviction was not under appeal", "target": "m25"},
     {"label": "Heathrow · conviction appeal", "value": "Appeal dismissed", "detail": "16 April 2025 · conviction upheld", "target": "heathrow"},
