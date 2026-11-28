@@ -54,7 +54,7 @@ test("the Thames Water study keeps findings, allegations and commentary apart", 
   assert.match(text("scrutiny"), /We intend to ask it, along with the companies and individuals involved, what should be done with this work/);
   assert.match(p.status_note, /National Audit Office/);
   const tiles = (await json("public/data/tiles.json")).tiles;
-  assert.ok(tiles.slice(0, 2).some((t) => t.id === "thames-water"), "pinned at the top of the homepage grid");
+  assert.ok(tiles.slice(0, 3).some((t) => t.id === "thames-water"), "pinned at the top of the homepage grid, alongside its strategy companion");
   assert.equal(entries.get("rational").kind, "Our analysis");
   assert.match(text("rational"), /does not say that any person or company committed fraud/);
   // The 22.5% figure is one side's evidence, and the judge doubted it.

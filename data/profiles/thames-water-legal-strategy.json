@@ -2,12 +2,12 @@
   "id": "thames-water-legal-strategy",
   "category": "legal-study",
   "title": "Thames Water: challenging the bill — an open legal strategy",
-  "subtitle": "If the County Court cannot deliver a remedy, can the question be taken to a court that can?",
-  "summary": "We are building in public. This companion study explores withholding wastewater charges, judicial conscience, transfer to the High Court, appeals and judicial review. It publishes the proposed strategy, its objections and the evidence still needed, without claiming a right to stop paying.",
+  "subtitle": "Uncharted waters? Partly. The bottleneck is one subsection, and the Supreme Court hears it in February 2027.",
+  "summary": "We are building in public. Version 0.2 answers the question this page set itself: what is the best lawful strategy for a Thames Water household that wants accountability for sewage pollution? Our answer: do not withhold. Courts have held that sewerage bills are owed under statute, and the real obstacle is section 18(8) of the Water Industry Act, which channels remedies for regulatory breaches to the regulator. A collective claim that already names Thames Water turns on that subsection, and the Supreme Court hears it on 8–9 February 2027. Meanwhile: pay under protest, claim what is certain, gather evidence, and make Ofwat use a reimbursement power it says it has but has never tested.",
   "scope": "England and Wales · Domestic wastewater charges, civil procedure and a proposed reform of judicial discretion.",
-  "status_note": "Version 0.1 · Open research, not legal advice or a filed defence. Sources reviewed 26 November 2026. No successful domestic sewage-bill withholding precedent has been established by this study. We do not recommend deliberately accruing debt. Corrections and contrary authorities are welcome.",
+  "status_note": "Version 0.2 · Open research, not legal advice or a filed defence. Sources reviewed 28 November 2026. Ratings and the recommended plan are our analysis. No successful domestic sewage-bill withholding precedent has been found; two withholding defences we found failed and one settled. We do not recommend deliberately accruing debt. Corrections and contrary authorities are welcome.",
   "jurisdiction": "England and Wales",
-  "checked": "2026-11-26",
+  "checked": "2026-11-28",
   "pinned": true,
   "tags": [
     "uk",
@@ -25,25 +25,305 @@
   ],
   "highlights": [
     {
-      "label": "Transfer",
-      "value": "CPR 30.3",
-      "detail": "Public significance is a relevant factor, not an entitlement",
-      "target": "transfer-route"
+      "label": "The bottleneck",
+      "value": "Section 18(8)",
+      "detail": "Remedies for regulatory breaches go through the regulator",
+      "target": "bottleneck"
     },
     {
-      "label": "Conscience",
-      "value": "A proposed doctrine",
-      "detail": "Not an existing civil defence",
-      "target": "conscience-proposal"
+      "label": "Thames Water",
+      "value": "Already a defendant",
+      "detail": "In the Roberts collective claim, now at the Supreme Court",
+      "target": "bottleneck"
     },
     {
-      "label": "Pending litigation",
+      "label": "Supreme Court hearing",
       "value": "8–9 February 2027",
-      "detail": "Listed Supreme Court hearing, subject to change",
+      "detail": "Listed, subject to change",
       "target": "existing-litigation"
+    },
+    {
+      "label": "Withholding",
+      "value": "Weakest route",
+      "detail": "Courts have held the bill is owed under statute",
+      "target": "routes-ranked"
     }
   ],
   "sections": [
+    {
+      "id": "verdict",
+      "title": "The short answer: don’t withhold — aim at the bottleneck",
+      "intro": "Version 0.2. Our analysis of the best lawful strategy, built on judgments and legislation read on 28 November 2026. It is research, not legal advice.",
+      "entries": [
+        {
+          "id": "uncharted",
+          "kind": "Our analysis",
+          "title": "Uncharted waters? Partly",
+          "paragraphs": [
+            {
+              "text": "Premise check. Parts of this map have been sailed, and the wrecks are instructive. Withholding has been tried and lost: Wassmer in Canterbury in March 2026, and Stanley, where the county court held that bills are owed under statute and the common law gives no right to withhold payment because of alleged pollution. A third case, Severn Trent v Kirby, settled. Private claims against sewerage companies failed in Marcic (2003) and succeeded in Manchester Ship Canal (2024). A judicial review of Ofwat’s approach failed at the permission stage in Wild Justice (2022). What nobody has yet done is win money back for ordinary bill payers. The case that decides whether they can is already in the Supreme Court.",
+              "sources": [
+                {
+                  "id": "itv"
+                },
+                {
+                  "id": "leighday",
+                  "locator": "county court claims: Stanley, Kirby"
+                },
+                {
+                  "id": "msc2",
+                  "locator": "paras 124, 133, 135"
+                },
+                {
+                  "id": "wild-justice"
+                },
+                {
+                  "id": "roberts"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bottleneck",
+          "kind": "Legislation and Court of Appeal judgment",
+          "title": "The bottleneck is one subsection: section 18(8)",
+          "paragraphs": [
+            {
+              "text": "Section 18(8) of the Water Industry Act 1991 says that where an act or omission breaches a water company’s licence conditions or a requirement enforceable under section 18, “the only remedies for … that contravention” are those the statutes expressly provide and those available “otherwise than by virtue of its constituting” the contravention. In plain terms: if your claim needs the breach of the regulatory rules as an essential ingredient, only the regulator can enforce it.",
+              "sources": [
+                {
+                  "id": "enforcement",
+                  "locator": "s 18(8)"
+                },
+                {
+                  "id": "roberts-coa",
+                  "locator": "paras 4–6"
+                }
+              ]
+            },
+            {
+              "text": "The Supreme Court called this “a qualified ouster of common law remedies and not an absolute ouster”. A nuisance or trespass claim based on discharges “does not normally include, as an essential ingredient, the contravention of a statutory requirement”, so it survives. That is why the Manchester Ship Canal claim could proceed while Mr Marcic’s claim, which depended on Thames Water’s duty to build more sewers under section 94, could not.",
+              "sources": [
+                {
+                  "id": "msc2",
+                  "locator": "paras 124, 133, 135"
+                },
+                {
+                  "id": "wia-94",
+                  "locator": "s 94(1), (3)"
+                }
+              ]
+            },
+            {
+              "text": "On 5 March 2026 the Court of Appeal applied the same test to Professor Carolyn Roberts’s proposed opt-out claim against six companies, including Thames Water Utilities Ltd and Kemble Water Holdings Ltd. The claim says the companies understated pollution incidents, misleading Ofwat into allowing higher prices. By a majority, the court held that “the remedy sought is one that is available only ‘by virtue of’ the act complained of constituting a contravention of a condition of appointment” and dismissed the appeal. Zacaroli LJ, dissenting, accepted the submission that legislation “should not be construed so as to deprive individuals of their rights unless it does so expressly or by necessary implication”, and would have allowed the appeal.",
+              "sources": [
+                {
+                  "id": "roberts-coa",
+                  "locator": "parties; paras 1, 91, 143"
+                }
+              ]
+            },
+            {
+              "text": "The Supreme Court gave permission to appeal on 29 June 2026. The issue it will decide is: “Is a cause of action under section 18(1) of the Competition Act 1998 excluded by section 18(8) of the Water Industry Act 1991?” The hearing is listed for 8–9 February 2027, subject to change.",
+              "sources": [
+                {
+                  "id": "roberts"
+                },
+                {
+                  "id": "roberts-pta"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "routes-ranked",
+          "kind": "Our analysis — ratings are judgement, not prediction",
+          "title": "Every route, ranked",
+          "paragraphs": [
+            {
+              "text": "Our reading of the table: the one route that turns the bill itself into a legal weapon is the collective claim, and Thames Water customers are already inside it. Withholding asks a county court to do what the Court of Appeal has just declined to do, from the weakest position, as a defendant in a debt claim.",
+              "sources": [
+                {
+                  "id": "roberts-coa",
+                  "locator": "parties; para 91"
+                },
+                {
+                  "id": "leighday",
+                  "locator": "Stanley"
+                }
+              ]
+            }
+          ],
+          "table": {
+            "caption": "Routes for a Thames Water household, strongest to weakest for the stated aim",
+            "columns": [
+              "Route",
+              "What it could win",
+              "Main obstacle",
+              "Cost and risk to you",
+              "Our rating"
+            ],
+            "rows": [
+              [
+                "Roberts collective claim (Thames is a named defendant)",
+                "Damages for overcharging, for household customers as a class",
+                "Supreme Court must reverse the Court of Appeal on section 18(8)",
+                "None directly: an opt-out claim is run by the class representative",
+                "Highest value. Supreme Court hearing February 2027"
+              ],
+              [
+                "Ask Ofwat to order reimbursement under section 18",
+                "Refunds through an enforcement order",
+                "Ofwat’s discretion; the power “has never needed to be tested”",
+                "Low. A refusal can be challenged by judicial review",
+                "Underused. Worth a formal request"
+              ],
+              [
+                "Nuisance or trespass claim",
+                "Damages or an injunction",
+                "You must show your own property or rights were affected by discharges",
+                "High, usually as a group claim with lawyers",
+                "Strong for affected owners and residents; not available to bill payers as such"
+              ],
+              [
+                "Private prosecution of a discharge offence",
+                "Conviction and fine",
+                "Evidence; the Director of Public Prosecutions can take over or stop it",
+                "Moderate to high",
+                "Possible: Fish Legal was allowed to proceed against Southern Water in 2023"
+              ],
+              [
+                "Judicial review of Ofwat or the Environment Agency",
+                "An order to reconsider a decision",
+                "Permission; Wild Justice failed",
+                "Costs limits apply in environmental (Aarhus) claims",
+                "Hard without a specific decision to attack"
+              ],
+              [
+                "Bill corrections: surface water rebate; sewer flooding payments",
+                "A smaller bill or a fixed payment",
+                "Eligibility",
+                "None",
+                "Certain where it applies, but small"
+              ],
+              [
+                "Environmental information requests",
+                "Evidence: spill data, incident records",
+                "Exceptions in the Regulations",
+                "Free",
+                "The foundation for every other route"
+              ],
+              [
+                "Withholding the wastewater charge",
+                "Nothing in law so far",
+                "Charges are owed under statute; section 18(8); Marcic; Stanley",
+                "Debt claim, costs, a county court judgment",
+                "Weakest. Protest, not remedy"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "recommended-plan",
+          "kind": "Our recommendation — not legal advice",
+          "title": "The plan, in order",
+          "paragraphs": [
+            {
+              "text": "1. Pay, under protest, in writing. A short letter saying you pay because the law requires it, that you dispute the company’s performance and reserve all rights, costs nothing. It does not create a claim or extend any time limit by itself, but it keeps you out of the debtor’s chair and makes your position a matter of record.",
+              "sources": [
+                {
+                  "id": "charges",
+                  "locator": "s 142(1)"
+                },
+                {
+                  "id": "ccj"
+                }
+              ]
+            },
+            {
+              "text": "2. Take what is certain. Check whether rainwater from your property goes to a public sewer; if it does not, Thames Water’s own guidance says you may get a rebate on the surface water part of the wastewater charge. If sewage floods your home, regulation 17H requires a payment for each incident: the lesser of £2,000 and the greater of £300 or 12 months’ sewerage charges, with higher sums for repeat incidents (current figures, from 2 July 2025).",
+              "sources": [
+                {
+                  "id": "swd"
+                },
+                {
+                  "id": "gss",
+                  "locator": "reg 17H(2)–(2C), (5)"
+                }
+              ]
+            },
+            {
+              "text": "3. Gather evidence lawfully. Water companies are public authorities for the Environmental Information Regulations 2004, so you can request environmental information from Thames Water directly: overflow spill records, incident reports, treatment works compliance near you. Evidence is what the Wassmer and Stanley defences lacked in law and what every stronger route needs.",
+              "sources": [
+                {
+                  "id": "fish-legal-eir"
+                }
+              ]
+            },
+            {
+              "text": "4. Make Ofwat use the power it says it has. In the Roberts appeal, Ofwat’s counsel confirmed that Ofwat “considers that it has power through an enforcement order pursuant to s. 18(1) WIA to direct a [water company] in breach of condition to reimburse customers the amount of the overcharge”, though “the point has never needed to be tested”. A formal, evidenced request asking Ofwat to use that power against Thames Water forces a decision. A decision can be challenged; silence cannot.",
+              "sources": [
+                {
+                  "id": "roberts-coa",
+                  "locator": "para 88"
+                },
+                {
+                  "id": "enforcement",
+                  "locator": "s 18(1)"
+                }
+              ]
+            },
+            {
+              "text": "5. Back the Supreme Court appeal, don’t duplicate it. If the Supreme Court allows Professor Roberts’s appeal, the collective claim can go forward for household customers of the six companies, including Thames Water, with no individual debt risk. Withholding now adds nothing to that case and can cost you a judgment.",
+              "sources": [
+                {
+                  "id": "roberts"
+                },
+                {
+                  "id": "roberts-coa",
+                  "locator": "parties"
+                }
+              ]
+            },
+            {
+              "text": "6. If the Supreme Court dismisses the appeal, aim at Parliament. The blocking provision will then be identified precisely: section 18(8). The reform is narrow and drafts itself: a sentence saying that nothing in section 18(8) excludes a claim under the Competition Act 1998, or a claim to recover charges paid as a result of information the company knew to be false. That is a change to the law, not a claim that the law already says this.",
+              "sources": [
+                {
+                  "id": "enforcement",
+                  "locator": "s 18(8)"
+                },
+                {
+                  "id": "roberts-coa",
+                  "locator": "paras 91, 142–143"
+                }
+              ]
+            },
+            {
+              "text": "7. Withholding, if you still choose it, is protest. Treat it as civil disobedience with a price: the company can sue for the debt and costs, and a county court judgment stays on the register for six years unless paid in full within one month. Disconnection is off the table: section 61(1A) bars disconnection for non-payment of premises listed in Schedule 4A, which include a dwelling occupied as someone’s only or principal home. The company’s remedy is court, not the tap.",
+              "sources": [
+                {
+                  "id": "ccj"
+                },
+                {
+                  "id": "wia-61",
+                  "locator": "s 61(1A)"
+                },
+                {
+                  "id": "leighday",
+                  "locator": "Stanley; Kirby"
+                },
+                {
+                  "id": "wia-sch4a",
+                  "locator": "para 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "starting-point",
       "title": "The question in plain English",
@@ -70,6 +350,18 @@
                 }
               ],
               "quote": true
+            },
+            {
+              "text": "Two earlier cases point the same way. In South East Water v Stanley, an 82-year-old retired magistrate defended a claim for part of his water bill, arguing that Southern Water had failed its statutory duty to treat wastewater and trying to join it as a defendant in public nuisance. He was ordered to pay: bills are owed “pursuant to statute”, and the common law “does not create a right to withhold payment on the basis of alleged pollution”. Severn Trent Water v Kirby settled after the company instructed a national law firm.",
+              "sources": [
+                {
+                  "id": "stanley-1pc"
+                },
+                {
+                  "id": "leighday",
+                  "locator": "Stanley; Kirby"
+                }
+              ]
             }
           ]
         },
@@ -97,6 +389,14 @@
                 },
                 {
                   "id": "ofwat"
+                }
+              ]
+            },
+            {
+              "text": "Thames Water’s own future is in court too. On 27 November 2026 the High Court allowed it to put plans extending its 2027 debt deadlines to March 2028 to creditor votes on 17 December 2026, with a sanction hearing listed for 13 January 2027. The company’s counsel told the court that special administration was the most likely result if the plans failed. Reported, not yet a decision on the merits.",
+              "sources": [
+                {
+                  "id": "restructuring"
                 }
               ]
             }
@@ -175,6 +475,18 @@
                   "id": "charges"
                 }
               ]
+            },
+            {
+              "text": "A caution from practice: transfer cuts both ways. In Bateman v South West Water it was the company that asked for the move to the High Court, over the customer’s access-to-justice objection. Our reading: a small county court debt claim is usually the cheapest place to lose; a High Court claim can carry far higher costs. Ask for transfer only with a specific question that needs the higher court, and with advice on costs.",
+              "sources": [
+                {
+                  "id": "leighday",
+                  "locator": "Bateman"
+                },
+                {
+                  "id": "transfer"
+                }
+              ]
             }
           ]
         },
@@ -223,6 +535,21 @@
                   "id": "review"
                 }
               ]
+            },
+            {
+              "text": "The record is discouraging but not closed. Wild Justice’s challenge to Ofwat over sewage discharges was refused permission in 2022. A claim that attacks a specific, recent decision, such as a refusal to act on a formal request under section 18, is a different target from a general complaint that a regulator is too passive. Environmental claims can have costs limits under the Aarhus Convention rules, which the court can vary.",
+              "sources": [
+                {
+                  "id": "wild-justice"
+                },
+                {
+                  "id": "aarhus"
+                },
+                {
+                  "id": "enforcement",
+                  "locator": "s 18(1)"
+                }
+              ]
             }
           ]
         },
@@ -242,6 +569,25 @@
                 },
                 {
                   "id": "itv"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prosecution-route",
+          "kind": "Legislation and reported case",
+          "title": "6. Consider a private prosecution",
+          "paragraphs": [
+            {
+              "text": "Any person in England and Wales may bring a private prosecution, subject to the Director of Public Prosecutions’ power to take it over or stop it. Fish Legal, an anglers’ legal charity, was allowed to proceed with a private prosecution of Southern Water over pollution of the River Test in 2023; we have not confirmed the outcome. A prosecution punishes an offence; it does not reduce anyone’s bill.",
+              "sources": [
+                {
+                  "id": "poa",
+                  "locator": "s 6"
+                },
+                {
+                  "id": "fish-legal-pros"
                 }
               ]
             }
@@ -272,6 +618,23 @@
                   "id": "roberts"
                 }
               ]
+            },
+            {
+              "text": "The charging power is broad. Section 142(1) gives every undertaker power “to fix charges for any services provided in the course of carrying out its functions” and “to demand and recover charges fixed under this section”. The duty that pollution cases usually invoke, to provide a sewerage system so that an area is “effectually drained”, is enforceable under section 18. That combination is why a performance failure is so hard to turn into a defence to a bill.",
+              "sources": [
+                {
+                  "id": "charges",
+                  "locator": "s 142(1)"
+                },
+                {
+                  "id": "wia-94",
+                  "locator": "s 94(1), (3)"
+                },
+                {
+                  "id": "enforcement",
+                  "locator": "s 18(8)"
+                }
+              ]
             }
           ]
         },
@@ -289,10 +652,55 @@
               ]
             },
             {
-              "text": "Professor Carolyn Roberts seeks collective competition-law proceedings concerning alleged misleading pollution reporting and higher household charges. Permission to appeal was granted on 29 June 2026; the Supreme Court lists a hearing on 8–9 February 2027, subject to change. The case concerns the availability of a collective remedy, not an established non-payment defence.",
+              "text": "Professor Carolyn Roberts seeks opt-out collective proceedings against six companies, Thames Water Utilities Ltd among them, alleging that misleading pollution reporting led Ofwat to allow higher household charges. The Competition Appeal Tribunal refused to certify the claim; the Court of Appeal dismissed her appeal by a majority on 5 March 2026; the Supreme Court gave permission to appeal on 29 June 2026 and lists the hearing for 8–9 February 2027, subject to change. The case concerns whether the claim is barred, not the merits; nothing has been proved against any company.",
               "sources": [
                 {
                   "id": "roberts"
+                },
+                {
+                  "id": "roberts-coa",
+                  "locator": "parties; para 91"
+                },
+                {
+                  "id": "roberts-pta"
+                }
+              ]
+            },
+            {
+              "text": "Group nuisance claims are already moving after Manchester Ship Canal: more than 4,000 claimants against Dŵr Cymru Welsh Water over the Wye, Lugg and Usk, served in October 2025; a claim being prepared over Exmouth and the Exe Estuary; and Bateman v South West Water, a customer’s public nuisance claim that the county court transferred to the High Court on the company’s application.",
+              "sources": [
+                {
+                  "id": "leighday",
+                  "locator": "group claims; Bateman"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "collateral-challenge",
+          "kind": "Court of Appeal summary of House of Lords authority, and our analysis",
+          "title": "The defence vehicle exists. The ground is missing.",
+          "paragraphs": [
+            {
+              "text": "A defendant can sometimes argue in ordinary civil proceedings that a public-law decision behind the claim is invalid, without bringing judicial review first. In Wandsworth v Winder a council tenant resisted a rent claim by arguing that the rent increase was unlawful; Boddington adds that there is “a strong presumption that Parliament will not legislate to prevent individuals from doing so”, though the statutory context decides.",
+              "sources": [
+                {
+                  "id": "dill",
+                  "locator": "paras 39–41"
+                }
+              ]
+            },
+            {
+              "text": "Our analysis: that is the procedural key a withholding test case would need. But it only carries an argument that a charge is unlawful, for example outside the charges scheme or the charging rules. Poor performance does not make a charge unlawful. The successful water-charge challenge of recent years, Jones v Southwark, won because Southwark was found to be reselling water and sewerage services and charging tenants more than the Water Resale Order allowed: a specific legal limit, exceeded. That is the shape a winning case has.",
+              "sources": [
+                {
+                  "id": "southwark",
+                  "locator": "paras 53, 57–58"
+                },
+                {
+                  "id": "charges",
+                  "locator": "s 142(2)"
                 }
               ]
             }
@@ -310,6 +718,10 @@
           "title": "Before any test case",
           "kind": "Research method",
           "paragraphs": [
+            {
+              "text": "Done in version 0.2: read the Court of Appeal judgment in Roberts and confirmed Thames Water is a named defendant; checked section 18(8) as interpreted in Manchester Ship Canal; found two earlier withholding cases (Stanley, Kirby); verified the sewer flooding payment rules; confirmed water companies are public authorities for environmental information requests. Still to do: the Wassmer judgment, the Stanley judgment itself, Marcic read in full rather than through Manchester Ship Canal, and the current Thames Water charges scheme.",
+              "sources": []
+            },
             {
               "text": "Obtain the Wassmer pleadings, order and judgment or transcript lawfully. Identify any appeal and seek contrary authorities. Collect the relevant Thames Water charging scheme, itemised bills, customer correspondence and Ofwat findings. Map each proposed remedy to a legal cause of action and evidence of individual loss.",
               "sources": []
@@ -331,6 +743,10 @@
           "paragraphs": [
             {
               "text": "A reasoned answer to a properly framed legal question, whether favourable or adverse. If existing law provides no viable remedy, identify precisely which provision or precedent blocks it and publish a narrowly drafted reform proposal. The aim is accountability through lawful process, not a favourable outcome at any cost.",
+              "sources": []
+            },
+            {
+              "text": "Measured against that test, the strategy now has a precise target. If the Supreme Court allows the Roberts appeal, the remedy exists and the task is to make sure Thames Water customers benefit. If it dismisses the appeal, the obstacle is named — section 18(8) — and the reform proposal is one sentence long.",
               "sources": []
             }
           ]
@@ -361,7 +777,7 @@
       "publisher": "UK Parliament",
       "type": "Legislation",
       "url": "https://www.legislation.gov.uk/ukpga/1991/56/section/142",
-      "checked": "2026-11-26"
+      "checked": "2026-11-28"
     },
     {
       "id": "enforcement",
@@ -369,7 +785,7 @@
       "publisher": "UK Parliament",
       "type": "Legislation",
       "url": "https://www.legislation.gov.uk/ukpga/1991/56/section/18",
-      "checked": "2026-11-26"
+      "checked": "2026-11-28"
     },
     {
       "id": "warner",
@@ -433,7 +849,7 @@
       "publisher": "UK Supreme Court",
       "type": "Judgment",
       "url": "https://www.supremecourt.uk/cases/judgments/uksc-2022-0121",
-      "checked": "2026-11-26"
+      "checked": "2026-11-28"
     },
     {
       "id": "roberts",
@@ -441,7 +857,168 @@
       "publisher": "UK Supreme Court",
       "type": "Pending appeal",
       "url": "https://www.supremecourt.uk/cases/uksc-2026-0042",
-      "checked": "2026-11-26"
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "roberts-coa",
+      "title": "Roberts v Severn Trent Water Ltd and others [2026] EWCA Civ 222",
+      "publisher": "Court of Appeal (judiciary.uk)",
+      "type": "Judgment",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2026/03/Roberts-v-Severn-Trent-Water-Judgment-in-Final-Form-002.pdf",
+      "checked": "2026-11-28",
+      "date": "2026-03-05"
+    },
+    {
+      "id": "msc2",
+      "title": "Manchester Ship Canal Co Ltd v United Utilities Water Ltd (No 2) [2024] UKSC 22",
+      "publisher": "UK Supreme Court (National Archives)",
+      "type": "Judgment",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2024/22",
+      "checked": "2026-11-28",
+      "date": "2024-07-02"
+    },
+    {
+      "id": "wia-94",
+      "title": "Water Industry Act 1991, section 94: general duty to provide sewerage system",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1991/56/section/94",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "wia-61",
+      "title": "Water Industry Act 1991, section 61: disconnection for non-payment",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1991/56/section/61",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "leighday",
+      "title": "Water pollution litigation after the Manchester Ship Canal ruling",
+      "publisher": "Leigh Day (Celine O’Donovan)",
+      "type": "Law firm commentary",
+      "url": "https://www.leighday.co.uk/news/blog/2026-blogs/water-pollution-litigation-after-manchester-ship-canal-ruling/",
+      "checked": "2026-11-28",
+      "date": "2026-02-26"
+    },
+    {
+      "id": "stanley-1pc",
+      "title": "Stanley v South East Water",
+      "publisher": "One Pump Court",
+      "type": "Chambers case note",
+      "url": "https://onepumpcourt.co.uk/news/stanley-v-south-east-water/",
+      "checked": "2026-11-28",
+      "date": "2025-06-30"
+    },
+    {
+      "id": "dill",
+      "title": "Dill v Secretary of State for Communities and Local Government [2018] EWCA Civ 2619",
+      "publisher": "Court of Appeal (National Archives)",
+      "type": "Judgment",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2018/2619",
+      "checked": "2026-11-28",
+      "date": "2018-11-26"
+    },
+    {
+      "id": "southwark",
+      "title": "Jones v London Borough of Southwark [2016] EWHC 457 (Ch)",
+      "publisher": "High Court, Newey J (National Archives)",
+      "type": "Judgment",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2016/457",
+      "checked": "2026-11-28",
+      "date": "2016-03-04"
+    },
+    {
+      "id": "gss",
+      "title": "Water Supply and Sewerage Services (Customer Service Standards) Regulations 2008, regulation 17H",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/uksi/2008/594/regulation/17H",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "swd",
+      "title": "Reduce your surface water drainage charges",
+      "publisher": "Thames Water",
+      "type": "Company guidance",
+      "url": "https://www.thameswater.co.uk/help/account-and-billing/understand-your-bill/reduce-your-wastewater-bill/surface-water-drainage",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "fish-legal-eir",
+      "title": "Fish Legal v Information Commissioner [2015] UKUT 52 (AAC)",
+      "publisher": "Upper Tribunal (BAILII)",
+      "type": "Judgment",
+      "url": "https://www.bailii.org/uk/cases/UKUT/AAC/2015/52.html",
+      "checked": "2026-11-28",
+      "date": "2015-02-19"
+    },
+    {
+      "id": "wild-justice",
+      "title": "Wild Justice v Water Services Regulation Authority [2022] EWHC 2608 (Admin)",
+      "publisher": "High Court (National Archives)",
+      "type": "Judgment",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2022/2608",
+      "checked": "2026-11-28",
+      "date": "2022-10-18"
+    },
+    {
+      "id": "aarhus",
+      "title": "Civil Procedure Rules, rule 46.26: costs limits in Aarhus Convention claims",
+      "publisher": "legislation.gov.uk",
+      "type": "Court rules",
+      "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/46.26",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "fish-legal-pros",
+      "title": "Fish Legal private prosecution against Southern Water",
+      "publisher": "Peters & Peters",
+      "type": "Law firm case note",
+      "url": "https://www.petersandpeters.com/case/fish-legal-private-prosecution-against-southern-water/",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "poa",
+      "title": "Prosecution of Offences Act 1985, section 6",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1985/23/section/6",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "ccj",
+      "title": "County court judgments for debt: CCJs and your credit rating",
+      "publisher": "GOV.UK",
+      "type": "Official guidance",
+      "url": "https://www.gov.uk/county-court-judgments-ccj-for-debt/ccjs-and-your-credit-rating",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "restructuring",
+      "title": "Thames Water creditors will vote on debt plans after High Court ruling",
+      "publisher": "PA Media via AOL",
+      "type": "Court reporting",
+      "url": "https://www.aol.co.uk/articles/thames-water-creditors-vote-debt-140000000.html",
+      "checked": "2026-11-28",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "roberts-pta",
+      "title": "Permission to appeal decisions, June 2026",
+      "publisher": "UK Supreme Court",
+      "type": "Court list",
+      "url": "https://supremecourt.uk/news/permission-to-appeal-june-2026",
+      "checked": "2026-11-28"
+    },
+    {
+      "id": "wia-sch4a",
+      "title": "Water Industry Act 1991, Schedule 4A: premises that are not to be disconnected for non-payment",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1991/56/schedule/4A",
+      "checked": "2026-11-28"
     }
   ]
 }
