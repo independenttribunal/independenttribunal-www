@@ -5,9 +5,11 @@ import { validateProfile } from "../scripts/profiles.mjs";
 
 const read = (path) => readFile(new URL(`../${path}`, import.meta.url), "utf8");
 
-test("Thames Water strategy v0.2: ranked routes, verified bottleneck, labelled advice", async () => {
+test("Thames Water strategy v0.3: ranked routes, verified bottleneck, labelled advice and liquidity trade-off", async () => {
   const p = JSON.parse(await read("data/profiles/thames-water-legal-strategy.json"));
   validateProfile(p, (message) => assert.fail(message));
+  assert.equal(p.checked, "2026-11-29");
+  assert.match(p.status_note, /Version 0\.3/);
   assert.equal(p.sections[0].id, "verdict");
   const entries = new Map(p.sections.flatMap((s) => s.entries).map((e) => [e.id, e]));
   const text = (id) => entries.get(id).paragraphs.map((x) => x.text).join(" ");
@@ -16,10 +18,25 @@ test("Thames Water strategy v0.2: ranked routes, verified bottleneck, labelled a
   assert.match(text("bottleneck"), /8–9 February 2027/);
   assert.match(entries.get("recommended-plan").kind, /not legal advice/);
   assert.match(text("recommended-plan"), /has never needed to be tested/);
+  assert.match(text("recommended-plan"), /I am paying the enclosed sum/);
+  assert.match(text("recommended-plan"), /Water Redress Scheme \(WATRS\) ended in April 2026/);
+  assert.match(text("recommended-plan"), /Dispute Resolution Ombudsman/);
+  assert.match(text("recommended-plan"), /Only a party to the appeal can apply to adjourn/);
   const rows = entries.get("routes-ranked").table.rows;
+  assert.ok(rows.some((r) => /Complaints/.test(r[0]) && /WATRS ended/.test(r[4])));
   assert.match(rows.at(-1)[0], /Withholding/);
   assert.match(rows.at(-1)[4], /Weakest/);
+  assert.match(entries.get("liquidity-choice").kind, /not a recommendation/);
+  assert.match(text("liquidity-choice"), /not a legal defence to the bill/);
+  assert.match(text("liquidity-choice"), /does not recommend either way/);
+  assert.match(text("liquidity-choice"), /only or principal home/);
+  assert.match(text("liquidity-choice"), /County Courts Act 1984/);
+  assert.match(text("liquidity-choice"), /does not create a right to withhold payment/);
+  assert.match(text("reform-context"), /Water \(Special Measures\) Act 2025/);
+  assert.match(text("reform-context"), /existing regulators keep their duties/);
   assert.equal(entries.get("reported-case").paragraphs[1].quote, true);
   const sources = new Map(p.sources.map((s) => [s.id, s]));
   assert.match(sources.get("roberts-coa").title, /\[2026\] EWCA Civ 222/);
+  assert.match(sources.get("dro").url, /disputeresolutionombudsman/);
+  assert.match(sources.get("white-paper").url, /a-new-vision-for-water/);
 });

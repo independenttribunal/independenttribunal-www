@@ -2,12 +2,12 @@
   "id": "thames-water-legal-strategy",
   "category": "legal-study",
   "title": "Thames Water: challenging the bill — an open legal strategy",
-  "subtitle": "Uncharted waters? Partly. The bottleneck is one subsection, and the Supreme Court hears it in February 2027.",
-  "summary": "We are building in public. Version 0.2 answers the question this page set itself: what is the best lawful strategy for a Thames Water household that wants accountability for sewage pollution? Our answer: do not withhold. Courts have held that sewerage bills are owed under statute, and the real obstacle is section 18(8) of the Water Industry Act, which channels remedies for regulatory breaches to the regulator. A collective claim that already names Thames Water turns on that subsection, and the Supreme Court hears it on 8–9 February 2027. Meanwhile: pay under protest, claim what is certain, gather evidence, and make Ofwat use a reimbursement power it says it has but has never tested.",
+  "subtitle": "Uncharted waters? Partly. The bottleneck is one subsection, the Supreme Court hears it in February 2027, and a household still has a cash-flow choice to weigh.",
+  "summary": "We are building in public. Version 0.3 answers the question this page set itself: what is the best lawful strategy for a Thames Water household that wants accountability for sewage pollution? Our answer remains: do not withhold if your aim is a remedy. Courts have held that sewerage bills are owed under statute, and the real obstacle is section 18(8) of the Water Industry Act, which channels remedies for regulatory breaches to the regulator. A collective claim that already names Thames Water turns on that subsection, and the Supreme Court hears it on 8–9 February 2027. Meanwhile: pay under protest, claim what is certain, use the complaints ladder, gather evidence, and make Ofwat use a reimbursement power it says it has but has never tested. Separately, some households would rather keep the cash and treat an unpaid bill as cheap credit. That is a liquidity choice, not a legal defence, and this version sets out fairly what actually happens if you take it. It is not a recommendation either way.",
   "scope": "England and Wales · Domestic wastewater charges, civil procedure and a proposed reform of judicial discretion.",
-  "status_note": "Version 0.2 · Open research, not legal advice or a filed defence. Sources reviewed 28 November 2026. Ratings and the recommended plan are our analysis. No successful domestic sewage-bill withholding precedent has been found; two withholding defences we found failed and one settled. We do not recommend deliberately accruing debt. Corrections and contrary authorities are welcome.",
+  "status_note": "Version 0.3 · Open research, not legal advice or a filed defence. Sources reviewed 29 November 2026. Ratings and the recommended plan are our analysis. The withholding-for-liquidity section is a trade-off, not a recommendation. No successful domestic sewage-bill withholding precedent has been found; two withholding defences we found failed and one settled. We have not obtained the Wassmer or Stanley judgments themselves. Outcome Delivery Incentive figures for 2025–26 are Ofwat’s draft, not its final determination. We do not recommend deliberately accruing debt. Corrections and contrary authorities are welcome.",
   "jurisdiction": "England and Wales",
-  "checked": "2026-11-28",
+  "checked": "2026-11-29",
   "pinned": true,
   "tags": [
     "uk",
@@ -53,7 +53,7 @@
     {
       "id": "verdict",
       "title": "The short answer: don’t withhold — aim at the bottleneck",
-      "intro": "Version 0.2. Our analysis of the best lawful strategy, built on judgments and legislation read on 28 November 2026. It is research, not legal advice.",
+      "intro": "Version 0.3. Our analysis of the best lawful strategy, built on judgments, legislation and official guidance read on 29 November 2026. It is research, not legal advice. The recommended plan is for a household that wants accountability without becoming a debtor. A later section sets out, as a fair trade-off rather than a recommendation, what happens if you instead withhold for liquidity.",
       "entries": [
         {
           "id": "uncharted",
@@ -202,6 +202,13 @@
                 "Hard without a specific decision to attack"
               ],
               [
+                "Complaints: Thames Water, then CCW, then the Dispute Resolution Ombudsman",
+                "A billing correction, a guaranteed-standards payment, or a decision on how the company handled your complaint",
+                "This is not a route to cancel a statutory bill because of pollution",
+                "None: the services are free",
+                "The right first step for a billing or service complaint. WATRS ended in April 2026"
+              ],
+              [
                 "Bill corrections: surface water rebate; sewer flooding payments",
                 "A smaller bill or a fixed payment",
                 "Eligibility",
@@ -217,10 +224,10 @@
               ],
               [
                 "Withholding the wastewater charge",
-                "Nothing in law so far",
-                "Charges are owed under statute; section 18(8); Marcic; Stanley",
-                "Debt claim, costs, a county court judgment",
-                "Weakest. Protest, not remedy"
+                "Nothing in law so far. Some households still do it to keep cash",
+                "Charges are owed under statute; section 18(8); Marcic; Stanley. Credit-file and court costs sit on top",
+                "Debt claim, costs, a county court judgment, and possible credit-file markers",
+                "Weakest as a legal defence. A later section weighs it as a liquidity choice, not a recommendation"
               ]
             ]
           }
@@ -231,7 +238,7 @@
           "title": "The plan, in order",
           "paragraphs": [
             {
-              "text": "1. Pay, under protest, in writing. A short letter saying you pay because the law requires it, that you dispute the company’s performance and reserve all rights, costs nothing. It does not create a claim or extend any time limit by itself, but it keeps you out of the debtor’s chair and makes your position a matter of record.",
+              "text": "1. Pay, under protest, in writing, if your aim is accountability without becoming a debtor. A short letter costs nothing. It does not create a claim or extend any time limit by itself, but it keeps you out of the debtor’s chair and makes your position a matter of record. A short draft you can adapt, not legal advice and not a formal template: “I am paying the enclosed sum of £[amount] under protest. I pay because I understand the law requires it. I dispute the company’s performance of its sewerage functions, I reserve all my rights, and this payment is not an admission that the charges are agreed or that any claim is waived.”",
               "sources": [
                 {
                   "id": "charges",
@@ -239,23 +246,64 @@
                 },
                 {
                   "id": "ccj"
+                },
+                {
+                  "id": "tw-scheme",
+                  "locator": "para 1.1"
                 }
               ]
             },
             {
-              "text": "2. Take what is certain. Check whether rainwater from your property goes to a public sewer; if it does not, Thames Water’s own guidance says you may get a rebate on the surface water part of the wastewater charge. If sewage floods your home, regulation 17H requires a payment for each incident: the lesser of £2,000 and the greater of £300 or 12 months’ sewerage charges, with higher sums for repeat incidents (current figures, from 2 July 2025).",
+              "text": "2. Take what is certain. Check whether rainwater from your property goes to a public sewer; if it does not, Thames Water’s own guidance says you may get a rebate on the surface water part of the wastewater charge. If sewage floods your home, regulation 17H requires a payment for each incident: the lesser of £2,000 and the greater of £300 or 12 months’ sewerage charges, with higher sums for repeat incidents within 12 months (current figures, from 2 July 2025). If the company could not practicably have identified you, you need to claim within three months. Separately, Ofwat’s draft in-period determination for 2025–26 would return about £45.8 million to Thames Water customers through lower bills in 2027–28, about £7 on the average bill on Ofwat’s estimate, after deferring about £66.7 million of a larger underperformance total to smooth future bills. Those figures are draft. Final determinations are due by 15 December 2026 and would affect bills from 1 April 2027. You do not apply for that adjustment yourself; it is not the same as the untested section 18 reimbursement power discussed below.",
               "sources": [
                 {
                   "id": "swd"
                 },
                 {
                   "id": "gss",
-                  "locator": "reg 17H(2)–(2C), (5)"
+                  "locator": "reg 17H(2)–(2F), (5)"
+                },
+                {
+                  "id": "odi-draft",
+                  "locator": "tables 1 and 4"
+                },
+                {
+                  "id": "odi-consult"
                 }
               ]
             },
             {
-              "text": "3. Gather evidence lawfully. Water companies are public authorities for the Environmental Information Regulations 2004, so you can request environmental information from Thames Water directly: overflow spill records, incident reports, treatment works compliance near you. Evidence is what the Wassmer and Stanley defences lacked in law and what every stronger route needs.",
+              "text": "3. Use the complaints ladder for a billing error, a missed guaranteed-standards payment, or the way the company has handled you. Thames Water has a two-stage process and says it will work to resolve a complaint within eight weeks. If you are not satisfied with the final response, or eight weeks have passed, you can take the complaint to the Consumer Council for Water (CCW), which is free. CCW can review the case and try to put things right; it does not make a binding award. The old Water Redress Scheme (WATRS) ended in April 2026, after the government instructed CCW to stop providing adjudication. Water UK then appointed the Dispute Resolution Ombudsman to provide a free, independent adjudication service for customers of participating water companies, covering (Water UK said) the largest companies, which serve more than 99% of connected properties, until a statutory Water Ombudsman is established. DRO says you should have completed the company’s process, which may include CCW, and have a deadlock letter from the company that specifically refers you to DRO, and that you should apply within six months of that letter. This ladder is the right first step for a personal billing or service dispute. It is not, on its own, a way to cancel a statutory wastewater charge because of pollution.",
+              "sources": [
+                {
+                  "id": "tw-complain"
+                },
+                {
+                  "id": "ccw"
+                },
+                {
+                  "id": "wateruk-dro"
+                },
+                {
+                  "id": "dro"
+                },
+                {
+                  "id": "defra-adr"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Consumer Council for Water (CCW)",
+                  "url": "https://www.ccw.org.uk/advice-and-support/make-a-complaint/"
+                },
+                {
+                  "text": "Dispute Resolution Ombudsman",
+                  "url": "https://www.disputeresolutionombudsman.org/page/adr-water-1"
+                }
+              ]
+            },
+            {
+              "text": "4. Gather evidence lawfully. Water companies are public authorities for the Environmental Information Regulations 2004, so you can request environmental information from Thames Water directly: overflow spill records, incident reports, treatment works compliance near you. Evidence is what the Wassmer and Stanley defences lacked in law and what every stronger route needs.",
               "sources": [
                 {
                   "id": "fish-legal-eir"
@@ -263,7 +311,7 @@
               ]
             },
             {
-              "text": "4. Make Ofwat use the power it says it has. In the Roberts appeal, Ofwat’s counsel confirmed that Ofwat “considers that it has power through an enforcement order pursuant to s. 18(1) WIA to direct a [water company] in breach of condition to reimburse customers the amount of the overcharge”, though “the point has never needed to be tested”. A formal, evidenced request asking Ofwat to use that power against Thames Water forces a decision. A decision can be challenged; silence cannot.",
+              "text": "5. Make Ofwat use the power it says it has. In the Roberts appeal, Ofwat’s counsel confirmed that Ofwat “considers that it has power through an enforcement order pursuant to s. 18(1) WIA to direct a [water company] in breach of condition to reimburse customers the amount of the overcharge”, though “the point has never needed to be tested”. A formal, evidenced request asking Ofwat to use that power against Thames Water forces a decision. A decision can be challenged; silence cannot. Ofwat does not generally handle individual billing complaints: those belong on the complaints ladder above. Ofwat also says that money from a financial penalty is returned to the Treasury, whereas an enforceable undertaking can include redress for customers. The untested power described in Roberts is an enforcement order, not a penalty.",
               "sources": [
                 {
                   "id": "roberts-coa",
@@ -272,11 +320,17 @@
                 {
                   "id": "enforcement",
                   "locator": "s 18(1)"
+                },
+                {
+                  "id": "ofwat-complain"
+                },
+                {
+                  "id": "ofwat-enforcement"
                 }
               ]
             },
             {
-              "text": "5. Back the Supreme Court appeal, don’t duplicate it. If the Supreme Court allows Professor Roberts’s appeal, the collective claim can go forward for household customers of the six companies, including Thames Water, with no individual debt risk. Withholding now adds nothing to that case and can cost you a judgment.",
+              "text": "6. Back the Supreme Court appeal, don’t duplicate it, and don’t try to postpone it yourself. If the Supreme Court allows Professor Roberts’s appeal, the collective claim can go forward for household customers of the six companies, including Thames Water, with no individual debt risk. Withholding now adds nothing to that case and can cost you a judgment. Only a party to the appeal can apply to adjourn the hearing. The parties on the Supreme Court’s case page are Professor Carolyn Roberts, as appellant, and the respondent companies. A household customer is not a party, even if the claim is later certified as an opt-out class: the class representative brings it. The Court may vary some time limits of its own motion, but a customer writing in to postpone the February 2027 hearing is not a procedural route the rules provide.",
               "sources": [
                 {
                   "id": "roberts"
@@ -284,11 +338,19 @@
                 {
                   "id": "roberts-coa",
                   "locator": "parties"
+                },
+                {
+                  "id": "uksc-r6",
+                  "locator": "r 6(1)"
+                },
+                {
+                  "id": "uksc-r33",
+                  "locator": "rr 33(1)–(3)"
                 }
               ]
             },
             {
-              "text": "6. If the Supreme Court dismisses the appeal, aim at Parliament. The blocking provision will then be identified precisely: section 18(8). The reform is narrow and drafts itself: a sentence saying that nothing in section 18(8) excludes a claim under the Competition Act 1998, or a claim to recover charges paid as a result of information the company knew to be false. That is a change to the law, not a claim that the law already says this.",
+              "text": "7. If the Supreme Court dismisses the appeal, aim at Parliament. The blocking provision will then be identified precisely: section 18(8). The reform is narrow and drafts itself: a sentence saying that nothing in section 18(8) excludes a claim under the Competition Act 1998, or a claim to recover charges paid as a result of information the company knew to be false. That is a change to the law, not a claim that the law already says this. A water bill in this Parliament, which the government has said will create a single new regulator, is one possible vehicle. Until any new body is legally established, Ofwat and the other existing regulators keep their duties.",
               "sources": [
                 {
                   "id": "enforcement",
@@ -297,11 +359,14 @@
                 {
                   "id": "roberts-coa",
                   "locator": "paras 91, 142–143"
+                },
+                {
+                  "id": "white-paper"
                 }
               ]
             },
             {
-              "text": "7. Withholding, if you still choose it, is protest. Treat it as civil disobedience with a price: the company can sue for the debt and costs, and a county court judgment stays on the register for six years unless paid in full within one month. Disconnection is off the table: section 61(1A) bars disconnection for non-payment of premises listed in Schedule 4A, which include a dwelling occupied as someone’s only or principal home. The company’s remedy is court, not the tap.",
+              "text": "8. Withholding, if you still choose it, is protest, not a remedy. The legal objections are unchanged: the company can sue for the debt and costs, and a county court judgment stays on the register for six years unless paid in full within one month. Disconnection is off the table for a dwelling occupied as someone’s only or principal home. The next section does not recommend withholding. It asks a different question: if your reason is to keep cash rather than to run a defence, what actually happens, and how does the cost compare with other ways of borrowing?",
               "sources": [
                 {
                   "id": "ccj"
@@ -317,6 +382,263 @@
                 {
                   "id": "wia-sch4a",
                   "locator": "para 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "liquidity-choice",
+          "kind": "Our analysis — a trade-off, not a recommendation",
+          "title": "Withholding for liquidity: a household choice, not a recommendation",
+          "paragraphs": [
+            {
+              "text": "Some households would rather keep the cash and treat an unpaid wastewater bill as a form of cheap credit, rather than pay under protest. That is a legitimate question about personal liquidity. It is not a legal defence to the bill, and it is not our recommended strategy for accountability. The rest of this section sets out what the official materials say actually happens if you don’t pay, how the cost compares with other borrowing, and the steps that limit damage if you still make that choice. It does not recommend either way.",
+              "sources": [
+                {
+                  "id": "charges",
+                  "locator": "s 142(1)"
+                },
+                {
+                  "id": "tw-debt"
+                }
+              ]
+            },
+            {
+              "text": "The company’s own household charges scheme for 2026–27 says you do not have a contract or agreement with Thames Water for the services it provides. Payment of an unmetered or metered bill is due on the terms of that scheme: in full within 14 days of receiving it if you have no payment plan, or on the plan you have agreed. We did not find a contractual late-payment fee or a contractual interest rate in that scheme. If interest is added later, it is likely to be interest a court may award, not a term you have already agreed.",
+              "sources": [
+                {
+                  "id": "tw-scheme",
+                  "locator": "paras 1.1, 10.2–10.5"
+                },
+                {
+                  "id": "tw-pay"
+                }
+              ]
+            },
+            {
+              "text": "What happens next, on Thames Water’s published debt process, is a sequence, not an immediate court claim. The company says it will first try to contact you, and that it will not take recovery steps if it can agree an affordable plan. If no plan is agreed, it will write confirming the debt and give at least seven days before any recovery action. It may then use a Financial Conduct Authority-regulated debt collection agency. As a last resort, it may instruct solicitors to sue in the county court, and it says court and legal fees may be added if the claim succeeds. After a county court judgment, if the sum is not paid and no plan is agreed, the company says it may consider a warrant of control (an enforcement officer seeking to take goods), an attachment of earnings, a third-party debt order freezing money held for you, or a charging order over a property you own. It says it will not use a limiting device to restrict your water supply in order to enforce payment.",
+              "sources": [
+                {
+                  "id": "tw-debt",
+                  "locator": "section 5"
+                },
+                {
+                  "id": "ofwat-pay"
+                }
+              ]
+            },
+            {
+              "text": "The tap stays on for a qualifying home. Section 61(1A) of the Water Industry Act says the power to disconnect for non-payment is not exercisable in relation to premises listed in Schedule 4A. Paragraph 1 of that Schedule is “any dwelling which is occupied by a person as his only or principal home.” That is a ban on disconnection, not a ban on a debt claim. The company’s remedy is court, not the tap.",
+              "sources": [
+                {
+                  "id": "wia-61",
+                  "locator": "s 61(1A)"
+                },
+                {
+                  "id": "wia-sch4a",
+                  "locator": "para 1"
+                }
+              ]
+            },
+            {
+              "text": "If solicitors send a Letter of Claim, the Pre-Action Protocol for Debt Claims is the conduct the court will normally expect where a business claims a debt from an individual. The protocol says the creditor should send that letter before starting proceedings, and should not start them if the debtor does not reply until 30 days from the date on the letter have passed. If you do reply, the creditor should normally wait at least a further 30 days. We have not seen Thames Water’s standard letter of claim.",
+              "sources": [
+                {
+                  "id": "debt-pap",
+                  "locator": "paras 1.1, 2.1, 3.1, 3.4, 8.1–8.2"
+                }
+              ]
+            },
+            {
+              "text": "If a claim form is issued, the usual time to respond is short. Guidance accompanying the claim form, and Civil Procedure Rule 15.4, say you normally have 14 days after service of the particulars of claim to file a defence, or 28 days after service if you file an acknowledgment of service first. Silence risks a default judgment. In South East Water v Wassmer, ITV reported an order for £1,445.83 including costs. That was not a Thames Water case, and we have not obtained the judgment.",
+              "sources": [
+                {
+                  "id": "cpr-defence",
+                  "locator": "r 15.4"
+                },
+                {
+                  "id": "n1c"
+                },
+                {
+                  "id": "itv"
+                }
+              ]
+            },
+            {
+              "text": "Interest is possible, but it is not automatic, and it is not the whole cost. Section 69 of the County Courts Act 1984 allows the court, in a debt claim, to award simple interest at a rate it thinks fit — usually 8% a year in ordinary money claims — from when the cause of action arose until payment or judgment, if the claimant asks for it. It cannot be awarded for a period when interest already runs. After judgment, statutory interest on a county court judgment generally runs at 8% only where the judgment is for £5,000 or more. A typical household water bill, or even a couple of years of arrears, will often sit below that threshold. The 2026–27 charges scheme, as we read it, does not already provide contractual interest that would fill the gap.",
+              "sources": [
+                {
+                  "id": "cca-69",
+                  "locator": "s 69(1), (4)"
+                },
+                {
+                  "id": "gov-interest"
+                },
+                {
+                  "id": "cc-interest",
+                  "locator": "arts 1(2), 2(1)"
+                },
+                {
+                  "id": "tw-scheme",
+                  "locator": "para 1.1"
+                }
+              ]
+            },
+            {
+              "text": "The credit file can move before any judgment, and it can outlast a later payment. Thames Water says it shares data with credit reference agencies, may register a late-payment marker if you do not pay when the bill is due, and, if it plans to register a default, will give 28 days’ notice. It says a default remains on the file for six years even if you later pay. A county court judgment is separate: GOV.UK says it usually stays on the register for six years, but you can ask the court to cancel the entry if you pay in full within one calendar month of the judgment. Even then, court enforcement can add further costs.",
+              "sources": [
+                {
+                  "id": "tw-debt",
+                  "locator": "Your credit record; section 5"
+                },
+                {
+                  "id": "ccj"
+                }
+              ]
+            },
+            {
+              "text": "Set-off and pollution arguments have not succeeded as a defence to the bill. In South East Water v Stanley the county court held that bills are owed “pursuant to statute”, and that the common law “does not create a right to withhold payment on the basis of alleged pollution.” Press reporting of Wassmer points the same way; we have not obtained that judgment. The successful water-charge challenge of recent years, Jones v Southwark, won because a specific legal limit, the Water Resale Order, was exceeded — not because of poor performance. Withholding for liquidity does not change that law. It only changes when the cash leaves your account, and what risks you take in the meantime.",
+              "sources": [
+                {
+                  "id": "stanley-1pc"
+                },
+                {
+                  "id": "leighday",
+                  "locator": "Stanley; Kirby"
+                },
+                {
+                  "id": "itv"
+                },
+                {
+                  "id": "southwark",
+                  "locator": "paras 53, 57–58"
+                }
+              ]
+            },
+            {
+              "text": "How does that compare with other borrowing? If the only extra cost were discretionary section 69 interest at 8% a year, that rate can be lower than a typical credit card or unauthorised overdraft, and higher than some cheaper loans. That is the heart of the cheap-credit argument. It is also incomplete. There may be no interest at all until a claim is issued and the court awards it. The costs that are easier to miss are the ones that are not an interest rate: court and legal fees, the time and stress of a claim, a late-payment marker or a default that can sit on a credit file for six years, a county court judgment if you do not pay in full within a month, and later enforcement. A default or a judgment can make ordinary credit — a mortgage, a phone contract, a loan — more expensive or harder to get, which can wipe out any saving from delaying a few hundred pounds. Whether it is “cheap” depends on whether you keep the cash available and deal with any claim in time, not on the 8% figure alone.",
+              "sources": [
+                {
+                  "id": "cca-69",
+                  "locator": "s 69(1)"
+                },
+                {
+                  "id": "gov-interest"
+                },
+                {
+                  "id": "ccj"
+                },
+                {
+                  "id": "tw-debt",
+                  "locator": "Your credit record; section 5"
+                }
+              ]
+            },
+            {
+              "text": "If you still choose to withhold for liquidity, the damage-limitation steps are practical, not a defence. Keep the unpaid sum ring-fenced and available so that a demand, a Letter of Claim or a judgment can be paid without scrambling. Put your position in writing. If there is a genuine billing error, a rebate or a guaranteed-standards payment, use Thames Water’s complaints process and, if needed, CCW; a liquidity choice is not a reason to skip a correction you are already owed. If a Letter of Claim arrives, do not ignore the 30-day period. If a claim form arrives, respond within the 14- or 28-day deadline; a default judgment is the usual risk of silence. If judgment is entered and you can pay in full within a month, that is how GOV.UK says you can ask for the entry to be removed from the register. None of this turns withholding into a recommended strategy, and none of it is legal advice.",
+              "sources": [
+                {
+                  "id": "debt-pap",
+                  "locator": "paras 3.4, 8.1–8.2"
+                },
+                {
+                  "id": "cpr-defence",
+                  "locator": "r 15.4"
+                },
+                {
+                  "id": "n1c"
+                },
+                {
+                  "id": "ccj"
+                },
+                {
+                  "id": "ccw"
+                },
+                {
+                  "id": "tw-complain"
+                }
+              ]
+            }
+          ],
+          "table": {
+            "caption": "What Thames Water says happens if a household bill is not paid, and what that can cost. A sequence, not a recommendation.",
+            "columns": [
+              "Stage",
+              "What the official materials describe",
+              "What that can cost you"
+            ],
+            "rows": [
+              [
+                "Missed due date",
+                "The 2026–27 scheme requires payment in full within 14 days if you have no plan, or on the agreed plan",
+                "A late-payment marker on a credit file, on the company’s account of its practice"
+              ],
+              [
+                "Contact and a plan",
+                "The company says it will try to contact you and will not recover if it can agree an affordable plan",
+                "None, if a plan is agreed and kept. The full balance can fall due if a plan is broken"
+              ],
+              [
+                "Final notice",
+                "At least seven days’ written notice before recovery action, on the company’s process",
+                "Still a chance to pay or agree a plan"
+              ],
+              [
+                "Debt collection",
+                "An FCA-regulated collection agency may be used",
+                "Further contact, and the credit-file risk continues"
+              ],
+              [
+                "Letter of Claim",
+                "The Debt Pre-Action Protocol normally expects a letter and a 30-day pause before proceedings",
+                "A last window to pay or reply before a claim is issued"
+              ],
+              [
+                "County court claim",
+                "Usually 14 days to file a defence, or 28 if you first file an acknowledgment of service",
+                "Court and legal fees can be added if the claim succeeds. Wassmer was reported at £1,445.83 including costs, in a Southern Water case"
+              ],
+              [
+                "Interest",
+                "No contractual interest found in the 2026–27 scheme. A court may award section 69 interest, usually 8% a year, if asked. Post-judgment statutory interest generally only if the judgment is £5,000 or more",
+                "8% if awarded, on top of fees — not instead of them"
+              ],
+              [
+                "Judgment and enforcement",
+                "A CCJ usually stays on the register for six years unless paid in full within a month. Enforcement can include taking goods, deductions from wages, freezing money, or a charge on a home. Disconnection of a qualifying dwelling is barred",
+                "The credit-file and enforcement costs are usually larger than the interest"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "reform-context",
+          "kind": "Government policy and legislation — not yet a change to section 18(8)",
+          "title": "The regulator itself is being redesigned. The bottleneck has not been.",
+          "paragraphs": [
+            {
+              "text": "In July 2025 the Independent Water Commission, chaired by Sir Jon Cunliffe, recommended a fundamental reset of the water sector, including combining water-industry regulation in England into one body. The government’s White Paper, A new vision for water, updated on 19 February 2026, says it will abolish Ofwat and create a single new regulator bringing together relevant functions of Ofwat, the Drinking Water Inspectorate, the Environment Agency and Natural England, and that it will introduce a water bill this Parliament. It also said a first Transition Plan would be published in 2026. As of 29 November 2026 we have not found a published official Transition Plan. The White Paper is clear that, until a new regulator is legally established, the existing regulators keep their duties in full. A request to Ofwat, or a case that turns on section 18(8), is therefore still aimed at the law and the bodies that exist today. The promised bill is, at most, a possible vehicle for a narrow amendment if the Supreme Court leaves the bottleneck in place.",
+              "sources": [
+                {
+                  "id": "white-paper"
+                }
+              ]
+            },
+            {
+              "text": "The Water (Special Measures) Act 2025, which received Royal Assent on 24 February 2025, strengthened regulators’ hands in other ways: rules on banning executive bonuses where companies fail set standards, fit-and-proper requirements for directors, and new penalty and monitoring powers. It did not create a household right to withhold charges, and it did not enact a proposal, debated in committee, that customer bills should fall by the amount of penalties paid in the previous year. Ofwat’s position is that the cost of a financial penalty should not be borne by customers, and that penalty receipts go to the Treasury. Automatic bill adjustments for missed performance commitments, the Outcome Delivery Incentives discussed above, already exist under the price-review regime. They are a different mechanism from the untested section 18 reimbursement power, and from a penalty.",
+              "sources": [
+                {
+                  "id": "wsma"
+                },
+                {
+                  "id": "wsma-policy"
+                },
+                {
+                  "id": "ofwat-enforcement"
+                },
+                {
+                  "id": "odi-consult"
                 }
               ]
             }
@@ -393,8 +715,14 @@
               ]
             },
             {
-              "text": "Thames Water’s own future is in court too. On 27 November 2026 the High Court allowed it to put plans extending its 2027 debt deadlines to March 2028 to creditor votes on 17 December 2026, with a sanction hearing listed for 13 January 2027. The company’s counsel told the court that special administration was the most likely result if the plans failed. Reported, not yet a decision on the merits.",
+              "text": "Thames Water’s own future is in court too. On 9 November 2026 the company announced an interim “SPP Extension” plan, to be carried out through two parallel restructuring plans under Part 26A of the Companies Act 2006, which would push senior debt falling due in 2027 to March 2028 and give it time to agree a later recapitalisation. Its expected timetable was a convening hearing on 27 November 2026, creditor meetings on 17 December 2026, a sanction hearing on 13 January 2027, and an effective date in or around the week of 1 February 2027. On 27 November 2026 it announced that the High Court had ordered those plan meetings to be convened on or about 17 December 2026, and that creditors representing about 90% by value of the relevant debt had signed a transaction support agreement. The company said consent fees and the costs of the extension would be borne by creditors and would have no impact on customer bills. Press reporting of the hearing said Mr Justice Hildyard gave the direction, and that the company’s counsel, Tom Smith KC, told the court that special administration was the most likely result if the plans failed. As reported, the judge said the court’s role at the convening hearing was not to consider the merits. We have not obtained the official transcript or the order itself. Reported, and not yet a decision on whether the plans should be sanctioned.",
               "sources": [
+                {
+                  "id": "tw-spp"
+                },
+                {
+                  "id": "tw-convene"
+                },
                 {
                   "id": "restructuring"
                 }
@@ -719,19 +1047,19 @@
           "kind": "Research method",
           "paragraphs": [
             {
-              "text": "Done in version 0.2: read the Court of Appeal judgment in Roberts and confirmed Thames Water is a named defendant; checked section 18(8) as interpreted in Manchester Ship Canal; found two earlier withholding cases (Stanley, Kirby); verified the sewer flooding payment rules; confirmed water companies are public authorities for environmental information requests. Still to do: the Wassmer judgment, the Stanley judgment itself, Marcic read in full rather than through Manchester Ship Canal, and the current Thames Water charges scheme.",
+              "text": "Done in version 0.3: re-read section 18(8), the Roberts Court of Appeal judgment and the Supreme Court listing; read Thames Water’s 2026–27 household charges scheme and its published debt process; verified the complaints ladder after WATRS ended, including CCW and the Dispute Resolution Ombudsman; checked Ofwat’s draft 2025–26 Outcome Delivery Incentive figures and the government’s White Paper and Special Measures Act; replaced press-only restructuring citations with the company’s own announcements, while still attributing the hearing report we have not got in official form. Still to do: the Wassmer judgment, the Stanley judgment itself, Marcic read in full rather than through Manchester Ship Canal, DRO’s current participating-company list and adjudication exclusions in detail, and Ofwat’s final in-period determination, which is due by 15 December 2026.",
               "sources": []
             },
             {
-              "text": "Obtain the Wassmer pleadings, order and judgment or transcript lawfully. Identify any appeal and seek contrary authorities. Collect the relevant Thames Water charging scheme, itemised bills, customer correspondence and Ofwat findings. Map each proposed remedy to a legal cause of action and evidence of individual loss.",
+              "text": "Obtain the Wassmer pleadings, order and judgment or transcript lawfully. Identify any appeal and seek contrary authorities. Map each proposed remedy to a legal cause of action and evidence of individual loss. Recheck the Supreme Court listing as the February 2027 hearing approaches, and the restructuring plan meetings and sanction hearing as those dates arrive.",
               "sources": []
             },
             {
-              "text": "Seek specialist advice on merits, limitation, procedure, costs and potential funding. Consider payment under protest and complaints rather than deliberately generating debt; payment under protest does not by itself preserve every claim or extend limitation. If proceedings already exist, meet all deadlines unless the court orders otherwise.",
+              "text": "Seek specialist advice on merits, limitation, procedure, costs and potential funding. Consider payment under protest and the complaints ladder rather than deliberately generating debt; payment under protest does not by itself preserve every claim or extend limitation. If proceedings already exist, meet all deadlines unless the court orders otherwise.",
               "sources": []
             },
             {
-              "text": "Maintain a public change log with dated sources, unresolved questions, corrections and the strongest arguments against our position. Redact personal details, respect reporting restrictions and obtain advice before publishing material from live proceedings. No application or claim is represented as filed.",
+              "text": "Publish the arguments, the counterarguments and the strongest points against our position on the page itself as the work develops, with dated sources. Do not keep a separate review log. Redact personal details, respect reporting restrictions and obtain advice before publishing material from live proceedings. No application or claim is represented as filed.",
               "sources": []
             }
           ]
@@ -761,7 +1089,7 @@
       "publisher": "ITV News",
       "type": "Court reporting",
       "url": "https://www.itv.com/news/meridian/2026-03-26/court-orders-campaigner-to-pay-unpaid-southern-water-wastewater-bills",
-      "checked": "2026-11-26"
+      "checked": "2026-11-29"
     },
     {
       "id": "ofwat",
@@ -769,7 +1097,7 @@
       "publisher": "Ofwat",
       "type": "Regulatory decision",
       "url": "https://www.ofwat.gov.uk/enforcement-case-in-thames-waters-management-of-its-sewage-treatment-works-and-sewerage-networks/",
-      "checked": "2026-11-26"
+      "checked": "2026-11-29"
     },
     {
       "id": "charges",
@@ -777,7 +1105,7 @@
       "publisher": "UK Parliament",
       "type": "Legislation",
       "url": "https://www.legislation.gov.uk/ukpga/1991/56/section/142",
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     {
       "id": "enforcement",
@@ -785,7 +1113,7 @@
       "publisher": "UK Parliament",
       "type": "Legislation",
       "url": "https://www.legislation.gov.uk/ukpga/1991/56/section/18",
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     {
       "id": "warner",
@@ -849,7 +1177,7 @@
       "publisher": "UK Supreme Court",
       "type": "Judgment",
       "url": "https://www.supremecourt.uk/cases/judgments/uksc-2022-0121",
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     {
       "id": "roberts",
@@ -857,7 +1185,7 @@
       "publisher": "UK Supreme Court",
       "type": "Pending appeal",
       "url": "https://www.supremecourt.uk/cases/uksc-2026-0042",
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     {
       "id": "roberts-coa",
@@ -865,7 +1193,7 @@
       "publisher": "Court of Appeal (judiciary.uk)",
       "type": "Judgment",
       "url": "https://www.judiciary.uk/wp-content/uploads/2026/03/Roberts-v-Severn-Trent-Water-Judgment-in-Final-Form-002.pdf",
-      "checked": "2026-11-28",
+      "checked": "2026-11-29",
       "date": "2026-03-05"
     },
     {
@@ -874,7 +1202,7 @@
       "publisher": "UK Supreme Court (National Archives)",
       "type": "Judgment",
       "url": "https://caselaw.nationalarchives.gov.uk/uksc/2024/22",
-      "checked": "2026-11-28",
+      "checked": "2026-11-29",
       "date": "2024-07-02"
     },
     {
@@ -883,7 +1211,7 @@
       "publisher": "legislation.gov.uk",
       "type": "Legislation",
       "url": "https://www.legislation.gov.uk/ukpga/1991/56/section/94",
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     {
       "id": "wia-61",
@@ -891,7 +1219,7 @@
       "publisher": "legislation.gov.uk",
       "type": "Legislation",
       "url": "https://www.legislation.gov.uk/ukpga/1991/56/section/61",
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     {
       "id": "leighday",
@@ -899,7 +1227,7 @@
       "publisher": "Leigh Day (Celine O’Donovan)",
       "type": "Law firm commentary",
       "url": "https://www.leighday.co.uk/news/blog/2026-blogs/water-pollution-litigation-after-manchester-ship-canal-ruling/",
-      "checked": "2026-11-28",
+      "checked": "2026-11-29",
       "date": "2026-02-26"
     },
     {
@@ -908,7 +1236,7 @@
       "publisher": "One Pump Court",
       "type": "Chambers case note",
       "url": "https://onepumpcourt.co.uk/news/stanley-v-south-east-water/",
-      "checked": "2026-11-28",
+      "checked": "2026-11-29",
       "date": "2025-06-30"
     },
     {
@@ -926,7 +1254,7 @@
       "publisher": "High Court, Newey J (National Archives)",
       "type": "Judgment",
       "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2016/457",
-      "checked": "2026-11-28",
+      "checked": "2026-11-29",
       "date": "2016-03-04"
     },
     {
@@ -935,7 +1263,7 @@
       "publisher": "legislation.gov.uk",
       "type": "Legislation",
       "url": "https://www.legislation.gov.uk/uksi/2008/594/regulation/17H",
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     {
       "id": "swd",
@@ -943,7 +1271,7 @@
       "publisher": "Thames Water",
       "type": "Company guidance",
       "url": "https://www.thameswater.co.uk/help/account-and-billing/understand-your-bill/reduce-your-wastewater-bill/surface-water-drainage",
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     {
       "id": "fish-legal-eir",
@@ -993,16 +1321,16 @@
       "publisher": "GOV.UK",
       "type": "Official guidance",
       "url": "https://www.gov.uk/county-court-judgments-ccj-for-debt/ccjs-and-your-credit-rating",
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     {
       "id": "restructuring",
-      "title": "Thames Water creditors will vote on debt plans after High Court ruling",
-      "publisher": "PA Media via AOL",
+      "title": "Thames Water one step closer to rescue plan after warning High Court it could face administration",
+      "publisher": "The Independent (Callum Parke)",
       "type": "Court reporting",
-      "url": "https://www.aol.co.uk/articles/thames-water-creditors-vote-debt-140000000.html",
-      "checked": "2026-11-28",
-      "date": "2026-11-27"
+      "date": "2026-11-27",
+      "url": "https://www.independent.co.uk/news/business/thames-water-high-court-debt-b3092775.html",
+      "checked": "2026-11-29"
     },
     {
       "id": "roberts-pta",
@@ -1010,7 +1338,7 @@
       "publisher": "UK Supreme Court",
       "type": "Court list",
       "url": "https://supremecourt.uk/news/permission-to-appeal-june-2026",
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
     },
     {
       "id": "wia-sch4a",
@@ -1018,7 +1346,226 @@
       "publisher": "legislation.gov.uk",
       "type": "Legislation",
       "url": "https://www.legislation.gov.uk/ukpga/1991/56/schedule/4A",
-      "checked": "2026-11-28"
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "tw-scheme",
+      "title": "Household Charges Scheme 2026-27",
+      "publisher": "Thames Water Utilities Ltd",
+      "type": "Company scheme",
+      "date": "2026-05-29",
+      "url": "https://www.thameswater.co.uk/media-library/toecnx2l/charges-scheme-2026-27.pdf",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "tw-debt",
+      "title": "How we can help if you’re struggling to pay",
+      "publisher": "Thames Water Utilities Ltd",
+      "type": "Company guidance",
+      "date": "2024-06-27",
+      "url": "https://www.thameswater.co.uk/media-library/f5mezlvp/how-we-can-help-if-youre-struggling-to-pay.pdf",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "tw-pay",
+      "title": "Paying your bill",
+      "publisher": "Thames Water",
+      "type": "Company guidance",
+      "url": "https://www.thameswater.co.uk/help/account-and-billing/paying-your-bill",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "tw-complain",
+      "title": "How to make a complaint",
+      "publisher": "Thames Water",
+      "type": "Company guidance",
+      "url": "https://www.thameswater.co.uk/help/how-to-complain",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "tw-spp",
+      "title": "Recapitalisation Update – Proposed transaction to extend maturities of certain debt instruments",
+      "publisher": "Thames Water Utilities Ltd",
+      "type": "Company announcement",
+      "date": "2026-11-09",
+      "url": "https://www.thameswater.co.uk/news/2026/nov/rp15-tsa-and-psl-announcement",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "tw-convene",
+      "title": "Recapitalisation Update - Notice of Plan Meetings",
+      "publisher": "Thames Water Utilities Ltd",
+      "type": "Company announcement",
+      "date": "2026-11-27",
+      "url": "https://www.thameswater.co.uk/news/2026/dec/recapitalisation-update-notice-of-plan-meetings",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "ccw",
+      "title": "Make a complaint",
+      "publisher": "Consumer Council for Water",
+      "type": "Official guidance",
+      "url": "https://www.ccw.org.uk/advice-and-support/make-a-complaint/",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "dro",
+      "title": "Dispute Resolution for the Water Industry",
+      "publisher": "Dispute Resolution Ombudsman",
+      "type": "Official guidance",
+      "url": "https://www.disputeresolutionombudsman.org/page/adr-water-1",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "wateruk-dro",
+      "title": "Water UK appoints alternative dispute resolution services provider",
+      "publisher": "Water UK",
+      "type": "Industry announcement",
+      "date": "2026-05-15",
+      "url": "https://www.water.org.uk/news-views-publications/news/water-uk-appoints-alternative-dispute-resolution-services-provider",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "defra-adr",
+      "title": "Written question 22238: Water Companies: Dispute Resolution",
+      "publisher": "UK Parliament (answer by Emma Hardy MP)",
+      "type": "Parliamentary answer",
+      "date": "2026-09-04",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-28/22238",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "cca-69",
+      "title": "County Courts Act 1984, section 69",
+      "publisher": "UK Parliament",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1984/28/section/69",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "cc-interest",
+      "title": "The County Courts (Interest on Judgment Debts) Order 1991",
+      "publisher": "UK Parliament",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/uksi/1991/1184",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "gov-interest",
+      "title": "Make a court claim for money: Interest on money claims",
+      "publisher": "GOV.UK",
+      "type": "Official guidance",
+      "url": "https://www.gov.uk/make-court-claim-for-money/interest",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "cpr-defence",
+      "title": "Civil Procedure Rules, rule 15.4",
+      "publisher": "UK Parliament",
+      "type": "Court rules",
+      "url": "https://www.legislation.gov.uk/uksi/1998/3132/rule/15.4",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "n1c",
+      "title": "Guidance for defendants replying to the claim form (N1C)",
+      "publisher": "HM Courts & Tribunals Service",
+      "type": "Official guidance",
+      "url": "https://www.gov.uk/government/publications/form-n1-claim-form-cpr-part-7/guidance-for-defendants-replying-to-the-claim-form-n1c",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "debt-pap",
+      "title": "Pre-Action Protocol for Debt Claims",
+      "publisher": "Ministry of Justice",
+      "type": "Court protocol",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/pdf/protocols/debt-pap.pdf",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "uksc-r6",
+      "title": "The Supreme Court Rules 2024, rule 6",
+      "publisher": "UK Parliament",
+      "type": "Court rules",
+      "url": "https://www.legislation.gov.uk/uksi/2024/949/rule/6/made",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "uksc-r33",
+      "title": "The Supreme Court Rules 2024, rule 33",
+      "publisher": "UK Parliament",
+      "type": "Court rules",
+      "url": "https://www.legislation.gov.uk/uksi/2024/949/rule/33/made",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "odi-draft",
+      "title": "Draft determination of Thames Water in-period outcome delivery incentives for 2025-26",
+      "publisher": "Ofwat",
+      "type": "Regulatory consultation",
+      "date": "2026-10-14",
+      "url": "https://www.ofwat.gov.uk/wp-content/uploads/2026/10/Draft-determination-of-Thames-Water-in-period-outcome-delivery-incentives-for-2025-26.pdf",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "odi-consult",
+      "title": "Ofwat to consult on Outcome Delivery Incentive payments for customers",
+      "publisher": "Ofwat",
+      "type": "Regulatory announcement",
+      "date": "2026-10-14",
+      "url": "https://www.ofwat.gov.uk/ofwat-to-consult-on-outcome-delivery-incentive-payments-for-customers/",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "ofwat-enforcement",
+      "title": "Our approach to enforcement",
+      "publisher": "Ofwat",
+      "type": "Official guidance",
+      "url": "https://www.ofwat.gov.uk/regulated-companies/investigations/how-we-investigate/our-approach-to-enforcement/",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "ofwat-complain",
+      "title": "Making a complaint",
+      "publisher": "Ofwat",
+      "type": "Official guidance",
+      "url": "https://www.ofwat.gov.uk/regulated-companies/investigations/making-a-complaint/",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "ofwat-pay",
+      "title": "Problems with your bill",
+      "publisher": "Ofwat",
+      "type": "Official guidance",
+      "url": "https://www.ofwat.gov.uk/households/your-water-bill/problems-paying-your-bill/",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "wsma",
+      "title": "Water (Special Measures) Act 2025",
+      "publisher": "UK Parliament",
+      "type": "Legislation",
+      "date": "2025-02-24",
+      "url": "https://www.legislation.gov.uk/ukpga/2025/5",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "wsma-policy",
+      "title": "Water (Special Measures) Act: policy statement",
+      "publisher": "Department for Environment, Food & Rural Affairs",
+      "type": "Official policy",
+      "date": "2025-02-24",
+      "url": "https://www.gov.uk/government/publications/water-special-measures-bill-policy-statement/water-special-measures-bill-policy-statement",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "white-paper",
+      "title": "A new vision for water",
+      "publisher": "Department for Environment, Food & Rural Affairs",
+      "type": "Official policy",
+      "date": "2026-02-19",
+      "url": "https://www.gov.uk/government/publications/a-new-vision-for-water-white-paper/a-new-vision-for-water",
+      "checked": "2026-11-29"
     }
   ]
 }
