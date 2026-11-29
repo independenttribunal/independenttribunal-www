@@ -15,7 +15,7 @@ test("judge in your own cause: convention, Porter test, appeal, models, register
   assert.equal(p.pinned, undefined);
   assert.equal(p.title, title);
   assert.match(p.summary, /makes no finding that any judge in any case was biased or should have recused/);
-  for (const r of ["who-decides-the-defence", "frameworks-of-truth", "who-is-watching-the-watchdogs", "collateral-purpose", "hypothetical-reader"]) {
+  for (const r of ["who-decides-the-defence", "frameworks-of-truth", "who-is-watching-the-watchdogs", "collateral-purpose", "hypothetical-reader", "who-holds-the-conscience"]) {
     assert.ok(p.related.some((x) => x.id === r), r);
   }
 
@@ -71,7 +71,7 @@ test("judge in your own cause: convention, Porter test, appeal, models, register
     assert.ok((await read(file)).includes(`/research/${id}/`), file);
   }
 
-  for (const other of ["who-decides-the-defence", "frameworks-of-truth", "who-is-watching-the-watchdogs", "collateral-purpose", "hypothetical-reader"]) {
+  for (const other of ["who-decides-the-defence", "frameworks-of-truth", "who-is-watching-the-watchdogs", "collateral-purpose", "hypothetical-reader", "who-holds-the-conscience"]) {
     const o = await json(`data/profiles/${other}.json`);
     assert.ok((o.related ?? []).some((r) => r.id === id), other);
   }
