@@ -1,0 +1,1423 @@
+{
+  "id": "judge-in-your-own-cause",
+  "category": "legal-study",
+  "title": "Judge in Your Own Cause? Who Decides Whether a Judge Is Biased",
+  "subtitle": "Recusal, apparent bias, and the paradox that the judge whose impartiality is questioned is the one who first decides the question",
+  "summary": "In England and Wales it is conventional for a recusal application to be heard by the very judge whose impartiality is questioned. The Court of Appeal has said so, and has also said that neither side in the case before it commented on whether that convention is appropriate. This study sets out the two tracks of disqualification — automatic disqualification and the Porter v Magill “fair-minded and informed observer” test — the official guidance that leaves the decision with the individual judicial office holder, the role of appeal as a safeguard, and how Germany, the United States and Scotland handle the same problem differently. It frames, as a question rather than a finding, the idea that there is no conflict of interest in deciding whether a judge has a conflict of interest. It makes no finding that any judge in any case was biased or should have recused.",
+  "checked": "2026-11-29",
+  "jurisdiction": "England and Wales (with comparative notes on Scotland, Germany, the United States and the European Court of Human Rights)",
+  "tags": [
+    "uk",
+    "recusal",
+    "apparent-bias",
+    "judicial-conduct",
+    "article-6",
+    "natural-justice",
+    "appeals",
+    "comparative-law"
+  ],
+  "scope": "A legal study of who decides recusal and apparent-bias applications in courts and tribunals in England and Wales, with short comparative notes. It relies on judgments, legislation, official judicial guidance and official parliamentary and judicial websites. It is not legal advice, does not assess the merits of any individual recusal decision, and does not invite anyone to make an insubstantial objection in order to influence the composition of a bench.",
+  "status_note": "Checked 29 November 2026. Dimes v Grand Junction Canal (1852), R v Sussex Justices, ex parte McCarthy [1924] 1 KB 256 and Locabail (UK) Ltd v Bayfield Properties Ltd [2000] QB 451 were not read in their original reports; they are described as later official judgments or judiciary guidance quote them. Kyprianou v Cyprus was not read in full; it is identified from the official HUDOC record and from the role later courts give it. No dataset of recusal applications in England and Wales was found.",
+  "featured_source": "resolution",
+  "related": [
+    {
+      "id": "who-decides-the-defence",
+      "title": "Could, Not Would: Who Decides Whether a Defence Reaches the Jury"
+    },
+    {
+      "id": "frameworks-of-truth",
+      "title": "Frameworks of truth: what does the system reward?"
+    },
+    {
+      "id": "who-is-watching-the-watchdogs",
+      "title": "Who is watching the watchdogs?"
+    },
+    {
+      "id": "collateral-purpose",
+      "title": "Collateral purpose: when a proceeding is brought for the wrong reason"
+    },
+    {
+      "id": "hypothetical-reader",
+      "title": "The hypothetical reader, the hypothetical society and the real judge"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "The maxim",
+      "value": "Nemo iudex in causa sua",
+      "detail": "No one is to be a judge in their own cause — including, said Lord Campbell, a cause in which they have an interest",
+      "target": "the-maxim"
+    },
+    {
+      "label": "The test",
+      "value": "A real possibility of bias",
+      "detail": "Would a fair-minded and informed observer, having considered the facts, conclude that there was a real possibility that the tribunal was biased?",
+      "target": "the-test"
+    },
+    {
+      "label": "The convention",
+      "value": "The same judge decides",
+      "detail": "It is conventional for the recusal application to be heard by the very judge in question",
+      "target": "the-convention"
+    },
+    {
+      "label": "The safeguard",
+      "value": "Appeal, decided afresh",
+      "detail": "An appellate court must itself decide whether there is a real possibility of bias",
+      "target": "not-discretionary"
+    },
+    {
+      "label": "Two models",
+      "value": "Self-decision or another judge",
+      "detail": "England and Wales, and US Supreme Court Justices, decide their own recusal; in Germany another judge or chamber decides",
+      "target": "two-models"
+    },
+    {
+      "label": "The residual question",
+      "value": "A conflict in deciding the conflict?",
+      "detail": "The law’s answer is an objective test plus appeal. The question is whether that is enough, especially at the apex of the system",
+      "target": "the-paradox"
+    }
+  ],
+  "sections": [
+    {
+      "id": "the-question",
+      "title": "The question this page is asking",
+      "intro": "A party says the judge cannot fairly hear the case. Who decides whether that is so — and what does it mean that the first decision is usually made by the same judge?",
+      "entries": [
+        {
+          "id": "opening",
+          "title": "Who decides whether a judge is biased?",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "English law starts from a maxim of natural justice: *nemo iudex in causa sua*, no one is to be a judge in their own cause. The House of Lords in Pinochet (No 2) treated that as the “fundamental principle”, with two applications. One is automatic disqualification, where the judge is a party or has a relevant interest in the outcome. The other is where the judge’s conduct or circumstances give rise to a suspicion of partiality. In the second class of case, the modern test is the one approved in Porter v Magill: whether a fair-minded and informed observer, having considered the facts, would conclude that there was a real possibility that the tribunal was biased.",
+              "sources": [
+                {
+                  "id": "pinochet",
+                  "locator": "Lord Browne-Wilkinson, the two applications of the principle"
+                },
+                {
+                  "id": "porter",
+                  "locator": "Para 103"
+                }
+              ]
+            },
+            {
+              "text": "Those are tests about *whether* a judge may sit. A different question is *who applies them in the first instance*. In Resolution Chemicals, the Court of Appeal said that “it is conventional for applications for recusal on the basis of apparent bias to be heard by the very judge in question”, and added: “Neither side before us commented on the appropriateness of that convention.” The Guide to Judicial Conduct for courts and tribunals in England and Wales is built on the same idea: responsibility for deciding whether a particular course of conduct is appropriate “rests with each individual judicial office holder.”",
+              "sources": [
+                {
+                  "id": "resolution",
+                  "locator": "Para 41"
+                },
+                {
+                  "id": "guide",
+                  "locator": "Opening remarks, page 5"
+                }
+              ]
+            },
+            {
+              "text": "This page looks at that convention. It asks what the law is, why the law is arranged this way, what the safeguards are, how other systems decide the same question, and where the arrangement is most exposed — including at the apex of the court system, where there is no further domestic appeal from the judge’s own recusal decision. It does not find that the convention is unlawful, and it does not find that it is the only conceivable arrangement.",
+              "sources": [
+                {
+                  "id": "resolution",
+                  "locator": "Para 41"
+                },
+                {
+                  "id": "uksc-guide",
+                  "locator": "Paras 3.8 and 3.17"
+                },
+                {
+                  "id": "scotus-code",
+                  "locator": "Commentary on Canon 3B: “Individual Justices, rather than the Court, decide recusal issues”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "method",
+          "title": "How this study was built",
+          "kind": "Research method",
+          "paragraphs": [
+            {
+              "text": "Judgments available on the National Archives’ Find Case Law service or in the House of Lords judgment archive on publications.parliament.uk were read in full text from those official sites. The Guide to Judicial Conduct (July 2023) and the UK Supreme Court’s Guide to Judicial Conduct 2026 were read from the judiciary’s and the Court’s own PDFs. Statutes and the Human Rights Act’s text of Article 6 were read on legislation.gov.uk. The German provisions were read on the official gesetze-im-internet.de site. Dimes, Sussex Justices and Locabail are described only as later official sources quote them; the locators say so. Kyprianou v Cyprus was not read in full. Paragraph numbers are those of the neutral-citation judgment or, for House of Lords speeches, the numbered paragraphs of the official HTML judgment.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-maxim",
+      "title": "The maxim, and why appearance matters",
+      "intro": "The rule is older than the modern recusal application. It is not only about actual bias.",
+      "entries": [
+        {
+          "id": "dimes-entry",
+          "title": "Dimes: an interest is enough",
+          "kind": "Judgment",
+          "paragraphs": [
+            {
+              "text": "In Dimes v Proprietors of the Grand Junction Canal (1852), the Lord Chancellor, Lord Cottenham, had sat on appeal in a case involving a canal company in which he held a substantial shareholding. The House of Lords held that he was disqualified. As Pinochet (No 2) recounts the case, there was “no inquiry by the court as to whether a reasonable man would consider Lord Cottenham to be biased and no inquiry as to the circumstances which led to Lord Cottenham sitting.” Lord Campbell’s words, as quoted in Pinochet, were these:",
+              "sources": [
+                {
+                  "id": "pinochet",
+                  "locator": "Quoting Dimes v Proprietors of Grand Junction Canal (1852) 3 HL Cas 759 at 786 and 793"
+                }
+              ]
+            },
+            {
+              "text": "“No one can suppose that Lord Cottenham could be, in the remotest degree, influenced by the interest he had in this concern; but, my Lords, it is of the last importance that the maxim that no man is to be a judge in his own cause should be held sacred. And that is not to be confined to a cause in which he is a party, but applies to a cause in which he has an interest.”",
+              "sources": [
+                {
+                  "id": "pinochet",
+                  "locator": "Quoting Lord Campbell in Dimes (1852) 3 HL Cas 759 at 793"
+                }
+              ],
+              "quote": true
+            }
+          ]
+        },
+        {
+          "id": "sussex-entry",
+          "title": "Sussex Justices: justice must be seen to be done",
+          "kind": "Judgment",
+          "paragraphs": [
+            {
+              "text": "The sentence most often cited for the appearance of justice comes from R v Sussex Justices, ex parte McCarthy, reported at [1924] 1 KB 256. This study has not read the 1924 report. The Court of Appeal in Resolution Chemicals, citing the case as R (McCarthy) v Sussex Justices at page 259, treated as “the fundamental consideration” underlying both Article 6 and the common law “that justice should not only be done but should manifestly and undoubtedly be seen to be done.” Later official sources use the same wording. The point is not a decoration on top of a finding of actual bias. It is part of the reason the law gives for intervening when the appearance is wrong, even if no one has found that the tribunal was in fact biased.",
+              "sources": [
+                {
+                  "id": "resolution",
+                  "locator": "Para 35, quoting R (McCarthy) v Sussex Justices [1924] 1 KB 256, 259"
+                },
+                {
+                  "id": "awg",
+                  "locator": "Para 29"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two-tracks",
+      "title": "Two tracks: automatic disqualification and apparent bias",
+      "intro": "Not every objection is decided by asking what a fair-minded observer would think. Some interests disqualify automatically.",
+      "entries": [
+        {
+          "id": "pinochet-entry",
+          "title": "Pinochet (No 2): a non-financial interest can be enough",
+          "kind": "Judgment",
+          "citation": "R v Bow Street Metropolitan Stipendiary Magistrate, ex parte Pinochet Ugarte (No 2) [2000] 1 AC 119",
+          "paragraphs": [
+            {
+              "text": "Senator Pinochet applied to set aside a House of Lords order after it emerged that Lord Hoffmann, who had sat on the appeal, was a director and chairperson of Amnesty International Charity Limited. Amnesty International had been given leave to intervene in the appeal and had argued, through counsel, against immunity. The House set aside its own order and directed a rehearing before a differently constituted committee. Lord Browne-Wilkinson held that the case fell into the first category: automatic disqualification. Once it is shown that the judge is a party, or has a relevant interest in the subject matter, “he is disqualified without any investigation into whether there was a likelihood or suspicion of bias.”",
+              "sources": [
+                {
+                  "id": "pinochet",
+                  "locator": "Lord Browne-Wilkinson, facts, automatic disqualification, and the result"
+                }
+              ]
+            },
+            {
+              "text": "Until then, automatic disqualification had been associated with pecuniary and proprietary interests, as in Dimes. The House held that the rationale — that a person cannot be a judge in their own cause — was not in principle limited to money. If the litigation is about the promotion of a cause, a judge who is involved in that cause with one of the parties may be automatically disqualified. Lord Browne-Wilkinson was careful to say that the decision was “not that Lord Hoffmann has been guilty of bias of any kind”: he was disqualified automatically by his directorship of a company controlled by a party. Lady Hoffmann’s employment by Amnesty, and a fundraising appeal, were not decided as apparent-bias points, because they did not need to be.",
+              "sources": [
+                {
+                  "id": "pinochet",
+                  "locator": "Extension beyond pecuniary interest, and the clarification that this was not a finding of bias"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "not-every-link",
+          "title": "Automatic disqualification is not the everyday test",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "Pinochet was, in the House’s own description, a most unusual case: a criminal cause in which a campaigning organisation had been made an intervener, and a judge of the final court held office in a charity closely tied to that intervener. Most recusal applications are not about that kind of interest. They are about friendships, prior findings, professional associations, comments, or a sense that the judge has already made up their mind. Those applications are decided under the apparent-bias test.",
+              "sources": [
+                {
+                  "id": "pinochet",
+                  "locator": "The unusual features of the litigation"
+                },
+                {
+                  "id": "resolution",
+                  "locator": "Para 35"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-test",
+      "title": "The fair-minded and informed observer",
+      "intro": "Since Porter v Magill, the question is not what the judge thinks of their own impartiality, and not what the complainer fears. It is what a particular kind of imaginary observer would conclude.",
+      "entries": [
+        {
+          "id": "porter-test",
+          "title": "Porter v Magill: the modern formulation",
+          "kind": "Judgment",
+          "citation": "Porter v Magill [2001] UKHL 67, [2002] 2 AC 357",
+          "paragraphs": [
+            {
+              "text": "The case is remembered for Dame Shirley Porter and the “homes for votes” audit, but the passage that now governs recusal is Lord Hope’s approval of a “modest adjustment” of the older test in R v Gough. The Court of Appeal in In re Medicaments had restated the test in terms of a fair-minded and informed observer and a real possibility, or real danger, of bias. Lord Hope approved that formulation, but deleted the words “real danger”, which he said no longer served a useful purpose and were not used at Strasbourg. The question, in the sentence now cited in almost every later case, is this:",
+              "sources": [
+                {
+                  "id": "porter",
+                  "locator": "Paras 102–103"
+                }
+              ]
+            },
+            {
+              "text": "“The question is whether the fair-minded and informed observer, having considered the facts, would conclude that there was a real possibility that the tribunal was biased.”",
+              "sources": [
+                {
+                  "id": "porter",
+                  "locator": "Para 103"
+                }
+              ],
+              "quote": true
+            },
+            {
+              "text": "Lord Hope added two points that matter for the paradox on this page. First, looking at the matter from the standpoint of that observer, a decision-maker’s own “assertions that he was unbiased” are “unlikely to be helpful.” Second, the complainer’s fears are relevant at the stage of deciding whether a complaint should be investigated, but “they lose their importance once the stage is reached of looking at the matter objectively.” What is decisive, as the European Court had said in Hauschildt v Denmark, “is whether this fear can be held objectively justified.”",
+              "sources": [
+                {
+                  "id": "porter",
+                  "locator": "Paras 100 and 104, quoting Hauschildt v Denmark (1989) 12 EHRR 266 at para 48"
+                },
+                {
+                  "id": "hauschildt",
+                  "locator": "Para 48, as quoted in Porter at [100] and [104]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "helow-observer",
+          "title": "Helow: the observer is not the complainer",
+          "kind": "Judgment",
+          "citation": "Helow v Secretary of State for the Home Department [2008] UKHL 62",
+          "paragraphs": [
+            {
+              "text": "Lord Hope later described the observer as “a creature of fiction” who “has attributes which many of us might struggle to attain to.” She “always reserves judgment on every point until she has seen and fully understood both sides of the argument.” She is “not unduly sensitive or suspicious”, and “not complacent either.” She “knows that judges, like anybody else, have their weaknesses.” She will take the trouble to inform herself, “read the text of an article as well as the headlines”, and put what she has seen into context. The “real possibility” test, he said, “ensures that there is this measure of detachment.” The assumptions the complainer makes “are not to be attributed to the observer unless they can be justified objectively.”",
+              "sources": [
+                {
+                  "id": "helow",
+                  "locator": "Paras 1–3"
+                }
+              ]
+            },
+            {
+              "text": "On the facts, the House dismissed the appeal. Membership of the International Association of Jewish Lawyers and Jurists, and the possibility that a judge had read the association’s publications, was held not to create a real possibility of bias in a petition concerning a Palestinian refugee’s asylum claim. The case is authority for the character of the observer, not for a rule that membership of an association can never matter.",
+              "sources": [
+                {
+                  "id": "helow",
+                  "locator": "Lord Hope’s description of the observer, and the dismissal of the appeal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lawal-art6",
+          "title": "Lawal: the common law test and Article 6 are aligned",
+          "kind": "Judgment",
+          "citation": "Lawal v Northern Spirit Ltd [2003] UKHL 35",
+          "paragraphs": [
+            {
+              "text": "In Lawal, Lord Steyn, giving the opinion of the Appellate Committee, said that the House in Porter had unanimously endorsed the adjusted test, and that “there is now no difference between the common law test of bias and the requirements under Article 6 of the Convention of an independent and impartial tribunal.” The “small but important shift” had at its core “the need for the confidence which must be inspired by the courts in a democratic society.” “Public perception of the possibility of unconscious bias is the key.” The observer “will adopt a balanced approach”: in Kirby J’s words, adopted by the House, “a reasonable member of the public is neither complacent nor unduly sensitive or suspicious.”",
+              "sources": [
+                {
+                  "id": "lawal",
+                  "locator": "Para 14"
+                },
+                {
+                  "id": "hra",
+                  "locator": "Schedule 1, Article 6(1)"
+                }
+              ]
+            },
+            {
+              "text": "The Human Rights Act gives domestic effect to Article 6(1): in the determination of civil rights and obligations, or of a criminal charge, everyone is entitled to a fair and public hearing within a reasonable time “by an independent and impartial tribunal established by law.” Resolution Chemicals later treated the two sources as stating the same requirement, and treated the Sussex Justices sentence as underlying both.",
+              "sources": [
+                {
+                  "id": "hra",
+                  "locator": "Schedule 1, Article 6(1)"
+                },
+                {
+                  "id": "resolution",
+                  "locator": "Para 35"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "real-not-any",
+          "title": "A real possibility, not any possibility",
+          "kind": "Judgment",
+          "paragraphs": [
+            {
+              "text": "The Court of Appeal in Resolution Chemicals rejected the description of the test as “a necessarily low threshold.” The test is less rigorous than probability, “but it is a test which is founded on reality. The test is not one of ‘any possibility’ but of a ‘real’ possibility of bias.” If the observer would not conclude that there was a real possibility of bias, “the objection to the judge must fail even if that leaves the applicant dissatisfied and bearing a sense that justice will not or may not be done.”",
+              "sources": [
+                {
+                  "id": "resolution",
+                  "locator": "Paras 36 and 40"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "who-decides",
+      "title": "Who decides, in the first instance",
+      "intro": "The test is objective. The first person who applies it is usually the judge whose conduct is under examination.",
+      "entries": [
+        {
+          "id": "the-convention",
+          "title": "The convention: the same judge hears the application",
+          "kind": "Judgment",
+          "citation": "Resolution Chemicals Ltd v H Lundbeck A/S [2013] EWCA Civ 1515",
+          "paragraphs": [
+            {
+              "text": "Lundbeck asked Arnold J to recuse himself from a patent trial because, some thirty years earlier, one of the other side’s expert witnesses had been his undergraduate research supervisor. The judge refused. The Court of Appeal dismissed the appeal. In the course of explaining why an appellate court must decide the apparent-bias question for itself, Sir Terence Etherton C said this:",
+              "sources": [
+                {
+                  "id": "resolution",
+                  "locator": "Paras 2–3, 35 and 41"
+                }
+              ]
+            },
+            {
+              "text": "“I agree with the comments of Mummery LJ in AWG Group Ltd at [20] that, on the issue of disqualification, an appellate court is well able to assume the vantage point of a fair-minded and informed observer with knowledge of the relevant circumstances, and that the appellate court must itself make an assessment of all relevant circumstances and then decide whether there is a real possibility of bias. That approach is entirely appropriate since it is conventional for applications for recusal on the basis of apparent bias to be heard by the very judge in question. Neither side before us commented on the appropriateness of that convention.”",
+              "sources": [
+                {
+                  "id": "resolution",
+                  "locator": "Para 41"
+                }
+              ],
+              "quote": true
+            },
+            {
+              "text": "Two things in that passage are easy to miss. The first is that the convention is stated as a fact about practice, not as a rule the court was asked to re-examine. The second is that the Court of Appeal noticed the gap: nobody had argued about whether the convention was appropriate. The justification the court did give is a justification for *appeal*: because the first decision is made by the judge in question, a reviewing court should not defer to it as if it were an ordinary multi-factorial case-management choice.",
+              "sources": [
+                {
+                  "id": "resolution",
+                  "locator": "Para 41"
+                },
+                {
+                  "id": "awg",
+                  "locator": "Para 20"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "guide-decides",
+          "title": "The Guide: the individual office holder decides",
+          "kind": "Official guidance",
+          "paragraphs": [
+            {
+              "text": "The Guide to Judicial Conduct, revised in July 2023 and still the current edition when this page was checked, is “not a code, nor does it contain rules other than where stated.” It is “based on the principle that responsibility for deciding whether or not a particular activity or course of conduct is appropriate rests with each individual judicial office holder.” In cases of difficulty they should seek advice from the relevant leadership judge. That is guidance about conduct in general, but it is also the formal stance on recusal: the person who holds the office is the person who decides.",
+              "sources": [
+                {
+                  "id": "guide",
+                  "locator": "Opening remarks, pages 5–6"
+                },
+                {
+                  "id": "guide-page",
+                  "locator": "Landing page, July 2023 revision and December 2023 oath adjustment"
+                }
+              ]
+            },
+            {
+              "text": "On impartiality, the Guide adopts the Porter test in terms. Judicial office holders “must recuse themselves from any case where a fair-minded and informed observer, having considered the facts, would conclude that there was a real possibility that they would be biased.” The observer is taken to know that judges take an oath to administer justice without fear or favour, “but also to know that the taking of the oath, by itself, is not sufficient guarantee to exclude all legitimate doubt.”",
+              "sources": [
+                {
+                  "id": "guide",
+                  "locator": "Part 2, Impartiality"
+                }
+              ]
+            },
+            {
+              "text": "The section on personal relationships and perceived bias points to Locabail, especially paragraph 25, as “authoritative guidance.” It then tells office holders how conflicts are to be handled. Disclosure, if circumstances may give rise to a suggestion of bias, should if possible be made to all parties well before the hearing, and discussion should normally be in open court. The consent of the parties is “a relevant and important factor”, but the office holder “should avoid putting them in a position in which it might appear that their consent is sought to cure a ground of disqualification.” Even if the parties consent, the office holder may still recuse. Conversely, having disclosed and heard submissions, the office holder “is entitled to and may rightly decide to proceed notwithstanding the lack of consent.” The last word, again, is the office holder’s.",
+              "sources": [
+                {
+                  "id": "guide",
+                  "locator": "Personal relationships and perceived bias; Dealing with conflicts of interest"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "uksc-decides",
+          "title": "The UK Supreme Court: the same model at the apex",
+          "kind": "Official guidance",
+          "paragraphs": [
+            {
+              "text": "The Justices of the UK Supreme Court have their own Guide, issued in a third edition in October 2026. “The primary responsibility for deciding whether a particular activity or course of conduct is appropriate rests with the individual Justice.” On recusal, “guidelines can do no more than seek to assist the individual Justice in the judgment to be made.” “Consultation with the President or Deputy President may be helpful in reaching a decision.” It is assistance, not a transfer of the decision. As in the courts below, a Justice may recuse even if the parties consent, and may proceed even if they do not, after disclosure and submissions.",
+              "sources": [
+                {
+                  "id": "uksc-guide",
+                  "locator": "Paras 1.4, 3.8 and 3.17"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "duty-to-explain",
+          "title": "The judge is often the only source of the facts",
+          "kind": "Judgment",
+          "paragraphs": [
+            {
+              "text": "One practical reason the law gives for leaving the first decision with the judge is that the judge knows the facts of the relationship. Patten LJ said in Re L-B (Children), as quoted by the Court of Appeal in Resolution Chemicals, that where a judge is faced with an application to recuse on the ground of apparent bias, “it is incumbent on him to explain in sufficient detail the scale and content of the professional or other relationship which is challenged.” “The parties are not in the position of being able to cross-examine the judge about it and he is likely to be the only source of the relevant information.” Without that explanation, “it becomes difficult if not impossible properly to apply the informed bystander test.”",
+              "sources": [
+                {
+                  "id": "resolution",
+                  "locator": "Para 16, quoting Re L-B (Children) [2010] EWCA Civ 1118 at [22]"
+                },
+                {
+                  "id": "resolution",
+                  "locator": "Para 42"
+                }
+              ]
+            },
+            {
+              "text": "The same passage is a limit as well as a duty. In Resolution Chemicals the Court of Appeal thought the judge “went well beyond what was necessary”, and warned that “an excessively wide factual disclosure” enlarges “the opportunity for speculative arguments about the inferences to be drawn.” The judge must say enough, and not so much that the application becomes a trawl.",
+              "sources": [
+                {
+                  "id": "resolution",
+                  "locator": "Para 42"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "otkritie-entry",
+          "title": "Otkritie: the convention cuts both ways",
+          "kind": "Judgment",
+          "citation": "Otkritie International Investment Management Ltd v Urumov [2014] EWCA Civ 1315",
+          "paragraphs": [
+            {
+              "text": "The convention is not only a way of refusing recusal. In Otkritie, Eder J had made severe findings of fraud against Mr Urumov at trial and was then asked to recuse himself from committal proceedings that followed. He rejected the allegations of actual bias as “entirely groundless”, but recused himself “with extreme reluctance” because the allegations were “so serious that the appropriate course is that I should recuse myself.” The claimants appealed. The Court of Appeal allowed the appeal and sent the committal application back to him.",
+              "sources": [
+                {
+                  "id": "otkritie",
+                  "locator": "Paras 1–7 and 41"
+                }
+              ]
+            },
+            {
+              "text": "Longmore LJ stated the general rule: a judge hearing an application or trial which relies on his own previous findings “should not recuse himself, unless he either considers that he genuinely cannot give one or other party a fair hearing or that a fair minded and informed observer would conclude that there was a real possibility that he would not do so.” Adverse findings, even findings expressed as “clear” or “clear beyond doubt”, “do not mean that a fair-minded and informed observer would think the judge was biased.” “That is just the judge doing his duty.” The seriousness of an allegation, in other words, is not itself the test. The Guide makes the same point in a different register: office holders “should be careful to avoid giving encouragement to attempts by a party to use procedures for disqualification illegitimately.” If an insubstantial objection were enough, “parties would be encouraged to attempt to influence the composition of the bench or to cause delay and the burden on colleagues would increase.” A previous finding against a party, including a finding on credibility, “will rarely provide a ground for disqualification.”",
+              "sources": [
+                {
+                  "id": "otkritie",
+                  "locator": "Paras 13 and 40"
+                },
+                {
+                  "id": "guide",
+                  "locator": "Dealing with conflicts of interest"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "locabail-grounds",
+          "title": "What is, and is not, a ground: Locabail as later sources quote it",
+          "kind": "Official guidance",
+          "paragraphs": [
+            {
+              "text": "This study has not read Locabail in its original report. Two official sources quote the passages later courts treat as the working guide. The Chief Coroner’s Guidance No. 15, issued in 2014, summarises Locabail as saying that the court “could not conceive of circumstances in which an objection could be soundly based on the religion, ethnic or national origin, gender, age, class, means or sexual orientation of the judge”, nor, ordinarily, on social, educational, service or employment background, previous political associations, membership of social, sporting or charitable bodies, previous judicial decisions or extra-judicial utterances, past instructions to act for or against a party, solicitor or advocate, or membership of the same chambers or local law society.",
+              "sources": [
+                {
+                  "id": "coroner",
+                  "locator": "Paras 13–14, summarising Locabail [2000] QB 451"
+                }
+              ]
+            },
+            {
+              "text": "By contrast, as AWG Group quotes Locabail at paragraph 25, “a real danger of bias might well be thought to arise if there were personal friendship or animosity between the judge and any member of the public involved in the case; or if the judge were closely acquainted with any member of the public involved in the case, particularly if the credibility of that individual could be significant in the decision of the case… or if, for any other reason, there were real ground for doubting the ability of the judge to ignore extraneous considerations, prejudices and predilections and bring an objective judgment to bear on the issues before him.” And: “if in any case there is real ground for doubt, that doubt should be resolved in favour of recusal.”",
+              "sources": [
+                {
+                  "id": "awg",
+                  "locator": "Para 8, quoting Locabail [2000] QB 451 at 480, para 25"
+                },
+                {
+                  "id": "coroner",
+                  "locator": "Para 14"
+                }
+              ]
+            },
+            {
+              "text": "That last sentence sits next to the “duty to sit” in Otkritie and in the Guide. The authorities hold both ideas at once: doubt is to be resolved in favour of recusal, and an insubstantial or merely serious-sounding objection is not enough. The working distinction is whether, on an intense focus on the facts, the observer would find a real possibility of bias.",
+              "sources": [
+                {
+                  "id": "awg",
+                  "locator": "Para 8"
+                },
+                {
+                  "id": "resolution",
+                  "locator": "Paras 35 and 40"
+                },
+                {
+                  "id": "otkritie",
+                  "locator": "Para 13"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "not-discretionary",
+      "title": "Not a case-management discretion, and appeal decides the question afresh",
+      "intro": "Once the test is met, the judge is disqualified. Cost, delay and convenience do not weigh against that conclusion. The appellate court does not defer.",
+      "entries": [
+        {
+          "id": "awg-entry",
+          "title": "AWG Group: inconvenience does not count",
+          "kind": "Judgment",
+          "citation": "Morrison v AWG Group Ltd [2006] EWCA Civ 6",
+          "paragraphs": [
+            {
+              "text": "Evans-Lombe J discovered, a week before a long trial, that a witness the claimants intended to call was well known to him. The claimants offered not to call the witness. The defendants still asked the judge to recuse himself. He refused, in part because recusal on the eve of trial would cause disruption, cost and delay. The Court of Appeal allowed the appeal and directed him to recuse himself.",
+              "sources": [
+                {
+                  "id": "awg",
+                  "locator": "Paras 1–6 and 31"
+                }
+              ]
+            },
+            {
+              "text": "Mummery LJ’s reasons are now the standard citation for two linked propositions. First: “Inconvenience, costs and delay do not, however, count in a case where the principle of judicial impartiality is properly invoked.” If the principle has been or will be breached, “the judge is automatically disqualified from hearing the case. It is not a discretionary case management decision reached by weighing various relevant factors in the balance.” Resolution Chemicals later repeated that formulation. Second, on appeal: if recusal were a discretion, a reviewing court would be slow to interfere. But it is not a discretion. “There was either a real possibility of bias, in which case the judge was disqualified by the principle of judicial impartiality, or there was not.” The appellate court “must itself make an assessment of all the relevant circumstances and then decide whether there is a real possibility of bias.”",
+              "sources": [
+                {
+                  "id": "awg",
+                  "locator": "Paras 6, 19 and 20"
+                },
+                {
+                  "id": "resolution",
+                  "locator": "Paras 35 and 41"
+                }
+              ]
+            },
+            {
+              "text": "Where the hearing has not yet begun, Mummery LJ also saw “scope for the sensible application of the precautionary principle”: “prudence naturally leans on the side of being safe rather than sorry.” Resolution Chemicals agreed that this is a sensible disposition, especially given the complications of an appeal or a later challenge, but distinguished it from the test itself. “The easy option of voluntary recusal, irrespective of the strict application of the legal test, may from time to time have limited scope,” particularly where there is a shortage of suitable judges.",
+              "sources": [
+                {
+                  "id": "awg",
+                  "locator": "Para 9"
+                },
+                {
+                  "id": "resolution",
+                  "locator": "Paras 38–40"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-paradox",
+      "title": "The residual question: a conflict in deciding the conflict?",
+      "intro": "The maxim says no one is to be a judge in their own cause. The convention says the judge whose cause it is makes the first decision. The law has an answer to that tension. The question is whether the answer is complete.",
+      "entries": [
+        {
+          "id": "paradox-stated",
+          "title": "What the paradox is, and is not",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "A natural way to put the unease is this: it is the judge who decides whether he has a conflict of interest, and there is no conflict of interest in deciding whether a judge has a conflict of interest. That sentence is not a quotation from a judgment or from the Guide. It is a description of how the arrangement can look from the outside. This page treats it as a question, not as a finding that the law has made a mistake.",
+              "sources": [
+                {
+                  "id": "resolution",
+                  "locator": "Para 41"
+                },
+                {
+                  "id": "guide",
+                  "locator": "Opening remarks, page 5"
+                }
+              ]
+            },
+            {
+              "text": "The law’s answer has several parts. The test is not “does this judge believe they are impartial?” It is what a fair-minded and informed observer would conclude. A judge’s own protestations of impartiality are, Lord Hope said, “unlikely to be helpful” to that observer. If the test is met, disqualification is automatic, not a balance of convenience. The judge must explain the facts of the relationship, because the parties cannot cross-examine them. And an appellate court must decide the question for itself, precisely because “it is conventional” for the first hearing to be before the judge in question. On that view, the judge is not sitting as a judge in their own cause in the Dimes sense: they are applying an external standard, and a different court can apply it again.",
+              "sources": [
+                {
+                  "id": "porter",
+                  "locator": "Paras 103–104"
+                },
+                {
+                  "id": "awg",
+                  "locator": "Paras 6 and 20"
+                },
+                {
+                  "id": "resolution",
+                  "locator": "Paras 16, 41 and 42"
+                }
+              ]
+            },
+            {
+              "text": "The counterargument is that the thing being judged is, in part, the risk of unconscious bias. Public perception of that possibility, Lawal said, “is the key.” A person is not always well placed to see their own unconscious commitments, and the observer is a fiction constructed by the same legal mind that is under examination. Porter’s point that protestations of impartiality do not help the observer is an official recognition of that difficulty. It does not, by itself, transfer the first decision to someone else. Appeal is the transfer — except where there is no further domestic appeal, which is the position of a Justice of the UK Supreme Court, and of a Justice of the Supreme Court of the United States, who decides their own recusal.",
+              "sources": [
+                {
+                  "id": "lawal",
+                  "locator": "Para 14"
+                },
+                {
+                  "id": "porter",
+                  "locator": "Para 104"
+                },
+                {
+                  "id": "uksc-guide",
+                  "locator": "Paras 1.4, 3.8 and 3.17"
+                },
+                {
+                  "id": "scotus-code",
+                  "locator": "Commentary on Canon 3B"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "justifications",
+      "title": "Why the law does it this way — and the counterarguments",
+      "intro": "These are the institutional reasons that can be drawn from the authorities and the official guidance. They are competing considerations, not a proof that the convention is the only viable arrangement.",
+      "entries": [
+        {
+          "id": "justifications-table",
+          "title": "Justifications and counterarguments",
+          "kind": "Our analysis — not a finding",
+          "table": {
+            "caption": "Reasons given for leaving the first recusal decision with the judge, and the arguments that sit against them",
+            "columns": [
+              "Justification",
+              "Strongest version",
+              "Counterargument",
+              "Where it comes from"
+            ],
+            "rows": [
+              [
+                "The judge knows the facts",
+                "The parties cannot cross-examine the judge; only the judge can explain the relationship in enough detail for the observer test to be applied.",
+                "The same information can be provided in writing to a different judge, who then decides. That is how a disclosure-and-decision split could work.",
+                "Re L-B as quoted in Resolution Chemicals at [16] and [42]"
+              ],
+              [
+                "An objective test, not self-assessment",
+                "The judge is not asked whether they feel biased. They apply the fair-minded observer test. Their own assertions of impartiality are unlikely to help.",
+                "The observer is a legal fiction. The person who first describes what that observer would think is still the person whose impartiality is in issue, including on unconscious bias.",
+                "Porter at [103]–[104]; Lawal at [14]"
+              ],
+              [
+                "Appeal corrects the first decision",
+                "An appellate court decides the question afresh and does not treat the refusal as a discretion. The first hearing is not the last word.",
+                "Appeal is expensive, slow and, after a trial, may mean starting again. At the apex of the system there is no further domestic appeal from the judge’s own recusal decision.",
+                "AWG at [20]; Resolution Chemicals at [41]; UK Supreme Court Guide, paras 1.4 and 3.8"
+              ],
+              [
+                "Efficiency and the duty to sit",
+                "Judicial time is limited. If an insubstantial objection were enough, parties could influence who sits, cause delay, and load colleagues. A judge should not recuse merely because an allegation is serious.",
+                "Once the test is met, cost and delay are irrelevant. Efficiency explains a duty to sit when the test is not met; it does not explain why the same judge must be the first to apply the test.",
+                "The Guide, on illegitimate objections; Otkritie at [13]; AWG at [6]; Resolution Chemicals at [40]"
+              ],
+              [
+                "The judge can recuse without being asked",
+                "Office holders are expected to disclose and, if the test is met, to recuse of their own motion. The application is not the only route.",
+                "Self-recusal is still a decision by the person whose interest is in question. In systems where another judge decides, the challenged judge may still recuse if they accept the objection; the difference is what happens when they do not.",
+                "The Guide, on disclosure and recusal; German ZPO § 45(2) and StPO § 27(3)"
+              ],
+              [
+                "Consent does not cure a real objection",
+                "The judge is not supposed to ask the parties to waive a genuine ground, and may recuse even if they consent. The decision is not bargained away.",
+                "That protects the appearance of justice, but it also confirms that the last word remains with the same office holder, including a decision to proceed without consent.",
+                "The Guide, on consent; UK Supreme Court Guide, para 3.17"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "The table is a map of arguments, not a scorecard. Several of the justifications are strong as reasons for a *duty to sit* when the test is not met, or for a *duty to recuse* when it is. They are weaker as reasons why the person who first applies the test must be the person under examination. The Court of Appeal in Resolution Chemicals stated the convention and recorded that nobody had asked it to consider whether the convention was appropriate. That question remains open as a matter of argument, even though the practice is settled.",
+              "sources": [
+                {
+                  "id": "resolution",
+                  "locator": "Para 41"
+                },
+                {
+                  "id": "awg",
+                  "locator": "Paras 6 and 20"
+                },
+                {
+                  "id": "guide",
+                  "locator": "Opening remarks and Dealing with conflicts of interest"
+                },
+                {
+                  "id": "zpo45",
+                  "locator": "§ 45(1)–(2)"
+                },
+                {
+                  "id": "stpo27",
+                  "locator": "§ 27(1) and (3)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two-models",
+      "title": "Two models of who decides",
+      "intro": "A side-by-side map of the self-decision model used in England and Wales, and a model in which another judge or chamber decides. It is a comparison, not a recommendation.",
+      "entries": [
+        {
+          "id": "models-table",
+          "title": "Self-decision and third-party decision",
+          "kind": "Our analysis — not a finding",
+          "table": {
+            "caption": "Who applies the impartiality test in the first instance",
+            "columns": [
+              "Question",
+              "Self-decision model (England and Wales; also US Supreme Court Justices)",
+              "Another-judge model (Germany’s statutory rule; a possible alternative)"
+            ],
+            "rows": [
+              [
+                "Who hears the objection if the judge does not recuse?",
+                "The same judge, as a matter of convention and official guidance.",
+                "The court of which the challenged judge is a member, without that judge taking part; or, in a one-judge court, another judge of that court."
+              ],
+              [
+                "What if the judge accepts the objection?",
+                "The judge recuses. A new judge is listed.",
+                "No separate decision is required if the challenged judge holds the objection to be well founded."
+              ],
+              [
+                "What standard is applied?",
+                "The Porter fair-minded and informed observer test, or automatic disqualification where it applies.",
+                "The statutory grounds of exclusion and the fear of bias (Besorgnis der Befangenheit), decided by someone else."
+              ],
+              [
+                "What is the main safeguard if the judge stays?",
+                "Appeal, in which a higher court decides the question afresh; in some tribunals, judicial review.",
+                "A first decision already taken by a different judge or chamber, with further appeal according to the procedural code."
+              ],
+              [
+                "What risk is guarded against?",
+                "Forum-shopping, delay, and the loss of a judge who knows the case and can explain the facts.",
+                "The appearance that a person is judging an allegation about their own impartiality."
+              ],
+              [
+                "Where does the model run out?",
+                "At the apex court, the individual Justice decides, and there is no further domestic appeal from that decision.",
+                "If the competent court would be inquorate without the challenged judge, the next higher court decides."
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "The German rule is statutory and specific. Zivilprozessordnung § 45(1) provides that the court to which the challenged judge belongs decides the application, “ohne dessen Mitwirkung” — without that judge’s participation. If an Amtsgericht judge is challenged, another judge of that court decides; “einer Entscheidung bedarf es nicht” if the challenged judge holds the application to be well founded. If the court would otherwise be inquorate, the next higher court decides. Strafprozessordnung § 27 is in the same terms for a permissible challenge in a criminal case. This study has not examined German case-law on how those provisions are applied. It records the statutory allocation of the decision.",
+              "sources": [
+                {
+                  "id": "zpo45",
+                  "locator": "§ 45(1)–(3)"
+                },
+                {
+                  "id": "stpo27",
+                  "locator": "§ 27(1)–(4)"
+                }
+              ]
+            },
+            {
+              "text": "England and Wales have no equivalent statutory allocation. The convention described in Resolution Chemicals, and the Guides, leave the first decision with the individual office holder. The United States federal statute is also written as a duty of the judge: “Any justice, judge, or magistrate judge of the United States shall disqualify himself in any proceeding in which his impartiality might reasonably be questioned.” The 2023 Code of Conduct for Justices of the Supreme Court of the United States is explicit about the apex: “Individual Justices, rather than the Court, decide recusal issues.”",
+              "sources": [
+                {
+                  "id": "resolution",
+                  "locator": "Para 41"
+                },
+                {
+                  "id": "guide",
+                  "locator": "Opening remarks, page 5"
+                },
+                {
+                  "id": "usc455",
+                  "locator": "§ 455(a)"
+                },
+                {
+                  "id": "scotus-code",
+                  "locator": "Commentary on Canon 3B"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comparative",
+      "title": "The United States and Strasbourg",
+      "intro": "Other systems use an objective test too. They do not all give the first decision to the same person, and they do not all treat appeal as enough.",
+      "entries": [
+        {
+          "id": "us-entry",
+          "title": "The United States: a duty to self-disqualify, and a constitutional floor",
+          "kind": "Judgment",
+          "paragraphs": [
+            {
+              "text": "Section 455 of title 28 of the United States Code requires a federal justice, judge or magistrate judge to “disqualify himself” where “his impartiality might reasonably be questioned”, and in a list of specific situations, including a financial interest and certain family relationships. Waiver of the specific grounds in subsection (b) is forbidden; waiver of the general appearance ground in subsection (a) may be accepted only after full disclosure on the record. The statute is a self-disqualification duty, not a rule that another judge must decide the motion. How lower federal courts divide work on a contested motion is a matter of practice this study has not mapped in full.",
+              "sources": [
+                {
+                  "id": "usc455",
+                  "locator": "§ 455(a), (b) and (e)"
+                }
+              ]
+            },
+            {
+              "text": "Due process sets a floor underneath that statute and underneath state ethics codes. In Caperton v A. T. Massey Coal Co. (2009), the US Supreme Court held that a West Virginia justice’s refusal to recuse violated the Fourteenth Amendment where a party’s principal had provided extraordinary campaign support to the justice while the case was heading to that court. The Court applied an objective standard: recusal is required when “the probability of actual bias on the part of the judge or decisionmaker is too high to be constitutionally tolerable.” Actual bias need not be proved. “Application of the constitutional standard implicated in this case will thus be confined to rare instances.”",
+              "sources": [
+                {
+                  "id": "caperton",
+                  "locator": "Opening statement of the test, and the closing observation that the constitutional standard is a rare outer boundary"
+                }
+              ]
+            },
+            {
+              "text": "In Williams v Pennsylvania (2016), the same Court held that due process was violated when the chief justice of a state supreme court, who as district attorney had approved a request to seek the death penalty against the defendant, later denied a recusal motion without explanation, refused to refer the motion to the full court, and then joined the opinion reinstating the death sentence. The holding was that “there is an impermissible risk of actual bias when a judge earlier had significant, personal involvement as a prosecutor in a critical decision regarding the defendant’s case.” The facts also show a judge deciding, alone, whether he should sit, and declining to let colleagues decide that question. The constitutional ruling was about the participation, not a holding that another judge must always decide recusal motions.",
+              "sources": [
+                {
+                  "id": "williams",
+                  "locator": "Syllabus, Held para 1 and sub-paragraph (a)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "echr-entry",
+          "title": "Hauschildt and Kyprianou: subjective and objective impartiality",
+          "kind": "Judgment",
+          "paragraphs": [
+            {
+              "text": "The European Court of Human Rights distinguishes a subjective test, whether the tribunal was in fact biased, from an objective test, whether there are ascertainable facts which may raise doubts as to impartiality. In Hauschildt v Denmark, as Lord Hope quoted it in Porter, “in considering whether there was a legitimate reason to fear that a judge lacks impartiality, the standpoint of the accused is important but not decisive.” “What is decisive is whether this fear can be held objectively justified.” That is the sentence English law now treats as aligned with Porter.",
+              "sources": [
+                {
+                  "id": "porter",
+                  "locator": "Paras 100 and 104, quoting Hauschildt at para 48"
+                },
+                {
+                  "id": "hauschildt",
+                  "locator": "Para 48, as quoted in Porter"
+                }
+              ]
+            },
+            {
+              "text": "Kyprianou v Cyprus is the later Grand Chamber illustration most often paired with that analysis: a lawyer committed for contempt by the same judges who were the object of the alleged contempt. This study has not re-read the Grand Chamber judgment in full. The official HUDOC record is in the source register. The case is noted here as a Strasbourg example of a tribunal sitting in a dispute in which it was itself involved, not as a finding about any English recusal application.",
+              "sources": [
+                {
+                  "id": "kyprianou",
+                  "locator": "Grand Chamber, 15 December 2005, HUDOC 001-71671"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "registers",
+      "title": "Registers, recusal lists and the conduct office",
+      "intro": "A public list of interests, or of recusal decisions, is sometimes proposed as a complement to the convention that the judge decides. What exists, and what does not, is more specific than the slogan.",
+      "entries": [
+        {
+          "id": "uksc-register",
+          "title": "The UK Supreme Court has decided not to publish a register of interests",
+          "kind": "Official policy page",
+          "paragraphs": [
+            {
+              "text": "The Court’s published page on justices’ financial interests states that the Justices “have decided that it is not appropriate or feasible to publish a Register of Interests.” A complete-looking register, they have considered, “could potentially be misleading,” and “it would be impossible for the Justices to identify all interests which may conceivably arise before the Court.” Instead they have a formal Code of Conduct. Current practice is that a Justice declares any interest which arises in a particular case and, if necessary, recuses, including on a permission application. Small shareholdings in public companies are not ordinarily treated as a matter for recusal or disclosure; a large shareholding is to be drawn to the parties’ attention. Council-tax liability in a local authority that is a party is not normally declared.",
+              "sources": [
+                {
+                  "id": "uksc-interests",
+                  "locator": "Justices’ financial interests policy page"
+                },
+                {
+                  "id": "uksc-guide",
+                  "locator": "Paras 3.13–3.17"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ew-register",
+          "title": "England and Wales: no public judicial register of interests, and no recusal list found",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "This study did not find a public, general register of financial interests for judges in England and Wales, or a public list of recusal grants and refusals comparable to the Scottish judiciary’s table. A document titled “Register of Interests – Updated June 2026” is published on the judiciary’s website, but it is the Civil Justice Council’s register of *members’* interests, not a register for the judiciary at large. Case-by-case disclosure to the parties, as the Guide describes, remains the official method.",
+              "sources": [
+                {
+                  "id": "cjc-register",
+                  "locator": "Civil Justice Council, Register of Members’ Interests, updated June 2026"
+                },
+                {
+                  "id": "guide",
+                  "locator": "Dealing with conflicts of interest"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "scotland-register",
+          "title": "Scotland: a recusal register, but no register of pecuniary interests",
+          "kind": "Parliamentary petition record",
+          "paragraphs": [
+            {
+              "text": "The Judiciary of Scotland publishes a table of cases in which senators, temporary judges, sheriffs, justices of the peace or tribunal members grant or refuse a formal motion for recusal, or recuse of their own accord, in open court. The published 2026 entries include both grants and refusals, with short reasons. That is a register of *decisions*, not a register of *interests*. It makes refusals as well as recusals visible.",
+              "sources": [
+                {
+                  "id": "scot-recusals",
+                  "locator": "Judicial Recusals page, including the 2026 table"
+                }
+              ]
+            },
+            {
+              "text": "A petition for a public register of pecuniary interests and hospitality, PE1458, was lodged by Peter Cherbi on 26 October 2012 and remained open, in one parliamentary committee or another, for almost fourteen years. On 10 September 2026 the Public Petitions Committee closed it under Rule 15.7, “on the basis that the Cabinet Secretary for Justice does not intend to make any changes and is content that there are sufficient safeguards in place.” The petition page records that those safeguards, in the government’s account, include existing ethics guidance, the complaints process, appeals, and the public recusal register. This page does not assess whether those safeguards are sufficient. It records that a register of interests was asked for, considered at length, and not introduced.",
+              "sources": [
+                {
+                  "id": "pe1458",
+                  "locator": "Petition PE1458, including the closure on 10 September 2026"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jcio-entry",
+          "title": "The Judicial Conduct Investigations Office cannot review the decision",
+          "kind": "Official guidance",
+          "paragraphs": [
+            {
+              "text": "The JCIO “can only deal with complaints about the personal conduct of judicial office holders.” It “cannot accept complaints about a judge’s decision or the way a judge has managed a case, that does not raise a question of misconduct.” Its published list of things it cannot investigate includes, expressly, “A judge’s decision or order”, “Bias in a judge’s decision-making”, and “A judge refusing to transfer a case to a different judge or court.” The official suggestion, if the complaint is about unfairness in a decision, is that an appeal to a higher court may be available.",
+              "sources": [
+                {
+                  "id": "jcio",
+                  "locator": "“What can I complain about?”, including the lists of what the JCIO can and cannot investigate"
+                }
+              ]
+            },
+            {
+              "text": "The Guide to Judicial Conduct draws the same line, with one narrow qualification. The JCIO “would not consider a complaint about recusal as it relates to a judicial decision.” It “could become involved if an appeal court’s criticism of a judicial office holder for failure to declare a potential conflict of interest was so serious as to raise a question of judicial misconduct.” The conduct office is not a substitute for the recusal application, and not a substitute for appeal.",
+              "sources": [
+                {
+                  "id": "guide",
+                  "locator": "Dealing with conflicts of interest"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "how-to",
+      "title": "What the authorities say a litigant should have in mind",
+      "intro": "This is a description of the points that appear in the judgments and in official guidance. It is not legal advice, and it is not a recommendation to make or to refrain from making any application.",
+      "entries": [
+        {
+          "id": "how-to-table",
+          "title": "Timing, waiver, evidence and challenge",
+          "kind": "Our analysis — not a finding",
+          "table": {
+            "caption": "Points that recur in the official guidance and in the appellate cases",
+            "columns": [
+              "Issue",
+              "What the sources describe",
+              "The risk if it is missed"
+            ],
+            "rows": [
+              [
+                "Timing",
+                "The Guide says circumstances that may suggest bias should, if possible, be disclosed well before the hearing. A party who becomes aware of facts is expected to raise them promptly. AWG shows that an application made on the eve of trial can still succeed if the test is met.",
+                "A late objection can look tactical. In some tribunal and coroner contexts, waiting until after the final hearing can be treated as waiver."
+              ],
+              [
+                "Waiver",
+                "The Chief Coroner’s Guidance, quoting Millar v Dickson, treats waiver as “a voluntary, informed and unequivocal election” not to raise an objection that was open. Consent after full disclosure can close the point off; the Guide also says the judge must not appear to be asking for consent to cure a real ground.",
+                "An informed failure to object, or a consent given to keep a hearing date, may be very hard to reopen later."
+              ],
+              [
+                "Evidence",
+                "The judge is usually the only source of the facts of the relationship and should explain them in enough detail for the observer test to be applied. The parties cannot cross-examine the judge. Disclosure is to all parties, normally in open court unless the case itself is in private.",
+                "A thin account leaves the observer test difficult to apply. A speculative trawl, the Court of Appeal has warned, is not the aim either."
+              ],
+              [
+                "The test, not the temperature",
+                "Seriousness of an allegation, inconvenience, cost, delay, and the judge’s own assertion of a clear conscience are not the test. The question is what the fair-minded and informed observer would conclude.",
+                "An application put only as outrage, or resisted only as inconvenience, is aimed at the wrong question."
+              ],
+              [
+                "How to challenge a refusal",
+                "In ordinary civil and criminal courts the route is appeal. The appellate court decides the apparent-bias question itself. In some tribunal and inquest contexts the route may be judicial review. The JCIO is not the route for a complaint about the decision.",
+                "A complaint to the JCIO about the decision itself will be rejected as outside remit."
+              ],
+              [
+                "How to challenge a recusal",
+                "Otkritie shows that the other party can appeal a decision to recuse if the general rule — the duty to sit unless the test is met — has been misapplied.",
+                "A recusal that was not required can still move the case to a different judge and cost time. Appeal is the correction described in the authorities."
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "The Chief Coroner’s Guidance also tells coroners, in terms that echo the “duty to sit”, “Do not recuse yourself too lightly,” and “If you do recuse yourself give reasons. If you do not recuse yourself give reasons.” Those are instructions to the tribunal, but they describe the kind of record an appellate or reviewing court later examines.",
+              "sources": [
+                {
+                  "id": "coroner",
+                  "locator": "Paras 8–10 and 16"
+                },
+                {
+                  "id": "guide",
+                  "locator": "Dealing with conflicts of interest"
+                },
+                {
+                  "id": "awg",
+                  "locator": "Paras 6 and 20"
+                },
+                {
+                  "id": "otkritie",
+                  "locator": "Paras 13 and 41"
+                },
+                {
+                  "id": "jcio",
+                  "locator": "What the JCIO cannot investigate"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "residual",
+      "title": "What would have to change",
+      "intro": "The convention is settled practice. It is not, in the Court of Appeal’s own account, a rule that has recently been fully argued out.",
+      "entries": [
+        {
+          "id": "routes",
+          "title": "Courts, guidance, legislation, publication",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "If the convention were to be reconsidered, the courts could do it in a case in which the point was actually argued; Resolution Chemicals recorded that it had not been. The Guides could be revised by the judiciary. Parliament could, as Germany has done, allocate the first decision to a different judge or chamber, or require a public register of interests or of recusal decisions. None of those steps is pending in a source this study has seen for England and Wales. A change in published practice, of the kind Scotland already has with a table of recusal grants and refusals, would not itself transfer the first decision to another judge, but it would make the pattern of decisions visible.",
+              "sources": [
+                {
+                  "id": "resolution",
+                  "locator": "Para 41"
+                },
+                {
+                  "id": "zpo45",
+                  "locator": "§ 45"
+                },
+                {
+                  "id": "scot-recusals",
+                  "locator": "Judicial Recusals page"
+                },
+                {
+                  "id": "pe1458",
+                  "locator": "Closure of the petition on 10 September 2026"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "where-this-sits",
+      "title": "Where this sits on this site",
+      "intro": "Related studies that look at institutional self-decision, legal fictions and the purpose of a proceeding.",
+      "entries": [
+        {
+          "id": "cross-references",
+          "title": "Related pages",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "Could, Not Would asks who decides whether a defence reaches the jury: another boundary drawn, in the first instance, by the trial judge, with appeal as the correction. Frameworks of truth asks what the system rewards when it constructs an official point of view. The hypothetical reader is a close relation of the fair-minded and informed observer: both are legal persons invented so that a real official can claim to be applying an external standard. Who is watching the watchdogs looks at bodies that investigate others and at who investigates them; the JCIO’s inability to review a recusal decision is one instance of that pattern. Collateral purpose is relevant in a narrower way: the Guide warns that disqualification procedures can be used to influence the composition of the bench or to cause delay, which is a use of a process for a purpose other than deciding whether the judge should sit.",
+              "sources": [
+                {
+                  "id": "guide",
+                  "locator": "Dealing with conflicts of interest, on illegitimate use of disqualification procedures"
+                },
+                {
+                  "id": "resolution",
+                  "locator": "Para 41"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Limits of this review",
+      "intro": "What this page has not seen, and what it cannot say.",
+      "entries": [
+        {
+          "id": "limits-entry",
+          "title": "What has not been seen",
+          "kind": "Coverage limitation",
+          "paragraphs": [
+            {
+              "text": "Dimes, Sussex Justices and Locabail were not read in their original reports; they are described as Pinochet, Resolution Chemicals, AWG Group and the Chief Coroner’s Guidance quote or summarise them. Re L-B (Children) was not read in its own judgment; it is quoted from Resolution Chemicals. In re Medicaments and R v Gough appear as Porter quotes them. Kyprianou v Cyprus was not read in full. Hauschildt is cited from Porter’s quotation of paragraph 48 and from the official HUDOC record. German law is taken from the statutory text on gesetze-im-internet.de; German commentary and case-law were not reviewed. No comprehensive search of every recusal judgment since Porter was attempted, and no dataset of applications, grants and refusals in England and Wales was found. The statement that England and Wales has no public judicial register of interests, and no public recusal list, means that none was found on the official sites checked on 29 November 2026; it is not a proof that no local or internal list exists. Nothing here finds that any judge, in any case named, was biased or should have recused.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "pinochet",
+      "title": "R v Bow Street Metropolitan Stipendiary Magistrate, ex parte Pinochet Ugarte (No 2), reasons of 15 January 1999, [2000] 1 AC 119",
+      "publisher": "House of Lords (publications.parliament.uk)",
+      "type": "Judgment (House of Lords)",
+      "url": "https://publications.parliament.uk/pa/ld199899/ldjudgmt/jd990115/pino01.htm",
+      "checked": "2026-11-29",
+      "date": "1999-01-15"
+    },
+    {
+      "id": "porter",
+      "title": "Porter v Magill [2001] UKHL 67, [2002] 2 AC 357, especially paragraphs 102–104",
+      "publisher": "House of Lords (publications.parliament.uk)",
+      "type": "Judgment (House of Lords)",
+      "url": "https://publications.parliament.uk/pa/ld200102/ldjudgmt/jd011213/magill-5.htm",
+      "checked": "2026-11-29",
+      "date": "2001-12-13"
+    },
+    {
+      "id": "helow",
+      "title": "Helow v Secretary of State for the Home Department [2008] UKHL 62",
+      "publisher": "House of Lords (publications.parliament.uk)",
+      "type": "Judgment (House of Lords)",
+      "url": "https://publications.parliament.uk/pa/ld200708/ldjudgmt/jd081022/helow-1.htm",
+      "checked": "2026-11-29",
+      "date": "2008-10-22"
+    },
+    {
+      "id": "lawal",
+      "title": "Lawal v Northern Spirit Ltd [2003] UKHL 35",
+      "publisher": "House of Lords (publications.parliament.uk)",
+      "type": "Judgment (House of Lords)",
+      "url": "https://publications.parliament.uk/pa/ld200203/ldjudgmt/jd030619/lawal-1.htm",
+      "checked": "2026-11-29",
+      "date": "2003-06-19"
+    },
+    {
+      "id": "resolution",
+      "title": "Resolution Chemicals Ltd v H Lundbeck A/S [2013] EWCA Civ 1515",
+      "publisher": "The National Archives (Find Case Law)",
+      "type": "Judgment (Court of Appeal)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2013/1515",
+      "checked": "2026-11-29",
+      "date": "2013-11-25"
+    },
+    {
+      "id": "awg",
+      "title": "Morrison v AWG Group Ltd [2006] EWCA Civ 6",
+      "publisher": "The National Archives (Find Case Law)",
+      "type": "Judgment (Court of Appeal)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2006/6",
+      "checked": "2026-11-29",
+      "date": "2006-01-20"
+    },
+    {
+      "id": "otkritie",
+      "title": "Otkritie International Investment Management Ltd v Urumov [2014] EWCA Civ 1315",
+      "publisher": "The National Archives (Find Case Law)",
+      "type": "Judgment (Court of Appeal)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2014/1315",
+      "checked": "2026-11-29",
+      "date": "2014-10-14"
+    },
+    {
+      "id": "guide",
+      "title": "Guide to Judicial Conduct (revised July 2023)",
+      "publisher": "Courts and Tribunals Judiciary",
+      "type": "Official guidance",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2023/06/Guide-to-Judicial-Conduct-2023.pdf",
+      "checked": "2026-11-29",
+      "date": "2023-07-01"
+    },
+    {
+      "id": "guide-page",
+      "title": "Guide to Judicial Conduct – Revised July 2023 (landing page, including the December 2023 oath adjustment)",
+      "publisher": "Courts and Tribunals Judiciary",
+      "type": "Official guidance",
+      "url": "https://www.judiciary.uk/guidance-and-resources/guide-to-judicial-conduct-revised-july-2023/",
+      "checked": "2026-11-29",
+      "date": "2023-07-27"
+    },
+    {
+      "id": "uksc-guide",
+      "title": "UK Supreme Court, Guide to Judicial Conduct 2026",
+      "publisher": "UK Supreme Court",
+      "type": "Official guidance",
+      "url": "https://supremecourt.uk/uploads/Guide_to_Judicial_Conduct_UKSC_2026_d507abbc00.pdf",
+      "checked": "2026-11-29",
+      "date": "2026-10-01"
+    },
+    {
+      "id": "uksc-interests",
+      "title": "Justices' financial interests",
+      "publisher": "UK Supreme Court",
+      "type": "Official policy page",
+      "url": "https://supremecourt.uk/corporate-information/justices-financial-interests",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "jcio",
+      "title": "What can I complain about?",
+      "publisher": "Judicial Conduct Investigations Office",
+      "type": "Official guidance",
+      "url": "https://www.complaints.judicialconduct.gov.uk/what_can_i_complaint_about/",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "hra",
+      "title": "Human Rights Act 1998, Schedule 1, Article 6 (right to a fair trial)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1998/42/schedule/1",
+      "checked": "2026-11-29",
+      "date": "1998-11-09"
+    },
+    {
+      "id": "coroner",
+      "title": "Chief Coroner’s Guidance No. 15: Dealing with the possibility of apparent bias",
+      "publisher": "Courts and Tribunals Judiciary",
+      "type": "Official guidance",
+      "url": "https://www.judiciary.uk/guidance-and-resources/chief-coroners-guidance-no-15-dealing-with-the-possibility-of-apparent-bias/",
+      "checked": "2026-11-29",
+      "date": "2014-09-25"
+    },
+    {
+      "id": "zpo45",
+      "title": "Zivilprozessordnung, § 45 (Entscheidung über das Ablehnungsgesuch)",
+      "publisher": "gesetze-im-internet.de (Federal Ministry of Justice)",
+      "type": "Legislation",
+      "url": "https://www.gesetze-im-internet.de/zpo/__45.html",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "stpo27",
+      "title": "Strafprozessordnung, § 27 (Entscheidung über einen zulässigen Ablehnungsantrag)",
+      "publisher": "gesetze-im-internet.de (Federal Ministry of Justice)",
+      "type": "Legislation",
+      "url": "https://www.gesetze-im-internet.de/stpo/__27.html",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "usc455",
+      "title": "28 U.S.C. § 455 (Disqualification of justice, judge, or magistrate judge)",
+      "publisher": "Legal Information Institute, Cornell Law School (official US Code text)",
+      "type": "Legislation",
+      "url": "https://www.law.cornell.edu/uscode/text/28/455",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "scotus-code",
+      "title": "Code of Conduct for Justices of the Supreme Court of the United States, 13 November 2023",
+      "publisher": "Supreme Court of the United States",
+      "type": "Official guidance",
+      "url": "https://www.supremecourt.gov/ABOUT/Code-of-Conduct-for-Justices_November_13_2023.pdf",
+      "checked": "2026-11-29",
+      "date": "2023-11-13"
+    },
+    {
+      "id": "caperton",
+      "title": "Caperton v A. T. Massey Coal Co., 556 U.S. 868 (2009)",
+      "publisher": "Legal Information Institute, Cornell Law School (U.S. Reports opinion)",
+      "type": "Judgment (US Supreme Court)",
+      "url": "https://www.law.cornell.edu/supct/html/08-22.ZO.html",
+      "checked": "2026-11-29",
+      "date": "2009-06-08"
+    },
+    {
+      "id": "williams",
+      "title": "Williams v Pennsylvania, No. 15-5040, decided 9 June 2016",
+      "publisher": "Legal Information Institute, Cornell Law School",
+      "type": "Judgment (US Supreme Court)",
+      "url": "https://www.law.cornell.edu/supremecourt/text/15-5040",
+      "checked": "2026-11-29",
+      "date": "2016-06-09"
+    },
+    {
+      "id": "pe1458",
+      "title": "PE1458: Register of Interests for members of Scotland’s Judiciary",
+      "publisher": "Scottish Parliament",
+      "type": "Parliamentary petition record",
+      "url": "https://www.parliament.scot/get-involved/petitions/view-petitions/pe1370-pe1799/pe1458-register-of-interests-for-members-of-scotlands-judiciary",
+      "checked": "2026-11-29",
+      "date": "2012-10-26"
+    },
+    {
+      "id": "scot-recusals",
+      "title": "Judicial Recusals (public register of formal recusal decisions and refusals)",
+      "publisher": "Judiciary of Scotland",
+      "type": "Official register",
+      "url": "https://judiciary.scot/home/judiciary/judicial-recusals",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "hauschildt",
+      "title": "Hauschildt v Denmark, 24 May 1989, Series A no. 154 (HUDOC 001-57500)",
+      "publisher": "European Court of Human Rights (HUDOC)",
+      "type": "Judgment (ECHR)",
+      "url": "https://hudoc.echr.coe.int/eng?i=001-57500",
+      "checked": "2026-11-29",
+      "date": "1989-05-24"
+    },
+    {
+      "id": "kyprianou",
+      "title": "Kyprianou v Cyprus [GC], no. 73797/01, 15 December 2005 (HUDOC 001-71671)",
+      "publisher": "European Court of Human Rights (HUDOC)",
+      "type": "Judgment (ECHR)",
+      "url": "https://hudoc.echr.coe.int/eng?i=001-71671",
+      "checked": "2026-11-29",
+      "date": "2005-12-15"
+    },
+    {
+      "id": "cjc-register",
+      "title": "Civil Justice Council, Register of Members’ Interests, updated June 2026",
+      "publisher": "Courts and Tribunals Judiciary",
+      "type": "Official register",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2026/06/Register-of-Interests-Updated-June-2026.pdf",
+      "checked": "2026-11-29",
+      "date": "2026-06-01"
+    }
+  ]
+}
