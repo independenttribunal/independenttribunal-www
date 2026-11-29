@@ -1,0 +1,1072 @@
+{
+  "id": "who-holds-the-conscience",
+  "category": "legal-study",
+  "title": "Who Holds the Conscience of the Law? Jury Equity and Judicial Equity",
+  "subtitle": "The jury’s power to acquit against the law, the Chancellor’s court of conscience, and whether either can soften a statutory water bill",
+  "summary": "English law uses the word “equity” in two senses that are easy to confuse. Jury equity is a criminal jury’s practical power to acquit against the evidence or the judge’s directions; the High Court has called it an established constitutional feature, but not a right anyone may invite the jury to use. Judicial equity is the body of rules and remedies that grew in the Court of Chancery to soften the hardness of the common law, now administered in the same courts as the common law, with equity prevailing in a conflict. This study sets both out, asks who holds the “conscience of the law” — twelve jurors or one judge — and tests the second tradition against a live question: could a court, in the name of conscience or common sense, relieve a household of a statutory sewerage bill? It makes no finding that any verdict, or any county court decision on a water bill, was wrong.",
+  "checked": "2026-11-29",
+  "jurisdiction": "England and Wales (with comparative notes on the United States and Canada)",
+  "tags": [
+    "uk",
+    "juries",
+    "equity",
+    "chancery",
+    "jury-equity",
+    "legal-certainty",
+    "water",
+    "protest",
+    "appeals"
+  ],
+  "scope": "A legal study of jury equity and of judicial equity in England and Wales, with short comparative notes and a worked example drawn from sewerage charging cases. It relies on judgments, legislation, judicial guidance, a published anthology of Selden, news reports of unreported county court hearings, and a solicitors’ case note. It is not legal advice, does not recommend withholding bills, and does not invite anyone to ask a jury to disregard the law.",
+  "status_note": "Checked 29 November 2026. The English Reports text of the Earl of Oxford’s Case (1615) was not obtained, so that case is not quoted. R v Morgentaler [1988] 1 SCR 30 could not be retrieved in full text, so it is not quoted either. Selden’s “Chancellor’s foot” is quoted from a later anthology, not a first edition of Table Talk. No written judgment was located for the Wassmer or Stanley county court hearings; those accounts rest on contemporaneous reporting and, for Stanley, a later solicitors’ note. The original text of the Judicature Acts 1873 and 1875 was not successfully retrieved; the living fusion rule is cited from the Senior Courts Act 1981, section 49.",
+  "featured_source": "warner",
+  "related": [
+    {
+      "id": "who-decides-the-defence",
+      "title": "Could, Not Would: Who Decides Whether a Defence Reaches the Jury"
+    },
+    {
+      "id": "acquittal-legal-certainty-paradox",
+      "title": "The acquittal–legal certainty paradox"
+    },
+    {
+      "id": "thames-water-legal-strategy",
+      "title": "Thames Water: challenging the bill — an open legal strategy"
+    },
+    {
+      "id": "defences-withdrawn-from-jury",
+      "title": "Defences removed by the judge, not considered by the jury"
+    },
+    {
+      "id": "thames-water",
+      "title": "Thames Water: a marvel of financial engineering"
+    },
+    {
+      "id": "public-order",
+      "title": "Public order and protest"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "Two meanings",
+      "value": "Jury equity and judicial equity",
+      "detail": "A power to acquit, and a body of doctrine administered by judges",
+      "target": "the-question"
+    },
+    {
+      "label": "The modern rule",
+      "value": "A power, not a right to invite",
+      "detail": "Warner: an established feature, but participants may not tell the jury to use it",
+      "target": "modern-rule"
+    },
+    {
+      "label": "The Chancellor’s foot",
+      "value": "Selden’s measure",
+      "detail": "Equity, he said, varies with the conscience of whoever is Chancellor",
+      "target": "selden"
+    },
+    {
+      "label": "After fusion",
+      "value": "Equity still prevails over common law",
+      "detail": "Senior Courts Act 1981, section 49 — not a power to override statute",
+      "target": "fusion"
+    },
+    {
+      "label": "A live test",
+      "value": "Sewage bills",
+      "detail": "Wassmer and Stanley, equitable set-off, section 18(8), and “equity follows the law”",
+      "target": "thames-water-equity"
+    },
+    {
+      "label": "The comparison",
+      "value": "Twelve jurors or one judge",
+      "detail": "Who holds the conscience of the law, and with what reasons?",
+      "target": "two-consciences"
+    }
+  ],
+  "sections": [
+    {
+      "id": "the-question",
+      "title": "The question this page is asking",
+      "intro": "The same word, equity, is used of twelve people who need give no reasons, and of one judge who must. Do they hold the same kind of conscience?",
+      "entries": [
+        {
+          "id": "two-senses",
+          "title": "Two senses of “equity”",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "In criminal jury trials, “jury equity” means the jury’s practical power to return a not guilty verdict even where the evidence and the judge’s legal directions would, if followed, lead to a conviction. In Solicitor General v Warner, Saini J called the principle “an established feature of our constitutional landscape”. Counsel for the Solicitor General described it as “a de facto power… but they have no right”. Both sides agreed that people taking part in a trial cannot lawfully invite a jury to apply it.",
+              "sources": [
+                {
+                  "id": "warner",
+                  "locator": "Paras 14 and 19"
+                }
+              ]
+            },
+            {
+              "text": "In private law, “equity” means something different: the doctrines and remedies developed in the Court of Chancery to soften what was felt to be the extremity of the common law — trusts, specific performance, injunctions, relief against forfeiture, and a vocabulary of conscience and unconscionableness. Since the late nineteenth century those rules have been administered in the same courts as the common law. Section 49 of the Senior Courts Act 1981 requires every court in a civil cause to administer law and equity together, and provides that where the two conflict, “the rules of equity shall prevail”.",
+              "sources": [
+                {
+                  "id": "sca49",
+                  "locator": "Section 49(1)"
+                },
+                {
+                  "id": "pitt",
+                  "locator": "Paras 124–126, “Equity acts on the conscience” and objective unconscionableness"
+                }
+              ]
+            },
+            {
+              "text": "This page sets the two traditions side by side. It deepens the account of jury equity that appears, as a summary, in Could, Not Would, rather than repeating the procedure of withdrawing a defence. It then asks a question that belongs to judicial equity: if a judge may soften the hardness of the law, could a court, in the name of conscience or common sense, relieve a household of a statutory sewerage bill? The open legal strategy on this site already distinguishes that philosophical proposal from the powers judges have today. This study tests the second tradition against the authorities.",
+              "sources": [
+                {
+                  "id": "warner",
+                  "locator": "Paras 13–21"
+                },
+                {
+                  "id": "sca49",
+                  "locator": "Section 49"
+                },
+                {
+                  "id": "wia142",
+                  "locator": "Section 142"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Could, Not Would",
+                  "url": "https://independenttribunal.org/research/who-decides-the-defence/"
+                },
+                {
+                  "text": "open legal strategy on this site",
+                  "url": "https://independenttribunal.org/research/thames-water-legal-strategy/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jury-equity",
+      "title": "Jury equity: a power the law protects but will not invite",
+      "intro": "An acquittal is final and unexplained. That is the whole of the power, and the reason the law is uneasy about saying so out loud.",
+      "entries": [
+        {
+          "id": "bushell",
+          "title": "From Bushell’s Case to the oath",
+          "kind": "Judgment",
+          "paragraphs": [
+            {
+              "text": "Warner traces the principle to Bushell’s Case (1670). Jurors who had acquitted against the evidence and the court’s direction were fined and imprisoned, and were released on habeas corpus; a plaque at the Central Criminal Court commemorates the case. This review has not read the seventeenth-century report itself; the account here is Warner’s.",
+              "sources": [
+                {
+                  "id": "warner",
+                  "locator": "Paras 16–17"
+                }
+              ]
+            },
+            {
+              "text": "The same judgment sets the power against the juror’s oath to try the defendant faithfully and “deliver a true verdict according to the evidence”. The Crown Court Compendium, the judiciary’s guidance on directing juries, tells judges to direct that responsibility for the verdict is the jury’s, and that the jury must try the case on the evidence.",
+              "sources": [
+                {
+                  "id": "warner",
+                  "locator": "Para 13"
+                },
+                {
+                  "id": "compendium",
+                  "locator": "Chapter 4, functions of judge and jury"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "famous-acquittals",
+          "title": "Ponting, Randle and Pottle, and Colston",
+          "kind": "Judgment",
+          "paragraphs": [
+            {
+              "text": "The House of Lords in Wang recorded that the acquittals of Ponting, and of Randle and Pottle, “have been quite as much welcomed as resented by the public”, and quoted Lord Devlin’s Hamlyn Lectures: the jury is “an insurance that the criminal law will conform to the ordinary man’s idea of what is fair and just”. Lord Devlin’s better-known line, that trial by jury is “the lamp that shows that freedom lives”, is cited by JUSTICE in written evidence to Parliament, from the 1956 lectures, page 164.",
+              "sources": [
+                {
+                  "id": "wang2",
+                  "locator": "Para 16"
+                },
+                {
+                  "id": "justice-sfj",
+                  "locator": "Para 3 and footnote 3"
+                }
+              ]
+            },
+            {
+              "text": "Clive Ponting, then an assistant secretary at the Ministry of Defence, was acquitted at the Central Criminal Court on 11 February 1985 of breaching section 2 of the Official Secrets Act. The BBC reported that he had sent two documents about the sinking of the General Belgrano to the Labour MP Tam Dalyell, and that the jury found this did not amount to “communicating information to an unauthorised person”. This page has not seen a law report of the summing-up, so it does not repeat later descriptions of the judge’s legal directions as if they were verified from the transcript.",
+              "sources": [
+                {
+                  "id": "ponting",
+                  "locator": "Acquittal on 11 February 1985; the documents and the reported finding"
+                }
+              ]
+            },
+            {
+              "text": "Michael Randle and Pat Pottle were tried at the Old Bailey in 1991 for helping the Soviet spy George Blake escape from Wormwood Scrubs in 1966. The Guardian’s 2000 obituary of Pottle reported that they insisted the action was morally justified and that the jury unanimously acquitted them, “ignoring a clear direction from the judge to convict”. The same obituary prints extracts from Pottle’s address to the jury, including his disagreement with a ruling that their reasons were irrelevant, and records the acquittal as 26 June 1991. After Wang, a formal direction to convict would itself have been unlawful; what the trial judge said has not been read in a transcript for this review, so the Guardian’s phrase is reported as such, not restated as a finding.",
+              "sources": [
+                {
+                  "id": "pottle",
+                  "locator": "Obituary, including the 26 June 1991 acquittal and quoted extracts"
+                },
+                {
+                  "id": "wang2",
+                  "locator": "Para 18: no directed conviction"
+                }
+              ]
+            },
+            {
+              "text": "On 5 January 2022 a jury acquitted four defendants of criminal damage to the Colston statue in Bristol. The Court of Appeal later said “it is impossible to know whether the jury acquitted” on the Convention basis left to it, and that its own conclusions were “not to suggest that the defendants were in fact guilty”. An acquittal of this kind settles the defendants’ liability; it does not, without more, settle the general law. That is the subject of the acquittal–legal certainty paradox on this site.",
+              "sources": [
+                {
+                  "id": "ag22",
+                  "locator": "Paras 1–2 and 122–123"
+                }
+              ],
+              "links": [
+                {
+                  "text": "acquittal–legal certainty paradox",
+                  "url": "https://independenttribunal.org/research/acquittal-legal-certainty-paradox/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modern-rule",
+      "title": "The modern rule: a power, not a licence to persuade",
+      "intro": "Appellate courts now describe the power with some care, and they police attempts to advertise it.",
+      "entries": [
+        {
+          "id": "warner-spencer",
+          "title": "Warner, Spencer and the Auld recommendation",
+          "kind": "Judgment",
+          "paragraphs": [
+            {
+              "text": "In Warner, the Solicitor General sought permission to bring contempt proceedings against Trudi Warner for holding a placard outside Inner London Crown Court that read “JURORS YOU HAVE AN ABSOLUTE RIGHT TO ACQUIT A DEFENDANT ACCORDING TO YOUR CONSCIENCE”. Saini J refused permission. He cited Professor JR Spencer’s question whether jury equity is a “valuable constitutional safeguard” or an “embarrassing anomaly”, and noted that the Auld Review (2001) had recommended a declaration that juries have no right to acquit in defiance of the law, which Parliament did not enact.",
+              "sources": [
+                {
+                  "id": "warner",
+                  "locator": "Paras 2, 11, 13–15, 20–21 and 47"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "secrecy-and-oath",
+          "title": "Secrecy, section 20C and the verdict",
+          "kind": "Judgment",
+          "paragraphs": [
+            {
+              "text": "Since 2015 it is an offence for a juror intentionally to engage in conduct from which it may reasonably be concluded that the juror intends to try the issue “otherwise than on the basis of the evidence”. In Webster the Court of Appeal held that this offence “cannot relate to the delivery of the verdict”, and that it was “very hard to see how convictions could be rendered unsafe by the speculative loss of a chance of a perverse acquittal”. Deliberations in England and Wales are now protected by section 20D of the Juries Act 1974. The combined effect is that the power survives the verdict, and almost nothing can be known about whether it was used.",
+              "sources": [
+                {
+                  "id": "ja-s20c",
+                  "locator": "Section 20C(1)–(2)"
+                },
+                {
+                  "id": "webster",
+                  "locator": "Paras 71–73"
+                },
+                {
+                  "id": "ja-s20d",
+                  "locator": "Section 20D(1)"
+                }
+              ]
+            },
+            {
+              "text": "The longer study of how a judge may withdraw a defence, and of the paradox of a trial with no directed conviction but no remaining legal route to acquittal, is in Could, Not Would. This page does not repeat that analysis.",
+              "sources": [
+                {
+                  "id": "wang2",
+                  "locator": "Para 18"
+                },
+                {
+                  "id": "warner",
+                  "locator": "Paras 14 and 19"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Could, Not Would",
+                  "url": "https://independenttribunal.org/research/who-decides-the-defence/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "comparative-nullification",
+          "title": "The United States, and a limit on what this review can say about Canada",
+          "kind": "Comparative law",
+          "paragraphs": [
+            {
+              "text": "In Sparf and Hansen v United States (1895) the US Supreme Court held that federal juries must take the law from the court. The majority quotes, with approval, the proposition that a jury has “the physical power to disregard the law, as laid down to them by the court. But I deny that, in any case, civil or criminal, they have the moral right to decide the law according to their own notions or pleasure.” Warner lists Sparf alongside Canadian and New Zealand authority in its survey of jury equity.",
+              "sources": [
+                {
+                  "id": "sparf",
+                  "locator": "Opinion of Harlan J"
+                },
+                {
+                  "id": "warner",
+                  "locator": "Para 16"
+                }
+              ]
+            },
+            {
+              "text": "Secondary accounts often cite the Supreme Court of Canada in R v Morgentaler [1988] 1 SCR 30 for the further proposition that counsel must not tell a jury it may ignore a law it dislikes. This review could not retrieve that judgment in full text, so it does not quote or restate the holding. The comparative picture on this page therefore rests on Sparf, which was read, and on the cases Warner itself cites.",
+              "sources": [
+                {
+                  "id": "warner",
+                  "locator": "Para 16"
+                },
+                {
+                  "id": "sparf",
+                  "locator": "Opinion of Harlan J"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "judicial-equity",
+      "title": "Judicial equity: a court of conscience, administered by a judge",
+      "intro": "The other equity is not a verdict without reasons. It is a body of law, developed to correct the hardness of another body of law, and now applied in the same courtroom.",
+      "entries": [
+        {
+          "id": "chancery",
+          "title": "Chancery, and a case this review has not read",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "The Court of Chancery grew alongside the common-law courts. Its traditional landmark, the Earl of Oxford’s Case, is cited as (1615) 1 Chan Rep 1; 21 ER 485, and is associated with Lord Ellesmere’s claim that Chancery could restrain the unconscionable enforcement of a common-law judgment. This review did not obtain the English Reports text, so no judicial words from that case are quoted, and the facts are not retold from a source we have not seen. What can be stated from legislation now in force is the later settlement of the relationship between the two systems.",
+              "sources": [
+                {
+                  "id": "sca49",
+                  "locator": "Section 49(1), the living conflict rule"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "selden",
+          "title": "Selden’s Chancellor’s foot",
+          "kind": "Historical source",
+          "paragraphs": [
+            {
+              "text": "Equity is a roguish thing; for law we have a measure, know what to trust to; equity is according to the conscience of him that is Chancellor, and as that is larger or narrower, so is equity. ’Tis all one as if they should make the standard for the measure we call a foot, a Chancellor’s foot; what an uncertain measure would this be! One Chancellor has a long foot, another a short foot, a third an indifferent foot: ’tis the same thing in the Chancellor’s conscience.",
+              "sources": [
+                {
+                  "id": "selden",
+                  "locator": "Selden, “Equity”, as printed in A Treasury of English Literature"
+                }
+              ],
+              "quote": true
+            },
+            {
+              "text": "The passage is from John Selden (1584–1654), later published in Table Talk. The wording quoted here is taken from a later anthology, not from a first edition of 1689, and spelling has been regularised only so far as the anthology itself presents it. Selden’s point is the one this page has to take seriously: if equity is only the conscience of the person who happens to sit, it is not a measure anyone else can trust. The same objection, in another vocabulary, is the subject of the acquittal–legal certainty paradox when an unexplained jury verdict is asked to do the work of a legal rule.",
+              "sources": [
+                {
+                  "id": "selden",
+                  "locator": "The anthology’s attribution to Selden, 1584–1654"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fusion",
+          "title": "The Judicature Acts and section 49",
+          "kind": "Legislation",
+          "paragraphs": [
+            {
+              "text": "The Supreme Court of Judicature Acts 1873 and 1875 are the conventional dates for the procedural fusion of law and equity: one High Court, administering both. The original Acts were not successfully retrieved for this review. The living rule is section 49 of the Senior Courts Act 1981. Every court exercising jurisdiction in England or Wales in a civil cause “shall continue to administer law and equity on the basis that, wherever there is any conflict or variance between the rules of equity and the rules of the common law with reference to the same matter, the rules of equity shall prevail”. The court is also to give effect to equitable estates, rights, reliefs and defences, and, so far as possible, to determine all matters in dispute in one set of proceedings.",
+              "sources": [
+                {
+                  "id": "sca49",
+                  "locator": "Section 49(1)–(2)"
+                }
+              ]
+            },
+            {
+              "text": "Two limits matter for everything that follows. First, section 49 settles a conflict between equity and the common law, not a conflict between equity and a statute. Second, fusion put both systems into one courtroom; it did not abolish the distinction between a legal right and an equitable discretion, and it did not authorise a judge to substitute “common sense” for an Act of Parliament.",
+              "sources": [
+                {
+                  "id": "sca49",
+                  "locator": "Section 49(1): conflict or variance between equity and the common law"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "conscience-today",
+          "title": "Conscience, unconscionableness and discretionary remedies",
+          "kind": "Judgment",
+          "paragraphs": [
+            {
+              "text": "The vocabulary of conscience has not disappeared. In Pitt v HMRC the Supreme Court, dealing with the setting aside of a voluntary disposition for mistake, quoted Millett J: “Equity acts on the conscience.” It held that the evaluation of what would be unconscionable “must be objective”, with an intense focus on the facts of the particular case, not a roving inquiry into anyone’s private state of mind. Unconscionableness, in that setting, is equity’s “cumbersome but familiar term” for injustice of a kind the court will correct.",
+              "sources": [
+                {
+                  "id": "pitt",
+                  "locator": "Paras 124–126"
+                }
+              ]
+            },
+            {
+              "text": "Remedies inherited from Chancery remain discretionary. Section 37 of the Senior Courts Act 1981 gives the High Court power to grant an injunction “in all cases in which it appears to the court to be just and convenient to do so”, and to do so on terms. That is a statutory discretion with an equitable ancestry, not a free-standing power to rewrite obligations that Parliament has imposed.",
+              "sources": [
+                {
+                  "id": "sca37",
+                  "locator": "Section 37(1)–(2)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "equity-like",
+      "title": "Equity-like discretion outside Chancery",
+      "intro": "Criminal and public law judges also exercise powers that look, in outline, like a conscience jurisdiction: they may stop a case, depart from a guideline, or refuse a remedy. Each power has its own statutory or common-law limits.",
+      "entries": [
+        {
+          "id": "criminal-and-public",
+          "title": "Stays, sentences and judicial review",
+          "kind": "Legislation",
+          "paragraphs": [
+            {
+              "text": "A Crown Court or other criminal court may stay a prosecution as an abuse of the court’s process. The leading modern statements, and the division of labour between magistrates and the High Court, are discussed in later cases that this page does not retell; the point for present purposes is that the power exists to protect the fairness of the trial and the integrity of the process, and that it is not a general discretion to halt a prosecution because the judge thinks the law is unwise. The details belong in a study of criminal procedure, not here.",
+              "sources": [
+                {
+                  "id": "compendium",
+                  "locator": "Trial management and the judge’s functions, as context for judicial control of the process"
+                },
+                {
+                  "id": "wang2",
+                  "locator": "Para 18, as a limit on judicial control of the verdict itself"
+                }
+              ]
+            },
+            {
+              "text": "In sentencing, every court must follow any relevant sentencing guidelines “unless the court is satisfied that it would be contrary to the interests of justice to do so”. The discretion is real, and it is structured: the statute starts from the guideline, and requires a reasoned departure, not an unstructured appeal to conscience.",
+              "sources": [
+                {
+                  "id": "sa59",
+                  "locator": "Section 59(1)"
+                }
+              ]
+            },
+            {
+              "text": "On an application for judicial review the High Court may grant a mandatory, prohibiting or quashing order, and may grant a declaration or injunction where it considers that “just and convenient”. Since 2015 it must, subject to a narrow public-interest exception, refuse relief if it appears “highly likely that the outcome for the applicant would not have been substantially different if the conduct complained of had not occurred”. Even here, the court’s discretion is a discretion as to remedy, inside a statutory framework, not a power to set the underlying statute aside.",
+              "sources": [
+                {
+                  "id": "sca31",
+                  "locator": "Section 31(1), (2), (2A) and (2B)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thames-water-equity",
+      "title": "A live test: could equity soften a sewerage bill?",
+      "intro": "The question is not whether sewage pollution matters. It is whether a court, asked to enforce a statutory charge, may refuse to do so in the name of conscience, common sense, or an equitable defence.",
+      "entries": [
+        {
+          "id": "the-bills-question",
+          "title": "What has already been tried",
+          "kind": "News report",
+          "paragraphs": [
+            {
+              "text": "Household water and sewerage charges for dwellings are not, in general, a matter of individual contract. Section 142 of the Water Industry Act 1991 gives a relevant undertaker power to fix charges for its services and to “demand and recover” them, ordinarily through a charges scheme. Agreements cannot, for dwellings, replace that scheme.",
+              "sources": [
+                {
+                  "id": "wia142",
+                  "locator": "Section 142(1), (2) and (2A)"
+                }
+              ]
+            },
+            {
+              "text": "In June 2025, Kent Online reported that Chris Stanley, a retired magistrate from Whitstable, appeared at Canterbury Combined Court after withholding the wastewater part of his bill in protest at Southern Water discharges. District Judge Peter Furness is reported to have agreed that Mr Stanley had “an obligation to pay” and that there was “ample opportunity” to complain to Ofwat. The same report says that, shortly after those remarks, Mr Stanley withdrew his defence and agreed to pay £800.35 within 14 days. No written judgment has been located.",
+              "sources": [
+                {
+                  "id": "kent-stanley",
+                  "locator": "Hearing of 26 June 2025, reported the same day"
+                }
+              ]
+            },
+            {
+              "text": "Leigh Day, in a later case note on water-pollution litigation, described Stanley as a case in which the county court “ordered [him] to pay the outstanding bill on the basis that bills are owed pursuant to statute, and the common law does not create a right to withhold payment on the basis of alleged pollution in the manner argued.” That is a solicitor’s summary of an unreported hearing, not a transcript, and it should be read with the contemporaneous report of a withdrawn defence.",
+              "sources": [
+                {
+                  "id": "leighday",
+                  "locator": "Stanley and Kirby"
+                },
+                {
+                  "id": "kent-stanley",
+                  "locator": "Withdrawn defence and the judge’s reported remarks"
+                }
+              ]
+            },
+            {
+              "text": "In March 2026 the same judge tried a similar claim against Julie Wassmer and her husband, again at Canterbury, brought by South East Water as Southern Water’s billing agent. ITV and the BBC reported that District Judge Furness gave judgment for the claimant. He is quoted as saying that a bill “was produced, it was levied and it hasn’t been paid”; that “whatever sympathies I may or may not have with your position I am obliged to act within the law, it’s as simple as that”; that if there were difficulties about the bill, “you should approach the regulator”; and that it was “not within my remit in the context of a small claims court” to decide a complaint that the regulator was “hopeless”. Unpaid bills and costs of £1,445.83 were ordered to be paid within 56 days. He is also reported to have held that the defendants had not been denied a fair trial, and that “I have no power to decide what the law is. Parliament make the law, I have to apply the law.”",
+              "sources": [
+                {
+                  "id": "itv-wassmer",
+                  "locator": "Hearing of 26 March 2026, including the quoted remarks and the sum"
+                },
+                {
+                  "id": "bbc-wassmer",
+                  "locator": "The same hearing: no power to consider moral or environmental questions"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "possible-routes",
+          "title": "Set-off, unconscionability, statutory discretion: questions, not answers",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "One candidate doctrine is equitable set-off. In Geldof, Rix LJ restated Lord Denning’s test: set-off is available where the cross-claims are “so closely connected with [the plaintiff’s] demands that it would be manifestly unjust to allow him to enforce payment without taking into account the cross-claim”. The test has a formal element, close connection, “to ensure that the doctrine of equitable set-off is based on principle and not discretion”, and a functional element, the justice of the case. The question, which this page does not answer, is whether a householder’s complaint about sewage pollution is closely connected, in that sense, with a statutory sewerage charge — and whether a cross-claim that depends on a regulatory contravention is open at all.",
+              "sources": [
+                {
+                  "id": "geldof",
+                  "locator": "Para 43(v)–(vi)"
+                },
+                {
+                  "id": "wia142",
+                  "locator": "Section 142"
+                },
+                {
+                  "id": "wia18",
+                  "locator": "Section 18(8)"
+                }
+              ]
+            },
+            {
+              "text": "Another candidate is unconscionability. Pitt confirms that equity still acts on the conscience, and that unconscionableness is assessed objectively. The doctrine, in the cases the Supreme Court was considering, concerned mistaken gifts and the conscience of people who would take a benefit. It is a further, and harder, question whether a charge fixed under a statutory scheme can be impeached as unconscionable merely because the undertaker’s environmental performance is poor. Nothing in Pitt, and nothing quoted from the Canterbury hearings, suggests that the judge treated “unconscionable bargains” as a live defence to the bill.",
+              "sources": [
+                {
+                  "id": "pitt",
+                  "locator": "Paras 124–126"
+                },
+                {
+                  "id": "itv-wassmer",
+                  "locator": "The judge’s reported reasons"
+                },
+                {
+                  "id": "wia142",
+                  "locator": "Section 142"
+                }
+              ]
+            },
+            {
+              "text": "A third candidate is statutory discretion. Section 37’s “just and convenient” power concerns injunctions and receivers, not the rewriting of a water bill. Sentencing discretion under section 59 has no application to a civil debt. Judicial review of a regulator is a different proceeding, with its own permission stage and the “highly likely” limit on relief. Ofwat has enforcement and compensation tools of its own. None of those is a power, in a small-claims debt hearing, to reduce a levied charge because the judge thinks that would be fair.",
+              "sources": [
+                {
+                  "id": "sca37",
+                  "locator": "Section 37(1)"
+                },
+                {
+                  "id": "sa59",
+                  "locator": "Section 59(1)"
+                },
+                {
+                  "id": "sca31",
+                  "locator": "Section 31(2A)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-18-8",
+          "title": "Section 18(8), and why it is the bottleneck",
+          "kind": "Legislation",
+          "paragraphs": [
+            {
+              "text": "Section 18(8) of the Water Industry Act 1991 provides that where an act or omission constitutes, or causes or contributes to, a contravention of a licence condition or of a requirement enforceable under section 18, “the only remedies for, or for causing or contributing to, that contravention (apart from those available by virtue of this section) shall be those for which express provision is made by or under any enactment and those that are available in respect of that act or omission otherwise than by virtue of its constituting, or causing or contributing to, such a contravention.” In plain terms, if the legal complaint needs the regulatory breach as an essential ingredient, the statutes channel the remedy away from a private action and towards the enforcement machinery in section 18.",
+              "sources": [
+                {
+                  "id": "wia18",
+                  "locator": "Section 18(8)"
+                }
+              ]
+            },
+            {
+              "text": "The Supreme Court in Manchester Ship Canal (No 2) treated the subsection as a qualified, not an absolute, ouster: a nuisance or trespass claim based on discharges can survive where the contravention is not an essential ingredient. On 5 March 2026 the Court of Appeal, by a majority, applied the same subsection to Professor Carolyn Roberts’s proposed opt-out claim against six companies, including Thames Water, and dismissed the appeal. The Supreme Court gave permission to appeal; the hearing is listed for 8–9 February 2027. The open strategy page on this site identifies that appeal as the bottleneck for bill-payers seeking money back. This page does not retell that litigation.",
+              "sources": [
+                {
+                  "id": "msc2",
+                  "locator": "The qualified-ouster analysis"
+                },
+                {
+                  "id": "roberts-coa",
+                  "locator": "Judgment of 5 March 2026"
+                },
+                {
+                  "id": "roberts-pta",
+                  "locator": "Permission, June 2026"
+                }
+              ],
+              "links": [
+                {
+                  "text": "open strategy page on this site",
+                  "url": "https://independenttribunal.org/research/thames-water-legal-strategy/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "follows-the-law",
+          "title": "“Equity follows the law”",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "A traditional maxim says that equity follows the law. Like other maxims, it is a guide, not a statute. Read with section 49, it marks a line. Equity may prevail where it and the common law conflict. It does not, on the face of the statute, authorise a court to disapply an Act of Parliament because the result seems hard. District Judge Furness’s reported remarks in Wassmer are a working illustration: a bill had been levied; it had not been paid; the judge said he was obliged to apply the law Parliament had made, whatever his sympathies, and that the regulator was the place for the wider complaint.",
+              "sources": [
+                {
+                  "id": "sca49",
+                  "locator": "Section 49(1)"
+                },
+                {
+                  "id": "itv-wassmer",
+                  "locator": "The quoted remarks"
+                },
+                {
+                  "id": "bbc-wassmer",
+                  "locator": "No power to consider moral or environmental questions in that hearing"
+                }
+              ]
+            },
+            {
+              "text": "So the question with which this section began — could a court set aside the strict law in favour of common sense on sewage bills? — is, on the materials reviewed here, a question that still runs into statute. Equitable set-off asks whether a closely connected cross-claim makes enforcement manifestly unjust, and still has to live with section 18(8). Unconscionability, as the Supreme Court has described it, is an objective standard for some equitable claims, not a general dispensing power. A narrowly defined “manifest injustice” jurisdiction is proposed, as a reform, on the strategy page; that page does not claim the power already exists. If the law is to change, the lawful routes are those of appeal, the Roberts hearing, and Parliament.",
+              "sources": [
+                {
+                  "id": "geldof",
+                  "locator": "Para 43"
+                },
+                {
+                  "id": "pitt",
+                  "locator": "Paras 124–126"
+                },
+                {
+                  "id": "wia18",
+                  "locator": "Section 18(8)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two-consciences",
+      "title": "Twelve jurors or one judge?",
+      "intro": "Both traditions use the language of conscience. They do not use it in the same way, and they do not answer to the same audience.",
+      "entries": [
+        {
+          "id": "comparison",
+          "title": "Who holds the conscience of the law?",
+          "kind": "Our analysis — not a finding",
+          "table": {
+            "caption": "Two consciences, side by side",
+            "columns": [
+              "Question",
+              "Jury equity",
+              "Judicial equity"
+            ],
+            "rows": [
+              [
+                "What is it?",
+                "A practical power to acquit against the evidence or the directions",
+                "A body of doctrines and remedies developed in Chancery, now administered with the common law"
+              ],
+              [
+                "Who exercises it?",
+                "Twelve jurors, in a criminal trial",
+                "A judge, in a civil cause — and, in a looser sense, a judge exercising a structured statutory discretion"
+              ],
+              [
+                "Must reasons be given?",
+                "No. An acquittal is unexplained, and deliberations are secret",
+                "Yes. A civil judgment can be appealed for error of law"
+              ],
+              [
+                "Can it be invited?",
+                "No. Participants may not tell the jury to use it",
+                "Yes, by argument, within the doctrines and statutes that confer the discretion"
+              ],
+              [
+                "What is the measure?",
+                "The jurors’ collective judgment, constrained by the oath and the directions",
+                "Objective unconscionableness, maxims, and statutory tests — not, in theory, the length of the Chancellor’s foot"
+              ],
+              [
+                "What can it not do?",
+                "It cannot change the legal rule for the next defendant, and it cannot be used to explain a conviction",
+                "It cannot, on the face of section 49, override a statute; fusion is not a dispensing power"
+              ],
+              [
+                "The characteristic risk",
+                "Inconsistency, and a verdict that settles a person without settling the law",
+                "A discretion that becomes personal, unless it is reasoned and reviewable"
+              ],
+              [
+                "The characteristic claim",
+                "A safeguard against the state, and against a law the ordinary person will not apply",
+                "A safeguard against the rigidity of legal rights, including rights gained by accident or sharp practice"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "The table is a map of the two traditions as the authorities reviewed here describe them, not a recommendation of either.",
+              "sources": [
+                {
+                  "id": "warner",
+                  "locator": "Paras 13–21"
+                },
+                {
+                  "id": "sca49",
+                  "locator": "Section 49"
+                },
+                {
+                  "id": "pitt",
+                  "locator": "Paras 124–126"
+                },
+                {
+                  "id": "selden",
+                  "locator": "The “Chancellor’s foot” passage"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "the-tension",
+          "title": "The tension with legal certainty",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "Selden’s complaint about the Chancellor’s foot, and the modern unease about jury equity, are the same complaint in two registers: a conscience without a measure makes the law hard to predict. The counter-claim is also the same in two registers: a measure without a conscience can be hard in a way the legal system is not prepared to defend. Warner leaves jury equity in place as a feature of the landscape, while refusing to let anyone advertise it as a right. Section 49 leaves equity in place as the prevailing rule against the common law, while saying nothing that would let a judge disapply a statute. The open question is not whether conscience should exist in the law, but who may claim it, on what materials, and with what reasons.",
+              "sources": [
+                {
+                  "id": "selden",
+                  "locator": "The “Chancellor’s foot” passage"
+                },
+                {
+                  "id": "warner",
+                  "locator": "Paras 14, 19–21"
+                },
+                {
+                  "id": "sca49",
+                  "locator": "Section 49(1)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "where-this-sits",
+      "title": "Where this sits on this site",
+      "intro": "Related studies that look at the same boundary from other angles.",
+      "entries": [
+        {
+          "id": "cross-references",
+          "title": "Related pages",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "Could, Not Would is the study of judicial withdrawal of defences, and of the paradox that remains when the only defence is removed. Its section on jury equity is a summary; this page is the fuller account of that power, and of judicial equity. The acquittal–legal certainty paradox asks what an unexplained acquittal tells anyone else about the law. The Thames Water legal strategy sets out lawful routes for a bill-payer, ranks them, and treats a “manifest injustice” jurisdiction as a proposal for debate, not as a power that already exists. Defences removed by the judge is the procedure and evidence page that sits behind the withdrawal question.",
+              "sources": [
+                {
+                  "id": "warner",
+                  "locator": "Paras 13–21"
+                },
+                {
+                  "id": "wia18",
+                  "locator": "Section 18(8)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Limits of this review",
+      "intro": "What this page has not seen, and what it cannot say.",
+      "entries": [
+        {
+          "id": "limits-entry",
+          "title": "What has not been seen",
+          "kind": "Coverage limitation",
+          "paragraphs": [
+            {
+              "text": "The English Reports text of the Earl of Oxford’s Case (1615) was not obtained, so the case is not quoted and its facts are not retold. R v Morgentaler [1988] 1 SCR 30 could not be retrieved in full text and is not quoted. Selden is quoted from a later anthology, not a 1689 edition of Table Talk. Bushell’s Case, the Auld Review and Professor Spencer’s article are described as Warner describes them. No transcript or written judgment was located for Stanley (June 2025) or Wassmer (March 2026); those accounts rest on news reports and, for Stanley, a solicitors’ note of an unreported hearing. The original Judicature Acts 1873 and 1875 were not successfully retrieved; section 49 of the Senior Courts Act 1981 is cited as the living fusion rule. Leading statements on abuse of process (including Bennett) were not re-read in full for this page, so that jurisdiction is noted only in outline. Nothing here is legal advice, a recommendation to withhold charges, or a finding that any judge or jury erred.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "warner",
+      "title": "Solicitor General v Warner [2024] EWHC 918 (KB)",
+      "publisher": "The National Archives (Find Case Law)",
+      "type": "Judgment (High Court, King’s Bench Division)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/kb/2024/918",
+      "checked": "2026-11-29",
+      "date": "2024-04-22"
+    },
+    {
+      "id": "sca49",
+      "title": "Senior Courts Act 1981, section 49 (concurrent administration of law and equity)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1981/54/section/49",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "pitt",
+      "title": "Pitt and another v The Commissioners for Her Majesty’s Revenue and Customs; Futter and another v HMRC [2013] UKSC 26",
+      "publisher": "The National Archives (Find Case Law)",
+      "type": "Judgment (UK Supreme Court)",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2013/26",
+      "checked": "2026-11-29",
+      "date": "2013-05-09"
+    },
+    {
+      "id": "wia142",
+      "title": "Water Industry Act 1991, section 142 (manner of fixing charges)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1991/56/section/142",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "compendium",
+      "title": "The Crown Court Compendium, Part I (November 2026, amended 24 November 2026)",
+      "publisher": "Judicial College (judiciary.uk)",
+      "type": "Judicial guidance",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2022/09/Crown-Court-Compendium-Part-1.pdf",
+      "checked": "2026-11-29",
+      "date": "2026-11-24"
+    },
+    {
+      "id": "wang2",
+      "title": "R v Wang [2005] UKHL 9, paragraphs 14–18",
+      "publisher": "House of Lords (publications.parliament.uk)",
+      "type": "Judgment (House of Lords)",
+      "url": "https://publications.parliament.uk/pa/ld200405/ldjudgmt/jd050210/wang-2.htm",
+      "checked": "2026-11-29",
+      "date": "2005-02-10"
+    },
+    {
+      "id": "justice-sfj",
+      "title": "Written evidence from JUSTICE (SFJ0022), inquiry on support for jurors (September 2026)",
+      "publisher": "JUSTICE, published by UK Parliament committees",
+      "type": "Written evidence (law reform organisation)",
+      "url": "https://committees.parliament.uk/writtenevidence/169253/pdf/",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "ponting",
+      "title": "1985: Falklands' row civil servant resigns",
+      "publisher": "BBC",
+      "type": "News report (On This Day)",
+      "url": "https://news.bbc.co.uk/onthisday/hi/dates/stories/february/16/newsid_2545000/2545907.stm",
+      "checked": "2026-11-29",
+      "date": "1985-02-16"
+    },
+    {
+      "id": "pottle",
+      "title": "Pat Pottle (obituary)",
+      "publisher": "The Guardian",
+      "type": "Obituary",
+      "url": "https://www.theguardian.com/news/2000/oct/03/guardianobituaries.richardnortontaylor",
+      "checked": "2026-11-29",
+      "date": "2000-10-03"
+    },
+    {
+      "id": "ag22",
+      "title": "Attorney General’s Reference on a Point of Law (No 1 of 2022) [2022] EWCA Crim 1259",
+      "publisher": "The National Archives (Find Case Law)",
+      "type": "Judgment (Court of Appeal, Criminal Division)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/crim/2022/1259",
+      "checked": "2026-11-29",
+      "date": "2022-09-28"
+    },
+    {
+      "id": "ja-s20c",
+      "title": "Juries Act 1974, section 20C (jurors engaging in other prohibited conduct)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1974/23/section/20C",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "webster",
+      "title": "R v Webster and others [2026] EWCA Crim 9",
+      "publisher": "The National Archives (Find Case Law)",
+      "type": "Judgment (Court of Appeal, Criminal Division)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/9",
+      "checked": "2026-11-29",
+      "date": "2026-01-20"
+    },
+    {
+      "id": "ja-s20d",
+      "title": "Juries Act 1974, section 20D (disclosing jury’s deliberations)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1974/23/section/20D",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "sparf",
+      "title": "Sparf and Hansen v United States, 156 US 51 (1895)",
+      "publisher": "Legal Information Institute, Cornell Law School",
+      "type": "Judgment (US Supreme Court)",
+      "url": "https://www.law.cornell.edu/supremecourt/text/156/51",
+      "checked": "2026-11-29",
+      "date": "1895-01-21"
+    },
+    {
+      "id": "selden",
+      "title": "A Treasury of English Literature: from the beginning to the eighteenth century (Selden, “Equity”)",
+      "publisher": "Internet Archive (digitised book)",
+      "type": "Published anthology (third-party digitisation of Selden’s Table Talk passage)",
+      "url": "https://archive.org/details/treasuryofenglis00warr",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "sca37",
+      "title": "Senior Courts Act 1981, section 37 (injunctions and receivers)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1981/54/section/37",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "sa59",
+      "title": "Sentencing Act 2020, section 59 (sentencing guidelines: exercise of court’s discretion)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2020/17/section/59",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "sca31",
+      "title": "Senior Courts Act 1981, section 31 (application for judicial review)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1981/54/section/31",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "kent-stanley",
+      "title": "Whitstable pensioner who withheld water bill payment in sewage protest ordered to pay up in court",
+      "publisher": "Kent Online",
+      "type": "News report",
+      "url": "https://www.kentonline.co.uk/whitstable/news/pensioner-who-withheld-water-bill-payment-in-sewage-protest-326354/",
+      "checked": "2026-11-29",
+      "date": "2025-06-26"
+    },
+    {
+      "id": "leighday",
+      "title": "Water pollution litigation after the Manchester Ship Canal ruling",
+      "publisher": "Leigh Day",
+      "type": "Solicitors’ blog",
+      "url": "https://www.leighday.co.uk/news/blog/2026-blogs/water-pollution-litigation-after-manchester-ship-canal-ruling/",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "itv-wassmer",
+      "title": "Campaigner who refused to pay Southern Water bill over sewage discharges ordered to pay by court",
+      "publisher": "ITV News Meridian",
+      "type": "News report",
+      "url": "https://www.itv.com/news/meridian/2026-03-26/court-orders-campaigner-to-pay-unpaid-southern-water-wastewater-bills",
+      "checked": "2026-11-29",
+      "date": "2026-03-26"
+    },
+    {
+      "id": "bbc-wassmer",
+      "title": "Kent campaigner must pay Southern Water bill after sewage protest",
+      "publisher": "BBC News",
+      "type": "News report",
+      "url": "https://www.bbc.co.uk/news/articles/c9d45547zzdo",
+      "checked": "2026-11-29",
+      "date": "2026-03-26"
+    },
+    {
+      "id": "geldof",
+      "title": "Geldof Metaalconstructie NV v Simon Carves Ltd [2010] EWCA Civ 667",
+      "publisher": "The National Archives (Find Case Law)",
+      "type": "Judgment (Court of Appeal, Civil Division)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2010/667",
+      "checked": "2026-11-29",
+      "date": "2010-06-11"
+    },
+    {
+      "id": "wia18",
+      "title": "Water Industry Act 1991, section 18 (enforcement orders)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1991/56/section/18",
+      "checked": "2026-11-29"
+    },
+    {
+      "id": "msc2",
+      "title": "Manchester Ship Canal Co Ltd v United Utilities Water Ltd (No 2) [2024] UKSC 22",
+      "publisher": "The National Archives (Find Case Law)",
+      "type": "Judgment (UK Supreme Court)",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2024/22",
+      "checked": "2026-11-29",
+      "date": "2024-07-02"
+    },
+    {
+      "id": "roberts-coa",
+      "title": "Roberts v Severn Trent Water Ltd and others [2026] EWCA Civ 222",
+      "publisher": "Judiciary of England and Wales",
+      "type": "Judgment (Court of Appeal, Civil Division)",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2026/03/Roberts-v-Severn-Trent-Water-Judgment-in-Final-Form-002.pdf",
+      "checked": "2026-11-29",
+      "date": "2026-03-05"
+    },
+    {
+      "id": "roberts-pta",
+      "title": "Permission to appeal decisions, June 2026",
+      "publisher": "The Supreme Court",
+      "type": "Official news page",
+      "url": "https://supremecourt.uk/news/permission-to-appeal-june-2026",
+      "checked": "2026-11-29",
+      "date": "2026-06-29"
+    }
+  ]
+}
