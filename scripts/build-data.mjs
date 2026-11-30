@@ -223,6 +223,7 @@ for (const t of timelines) linkTargets.set(t.path, new Set(t.sections.flatMap((s
 for (const p of policies) linkTargets.set(`/legal/${p.slug}/`, new Set());
 for (const t of tribunals) linkTargets.set(`/independent-tribunals/${t.id}/`, new Set());
 linkTargets.set("/independent-tribunals/", new Set());
+for (const c of categories) linkTargets.set(c.path, new Set());
 for (const c of categories) validateCategory(c, linkTargets, fail);
 
 if (errors.length) {
