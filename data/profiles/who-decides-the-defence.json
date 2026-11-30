@@ -1169,7 +1169,7 @@
               [
                 "Legal certainty",
                 "The content of a defence is a question of law and must be the same in every courtroom; letting juries redefine it makes criminal liability depend on the panel",
-                "Is a defence’s legal definition really at stake, or is the court using a definitional label for what is a question of degree?",
+                "Is a defence’s legal definition really at stake, or is the court using a definitional label for what is a question of degree? Different juries may also legitimately reach different conclusions on the same directions.",
                 "AG 2023 paras 46, 65; AG 2022 para 118"
               ],
               [
@@ -1187,14 +1187,32 @@
               [
                 "Irrelevant evidence",
                 "If a belief cannot in law justify the act, evidence supporting it is irrelevant and inadmissible",
-                "The jury cannot assess sincerity, context or nuance it never hears; is relevance being decided by the answer the court expects?",
+                "The jury cannot assess sincerity, context or nuance it never hears; a direction can tell the jury why an argument is legally irrelevant without withdrawing it. Is relevance being decided by the answer the court expects?",
                 "Jones (Margaret) para 94; Wang para 17"
               ],
               [
                 "Parliament’s intention",
                 "Parliament did not intend to give protesters “free rein” to damage property",
-                "Parliament also chose to make lawful excuse turn on the defendant’s honest belief, and did not enact the Auld recommendation on jury equity",
+                "Parliament also chose to make lawful excuse turn on the defendant’s honest belief, and did not enact the Auld recommendation on jury equity. Judicial interpretation of that intention is not infallible.",
                 "AG 2023 paras 49–50; Warner para 21"
+              ],
+              [
+                "Emotionally driven verdicts",
+                "A jury may be swayed by sympathy, outrage or the politics of a cause, so a defence with no legal basis should not be left as an appeal to feeling",
+                "Human judgment, including judgment that is not strictly legal, is part of the purpose of jury trial; if that is a danger, it is also the point",
+                "Institutional argument (this page); cf. Warner on the jury’s residual power"
+              ],
+              [
+                "Preventing a political platform",
+                "A trial can become “litigation as the continuation of protest by other means”; withdrawing an unavailable defence keeps the court from being used as a platform",
+                "Political circumstances may be relevant to motive, to the honesty of a belief, or to the circumstances of the damage; withdrawing the issue can also withdraw that context",
+                "Jones (Margaret) para 90; Hutchinson; AG 2023"
+              ],
+              [
+                "Avoiding lengthy trials",
+                "A defence with no legal foundation lengthens a trial and burdens jurors, witnesses and other court users",
+                "Procedural efficiency should not automatically outweigh fairness, especially where the defence is the only live issue",
+                "Institutional argument (this page); AG 2023 para 64 on caution before withdrawal"
               ],
               [
                 "The jury’s power survives",
@@ -1212,7 +1230,7 @@
           },
           "paragraphs": [
             {
-              "text": "The justifications are drawn from the judgments cited; the counterarguments are this page’s, framed as questions where they are contested.",
+              "text": "The justifications are drawn from the judgments cited, or stated as familiar institutional arguments where they are not tied to a particular passage. The counterarguments are this page’s, framed as questions where they are contested. These are competing institutional considerations, not proof that judicial withdrawal is the only viable arrangement.",
               "sources": [
                 {
                   "id": "hasan",
@@ -1556,6 +1574,29 @@
                 {
                   "text": "Who Holds the Conscience of the Law?",
                   "url": "https://independenttribunal.org/research/who-holds-the-conscience/"
+                }
+              ]
+            },
+            {
+              "text": "The same gatekeeping pattern appears in a different place. Judge in Your Own Cause asks who decides whether a judge is biased: in the first instance, the judge whose impartiality is questioned. In both studies the trial judge is the first gatekeeper — of the defence in one, of his own conflict in the other — with appeal as the correction. These pages, and the others in this category, are collected in The Judiciary on Trial.",
+              "sources": [
+                {
+                  "id": "jones4",
+                  "locator": "Para 90"
+                },
+                {
+                  "id": "ag22",
+                  "locator": "Paras 1–2"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Judge in Your Own Cause",
+                  "url": "https://independenttribunal.org/research/judge-in-your-own-cause/"
+                },
+                {
+                  "text": "The Judiciary on Trial",
+                  "url": "https://independenttribunal.org/judicial-system/"
                 }
               ]
             }

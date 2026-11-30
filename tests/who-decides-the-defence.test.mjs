@@ -15,7 +15,7 @@ test("who decides the defence: verified authorities, grey zone, Wang paradox, tw
   assert.equal(p.pinned, undefined);
   assert.equal(p.title, title);
   assert.match(p.summary, /makes no finding that any judge in any case was wrong/);
-  for (const r of ["defences-withdrawn-from-jury", "acquittal-legal-certainty-paradox", "roger-hallam", "public-order", "speech-offences", "collateral-purpose", "frameworks-of-truth"]) assert.ok(p.related.some((x) => x.id === r), r);
+  for (const r of ["defences-withdrawn-from-jury", "acquittal-legal-certainty-paradox", "roger-hallam", "public-order", "speech-offences", "collateral-purpose", "frameworks-of-truth", "judge-in-your-own-cause", "who-holds-the-conscience"]) assert.ok(p.related.some((x) => x.id === r), r);
 
   const blob = JSON.stringify(p);
   assert.doesNotMatch(blob, /Review log|Corrections log|confirmed by/);
@@ -39,7 +39,10 @@ test("who decides the defence: verified authorities, grey zone, Wang paradox, tw
   for (const s of ["two-functions", "could", "grey-zone", "circularity", "wang-paradox", "protest-cases", "jury-equity", "comparative", "justifications", "two-models", "appellate-policing", "question", "lawful-routes", "limits"]) assert.ok(sections.has(s), s);
   assert.equal(sections.get("grey-zone").entries[0].table.rows.length, 3);
   assert.equal(sections.get("two-models").entries[0].table.columns.length, 3);
-  assert.ok(sections.get("justifications").entries[0].table.rows.length >= 6);
+  assert.ok(sections.get("justifications").entries[0].table.rows.length >= 10);
+  assert.ok(sections.get("justifications").entries[0].table.rows.some((r) => r[0] === "Emotionally driven verdicts"));
+  assert.ok(sections.get("justifications").entries[0].table.rows.some((r) => r[0] === "Preventing a political platform"));
+  assert.ok(sections.get("justifications").entries[0].table.rows.some((r) => r[0] === "Avoiding lengthy trials"));
   assert.equal(sections.get("wang-paradox").entries.find((e) => e.id === "thought-experiment").kind, "Thought experiment");
 
   const sources = new Map(p.sources.map((s) => [s.id, s]));
