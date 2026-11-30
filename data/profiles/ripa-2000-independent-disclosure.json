@@ -1,0 +1,1183 @@
+{
+  "id": "ripa-2000-independent-disclosure",
+  "category": "legal-study",
+  "title": "RIPA 2000: Cooperation Without Institutional Trust",
+  "subtitle": "The right to question the terms of cooperation",
+  "summary": "This study asks whether a citizen can recognise the authority of the law while rejecting the institutional integrity of those who enforce it, and whether there is a distinction between refusing to take part in a lawful investigation and refusing to take part on the investigating authority’s own terms. It sets out a procedural-reform proposal: accept the principle of lawful investigation; refuse unrestricted voluntary access; offer instead to submit devices to independent forensic examination, with verifiable integrity, privilege protection and judicial oversight of disputed disclosure. Section 49(8)(b) of the Regulation of Investigatory Powers Act 2000 allows a notice to specify a recipient other than the person who gave it, but neither that subsection nor McKenzie v Director of the Serious Fraud Office gives a unilateral right to substitute an independent examiner or to ignore a valid notice. Knowingly failing to comply with a valid notice is an offence under section 53. This is an open legal question and a proposal, not an existing right, and it is not legal advice.",
+  "scope": "A legal study of Part III of the Regulation of Investigatory Powers Act 2000, the official Code of Practice, the leading cases on section 49 notices and on privilege review of seized devices, and a reform proposal for independent forensic examination. The Act is UK-wide; the permission rules are described primarily as they apply in England and Wales, with the Schedule 2 rules for Scotland and Northern Ireland noted. It is not legal advice, does not tell anyone how to respond to a notice, and does not comment on the merits of any live case.",
+  "status_note": "The statutes were read on legislation.gov.uk, the Code of Practice from the official 2018 PDF, McKenzie and R v S and A from the BAILII texts, Greater Manchester Police v Andrews from the National Archives, and the Investigatory Powers Commissioner’s published annual reports from IPCO’s official files. The protocol and the declaration are a proposal and a stated position, not current law. This page is a legal study, not legal advice. Anyone served with a section 49 notice should take professional legal advice. Knowingly failing to comply with a valid notice is a criminal offence.",
+  "jurisdiction": "United Kingdom; permission procedure described primarily for England and Wales",
+  "checked": "2026-11-30",
+  "tags": [
+    "uk",
+    "ripa",
+    "investigatory-powers",
+    "disclosure",
+    "privilege",
+    "forensics",
+    "article-8",
+    "police",
+    "procedure",
+    "legal-certainty"
+  ],
+  "featured_source": "ripa49",
+  "related": [
+    {
+      "id": "speech-offences",
+      "title": "Speech offences"
+    },
+    {
+      "id": "reporting-limits",
+      "title": "What we can say, and what we can’t: reporting a live trial"
+    },
+    {
+      "id": "who-decides-the-defence",
+      "title": "Could, Not Would: Who Decides Whether a Defence Reaches the Jury"
+    },
+    {
+      "id": "judge-in-your-own-cause",
+      "title": "Judge in Your Own Cause? Who Decides Whether a Judge Is Biased"
+    },
+    {
+      "id": "who-holds-the-conscience",
+      "title": "Who Holds the Conscience of the Law? Jury Equity and Judicial Equity"
+    },
+    {
+      "id": "who-is-watching-the-watchdogs",
+      "title": "Who is watching the watchdogs?"
+    },
+    {
+      "id": "frameworks-of-truth",
+      "title": "Frameworks of truth: what does the system reward?"
+    },
+    {
+      "id": "anarchist-cookbook-section-58",
+      "title": "The Anarchist Cookbook and section 58 of the Terrorism Act 2000"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "The distinction",
+      "value": "Lawful investigation, not the authority’s own terms",
+      "detail": "The proposal accepts investigation and refuses unrestricted voluntary access",
+      "target": "the-position"
+    },
+    {
+      "label": "Section 49(8)(b)",
+      "value": "Another recipient, if the notice says so",
+      "detail": "The giver of the notice may specify someone else; the recipient has no unilateral right to choose",
+      "target": "alternative-recipients"
+    },
+    {
+      "label": "McKenzie",
+      "value": "Independent lawyer, not independent IT",
+      "detail": "A privilege-review case about seized devices, not a RIPA notice case",
+      "target": "mckenzie"
+    },
+    {
+      "label": "Section 53",
+      "value": "Non-compliance is an offence",
+      "detail": "Two years on indictment ordinarily; five years in a national-security or child-indecency case",
+      "target": "the-offence"
+    }
+  ],
+  "sections": [
+    {
+      "id": "the-question",
+      "title": "The question this page is asking",
+      "intro": "This is a study of an open legal question and a proposal for procedural reform. It is not a claim that a new right already exists.",
+      "entries": [
+        {
+          "id": "opening",
+          "title": "Recognising the law, questioning the terms",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "Can a citizen recognise the authority of the law while rejecting the institutional integrity of those who enforce it? The Independent Tribunal’s starting point is that there is a distinction between refusing to take part in a lawful investigation and refusing to take part on the investigating authority’s own terms. The first is a refusal of the investigation. The second is a dispute about how disclosure is made, to whom, and under what safeguards.",
+              "sources": [
+                {
+                  "id": "ripa49",
+                  "locator": "Section 49 generally"
+                }
+              ]
+            },
+            {
+              "text": "Part III of the Regulation of Investigatory Powers Act 2000 already provides a compulsory route: a person with appropriate permission may, by a section 49 notice, impose a disclosure requirement in respect of “protected information” — electronic data which, without a key, cannot readily be accessed or put into an intelligible form. A “key” includes a password, code, algorithm or other data that allows access or makes the data intelligible. This page asks what that framework does, and does not, allow when the person served with a notice is willing to cooperate through an independent forensic examination but is not willing to grant the authority unrestricted voluntary access.",
+              "sources": [
+                {
+                  "id": "ripa49",
+                  "locator": "Section 49(1)–(2)"
+                },
+                {
+                  "id": "ripa56",
+                  "locator": "Definitions of “protected information” and “key”"
+                }
+              ]
+            },
+            {
+              "text": "The conclusion is stated at the outset, because it is easy to over-read the statutory language. Section 49(8)(b) does provide for disclosure to a person other than the giver of the notice, if that other person is specified or identified in the notice. McKenzie recognised the need for safeguards over legally privileged material on seized devices. Neither the subsection nor that judgment gives the recipient a unilateral right to substitute an independent examiner, to rewrite the notice, or to ignore a valid notice. Knowingly failing to make the disclosure required by a valid notice is an offence. The protocol set out below is a proposal for how the law, or practice under the law, might be developed. It is not a description of a right that can already be insisted upon.",
+              "sources": [
+                {
+                  "id": "ripa49",
+                  "locator": "Section 49(8)"
+                },
+                {
+                  "id": "ripa53",
+                  "locator": "Section 53(1)"
+                },
+                {
+                  "id": "mckenzie",
+                  "locator": "Paras 4, 34, 41"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-position",
+      "title": "The proposed position",
+      "intro": "A demand for institutional accountability, not a demand for immunity from investigation.",
+      "entries": [
+        {
+          "id": "position-points",
+          "title": "What the proposal accepts, and what it refuses",
+          "kind": "Reform proposal — not current law",
+          "paragraphs": [
+            {
+              "text": "Where a citizen considers the state’s enforcement apparatus complicit in serious wrongdoing, the Independent Tribunal’s position is that unconditional trust in those institutions cannot reasonably be assumed. The proposed position, attributed to the Tribunal and set out in the terms advanced by Mars Robertson, is: acceptance of the principle of lawful investigation; refusal to grant unrestricted voluntary access; willingness to submit devices to independent forensic examination; independent verification of evidential integrity; and judicial oversight of disputed disclosure requirements.",
+              "sources": [
+                {
+                  "id": "ripa49",
+                  "locator": "Section 49 generally"
+                }
+              ]
+            },
+            {
+              "text": "This is not a demand for immunity from investigation. It is a demand for institutional accountability. The rest of this page tests that demand against the statute, the Code of Practice and the cases, and then states the remaining legal question.",
+              "sources": [
+                {
+                  "id": "ripa49",
+                  "locator": "Section 49 generally"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "statutory-framework",
+      "title": "The statutory framework",
+      "intro": "What a section 49 notice can require, of whom, and with what consequences.",
+      "entries": [
+        {
+          "id": "conditions",
+          "title": "The conditions for giving a notice",
+          "kind": "Statute",
+          "paragraphs": [
+            {
+              "text": "A notice may be given only where protected information has come, or is likely to come, into a person’s possession by one of the lawful routes listed in section 49(1): including seizure or search, interception, certain investigatory authorisations, a statutory duty of disclosure, or other lawful means in the hands of the intelligence services, the police, the National Crime Agency or HM Revenue and Customs. The Code of Practice states that appropriate permission can never be given for a notice in respect of protected information obtained unlawfully by a public authority.",
+              "sources": [
+                {
+                  "id": "ripa49",
+                  "locator": "Section 49(1)"
+                },
+                {
+                  "id": "cop",
+                  "locator": "Para 9.4"
+                }
+              ]
+            },
+            {
+              "text": "The person giving the notice must have the appropriate permission under Schedule 2, and must believe on reasonable grounds four things. First, that a key to the protected information is in someone’s possession. Second, that imposing a disclosure requirement is necessary on the grounds in section 49(3) — national security, preventing or detecting crime, or the economic well-being of the United Kingdom — or necessary to secure the effective exercise or proper performance of a public authority’s statutory power or duty. Third, that imposing the requirement is proportionate to what is sought to be achieved. Fourth, that it is not reasonably practicable for the person with the appropriate permission to obtain the protected information in an intelligible form without giving a notice. Necessity is therefore section 49(2)(b), read with subsection (3). Proportionality is section 49(2)(c). Section 49(2)(d) is a separate condition: the absence of a reasonably practicable alternative way for that official to obtain the information in intelligible form.",
+              "sources": [
+                {
+                  "id": "ripa49",
+                  "locator": "Section 49(2)–(3)"
+                },
+                {
+                  "id": "sch2",
+                  "locator": "Schedule 2 generally"
+                }
+              ]
+            },
+            {
+              "text": "The notice must be given in writing or in a manner that produces a record; describe the protected information; specify the necessity grounds; specify the office of the person giving it and of the person who granted permission (or why the giver was entitled to give it without another’s permission); specify a compliance time that is reasonable in all the circumstances; and set out the disclosure required and the form and manner in which it is to be made.",
+              "sources": [
+                {
+                  "id": "ripa49",
+                  "locator": "Section 49(4)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "alternative-recipients",
+          "title": "Section 49(8)(b): who may receive the disclosure",
+          "kind": "Statute and official guidance",
+          "paragraphs": [
+            {
+              "text": "Section 49(8) provides that a notice “shall not require the making of any disclosure to any person other than” the person giving the notice, or “such other person as may be specified in or otherwise identified by, or in accordance with, the provisions of the notice.” The subsection is a limit on whom the notice may require disclosure to. It is not a right of the person served to nominate the recipient.",
+              "sources": [
+                {
+                  "id": "ripa49",
+                  "locator": "Section 49(8)"
+                }
+              ]
+            },
+            {
+              "text": "The Code of Practice puts the same rule in practical terms. “A notice cannot require any person to make a disclosure to someone other than the person giving the notice, or such other person as is specified or identified in the notice where disclosure to another person is in accordance with the notice. For example, an investigator giving the notice may require disclosure to be made to a technical facility or to a named technician.” In principle, therefore, a notice could name an independent forensic examiner as the recipient — but only if the person giving the notice specifies that person. The Code also says it is best practice, so far as possible, to agree with the person given the notice, or with their professional legal adviser, the manner in which the required disclosure should take place, and that the conditions of compliance must be reasonable and practicable in all the circumstances. Agreement about manner is not the same thing as a right to rewrite who receives the disclosure, or to withhold it.",
+              "sources": [
+                {
+                  "id": "cop",
+                  "locator": "Paras 4.18–4.19"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "information-or-key",
+          "title": "Section 50 and section 51: intelligible information, or the key itself",
+          "kind": "Statute",
+          "paragraphs": [
+            {
+              "text": "The ordinary effect of a notice, where the person has both the protected information and a means of access, is that the person may use any key in their possession and must disclose the information in an intelligible form. Disclosing a key instead is treated as compliance, unless the notice, following a direction under section 51, says that it can be complied with only by disclosing the key. A section 51 direction requires a belief that there are special circumstances in which the purpose of the requirement would be defeated, in whole or in part, without it, and that the direction is proportionate, taking into account other information to which the same key is a key and any adverse effect on a business. Directions by the police, the National Crime Agency, HMRC or the armed forces need senior permission, and in those cases the Investigatory Powers Commissioner must be notified within seven days.",
+              "sources": [
+                {
+                  "id": "ripa50",
+                  "locator": "Section 50(1)–(3)"
+                },
+                {
+                  "id": "ripa51",
+                  "locator": "Section 51(1)–(7)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "the-offence",
+          "title": "Section 53: the offence, and the maximum terms",
+          "kind": "Statute",
+          "paragraphs": [
+            {
+              "text": "A person to whom a section 49 notice has been given is guilty of an offence if he “knowingly fails, in accordance with the notice, to make the disclosure required by virtue of the giving of the notice.” If it is shown that the person was in possession of a key at any time before the notice was given, the person is taken to have remained in possession of it unless it is shown that the key was not in his possession after the notice and before the time for disclosure. The person is taken to have shown non-possession if sufficient evidence is adduced to raise an issue and the contrary is not proved beyond reasonable doubt. It is a defence to show that disclosure was not reasonably practicable in time, but was made as soon after that time as was reasonably practicable.",
+              "sources": [
+                {
+                  "id": "ripa53",
+                  "locator": "Section 53(1)–(4)"
+                }
+              ]
+            },
+            {
+              "text": "On conviction on indictment the maximum term is two years, or a fine, or both, except in “a national security case or a child indecency case,” where it is five years. A national-security case is one in which the grounds specified in the notice included a belief that the requirement was necessary in the interests of national security. A child-indecency case is one in which the specified grounds included a belief that the requirement was necessary for the purpose of preventing or detecting an offence under the listed child-indecent-image provisions. The five-year national-security maximum was inserted by section 15 of the Terrorism Act 2006; the child-indecency category was added by section 26 of the Policing and Crime Act 2009. On summary conviction the maximum is six months, or a fine not exceeding the statutory maximum, or both. Offering an alternative protocol, or disagreeing with the institutional integrity of the authority, is not among the statutory defences.",
+              "sources": [
+                {
+                  "id": "ripa53",
+                  "locator": "Section 53(5)–(7)"
+                },
+                {
+                  "id": "ta2006s15",
+                  "locator": "Section 15(1)–(2)"
+                },
+                {
+                  "id": "pca2009s26",
+                  "locator": "Section 26(2)–(3)"
+                },
+                {
+                  "id": "cop",
+                  "locator": "Paras 10.1–10.6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "secrecy",
+          "title": "Section 54: secrecy requirements",
+          "kind": "Statute and official guidance",
+          "paragraphs": [
+            {
+              "text": "A notice may require the person to whom it is given, and others who become aware of it, to keep secret the giving of the notice, its contents and other specified matters. Unauthorised disclosure is a separate “tipping-off” offence. The Code says a notice should tell the recipient that they may approach a professional legal adviser for advice about the effect of Part III, and that no secrecy requirement prevents them from contacting the National Technical Assistance Centre, or the appropriate public body, to confirm that the notice is authentic and lawful. A secrecy requirement is a practical constraint on any informal attempt to involve an independent examiner: unless the notice, or a person entitled to permit it, allows that involvement, telling a third party may itself be an offence.",
+              "sources": [
+                {
+                  "id": "ripa54",
+                  "locator": "Section 54 generally"
+                },
+                {
+                  "id": "cop",
+                  "locator": "Paras 4.21–4.22, 10.8–10.15"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "framework-table",
+          "title": "The Part III provisions in one table",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "The table is a map of the statute for the question this page is asking. The provisions themselves are in the sections cited above.",
+              "sources": [
+                {
+                  "id": "ripa49",
+                  "locator": "Sections 49(2) and 49(8)"
+                },
+                {
+                  "id": "ripa50",
+                  "locator": "Section 50"
+                },
+                {
+                  "id": "ripa51",
+                  "locator": "Section 51"
+                },
+                {
+                  "id": "ripa53",
+                  "locator": "Section 53"
+                },
+                {
+                  "id": "ripa54",
+                  "locator": "Section 54"
+                }
+              ]
+            }
+          ],
+          "table": {
+            "caption": "What each provision does, and what it does not do, for the proposal on this page",
+            "columns": [
+              "Provision",
+              "What it does",
+              "What it does not do"
+            ],
+            "rows": [
+              [
+                "Section 49(2)(b)–(d)",
+                "Sets the conditions of necessity, proportionality, and no reasonably practicable alternative for the official",
+                "It does not let the recipient redefine those conditions, or treat a preferred alternative as automatically satisfying them"
+              ],
+              [
+                "Section 49(8)(b)",
+                "Allows the notice to require disclosure to a person specified or identified in the notice",
+                "It does not give the recipient a right to choose that person"
+              ],
+              [
+                "Section 50",
+                "Ordinarily requires disclosure of the information in intelligible form; disclosing a key may suffice",
+                "It does not, by itself, require disclosure of the key"
+              ],
+              [
+                "Section 51",
+                "Allows a directed requirement to disclose the key itself, with added seniority and notification duties",
+                "It is not the default form of a notice"
+              ],
+              [
+                "Section 53",
+                "Makes knowing failure to make the required disclosure an offence, with a delayed-disclosure defence",
+                "It provides no defence of institutional distrust, or of offering a different protocol"
+              ],
+              [
+                "Section 54",
+                "Allows a secrecy requirement, with a tipping-off offence and limited defences",
+                "It does not, without more, authorise disclosure to an independent examiner"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "permission",
+      "title": "Who may give a notice, and who must approve it",
+      "intro": "Appropriate permission is a statutory condition, not a formality. In the ordinary case in England and Wales it is granted by a Circuit judge, and the Code of Practice requires prior written advice from NTAC.",
+      "entries": [
+        {
+          "id": "schedule-two",
+          "title": "Schedule 2: the default is a judge",
+          "kind": "Statute",
+          "paragraphs": [
+            {
+              "text": "Subject to the later paragraphs of Schedule 2, a person has the appropriate permission only if written permission for the giving of section 49 notices in relation to that information has been granted, in England and Wales, by a Circuit judge; in Scotland, by a sheriff; or in Northern Ireland, by a county court judge. There are important exceptions. Where the protected information was or is to be obtained under a warrant issued by the Secretary of State or a person holding judicial office, under a Police Act 1997 Part III authorisation, or under a targeted equipment-interference warrant issued under section 106 of the Investigatory Powers Act 2016, permission may be contained in the warrant or authorisation, or granted later in writing by the relevant authority, without a fresh grant under paragraph 1. Further paragraphs deal with information coming into the hands of the intelligence services, and with other cases. A constable does not, by virtue of paragraphs 1, 4 or 5, have appropriate permission unless he is of or above the rank of superintendent, or a superintendent or higher has granted permission to give the notice.",
+              "sources": [
+                {
+                  "id": "sch2",
+                  "locator": "Paragraphs 1, 2 and 6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ntac",
+          "title": "The Code of Practice and NTAC",
+          "kind": "Official guidance",
+          "paragraphs": [
+            {
+              "text": "The revised Code of Practice on the investigation of protected electronic information came into force on 15 August 2018. It states that the National Technical Assistance Centre (NTAC) is the lead national authority for all matters relating to the processing of protected information into an intelligible form and to disclosure of key material. “No public authority may serve any notice under section 49 of the Act or, when the authority considers it necessary, seek to obtain appropriate permission without the prior written advice of NTAC or another appropriate public body,” except that advice should not be sought from a body other than NTAC unless the Secretary of State has agreed that it is appropriate. Persons able to grant permission must ensure that that advice has been obtained before granting it. The Code presents this as a safeguard for the Investigatory Powers Commissioner, mitigating the scope for inappropriate use of the powers.",
+              "sources": [
+                {
+                  "id": "cop",
+                  "locator": "Paras 3.9–3.11, 9.1–9.4"
+                },
+                {
+                  "id": "cop-page",
+                  "locator": "Revised code in force 15 August 2018"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mckenzie",
+      "title": "What McKenzie actually held",
+      "intro": "McKenzie is a legally privileged-material case about seized and produced devices. It is not a RIPA section 49 case, and it did not establish a right to an independent technical examination.",
+      "entries": [
+        {
+          "id": "mckenzie-facts",
+          "title": "The claim that was made",
+          "kind": "Judgment (Divisional Court)",
+          "paragraphs": [
+            {
+              "text": "In R (McKenzie) v Director of the Serious Fraud Office, decided by the Divisional Court (Burnett LJ and Irwin J) on 27 January 2016, the claimant challenged the Serious Fraud Office’s Operational Handbook procedure for dealing with material potentially subject to legal professional privilege embedded in electronic devices seized under statutory powers, or produced in response to a notice. Devices had been seized from the claimant after his arrest, under section 54 of the Police and Criminal Evidence Act 1984, and further items had been produced under a notice pursuant to section 2(3) of the Criminal Justice Act 1987. The court noted that, even if privilege had been suspected at the point of seizure, seizure could have been authorised by section 51 of the Criminal Justice and Police Act 2001 because it would not have been practicable to separate privileged from non-privileged material on the devices.",
+              "sources": [
+                {
+                  "id": "mckenzie",
+                  "locator": "Paras 1, 5–6"
+                },
+                {
+                  "id": "pace54",
+                  "locator": "Section 54"
+                },
+                {
+                  "id": "cja87s2",
+                  "locator": "Section 2(3)"
+                },
+                {
+                  "id": "cjpa51",
+                  "locator": "Section 51"
+                }
+              ]
+            },
+            {
+              "text": "The complaint was that the SFO used in-house technical staff to run search terms, supplied by the owners of the devices, in order to isolate potential privileged material for later review by independent counsel. The claimant submitted that this initial exercise should be contracted out to independent IT specialists; that, if privilege was suspected at seizure, no copy should be made by the seizing body until the devices had been processed by those specialists; and that, if a copy had already been made, it should be deleted by outside contractors. The question, as the court framed it, was “whether, as a matter of law, the process for isolating files that may contain LPP material into an electronic folder for review by an independent lawyer must itself be carried out by individuals who are independent of the seizing body.”",
+              "sources": [
+                {
+                  "id": "mckenzie",
+                  "locator": "Paras 2–4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mckenzie-holding",
+          "title": "The holding",
+          "kind": "Judgment (Divisional Court)",
+          "paragraphs": [
+            {
+              "text": "Burnett LJ held that a seizing authority “has a duty to devise and operate a system to isolate potential LPP material from bulk material lawfully in its possession, which can reasonably be expected to ensure that such material will not be read by members of the investigative team before it has been reviewed by an independent lawyer to establish whether privilege exists.” The court rejected the argument that the preliminary electronic or manual sift must be outsourced. It also rejected the idea that the “no real risk” test from Prince Jefri Bolkiah v KPMG, developed for solicitors acting against former clients, applied in the same way to a public body lawfully in possession of material in a criminal investigation. Permission to apply for judicial review was granted; the claim was dismissed. Irwin J agreed.",
+              "sources": [
+                {
+                  "id": "mckenzie",
+                  "locator": "Paras 31–35, 41–42"
+                }
+              ]
+            },
+            {
+              "text": "McKenzie therefore recognises a legal requirement of safeguards: independent lawyer review of potentially privileged material, and a system reasonably expected to keep that material from investigators until that review is done. It does not require external technical specialists to carry out the preliminary isolation, and it does not speak to section 49 notices, encryption keys, or a general right to insist on independent forensic examination of devices. The “broader safeguards” question posed where institutional impartiality itself is contested is a question this page asks; it is not a question McKenzie answered.",
+              "sources": [
+                {
+                  "id": "mckenzie",
+                  "locator": "Paras 4, 34, 41"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "self-incrimination",
+      "title": "Section 49, section 53 and the privilege against self-incrimination",
+      "intro": "The leading appellate cases treat any engagement of the privilege as limited, and the statutory scheme as a proportionate interference.",
+      "entries": [
+        {
+          "id": "rvsa-entry",
+          "title": "R v S and A",
+          "kind": "Judgment (Court of Appeal, Criminal Division)",
+          "paragraphs": [
+            {
+              "text": "In R v S and A [2008] EWCA Crim 2177 the Court of Appeal (Criminal Division) dismissed appeals against a Crown Court refusal to stay counts alleging offences under section 53. The appellants had not complied with notices requiring disclosure of keys to encrypted files. Their case was that the notices were incompatible with the privilege against self-incrimination and with article 6 of the European Convention on Human Rights.",
+              "sources": [
+                {
+                  "id": "rvsa",
+                  "locator": "Paras 1, 5, 9"
+                }
+              ]
+            },
+            {
+              "text": "The court held that a key, like the data itself, exists independently of the suspect’s “will,” in the way a key to a locked drawer does. The privilege against self-incrimination “may be engaged by a requirement of disclosure of knowledge of the means of access to protected data under compulsion of law,” but “the extent to which the privilege against self-incrimination may be engaged is indeed very limited.” If the privilege was engaged at all, the interference was proportionate and permissible: the material was already lawfully in the hands of the police; the objective was to make unreadable material readable; the requirement was subject to a proportionality test and judicial oversight; and a trial judge retained the power under section 78 of the Police and Criminal Evidence Act 1984 to exclude evidence of the underlying material, of the key, or of the defendant’s knowledge of the key. The court saw no ground for staying the section 53 prosecution as an abuse of process.",
+              "sources": [
+                {
+                  "id": "rvsa",
+                  "locator": "Paras 20, 24–26"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "andrews-entry",
+          "title": "Greater Manchester Police v Andrews",
+          "kind": "Judgment (Divisional Court)",
+          "paragraphs": [
+            {
+              "text": "Greater Manchester Police v Andrews [2011] EWHC 1966 (Admin) was an appeal by case stated against a Circuit judge’s refusal of permission to serve a section 49 notice. McCombe J, with whom Sir Anthony May P agreed, held that the privilege against self-incrimination may be engaged, and may arise at the permission stage, but that, as in S and A, any engagement was very limited and the interference was “entirely proportionate to the public interest within the meaning of section 49(2)(c).” Permission to serve the notice should have been granted, and the case was sent back to the Crown Court for that permission to be given. The judgment is authority that the Schedule 2 permission stage is a real judicial decision, at which privilege can be considered, not a rubber stamp. It is also authority that, on the facts of that case, privilege was not a sufficient reason to refuse permission.",
+              "sources": [
+                {
+                  "id": "andrews",
+                  "locator": "Paras 1, 23–27"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seize-and-sift",
+      "title": "Seize-and-sift, privilege reviews and the Law Commission",
+      "intro": "A neighbouring body of law already uses independent lawyers to protect privilege, and already contemplates judicial resolution of disputes about how electronic material is examined. It has not created the right this page is discussing.",
+      "entries": [
+        {
+          "id": "cjpa-entry",
+          "title": "The 2001 Act: seize now, separate later",
+          "kind": "Statute and judgment",
+          "paragraphs": [
+            {
+              "text": "Sections 50 and 51 of the Criminal Justice and Police Act 2001 confer additional powers to seize material from premises or from the person where it is not reasonably practicable to determine or to separate, on the spot, material that may be seized from material that may not — including legally privileged, excluded or special-procedure material, or material falling outside a warrant. Section 54 requires the return of items that the seizing officer has reasonable grounds to believe to be legally privileged, subject to tightly drawn exceptions. Section 59 provides for an application to the appropriate judicial authority, in practice often the Crown Court, in respect of the return or retention of seized property. McKenzie read this scheme as a detailed code for later identification of material, including privileged material, that must be returned, and as offering “no support for the proposition… that the preliminary sifting… should be outsourced.”",
+              "sources": [
+                {
+                  "id": "cjpa50",
+                  "locator": "Section 50"
+                },
+                {
+                  "id": "cjpa51",
+                  "locator": "Section 51"
+                },
+                {
+                  "id": "cjpa54",
+                  "locator": "Section 54"
+                },
+                {
+                  "id": "cjpa59",
+                  "locator": "Section 59"
+                },
+                {
+                  "id": "mckenzie",
+                  "locator": "Paras 6, 27–28"
+                }
+              ]
+            },
+            {
+              "text": "In practice, investigating authorities commonly use independent counsel — lawyers who are not part of the investigative team — to review material isolated as potentially privileged and to decide whether privilege applies. McKenzie treats that independent legal review as a legal requirement, while holding that the earlier electronic isolation need not itself be done by third-party technicians. The proposal on this page would go further than that practice: it would put the forensic examination itself in independent hands, and not only the privilege decision. That further step is the proposal, not the present law.",
+              "sources": [
+                {
+                  "id": "mckenzie",
+                  "locator": "Paras 2, 34, 41"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lawcom-entry",
+          "title": "The Law Commission’s search-warrants recommendations",
+          "kind": "Law reform report",
+          "paragraphs": [
+            {
+              "text": "In Search Warrants (Law Com No 396, 7 October 2020) the Law Commission recommended a new statutory regime governing the treatment of electronic material seized or produced following execution of a search warrant. Among the recommended duties were the provision of examination protocols to a person with an interest in the property, the return of devices as soon as reasonably practicable, and a right for an interested person to apply to the Crown Court for a judge to approve of, or adjudicate on, disputes about the way in which the investigator intends to examine the material. It also recommended that the procedure for instructing independent counsel or other experts to resolve issues of legal privilege be dealt with in a new code of practice.",
+              "sources": [
+                {
+                  "id": "lawcom396",
+                  "locator": "Recommendations 41, 54, 57, 58 and 61; paras 11.35, 17.74, 17.101, 17.110, 17.133"
+                },
+                {
+                  "id": "lawcom-page",
+                  "locator": "Project page, report published 7 October 2020"
+                }
+              ]
+            },
+            {
+              "text": "On passwords, the Commission did not claim to have settled the law of compelled disclosure. Recommendation 52 was that the Government “considers the desirability of amending the law governing the power to compel the production of passwords and other access information with the aim of making the law clearer and more effective,” including consideration of an integrated power as part of search-warrant regimes. Those recommendations remain proposals. They have not been enacted as a package, and they do not themselves confer a right to insist on independent forensic examination in place of a section 49 notice. They do show that judicial supervision of how electronic material is examined, and a clearer law of compelled access, are already live questions in official law-reform work.",
+              "sources": [
+                {
+                  "id": "lawcom396",
+                  "locator": "Recommendation 52; para 16.222"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "proposed-protocol",
+      "title": "A proposed independent forensic examination protocol",
+      "intro": "A proposal for how cooperation could be structured. It is not a procedure a person can currently insist upon in place of a valid notice.",
+      "entries": [
+        {
+          "id": "protocol-table",
+          "title": "Six steps",
+          "kind": "Reform proposal — not current law",
+          "paragraphs": [
+            {
+              "text": "The protocol is designed to meet the legitimate investigative objective — obtaining the protected information in an intelligible form, with its integrity intact, and without exposing privileged material to investigators — without requiring the person concerned to grant the investigating authority unrestricted voluntary access. For the proposal to operate in a particular case, the notice would have to specify the independent examiner as the recipient, or a court would have to so order, or the law would have to be changed. A secrecy requirement under section 54 may also prevent the person served from recruiting an examiner unless that is permitted. Until one of those things happens, declining to make the disclosure required by a valid notice remains an offence under section 53, whatever alternative is offered.",
+              "sources": [
+                {
+                  "id": "ripa49",
+                  "locator": "Section 49(4) and (8)"
+                },
+                {
+                  "id": "ripa53",
+                  "locator": "Section 53(1)"
+                },
+                {
+                  "id": "ripa54",
+                  "locator": "Section 54"
+                },
+                {
+                  "id": "mckenzie",
+                  "locator": "Paras 34, 41"
+                },
+                {
+                  "id": "lawcom396",
+                  "locator": "Recommendation 61"
+                }
+              ]
+            }
+          ],
+          "table": {
+            "caption": "The proposed protocol, and the legal constraint that sits beside each step",
+            "columns": [
+              "Step",
+              "What is proposed",
+              "The present legal constraint"
+            ],
+            "rows": [
+              [
+                "1. Preservation",
+                "Electronic evidence is preserved, so that nothing of investigative value is lost",
+                "A seizing authority may already image or copy devices under existing seizure powers; preservation does not, by itself, discharge a disclosure notice"
+              ],
+              [
+                "2. Independent examiner",
+                "Examination is carried out by an accredited independent forensic provider",
+                "Section 49(8)(b) can name another recipient only if the notice does so; McKenzie does not require external technicians even for a privilege sift"
+              ],
+              [
+                "3. Verifiable integrity",
+                "Integrity is recorded in a cryptographically verifiable way, for example by hashing",
+                "Nothing in Part III requires this method, and nothing forbids it if the authority agrees or a court so orders"
+              ],
+              [
+                "4. Privilege protection",
+                "Legally privileged material is protected independently of the investigative team",
+                "McKenzie already requires independent lawyer review and a system reasonably expected to keep privilege from investigators"
+              ],
+              [
+                "5. Authorised scope",
+                "Disclosure is confined to the legally authorised scope of the investigation",
+                "A notice must describe the protected information and the disclosure required; it is the notice, not the recipient, that sets that scope"
+              ],
+              [
+                "6. Judicial resolution",
+                "Disputed disclosure is resolved by a court",
+                "Schedule 2 already requires judicial permission in the ordinary case; the Law Commission has recommended Crown Court adjudication of examination disputes, but that recommendation is not in force"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "unresolved-question",
+      "title": "The unresolved legal question",
+      "intro": "Where an independent examination can achieve the same legitimate objective, is compulsory direct disclosure to the investigating authority necessary and proportionate?",
+      "entries": [
+        {
+          "id": "the-question-stated",
+          "title": "Necessity, proportionality and article 8",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "Article 8 of the European Convention on Human Rights, given domestic effect by Schedule 1 to the Human Rights Act 1998, protects the right to respect for private and family life, home and correspondence. Interferences must be in accordance with the law and necessary in a democratic society in the interests of, among other things, national security, public safety, or the prevention of disorder or crime. Section 49 already translates part of that structure into express statutory conditions: the notice must be necessary on specified grounds, proportionate to what is sought to be achieved, and not reasonably dispensable because the official can obtain the information in intelligible form some other way.",
+              "sources": [
+                {
+                  "id": "hra",
+                  "locator": "Schedule 1, Article 8"
+                },
+                {
+                  "id": "ripa49",
+                  "locator": "Section 49(2)(b)–(d)"
+                }
+              ]
+            },
+            {
+              "text": "The open question is whether, if an independent examination can in fact achieve the same legitimate objective, compulsory direct disclosure to the investigating authority remains necessary and proportionate. Section 49(2)(d) is the sharpest statutory hook: the official must believe, on reasonable grounds, that it is not reasonably practicable for the person with the appropriate permission to obtain the protected information in an intelligible form without giving a notice. The test is framed from the official’s point of view, not the recipient’s. An offer of independent examination does not automatically mean that the official can obtain the information without a notice, or that a notice already given is invalid. But if, in a particular case, a court were satisfied that a workable independent route would give the official the intelligible information, the statutory conditions — and article 8 — would at least have to be considered against that fact.",
+              "sources": [
+                {
+                  "id": "ripa49",
+                  "locator": "Section 49(2)(c)–(d)"
+                },
+                {
+                  "id": "hra",
+                  "locator": "Schedule 1, Article 8"
+                }
+              ]
+            },
+            {
+              "text": "There are competing considerations, and this page does not pretend to settle them. On one side: the public interest in investigating crime and protecting national security; the official need to control evidential continuity; the risk that a privately chosen examiner is not in fact independent; and the Court of Appeal’s conclusion that the existing scheme, with judicial permission and a proportionality test, is a fair and proportionate response to encryption. On the other: the Code’s own requirement that the conditions of compliance be reasonable and practicable, and its encouragement to agree the manner of disclosure; the Law Commission’s later recommendation of judicial adjudication of examination disputes; and the Tribunal’s position that respect for the law does not require unconditional trust in the enforcement apparatus. Those are reasons to ask the question. They are not a holding that the question has already been answered in the recipient’s favour.",
+              "sources": [
+                {
+                  "id": "rvsa",
+                  "locator": "Para 25"
+                },
+                {
+                  "id": "cop",
+                  "locator": "Para 4.19"
+                },
+                {
+                  "id": "lawcom396",
+                  "locator": "Recommendation 61"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "declaration",
+      "title": "Declaration of principle",
+      "intro": "The Independent Tribunal’s stated position, in the terms set out by Mars Robertson. It is a declaration of principle, not a statement of the present law.",
+      "entries": [
+        {
+          "id": "declaration-text",
+          "title": "The Tribunal’s position",
+          "kind": "Stated position — not a finding of law",
+          "paragraphs": [
+            {
+              "text": "I recognise the principle of the rule of law. I do not extend unconditional trust to institutions which I consider part of a complicit system. I am willing to cooperate through independent, transparent and legally supervised procedures. I withhold voluntary consent to cooperation on the investigating authority’s own terms. Respect for the law does not require unconditional trust in its enforcement apparatus.",
+              "sources": [
+                {
+                  "id": "ripa49",
+                  "locator": "The statutory scheme to which this position is a response"
+                }
+              ]
+            },
+            {
+              "text": "That is the Independent Tribunal’s stated position. It is offered as a principle for the terms of cooperation, and as the framing of the reform proposal on this page: independent forensic investigation, not a status of victim in the system. It does not authorise anyone to treat a valid section 49 notice as optional.",
+              "sources": [
+                {
+                  "id": "ripa53",
+                  "locator": "Section 53(1)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oversight",
+      "title": "Oversight and what the published figures show",
+      "intro": "The Investigatory Powers Commissioner oversees the use of Part III. Published counts of section 49 activity are available for some earlier years and were not found in the same form in the most recent reports.",
+      "entries": [
+        {
+          "id": "ipco-figures",
+          "title": "What IPCO has published",
+          "kind": "Statutory annual reports",
+          "paragraphs": [
+            {
+              "text": "The Investigatory Powers Commissioner keeps the exercise of Part III powers under review. In the 2017 annual report, IPCO recorded that 108 applications were received by NTAC, of which two were declined and the rest granted, and that no section 49 notices were issued in relation to interception warrants during 2017. The Commissioner reported that the notices typically related to post-arrest examination of devices, for example mobile telephones, when a password was sought from a suspect, frequently in investigations into the supply of illicit drugs or child sexual exploitation; that the applications were normally straightforward; and that, overall, they were found to be justified and compliant, “undoubtedly” reflecting the need to obtain judicial approval and to seek guidance from NTAC.",
+              "sources": [
+                {
+                  "id": "ipco2017",
+                  "locator": "Paras 6.5–6.10"
+                },
+                {
+                  "id": "ipco-reports",
+                  "locator": "Official collection of annual reports"
+                }
+              ]
+            },
+            {
+              "text": "The 2018 annual report said that use of the powers was infrequent, with 66 approvals granted in 2018, and repeated that NTAC is the lead national authority and that approval must be granted by NTAC to a law-enforcement agency seeking to exercise the powers. In the annual reports for 2023, 2024 and 2025 we did not find a published table or paragraph giving a comparable count of NTAC applications, approvals or section 49 notices. That is a gap in the published record, not a finding that the power has fallen out of use. The 2023 report did record a serious-error investigation after Home Office Immigration Enforcement reported errors in compliance with equipment interference and the investigation of protected electronic information relating to devices seized under a blanket, unpublished seizure policy later accepted to have been unlawful. That episode is not a section 49 case, but it illustrates why section 49(1) and paragraph 9.4 of the Code insist on lawful possession as a condition of any notice.",
+              "sources": [
+                {
+                  "id": "ipco2018",
+                  "locator": "Para 11.70"
+                },
+                {
+                  "id": "ipco2023",
+                  "locator": "Paras 13.22–13.24"
+                },
+                {
+                  "id": "ipco-reports",
+                  "locator": "Annual reports for 2023, 2024 and 2025"
+                },
+                {
+                  "id": "cop",
+                  "locator": "Para 9.4"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "where-this-sits",
+      "title": "Where this sits on this site",
+      "intro": "Related studies that look at institutional trust, judicial gatekeeping and the reporting of live cases.",
+      "entries": [
+        {
+          "id": "cross-references",
+          "title": "Related pages",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "This study sits in The Judiciary on Trial because it is about who decides the terms of cooperation with the courts and the investigating state, and about the limits of judicial permission. Could, Not Would asks who decides whether a defence reaches the jury: another first-instance decision by a judge, with appeal as the correction. Judge in Your Own Cause asks who decides whether a judge is biased: the same gatekeeping pattern, applied to the decision-maker. Who is watching the watchdogs asks who investigates institutions that investigate others. Frameworks of truth asks what the system rewards when it constructs an official point of view.",
+              "sources": [
+                {
+                  "id": "andrews",
+                  "locator": "Paras 23–27, on the reality of the permission decision"
+                }
+              ],
+              "links": [
+                {
+                  "text": "The Judiciary on Trial",
+                  "url": "https://independenttribunal.org/judicial-system/"
+                },
+                {
+                  "text": "Could, Not Would",
+                  "url": "https://independenttribunal.org/research/who-decides-the-defence/"
+                },
+                {
+                  "text": "Judge in Your Own Cause",
+                  "url": "https://independenttribunal.org/research/judge-in-your-own-cause/"
+                },
+                {
+                  "text": "Who is watching the watchdogs",
+                  "url": "https://independenttribunal.org/research/who-is-watching-the-watchdogs/"
+                },
+                {
+                  "text": "Frameworks of truth",
+                  "url": "https://independenttribunal.org/research/frameworks-of-truth/"
+                }
+              ]
+            },
+            {
+              "text": "The Speech offences register records, as a matter of public court reporting, a live case in which a count of failing to comply with a section 49 notice has been reported among other charges. This page is the fuller statutory study; it does not discuss the merits of that case, or of any other live case. What we can say, and what we can’t: reporting a live trial sets out the reporting limits that apply while proceedings are active.",
+              "sources": [
+                {
+                  "id": "ripa53",
+                  "locator": "Section 53(1)"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Speech offences",
+                  "url": "https://independenttribunal.org/research/speech-offences/"
+                },
+                {
+                  "text": "What we can say, and what we can’t: reporting a live trial",
+                  "url": "https://independenttribunal.org/research/reporting-limits/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Limits of this review",
+      "intro": "What this page has not seen, what it cannot say, and the warning that matters most.",
+      "entries": [
+        {
+          "id": "not-legal-advice",
+          "title": "Not legal advice, and not an existing right",
+          "kind": "Coverage limitation",
+          "paragraphs": [
+            {
+              "text": "This page is a legal study and a reform proposal. It is not legal advice. It does not tell anyone how to respond to a section 49 notice, whether to refuse voluntary access, or how to instruct an examiner. Anyone served with a notice, or who thinks they may be, should take advice from a qualified criminal lawyer. Knowingly failing to comply with a valid notice is a criminal offence. Neither section 49(8)(b) nor McKenzie gives a unilateral right to substitute an independent examiner or to disregard a valid notice.",
+              "sources": []
+            }
+          ]
+        },
+        {
+          "id": "what-was-not-seen",
+          "title": "What has not been seen",
+          "kind": "Coverage limitation",
+          "paragraphs": [
+            {
+              "text": "McKenzie was read from the BAILII HTML text; we did not find the case in the National Archives Find Case Law collection. R v S and A was likewise read from BAILII. We have not read any individual section 49 notice, any NTAC advice file, or any Circuit judge’s permission ruling. We have not independently retrieved the official text of a later Court of Appeal sentencing case sometimes cited in secondary literature as R v Padellec, and we therefore make no finding about it. Published IPCO counts of NTAC applications or section 49 notices were found for 2017 and 2018; equivalent counts were not found in the 2023, 2024 or 2025 annual reports, and this page does not infer a figure where none was published. Nothing here finds that any notice in any particular case was invalid, or that any person was justified in not complying with one.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ripa49",
+      "title": "Regulation of Investigatory Powers Act 2000, section 49 (notices requiring disclosure)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/23/section/49",
+      "checked": "2026-11-30",
+      "date": "2000-07-28"
+    },
+    {
+      "id": "ripa56",
+      "title": "Regulation of Investigatory Powers Act 2000, section 56 (interpretation of Part III)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/23/section/56",
+      "checked": "2026-11-30",
+      "date": "2000-07-28"
+    },
+    {
+      "id": "ripa53",
+      "title": "Regulation of Investigatory Powers Act 2000, section 53 (failure to comply with a notice)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/23/section/53",
+      "checked": "2026-11-30",
+      "date": "2000-07-28"
+    },
+    {
+      "id": "mckenzie",
+      "title": "R (McKenzie) v Director of the Serious Fraud Office [2016] EWHC 102 (Admin), [2016] 1 WLR 1308",
+      "publisher": "BAILII",
+      "type": "Judgment (Divisional Court)",
+      "url": "https://www.bailii.org/ew/cases/EWHC/Admin/2016/102.html",
+      "checked": "2026-11-30",
+      "date": "2016-01-27"
+    },
+    {
+      "id": "cop",
+      "title": "Investigation of Protected Electronic Information: Revised Code of Practice (in force 15 August 2018)",
+      "publisher": "Home Office / GOV.UK",
+      "type": "Statutory code of practice",
+      "url": "https://assets.publishing.service.gov.uk/media/5ba378d540f0b605084c94cf/RIPA_Part_III_Code_of_Practice.pdf",
+      "checked": "2026-11-30",
+      "date": "2018-08-15"
+    },
+    {
+      "id": "sch2",
+      "title": "Regulation of Investigatory Powers Act 2000, Schedule 2 (persons having the appropriate permission)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/23/schedule/2",
+      "checked": "2026-11-30",
+      "date": "2000-07-28"
+    },
+    {
+      "id": "ripa50",
+      "title": "Regulation of Investigatory Powers Act 2000, section 50 (effect of a notice imposing a disclosure requirement)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/23/section/50",
+      "checked": "2026-11-30",
+      "date": "2000-07-28"
+    },
+    {
+      "id": "ripa51",
+      "title": "Regulation of Investigatory Powers Act 2000, section 51 (cases in which a key is required)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/23/section/51",
+      "checked": "2026-11-30",
+      "date": "2000-07-28"
+    },
+    {
+      "id": "ta2006s15",
+      "title": "Terrorism Act 2006, section 15 (maximum term for a section 53 offence in a national-security case)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/11/section/15",
+      "checked": "2026-11-30",
+      "date": "2006-03-30"
+    },
+    {
+      "id": "pca2009s26",
+      "title": "Policing and Crime Act 2009, section 26 (five-year maximum in a child-indecency case)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2009/26/section/26",
+      "checked": "2026-11-30",
+      "date": "2009-11-12"
+    },
+    {
+      "id": "ripa54",
+      "title": "Regulation of Investigatory Powers Act 2000, section 54 (tipping-off)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/23/section/54",
+      "checked": "2026-11-30",
+      "date": "2000-07-28"
+    },
+    {
+      "id": "cop-page",
+      "title": "Code of practice for investigation of protected electronic information (collection page)",
+      "publisher": "GOV.UK",
+      "type": "Official publication page",
+      "url": "https://www.gov.uk/government/publications/code-of-practice-for-investigation-of-protected-electronic-information",
+      "checked": "2026-11-30",
+      "date": "2018-08-15"
+    },
+    {
+      "id": "pace54",
+      "title": "Police and Criminal Evidence Act 1984, section 54 (searches of detained persons)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1984/60/section/54",
+      "checked": "2026-11-30",
+      "date": "1984-10-31"
+    },
+    {
+      "id": "cja87s2",
+      "title": "Criminal Justice Act 1987, section 2 (SFO investigation powers, including production notices)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1987/38/section/2",
+      "checked": "2026-11-30",
+      "date": "1987-05-15"
+    },
+    {
+      "id": "cjpa51",
+      "title": "Criminal Justice and Police Act 2001, section 51 (additional powers of seizure from the person)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2001/16/section/51",
+      "checked": "2026-11-30",
+      "date": "2001-05-11"
+    },
+    {
+      "id": "rvsa",
+      "title": "R v S and A [2008] EWCA Crim 2177",
+      "publisher": "BAILII",
+      "type": "Judgment (Court of Appeal, Criminal Division)",
+      "url": "https://www.bailii.org/ew/cases/EWCA/Crim/2008/2177.html",
+      "checked": "2026-11-30",
+      "date": "2008-10-09"
+    },
+    {
+      "id": "andrews",
+      "title": "Greater Manchester Police v Andrews [2011] EWHC 1966 (Admin)",
+      "publisher": "The National Archives (Find Case Law)",
+      "type": "Judgment (Divisional Court)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2011/1966",
+      "checked": "2026-11-30",
+      "date": "2011-05-23"
+    },
+    {
+      "id": "cjpa50",
+      "title": "Criminal Justice and Police Act 2001, section 50 (additional powers of seizure from premises)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2001/16/section/50",
+      "checked": "2026-11-30",
+      "date": "2001-05-11"
+    },
+    {
+      "id": "cjpa54",
+      "title": "Criminal Justice and Police Act 2001, section 54 (obligation to return legally privileged items)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2001/16/section/54",
+      "checked": "2026-11-30",
+      "date": "2001-05-11"
+    },
+    {
+      "id": "cjpa59",
+      "title": "Criminal Justice and Police Act 2001, section 59 (application to the appropriate judicial authority for return or retention)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2001/16/section/59",
+      "checked": "2026-11-30",
+      "date": "2001-05-11"
+    },
+    {
+      "id": "lawcom396",
+      "title": "Law Commission, Search Warrants (Law Com No 396, 7 October 2020)",
+      "publisher": "Law Commission / GOV.UK",
+      "type": "Law reform report",
+      "url": "https://assets.publishing.service.gov.uk/media/5fd0f0d3e90e07562e8fef4f/Search-warrants-report.pdf",
+      "checked": "2026-11-30",
+      "date": "2020-10-07"
+    },
+    {
+      "id": "lawcom-page",
+      "title": "Law Commission, Search warrants (project page)",
+      "publisher": "Law Commission",
+      "type": "Official project page",
+      "url": "https://lawcom.gov.uk/project/search-warrants/",
+      "checked": "2026-11-30",
+      "date": "2020-10-07"
+    },
+    {
+      "id": "hra",
+      "title": "Human Rights Act 1998, Schedule 1, Article 8 (right to respect for private and family life)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1998/42/schedule/1",
+      "checked": "2026-11-30",
+      "date": "1998-11-09"
+    },
+    {
+      "id": "ipco2017",
+      "title": "Annual Report of the Investigatory Powers Commissioner 2017 (HC 1780)",
+      "publisher": "Investigatory Powers Commissioner’s Office",
+      "type": "Statutory annual report",
+      "url": "https://ipco-wpmedia-prod-s3.s3.eu-west-2.amazonaws.com/IPCO-Annual-Report-2017-Web-Accessible-Version-20190131.pdf",
+      "checked": "2026-11-30",
+      "date": "2019-01-31"
+    },
+    {
+      "id": "ipco-reports",
+      "title": "IPCO, Annual Reports (official collection page)",
+      "publisher": "Investigatory Powers Commissioner’s Office",
+      "type": "Official publication page",
+      "url": "https://www.ipco.org.uk/publications/annual-reports/",
+      "checked": "2026-11-30"
+    },
+    {
+      "id": "ipco2018",
+      "title": "Annual Report of the Investigatory Powers Commissioner 2018",
+      "publisher": "Investigatory Powers Commissioner’s Office",
+      "type": "Statutory annual report",
+      "url": "https://ipco-wpmedia-prod-s3.s3.eu-west-2.amazonaws.com/IPCO-Annual-Report-2018-final.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "id": "ipco2023",
+      "title": "Annual Report of the Investigatory Powers Commissioner 2023 (HC 603)",
+      "publisher": "Investigatory Powers Commissioner’s Office",
+      "type": "Statutory annual report",
+      "url": "https://ipco-wpmedia-prod-s3.s3.eu-west-2.amazonaws.com/E03270100-HC_603-IPCO-Annual-Report-2023-Web_Accessible.pdf",
+      "checked": "2026-11-30",
+      "date": "2025-05-22"
+    }
+  ]
+}

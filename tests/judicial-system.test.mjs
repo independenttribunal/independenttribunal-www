@@ -17,6 +17,7 @@ const chapterHrefs = [
   "/research/hypothetical-reader/",
   "/research/collateral-purpose/",
   "/research/frameworks-of-truth/",
+  "/research/ripa-2000-independent-disclosure/",
 ];
 
 test("the Judiciary on Trial category groups the structural court studies and is in the nav", async () => {
@@ -27,7 +28,7 @@ test("the Judiciary on Trial category groups the structural court studies and is
   assert.match(c.lede, /gatekeeper/);
   assert.match(c.intro, /Independent Tribunal’s position/);
   assert.match(c.intro, /collapsing under the weight of its own design/);
-  assert.equal(c.chapters.length, 10);
+  assert.equal(c.chapters.length, 11);
   assert.deepEqual(c.chapters.map((ch) => ch.href), chapterHrefs);
   assert.ok(c.related.some((l) => l.href === "/speech-offences/"));
   assert.ok(c.related.some((l) => l.href === "/research/"));
@@ -44,7 +45,7 @@ test("the Judiciary on Trial category groups the structural court studies and is
 
   assert.ok((await read("public/sitemap.xml")).includes("https://independenttribunal.org/judicial-system/"));
   assert.ok((await read("public/llms.txt")).includes("[The Judiciary on Trial](https://independenttribunal.org/judicial-system/)"));
-  assert.equal((await json("public/data/categories/judicial-system.json")).chapters.length, 10);
+  assert.equal((await json("public/data/categories/judicial-system.json")).chapters.length, 11);
   assert.ok((await json("data/navigation.json")).links.some((l) => l.href === "/judicial-system/" && l.label === "Judiciary on trial"));
   const headerHasNav = html.includes('href="/judicial-system/"');
   assert.ok(headerHasNav, "category page header should include its own nav link");
