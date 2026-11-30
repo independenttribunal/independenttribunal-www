@@ -26,6 +26,12 @@ test("the Thames Water study keeps findings, allegations and commentary apart", 
   assert.match(text("release"), /no reason to conclude there had been any breach of duty/);
   assert.match(p.status_note, /no person or company named here has been convicted of fraud/);
   assert.match(text("status"), /do not themselves provide the extra £2\.4bn/);
+  assert.equal(p.sections.find((s) => s.id === "now").entries[0].id, "golden-share");
+  assert.match(text("golden-share"), /golden share/);
+  assert.match(text("golden-share"), /London & Valley Water/);
+  assert.match(text("golden-share"), /not a record of a deal that has been lodged or accepted/);
+  assert.match(text("golden-share"), /london\.conversation/);
+  assert.match(entries.get("golden-share").kind, /not a confirmed filing/);
   // The "dreadful results" remark is the judge's, and Macquarie's reply stays on the page.
   assert.match(text("sick"), /Judge Sheridan said/);
   assert.match(text("macquarie"), /£879m in dividends/);

@@ -3,11 +3,11 @@
   "category": "legal-study",
   "title": "Thames Water: a marvel of financial engineering",
   "subtitle": "Everyone needs water, nobody can switch network, and it began in 1989 with no debt. It now owes about £20bn and paid interest equal to about 22p of every £1 of revenue last year. Here is how that happened, in plain English.",
-  "summary": "This page starts with the story in plain English: the rivers, the money and who was meant to stop it. A monopoly with one of the most predictable incomes in Britain ended up with debt of about 86% of its regulated value, on a one-star environmental rating, kept alive by emergency loans. A Commons committee blames “financial engineering and mismanagement”. The fuller record follows: the 178-page High Court judgment, the company’s criminal record, why no executive has been jailed, and who regulates the regulators.",
-  "scope": "England · Thames Water’s finances, regulation, pollution record and restructuring, and the legal routes to accountability, as at 30 October 2026. Contains marked commentary.",
-  "status_note": "Judgments, legislation, regulators’ decisions, the Commons committee report and the 2025/26 accounts were checked on 30 October 2026. Creditors approved the structure for a larger rescue facility on 30 October, but the extra money is not yet committed. Sections marked as our analysis are commentary, not findings. No individual named here has been convicted of any offence connected with these events, and no person or company named here has been convicted of fraud over the group’s finances. We welcome scrutiny, including from the National Audit Office. This is research, not legal or financial advice.",
+  "summary": "This page starts with the story in plain English: the rivers, the money and who was meant to stop it. A monopoly with one of the most predictable incomes in Britain ended up with debt of about 86% of its regulated value, on a one-star environmental rating, kept alive by emergency loans. A Commons committee blames “financial engineering and mismanagement”. The fuller record follows: the 178-page High Court judgment, the company’s criminal record, why no executive has been jailed, and who regulates the regulators. On 29 November 2026 the Guardian reported that the London & Valley Water creditor consortium was expected to offer the government a “golden share” in a revised rescue proposal; we have not found a company or government confirmation of that offer.",
+  "scope": "England · Thames Water’s finances, regulation, pollution record and restructuring, and the legal routes to accountability, as at 30 November 2026. Contains marked commentary.",
+  "status_note": "Judgments, legislation, regulators’ decisions, the Commons committee report and the 2025/26 accounts were checked on 30 October 2026. The 29 November 2026 reporting of a creditor “golden share” proposal was checked on 30 November 2026; in the sources we found that day, the offer had not been confirmed by the company or the government. Creditors approved the structure for a larger rescue facility on 30 October, but the extra money is not yet committed. Sections marked as our analysis are commentary, not findings. No individual named here has been convicted of any offence connected with these events, and no person or company named here has been convicted of fraud over the group’s finances. We welcome scrutiny, including from the National Audit Office. This is research, not legal or financial advice.",
   "jurisdiction": "England and Wales",
-  "checked": "2026-10-30",
+  "checked": "2026-11-30",
   "pinned": true,
   "tags": [
     "uk",
@@ -2429,9 +2429,75 @@
     },
     {
       "id": "now",
-      "title": "Where it stands on 30 October 2026",
+      "title": "Where it stands on 30 November 2026",
       "intro": "This section will date quickly. Everything here is as reported on the date shown.",
       "entries": [
+        {
+          "id": "golden-share",
+          "kind": "Published reporting — not a confirmed filing",
+          "title": "A reported “golden share” in a creditor rescue offer",
+          "paragraphs": [
+            {
+              "text": "On 29 November 2026 the Guardian reported, in an exclusive by Sarah Butler, that creditors in the London & Valley Water consortium were expected to offer the UK government a “golden share” in Thames Water, giving ministers influence over its future as part of a proposed “best and final” rescue package. The paper said the consortium was likely to file an enhanced deal as early as 30 November, and that the offer had first been reported by the Times. Writing on 30 November, we have not found a company, consortium or government confirmation that a revised offer was filed. This is press reporting of an expected proposal, not a record of a deal that has been lodged or accepted.",
+              "sources": [
+                {
+                  "id": "guardian-golden",
+                  "locator": "article"
+                }
+              ]
+            },
+            {
+              "text": "According to the Guardian, the improved offer was understood to include £10bn of new capital and a commitment to fund all “additional” improvements without taxpayer funding or increases in customer bills; an increase in the write-off of Thames’s main debts to about 35%, leaving about £11bn outstanding; a commitment not to pay a dividend for ten years, or until the company is relisted, which the paper said was not expected until the 2030s; a £75m fund to support lower bills for vulnerable households; and an increase of £300m, to £1bn, in a ringfenced fund for infrastructure and pollution. The paper said it was unclear exactly what powers a golden share — described as the first of its kind in the water sector — would offer, with the final terms up for negotiation. It said such shares have historically been used in privatisations, including of British Telecom and Rolls-Royce, to protect against hostile takeovers, and can also be used to veto the sale of certain assets or changes to a company’s constitution.",
+              "sources": [
+                {
+                  "id": "guardian-golden",
+                  "locator": "article"
+                }
+              ]
+            },
+            {
+              "text": "The Guardian identified the consortium as led by a group of US hedge funds, including Elliott Management and Silver Point Capital, and institutional investors including BlackRock and M&G. It did not mention KKR or CKI in this report. It said the latest offer followed two previous bids last year, and that a previous offer had been rejected earlier this year by the then environment secretary, Emma Reynolds, on the grounds that it would place an “undue burden” on consumers. A source close to the creditors told the paper there would be “significantly more pain taken by creditors than anticipated, much tougher assurances on fixing the company, and a more ambitious plan to get better outcomes for customers more quickly.” The paper said Prime Minister Andy Burnham was deciding whether to allow a creditor takeover, and was also considering nationalisation or another form of state control; that some Labour politicians and environmental campaigners have said he should put the company into special administration; and that he is thought to be open to a pragmatic solution, given the potential for drawn-out legal action if nationalisation were pursued. A Defra spokesperson said Thames “has been failing the public for a long time”, that the environment secretary had been clear that “nothing’s off the table when it comes to a solution that delivers for customers and the environment”, and that the government would “deliver a strengthened water bill to increase public control, deliver cleaner waters, fairer bills and stronger accountability.” The article did not report a decision by ministers or Ofwat on the latest offer.",
+              "sources": [
+                {
+                  "id": "guardian-golden",
+                  "locator": "article"
+                }
+              ]
+            },
+            {
+              "text": "The same article said creditors had, the previous week, proposed an interim deal to extend a 2027 debt deadline to March 2028, and that a High Court hearing on Friday 27 November had paved the way for a new injection of £2.4bn of emergency loans, on top of £3bn already provided, to buy time for a long-term deal that still needed sign-off from ministers and regulators. That should be read alongside the company’s own announcements, still set out below: on 30 October it said consents had set up the structure to raise a facility from £3bn to £5.4bn but “do not themselves provide the extra £2.4bn”; the 27 November hearing was the convening hearing for those maturity-extension plans. This reported golden-share package is a longer-term rescue proposal, not the interim extension itself.",
+              "sources": [
+                {
+                  "id": "guardian-golden",
+                  "locator": "article"
+                },
+                {
+                  "id": "tw-result",
+                  "locator": "announcement and footnote 1"
+                }
+              ]
+            },
+            {
+              "text": "An Instagram reel by the account london.conversation, commenting on the Guardian report, called the golden share a “symbolic victory” and a “Trojan horse”, and argued that such a share would typically let ministers veto hostile takeovers or constitutional changes while leaving the creditors’ position intact. The caption said the emergency loans keeping the company going were being provided by those same creditors, claimed a 9.75% interest rate on the loans, and said a 35% write-off could overstate the loss for investors who had bought the debt cheaply. Those are that account’s opinions, not findings of this page. We have not independently verified the interest figure from the loan documents, and we have not checked the further claims the caption makes about named investors and political connections.",
+              "sources": [
+                {
+                  "id": "london-conversation",
+                  "locator": "reel caption"
+                },
+                {
+                  "id": "guardian-golden",
+                  "locator": "article"
+                }
+              ],
+              "links": [
+                {
+                  "text": "An Instagram reel by the account london.conversation",
+                  "url": "https://www.instagram.com/reel/DgW6pj7OZlB/"
+                }
+              ]
+            }
+          ]
+        },
         {
           "id": "status",
           "title": "The latest position",
@@ -3410,6 +3476,23 @@
       "type": "Company disclosure",
       "url": "https://www.thameswater.co.uk/about-us/investors/debt-information/other-companies",
       "checked": "2026-10-31"
+    },
+    {
+      "id": "guardian-golden",
+      "title": "Thames Water creditors to offer UK government ‘golden share’ in rescue proposal",
+      "publisher": "The Guardian (Sarah Butler)",
+      "type": "article",
+      "date": "2026-11-29",
+      "url": "https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal",
+      "checked": "2026-11-30"
+    },
+    {
+      "id": "london-conversation",
+      "title": "Instagram reel commenting on the Thames Water golden-share report",
+      "publisher": "london.conversation",
+      "type": "Commentary",
+      "url": "https://www.instagram.com/reel/DgW6pj7OZlB/",
+      "checked": "2026-11-30"
     }
   ],
   "evidence_image": {
