@@ -1,7 +1,7 @@
 {
   "id": "jury-conscience",
   "order": 1,
-  "featured": true,
+  "featured": false,
   "title": "Jury conscience",
   "label": "Bushell's Case · 1670 → Webster · 2026",
   "jurisdiction": "England and Wales",
@@ -75,5 +75,10 @@
       "david-nixon-contempt-2023"
     ]
   },
-  "checked": "2026-10-19"
+  "checked": "2026-12-01",
+  "archived": true,
+  "superseded_by": {
+    "title": "Who Holds the Conscience of the Law? Jury Equity and Judicial Equity",
+    "href": "/research/who-holds-the-conscience/"
+  }
 }

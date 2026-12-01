@@ -127,7 +127,17 @@ test("publishes legal nuances as data and pages", async () => {
   }
   assert.equal(nuances.filter((n) => n.featured).length, 4, "homepage grid holds four");
   const jury = nuances.find((n) => n.id === "jury-conscience");
+  assert.equal(jury.archived, true);
+  assert.equal(jury.featured, false);
+  assert.equal(jury.superseded_by.href, "/research/who-holds-the-conscience/");
   assert.ok(jury.sources.some((s) => s.url.endsWith("/ewca/crim/2026/9")));
+  const juryPage = await read("nuances/jury-conscience/index.html");
+  assert.match(juryPage, /class="profile-archived"/);
+  assert.match(juryPage, /href="\/research\/who-holds-the-conscience\/"/);
+  assert.match(juryPage, /Who Holds the Conscience of the Law\?/);
+  const { tiles } = await json("data/tiles.json");
+  assert.equal(tiles.find((t) => t.id === "jury-conscience"), undefined, "archived nuance should not have a homepage tile");
+  assert.match(await read("nuances/index.html"), /id="archive"/);
   assert.match(await read("llms.txt"), /## Legal nuances\n/);
 });
 

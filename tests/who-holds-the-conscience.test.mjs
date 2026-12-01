@@ -23,6 +23,13 @@ test("who holds the conscience: jury equity, judicial equity, Thames Water test 
   assert.doesNotMatch(blob, /Review log|Corrections log|confirmed by/);
   assert.doesNotMatch(blob, /The table follows|table follows what happens/);
   assert.match(blob, /an established feature of our constitutional landscape/);
+  assert.match(blob, /William Penn and William Mead/);
+  assert.match(blob, /contra directionem Curiae in materia legis/);
+  assert.match(blob, /was not wrong in law/);
+  assert.match(blob, /are more questionable/);
+  assert.match(blob, /as a sound guide for the decision we have to take/);
+  assert.match(blob, /Part 10 of the Criminal Justice Act 2003/);
+  assert.match(blob, /archived at its original address/);
   assert.match(blob, /Chancellor’s foot/);
   assert.match(blob, /the rules of equity shall prevail/);
   assert.match(blob, /so closely connected with \[the plaintiff’s\] demands that it would be manifestly unjust/);
@@ -42,6 +49,8 @@ test("who holds the conscience: jury equity, judicial equity, Thames Water test 
 
   const sources = new Map(p.sources.map((s) => [s.id, s]));
   assert.equal(sources.get("warner").url, "https://caselaw.nationalarchives.gov.uk/ewhc/kb/2024/918");
+  assert.equal(sources.get("webster").url, "https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/9");
+  assert.equal(sources.get("cja-part10").url, "https://www.legislation.gov.uk/ukpga/2003/44/part/10");
   assert.equal(sources.get("sca49").url, "https://www.legislation.gov.uk/ukpga/1981/54/section/49");
   assert.equal(sources.get("wia18").url, "https://www.legislation.gov.uk/ukpga/1991/56/section/18");
   assert.equal(sources.get("geldof").url, "https://caselaw.nationalarchives.gov.uk/ewca/civ/2010/667");
@@ -54,6 +63,8 @@ test("who holds the conscience: jury equity, judicial equity, Thames Water test 
   for (const href of ["who-decides-the-defence", "acquittal-legal-certainty-paradox", "thames-water-legal-strategy"]) {
     assert.ok(html.includes(`href="/research/${href}/"`), href);
   }
+  assert.ok(html.includes('href="https://independenttribunal.org/nuances/jury-conscience/"'));
+  assert.match(html, /id="finality-and-retrials"/);
   const firstCitations = [...new Set([...html.matchAll(/aria-label="Source (\d+):/g)].map((m) => Number(m[1])))];
   assert.deepEqual(firstCitations, p.sources.map((_, i) => i + 1));
 

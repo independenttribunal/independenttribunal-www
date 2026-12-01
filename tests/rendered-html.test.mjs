@@ -45,7 +45,7 @@ test("server-renders the information hub homepage", async () => {
   assert.match(html, /Mental health in the UK/);
   assert.match(html, /Commentary/);
   assert.match(html, /href="\/research\/prairieland\/"/);
-  assert.match(html, /href="\/nuances\/jury-conscience\/"/);
+  assert.match(html, /href="\/research\/who-holds-the-conscience\/"/);
   assert.match(html, /href="\/independent-tribunals\/uyghur-tribunal\/"/);
   assert.match(html, /href="\/uk-timeline\/"/);
   for (const title of ["Terrorist connection add-on", "Proscription litigation", "The hunger strikes", "The definition of terrorism", "UK timeline"]) {
