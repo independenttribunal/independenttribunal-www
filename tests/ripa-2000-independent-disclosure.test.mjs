@@ -125,3 +125,14 @@ test("RIPA independent-disclosure study: proposal not a right, McKenzie and s.53
   const cat = await json("data/categories/judicial-system.json");
   assert.ok(cat.chapters.some((ch) => ch.href === `/research/${id}/`));
 });
+
+test("RIPA study uses Independent Tribunal, not a bare Tribunal, for this site", async () => {
+  const p = await json(`data/profiles/${id}.json`);
+  const text = JSON.stringify(p);
+  assert.match(text, /The Independent Tribunal’s position/);
+  assert.match(text, /attributed to the Independent Tribunal/);
+  assert.doesNotMatch(text, /(?<!Independent )(?<!and )Tribunal(?:’s|'s)?(?!s)\b/);
+  const html = await read(`public/research/${id}/index.html`);
+  assert.match(html, /id="declaration-text"/);
+  assert.match(html, /<h3>The Independent Tribunal’s position<\/h3>/);
+});
