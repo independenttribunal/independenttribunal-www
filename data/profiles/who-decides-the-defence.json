@@ -3,8 +3,8 @@
   "category": "legal-study",
   "title": "Could, Not Would: Who Decides Whether a Defence Reaches the Jury",
   "subtitle": "Withdrawing a defence, the meaning of “no reasonable jury, properly directed, could”, and the paradox of a trial with no directed conviction but no route to acquittal",
-  "summary": "In England and Wales a judge may never direct a jury to convict, but may withdraw a defence if no reasonable jury, properly directed, could find it made out. This study asks what “could” means in that test, why the law gives the gatekeeping decision to the judge, where legal irrelevance, evidential insufficiency and weight blur into one another, and what is left when a defendant admits the act and the intent and the only defence is withdrawn. It sets out the authorities from Bushell’s Case to the 2026 Court of Appeal decision in Webster, the protest cases, jury equity, Canadian and American comparisons, how appeal courts police withdrawal, and the lawful routes to change. It makes no finding that any judge in any case was wrong.",
-  "checked": "2026-11-28",
+  "summary": "In England and Wales a judge may never direct a jury to convict, but may withdraw a defence if no reasonable jury, properly directed, could find it made out. This study asks what “could” means in that test, why the law gives the gatekeeping decision to the judge, where legal irrelevance, evidential insufficiency and weight blur into one another, and what is left when a defendant admits the act and the intent and the only defence is withdrawn. It sets out the authorities from Bushell’s Case to the 2026 Court of Appeal decision in Webster, the protest cases, jury equity, Canadian and American comparisons, how appeal courts police withdrawal, and the lawful routes to change. It makes no finding that any judge in any case was wrong. It also sets out how a defence is identified in a defence statement, how a section 40 ruling is made, and the limited routes for challenging a withdrawal.",
+  "checked": "2026-12-01",
   "jurisdiction": "England and Wales (with comparative notes on Scotland, Canada and the United States)",
   "tags": [
     "uk",
@@ -17,7 +17,7 @@
     "jury-equity"
   ],
   "scope": "A legal study of the boundary between judge and jury over defences in Crown Court trials in England and Wales, with short comparative notes. It relies on judgments, legislation, the Crown Court Compendium, a Law Commission project page and published written evidence. It is not legal advice, does not assess the merits of any individual trial, and does not encourage anyone to invite a jury to disregard the law.",
-  "status_note": "Checked 28 November 2026. The trial rulings and transcripts behind the cases discussed have not been seen, only the appellate judgments that describe them. Reported law report citations for the two Attorney General’s References are not given because they could not be confirmed against the reports; neutral citations are used. Stonehouse, Chandler, Asmeron, Nicholson and Kelleher are described through the later judgments that quote them, not from their own reports. Lord Devlin’s “lamp” line is cited through JUSTICE’s written evidence, not the 1956 book.",
+  "status_note": "Checked 28 November 2026. The trial rulings and transcripts behind the cases discussed have not been seen, only the appellate judgments that describe them. Reported law report citations for the two Attorney General’s References are not given because they could not be confirmed against the reports; neutral citations are used. Stonehouse, Chandler, Asmeron, Nicholson and Kelleher are described through the later judgments that quote them, not from their own reports. Lord Devlin’s “lamp” line is cited through JUSTICE’s written evidence, not the 1956 book. Procedural, evidence and criminal-damage material from the earlier shorter study Defences removed by the judge has been incorporated here. That page is archived at its original address.",
   "featured_source": "ag23",
   "related": [
     {
@@ -63,6 +63,10 @@
     {
       "id": "ripa-2000-independent-disclosure",
       "title": "RIPA 2000: Cooperation Without Institutional Trust"
+    },
+    {
+      "id": "anarchist-cookbook-section-58",
+      "title": "The Anarchist Cookbook and section 58 of the Terrorism Act 2000"
     }
   ],
   "highlights": [
@@ -77,6 +81,12 @@
       "value": "No directed conviction",
       "detail": "Wang: there are no circumstances in which a judge may direct a guilty verdict",
       "target": "wang-paradox"
+    },
+    {
+      "label": "The procedure",
+      "value": "Identify, rule, then test",
+      "detail": "Defence statements, section 40 rulings and the “could” threshold are different steps",
+      "target": "procedure"
     },
     {
       "label": "The grey zone",
@@ -364,6 +374,67 @@
       ]
     },
     {
+      "id": "procedure",
+      "title": "How a defence reaches the jury, or fails to",
+      "intro": "There is no single fixed day on which every defence must be accepted or removed. Identifying the defence, obtaining a legal ruling and applying the “could” test are different steps.",
+      "entries": [
+        {
+          "id": "identify-the-defence",
+          "title": "Identify the defence and the facts supporting it",
+          "kind": "Statute and official guidance",
+          "paragraphs": [
+            {
+              "text": "A Crown Court defence statement must identify the nature of the defence, the facts that are disputed and why they are disputed, the facts relied upon, and the points of law with supporting authorities. Merely naming a defence does not explain how its conditions could be met. The statement identifies the case to be advanced; it is not a judicial decision allowing or excluding that case.",
+              "sources": [
+                {
+                  "id": "cpia6a",
+                  "locator": "Section 6A(1)"
+                }
+              ]
+            },
+            {
+              "text": "Crown Prosecution Service disclosure guidance gives the normal Crown Court deadline as 28 days after the prosecution complies, or purports to comply, with initial disclosure. The court can extend it. That deadline is for defence disclosure — not a universal deadline for a judge to rule on whether a defence is legally available.",
+              "sources": [
+                {
+                  "id": "disclosure",
+                  "locator": "Applicable time limits; extension applications"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "legal-argument",
+          "title": "Resolve the legal question, before or during trial",
+          "kind": "Statute",
+          "paragraphs": [
+            {
+              "text": "Section 40 of the Criminal Procedure and Investigations Act 1996 permits pre-trial rulings on admissibility and other questions of law, on a party’s application or the judge’s own initiative. Legal argument of that kind is addressed to the judge, not decided by the jury. An ordinary pre-trial hearing must not be confused with the special statutory preparatory hearings that have their own appeal provisions under section 35.",
+              "sources": [
+                {
+                  "id": "cpia40",
+                  "locator": "Section 40(1)–(2)"
+                },
+                {
+                  "id": "cpia35",
+                  "locator": "Section 35(1)"
+                }
+              ]
+            },
+            {
+              "text": "At trial, the position may also depend on the evidence actually called. A ruling on a proposed legal defence is not the same as finding the defendant’s account untrue. The question is whether the issue can properly be left to the jury under the applicable law.",
+              "sources": [
+                {
+                  "id": "ag22",
+                  "locator": "Para 118"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "authorities",
       "title": "From Bushell’s Case to Webster: the line of authority",
       "intro": "Three and a half centuries of cases, read for one thread: the judge controls the law, the jury controls the verdict, and the hardest cases sit on the join.",
@@ -635,6 +706,57 @@
                 {
                   "id": "wang2",
                   "locator": "Para 17: nuances that are for the jury"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exclusion-and-irrelevance",
+          "title": "What “not seen by the jury” actually means",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "A ruling that a defence is unavailable controls a route to acquittal. A ruling on admissibility controls particular evidence. A jury’s factual finding concerns what the admitted evidence establishes. The decisions interact, but they are not the same: withdrawing a defence does not automatically erase every fact associated with it. The relevance of each item to the issues that remain must still be considered.",
+              "sources": [
+                {
+                  "id": "cpia40",
+                  "locator": "Section 40(1)"
+                },
+                {
+                  "id": "wang1",
+                  "locator": "Para 8"
+                }
+              ]
+            },
+            {
+              "text": "Nor is all exclusion directed against defendants. Section 78 of the Police and Criminal Evidence Act 1984 permits a court to exclude prosecution evidence if admitting it would have such an adverse effect on the fairness of the proceedings that the court ought not to admit it, having regard to all the circumstances, including how the evidence was obtained. It is a fairness safeguard, not a general statutory power to suppress the defence’s explanation.",
+              "sources": [
+                {
+                  "id": "pace78",
+                  "locator": "Section 78(1)–(2)"
+                }
+              ]
+            },
+            {
+              "text": "CPS guidance on offences during protests tells prosecutors to resist irrelevant evidence when a proposed prevention-of-crime defence has no foundation. It distinguishes an imminent emergency from a wider political campaign, and discusses remoteness in protection-of-property cases. That is the prosecution’s published guidance, not proof that every exclusion it seeks is correct.",
+              "sources": [
+                {
+                  "id": "protest-guidance",
+                  "locator": "Lawful excuse; prevention of crime"
+                }
+              ]
+            },
+            {
+              "text": "The question to test in an individual case is whether the court has explained why the context cannot satisfy a specific legal requirement, or has merely labelled the context unimportant. A moral or political issue can be profoundly important yet legally irrelevant to one defence. Conversely, a contested factual inference should not be relabelled a legal question just to remove it from the jury.",
+              "sources": [
+                {
+                  "id": "wang2",
+                  "locator": "Para 14"
+                },
+                {
+                  "id": "protest-guidance",
+                  "locator": "Defences"
                 }
               ]
             }
@@ -944,6 +1066,31 @@
           ]
         },
         {
+          "id": "statutory-routes",
+          "title": "Consent and protection of property are distinct routes",
+          "kind": "Statute",
+          "paragraphs": [
+            {
+              "text": "Section 5(2)(a) of the Criminal Damage Act 1971 concerns a belief in consent by someone believed entitled to give it, including a belief that they would have consented if they had known of the damage and its circumstances. Section 5(2)(b) concerns acts done in order to protect property, or a right or interest in property, with beliefs about an immediate need of protection and the means used being reasonable. Section 5(3) makes the honesty of the belief, not its justification, decisive for the beliefs it addresses. Section 5 also has defined limits on the offences to which it applies.",
+              "sources": [
+                {
+                  "id": "cda-s5",
+                  "locator": "Section 5(1)–(4)"
+                }
+              ]
+            },
+            {
+              "text": "These are not blanket permissions to damage property for an important cause. In particular, section 5(2)(b) is about protecting property, not a general defence of saving lives. Other recognised defences require their own analysis; section 5(5) preserves them rather than establishing that they succeed in any given case.",
+              "sources": [
+                {
+                  "id": "cda-s5",
+                  "locator": "Section 5(2)(b) and (5)"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "id": "ag23-holding",
           "title": "The 2023 Reference and section 5(2)(a)",
           "kind": "Judgment",
@@ -1009,6 +1156,44 @@
                 {
                   "id": "xr-2019",
                   "locator": "Campaign statement, 10 May 2019"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reasonable-excuse",
+      "title": "Reasonable excuse: objective does not mean context-free",
+      "intro": "An objective reasonable-excuse test is not the same as a context-free one. This is a neighbouring question. It does not transplant the criminal-damage tests into terrorism legislation.",
+      "entries": [
+        {
+          "id": "curiosity-and-circumstances",
+          "title": "The question cannot always be answered in the abstract",
+          "kind": "Judgment",
+          "paragraphs": [
+            {
+              "text": "In R v G; R v J the House of Lords considered “reasonable excuse” in a different statute. Paragraph 79 distinguishes an objectively reasonable excuse from an explanation the defendant personally regards as reasonable. Paragraph 81 requires attention to the actual circumstances and ordinarily leaves the assessment to the jury unless no reasonable jury could accept the excuse. Paragraph 83 refuses an abstract yes-or-no answer about curiosity without knowing what was done and why.",
+              "sources": [
+                {
+                  "id": "gj",
+                  "locator": "Paras 79, 81 and 83"
+                }
+              ]
+            },
+            {
+              "text": "Objective assessment and contextual assessment can coexist. The threshold question asks whether this explanation could qualify under the law; the verdict question asks what the evidence establishes. Neither sincerity alone, nor an abstract label such as curiosity, settles both questions. The fuller discussion of paragraph 83, and of reasonable excuse under section 58 of the Terrorism Act 2000, is in The Anarchist Cookbook and section 58 of the Terrorism Act 2000.",
+              "sources": [
+                {
+                  "id": "gj",
+                  "locator": "Paras 79–83"
+                }
+              ],
+              "links": [
+                {
+                  "text": "The Anarchist Cookbook and section 58 of the Terrorism Act 2000",
+                  "url": "https://independenttribunal.org/research/anarchist-cookbook-section-58/"
                 }
               ]
             }
@@ -1335,6 +1520,38 @@
       ]
     },
     {
+      "id": "reform-proposals",
+      "title": "Should more of this be for the jury?",
+      "intro": "That is a legitimate reform question. It should be kept separate from what the current law permits. The two models above are a map, not a recommendation; the proposals below are labelled as such.",
+      "entries": [
+        {
+          "id": "two-reforms",
+          "title": "More context — or power to recognise new justifications?",
+          "kind": "Reform proposal — not current law",
+          "paragraphs": [
+            {
+              "text": "One reform would let jurors hear more context while retaining judicial directions about recognised defences. A much larger reform would let juries decide which justifications the law should recognise. The first changes the information available for a verdict; the second changes who determines criminal liability. They need different safeguards and cannot be treated as the same proposal.",
+              "sources": [
+                {
+                  "id": "wang1",
+                  "locator": "Para 8, as the starting point for this analysis"
+                }
+              ]
+            },
+            {
+              "text": "A narrower transparency proposal is a structured ruling that identifies the precise defence, the legal ingredient said to be absent, the supporting evidence considered, why it cannot meet the threshold, and what context remains admissible for other purposes, with an appropriately redacted version published where that is lawful. This is a proposal for clearer accountability. It is not a claim that judges presently give no reasons, or that every ruling can lawfully be published.",
+              "sources": [
+                {
+                  "id": "cpia40",
+                  "locator": "Section 40, as the starting point for this proposed reform"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "appellate-policing",
       "title": "How appeal courts police withdrawal",
       "intro": "A withdrawal ruling is a ruling of law. The routes to challenge it are real, but they are asymmetric and they come late.",
@@ -1375,6 +1592,55 @@
                 {
                   "id": "cja03-s58",
                   "locator": "Section 58(1)–(2), (8)–(9) and (13)"
+                }
+              ]
+            },
+            {
+              "text": "An application for permission to appeal against conviction is normally due within 28 days of the conviction, even if sentence comes later. GOV.UK explains that a late application needs reasons and may receive an extension. Allowing a conviction appeal results in quashing the conviction; a retrial may sometimes be ordered, so quashing does not invariably mean that the proceedings are finished. A general discussion cannot establish whether a particular defendant has a viable ground without the ruling, the evidence, the directions and the procedural record.",
+              "sources": [
+                {
+                  "id": "appeal-guide",
+                  "locator": "Ask for permission to appeal"
+                },
+                {
+                  "id": "caa68-s2",
+                  "locator": "Section 2(1)–(3)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reconsideration",
+          "title": "Reconsideration by the trial court",
+          "kind": "Statute",
+          "paragraphs": [
+            {
+              "text": "A section 40 ruling is binding, but the judge may discharge or vary it if it appears to the court to be in the interests of justice to do so. Section 40(5) adds a limit: a party cannot apply for that unless there has been a material change of circumstances since the ruling, or since any previous application. The statute also permits the judge to act on their own initiative.",
+              "sources": [
+                {
+                  "id": "cpia40",
+                  "locator": "Section 40(3)–(6)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "early-appeal",
+          "title": "A limited early appeal route",
+          "kind": "Statute",
+          "paragraphs": [
+            {
+              "text": "Section 35 of the 1996 Act provides an appeal, with the leave of the judge or of the Court of Appeal, from specified rulings given under section 31(3) at a formal preparatory hearing. It does not convert an ordinary section 40 ruling into an immediately appealable decision. Identifying the statutory hearing and the ruling is essential before claiming that an early appeal is available. The prosecution’s separate right of appeal against certain rulings under section 58 of the Criminal Justice Act 2003, already noted above, is a different route, and it is available only if the prosecution agrees that the defendant should be acquitted if the appeal fails or is abandoned.",
+              "sources": [
+                {
+                  "id": "cpia35",
+                  "locator": "Section 35(1)–(3)"
+                },
+                {
+                  "id": "cja03-s58",
+                  "locator": "Section 58"
                 }
               ]
             }
@@ -1554,7 +1820,7 @@
           "kind": "Our analysis — not a finding",
           "paragraphs": [
             {
-              "text": "Defences removed by the judge sets out the trial procedure, the evidence rules and the criminal-damage defences in more detail, and this page does not repeat it. The acquittal–legal certainty paradox asks what an acquittal tells anyone else about the law, which is the other side of the jury equity question here. Collateral purpose looks at proceedings brought for a purpose other than their own, which echoes Lord Hoffmann’s phrase “litigation as the continuation of protest by other means”.",
+              "text": "An earlier, shorter study, Defences removed by the judge, covered the trial procedure, the evidence rules and the criminal-damage defences. That material now lives on this page, and the earlier study is archived at its original address. The acquittal–legal certainty paradox asks what an acquittal tells anyone else about the law, which is the other side of the jury equity question here. Collateral purpose looks at proceedings brought for a purpose other than their own, which echoes Lord Hoffmann’s phrase “litigation as the continuation of protest by other means”.",
               "sources": [
                 {
                   "id": "jones4",
@@ -1563,6 +1829,20 @@
                 {
                   "id": "ag22",
                   "locator": "Paras 1–2"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Defences removed by the judge",
+                  "url": "https://independenttribunal.org/research/defences-withdrawn-from-jury/"
+                },
+                {
+                  "text": "The acquittal–legal certainty paradox",
+                  "url": "https://independenttribunal.org/research/acquittal-legal-certainty-paradox/"
+                },
+                {
+                  "text": "Collateral purpose",
+                  "url": "https://independenttribunal.org/research/collateral-purpose/"
                 }
               ]
             },
@@ -1709,6 +1989,38 @@
       "date": "2002-04-18"
     },
     {
+      "id": "cpia6a",
+      "title": "Criminal Procedure and Investigations Act 1996, section 6A",
+      "url": "https://www.legislation.gov.uk/ukpga/1996/25/section/6A",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "checked": "2026-10-19"
+    },
+    {
+      "id": "disclosure",
+      "title": "Disclosure Manual, chapter 15: defence disclosure",
+      "url": "https://www.cps.gov.uk/prosecution-guidance/disclosure-manual-chapter-15-defence-disclosure",
+      "publisher": "Crown Prosecution Service",
+      "type": "Official prosecution guidance",
+      "checked": "2026-10-19"
+    },
+    {
+      "id": "cpia40",
+      "title": "Criminal Procedure and Investigations Act 1996, section 40",
+      "url": "https://www.legislation.gov.uk/ukpga/1996/25/section/40",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "checked": "2026-10-19"
+    },
+    {
+      "id": "cpia35",
+      "title": "Criminal Procedure and Investigations Act 1996, section 35",
+      "url": "https://www.legislation.gov.uk/ukpga/1996/25/section/35",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "checked": "2026-10-19"
+    },
+    {
       "id": "jayasena",
       "title": "Jayasena v The Queen [1970] AC 618 (PC), as reported at (1969) 72 NLR 313",
       "publisher": "LankaLaw (hosted copy of the New Law Reports)",
@@ -1724,6 +2036,22 @@
       "url": "https://publications.parliament.uk/pa/ld200405/ldjudgmt/jd050317/hasan-1.htm",
       "checked": "2026-11-28",
       "date": "2005-03-17"
+    },
+    {
+      "id": "pace78",
+      "title": "Police and Criminal Evidence Act 1984, section 78",
+      "url": "https://www.legislation.gov.uk/ukpga/1984/60/section/78",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "checked": "2026-10-19"
+    },
+    {
+      "id": "protest-guidance",
+      "title": "Offences during protests, demonstrations or campaigns",
+      "url": "https://www.cps.gov.uk/prosecution-guidance/offences-during-protests-demonstrations-or-campaigns",
+      "publisher": "Crown Prosecution Service",
+      "type": "Official prosecution guidance",
+      "checked": "2026-10-19"
     },
     {
       "id": "caa68-s2",
@@ -1820,6 +2148,15 @@
       "date": "2019-05-10"
     },
     {
+      "id": "gj",
+      "title": "R v G; R v J [2009] UKHL 13",
+      "url": "https://publications.parliament.uk/pa/ld200809/ldjudgmt/jd090304/rgrj.pdf",
+      "publisher": "UK Parliament · House of Lords",
+      "type": "Judgment",
+      "date": "2009-03-04",
+      "checked": "2026-10-19"
+    },
+    {
       "id": "justice-sfj",
       "title": "Written evidence from JUSTICE (SFJ0022), inquiry on support for jurors (September 2026)",
       "publisher": "JUSTICE, published by UK Parliament committees",
@@ -1869,6 +2206,14 @@
       "checked": "2026-11-28"
     },
     {
+      "id": "appeal-guide",
+      "title": "Appeal a Crown Court decision",
+      "url": "https://www.gov.uk/appeal-against-crown-court-verdict/appeal-a-crown-court-decision",
+      "publisher": "GOV.UK",
+      "type": "Official procedural guidance",
+      "checked": "2026-10-19"
+    },
+    {
       "id": "lawcom",
       "title": "Criminal appeals (project page)",
       "publisher": "Law Commission",
@@ -1890,5 +2235,13 @@
     "after_section": "two-models",
     "script": "/two-models-diagram.js",
     "fallback": "Diagram of the two models. Gatekeeper model: evidence, then the judge asks whether a reasonable jury, properly directed, could find the defence made out; if not, the defence is withdrawn and the jury decides only the elements. Jury-first model: evidence, then the judge withdraws only where there is no evidence at all; otherwise the jury weighs the defence and decides."
+  },
+  "evidence_image": {
+    "src": "/images/judge-jury-defence-gatekeeping.png",
+    "alt": "Infographic: Can the jury consider this defence? In England and Wales criminal-damage trials, the judge determines legal availability and the jury decides facts. The diagram follows identification of a defence, legal argument, the evidential threshold, available or unavailable routes, and challenges to a ruling. Each stage is explained in the article.",
+    "caption": "An overview of how a defence is identified, argued, tested for legal sufficiency, left or withdrawn, and then challenged. It is a map of criminal-damage procedure in England and Wales, not of every offence. The sections around it supply the authorities and the limits, including that an ordinary section 40 ruling is not the same as a preparatory-hearing appeal.",
+    "width": 1024,
+    "height": 1536,
+    "after_section": "procedure"
   }
 }

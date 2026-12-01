@@ -35,7 +35,7 @@ test("judge–jury study preserves the introduction, infographic and legal disti
 test("judge–jury page has an accessible table, image, sequential sources and valid anchors", async () => {
   const p = await json(`data/profiles/${id}.json`);
   const html = await read(`public/research/${id}/index.html`);
-  const table = p.sections[0].entries[0].table;
+  const table = p.sections.flatMap((s) => s.entries).find((e) => e.id === "division-of-powers").table;
   assert.ok(html.includes(`<caption>${table.caption}</caption>`));
   assert.match(html, /<th scope="col"[^>]*>Stage<\/th>/);
   assert.match(html, /<th scope="row"[^>]*>Reach the verdict<\/th>/);
@@ -53,7 +53,12 @@ test("judge–jury page has an accessible table, image, sequential sources and v
 test("judge–jury study is discoverable and machine-readable, including its table", async () => {
   const p = await json(`public/data/profiles/${id}.json`);
   for (const file of ["public/research/index.html", "public/sitemap.xml", "public/llms.txt", "public/llms-full.txt"]) assert.ok((await read(file)).includes(`/research/${id}/`), file);
-  assert.equal((await json("public/data/tiles.json")).tiles.find((t) => t.id === id).kind, "study");
+  assert.equal(p.archived, true);
+  const { tiles } = await json("public/data/tiles.json");
+  assert.equal(tiles.find((t) => t.id === id), undefined, "archived study should not have a homepage tile");
+  assert.ok((await read("public/research/archive/index.html")).includes(`/research/${id}/`));
+  assert.match(await read(`public/research/${id}/index.html`), /class="profile-archived"/);
+  assert.ok((await read(`public/research/${id}/index.html`)).includes('href="/research/who-decides-the-defence/"'));
   assert.ok(!(await read("public/people/index.html")).includes(`/research/${id}/`));
   for (const section of p.sections) for (const entry of section.entries) for (const para of entry.paragraphs) for (const ref of para.sources) assert.ok(ref.url && ref.publisher && ref.title && ref.checked);
   const full = await read("public/llms-full.txt");
@@ -65,8 +70,8 @@ test("judge–jury study is discoverable and machine-readable, including its tab
 test("profile tables and image placement reject malformed structures", async () => {
   const p = await json(`data/profiles/${id}.json`);
   for (const mutate of [
-    (p) => { p.sections[0].entries[0].table.rows[0] = ["too short"]; },
-    (p) => { p.sections[0].entries[0].table.caption = ""; },
+    (p) => { p.sections.flatMap((s) => s.entries).find((e) => e.id === "division-of-powers").table.rows[0] = ["too short"]; },
+    (p) => { p.sections.flatMap((s) => s.entries).find((e) => e.id === "division-of-powers").table.caption = ""; },
     (p) => { p.evidence_image.after_section = "missing-section"; },
   ]) {
     const copy = structuredClone(p);
