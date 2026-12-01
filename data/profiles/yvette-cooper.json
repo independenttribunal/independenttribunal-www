@@ -1,6 +1,13 @@
 {
   "id": "yvette-cooper",
   "title": "Yvette Cooper",
+  "disclaimer": "This page draws only on publicly available sources and media reporting.",
+  "summary_links": [
+    {
+      "text": "Palestine Action",
+      "url": "/research/palestine-action/"
+    }
+  ],
   "subtitle": "Career, the Palestine Action proscription and the contempt questions: a public accountability timeline",
   "summary": "A sourced biography and master chronology of Yvette Cooper’s public career, focused on her decisions as Home Secretary. It covers the proscription of Palestine Action and her Observer column during the Filton trials, the two reported CPS warnings, every contempt matter in that litigation, her statements claim by claim, and her registered donations. All of it is set against one question: are ministers held to the same standards of justice as everyone else?",
   "checked": "2026-12-01",
@@ -193,11 +200,11 @@
         },
         {
           "id": "tribunal-position",
-          "title": "The Tribunal’s position",
-          "kind": "Tribunal’s stated position",
+          "title": "The Independent Tribunal’s position",
+          "kind": "Independent Tribunal’s stated position",
           "paragraphs": [
             {
-              "text": "The Tribunal considers it a serious question how a serving Home Secretary came to publish a newspaper article about a group whose members were awaiting trial, after the CPS had reportedly advised that it might prejudice that trial, and why the CPS’s reported advice on timing was not followed. Any participant in the justice system is expected not to prejudice a trial; the question is whether the same standard was applied to a minister. This is the Tribunal’s view, not a finding.",
+              "text": "The Independent Tribunal considers it a serious question how a serving Home Secretary came to publish a newspaper article about a group whose members were awaiting trial, after the CPS had reportedly advised that it might prejudice that trial, and why the CPS’s reported advice on timing was not followed. Any participant in the justice system is expected not to prejudice a trial; the question is whether the same standard was applied to a minister. This is the Independent Tribunal’s view, not a finding.",
               "sources": [
                 {
                   "id": "guardian-cps",
@@ -227,7 +234,7 @@
               ]
             },
             {
-              "text": "The Tribunal is following up. The requests it proposes to send to the Attorney General’s Office, the CPS and the Home Office are set out under Proposed Freedom of Information requests below.",
+              "text": "The Independent Tribunal is following up. The requests it proposes to send to the Attorney General’s Office, the CPS and the Home Office are set out under Proposed Freedom of Information requests below.",
               "sources": [
                 {
                   "id": "foia-s1",
@@ -270,7 +277,7 @@
               "evidence": "reported_judicial"
             },
             {
-              "text": "This page asks one question, framed by the Tribunal: what safeguards exist to ensure that government ministers are held to the same standards concerning the administration of justice as other participants in the legal system, such as defence barristers, campaigners and journalists, and how were those safeguards applied in this case? The question stands whatever the Supreme Court decides about the proscription itself.",
+              "text": "This page asks one question, framed by the Independent Tribunal: what safeguards exist to ensure that government ministers are held to the same standards concerning the administration of justice as other participants in the legal system, such as defence barristers, campaigners and journalists, and how were those safeguards applied in this case? The question stands whatever the Supreme Court decides about the proscription itself.",
               "sources": [
                 {
                   "id": "cca-s7",
@@ -294,7 +301,7 @@
               "sources": []
             },
             {
-              "text": "The page builds on research notes supplied to the Tribunal. Each of their claims was checked against the primary record on 1 December 2026. Where that record differs from the notes, the page states the verified position. Points that could not be verified are listed as open questions near the end.",
+              "text": "The page builds on research notes supplied to the Independent Tribunal. Each of their claims was checked against the primary record on 1 December 2026. Where that record differs from the notes, the page states the verified position. Points that could not be verified are listed as open questions near the end.",
               "sources": []
             }
           ]
@@ -305,7 +312,7 @@
           "kind": "Research method",
           "paragraphs": [
             {
-              "text": "Under each claim-bearing paragraph, before its citations, a short label says how far that paragraph has been verified. It describes the evidence, not whether the claim is true. A paragraph that mixes kinds of evidence carries the label for its weakest important claim. Analysis, questions and the media library carry no label. The scale comes from the Tribunal’s research files; the labels were applied in this review after checking each source.",
+              "text": "Under each claim-bearing paragraph, before its citations, a short label says how far that paragraph has been verified. It describes the evidence, not whether the claim is true. A paragraph that mixes kinds of evidence carries the label for its weakest important claim. Analysis, questions and the media library carry no label. The scale comes from the Independent Tribunal’s research files; the labels were applied in this review after checking each source.",
               "sources": []
             },
             {
@@ -355,8 +362,9 @@
     },
     {
       "id": "biography",
-      "title": "Career in public office",
+      "title": "Background and history",
       "intro": "From Parliament’s official record for member 420 and the GOV.UK ministerial biography. Scope is limited to public office.",
+      "collapsed": true,
       "entries": [
         {
           "id": "career-summary",
@@ -612,7 +620,7 @@
               ],
               [
                 "12 Aug 2025",
-                "Craig Murray publishes ‘Yvette Cooper is lying’",
+                "Craig Murray publishes ‘Yvette Cooper is Lying’",
                 "Commentary"
               ],
               [
@@ -990,7 +998,7 @@
               "evidence": "supported"
             },
             {
-              "text": "Sentencing was listed for 12 June 2026. The sentences, and the part the terrorist-connection finding played in them, are set out in the Tribunal’s separate study of the terrorist connection add-on.",
+              "text": "Sentencing was listed for 12 June 2026. The sentences, and the part the terrorist-connection finding played in them, are set out in the Independent Tribunal’s separate study of the terrorist connection add-on.",
               "sources": [
                 {
                   "id": "independent-cps",
@@ -1573,7 +1581,7 @@
           "kind": "Analysis",
           "paragraphs": [
             {
-              "text": "The table sets the three matters side by side. The legal rules differ. Menon is accused of disobeying a trial judge’s directions in court. Warner was accused of intentionally targeting jurors. The complaint about Cooper concerns a minister’s publication outside court, which falls under the strict liability rule and section 5. Different results could therefore be legally correct. The Tribunal’s question is whether the routes for starting proceedings are equally open, and equally used, whoever the alleged contemnor is.",
+              "text": "The table sets the three matters side by side. The legal rules differ. Menon is accused of disobeying a trial judge’s directions in court. Warner was accused of intentionally targeting jurors. The complaint about Cooper concerns a minister’s publication outside court, which falls under the strict liability rule and section 5. Different results could therefore be legally correct. The Independent Tribunal’s question is whether the routes for starting proceedings are equally open, and equally used, whoever the alleged contemnor is.",
               "sources": [
                 {
                   "id": "menon-civ573-order",
@@ -1641,7 +1649,7 @@
     {
       "id": "statements",
       "title": "Ministerial statements: claim by claim",
-      "intro": "Craig Murray’s post of 12 August 2025, headed ‘Yvette Cooper is lying’, makes a general accusation. That accusation is his opinion. This section takes each claim separately and sets out what Cooper said and what the open court record shows. Closed evidence was before the courts and is not public.",
+      "intro": "Craig Murray’s post of 12 August 2025, headed ‘Yvette Cooper is Lying’, makes a general accusation. That accusation is his opinion. This section takes each claim separately and sets out what Cooper said and what the open court record shows. Closed evidence was before the courts and is not public.",
       "entries": [
         {
           "id": "matrix",
@@ -1859,7 +1867,7 @@
           "kind": "Commentary checked against the record",
           "paragraphs": [
             {
-              "text": "Murray’s post is dated 12 August 2025, five days before the Observer column. It responds to HCWS729 and other statements made before that date, not to the column. He argues that four ministerial claims (attacks on people, hostile-state funding, racist targeting of Jewish businesses and plans for future attacks) do not appear in the gisted JTAC assessment disclosed in the litigation. That is his reading of a public document. Showing that a claim is absent from the open assessment does not show that a minister knew it was false: the courts also had closed material, which is not public.",
+              "text": "Murray’s post of 12 August 2025, ‘Yvette Cooper Is Lying’, is his own commentary, published five days before the Observer column. It responds to HCWS729 and other statements made before that date, not to the column. He argues that four ministerial claims (attacks on people, hostile-state funding, racist targeting of Jewish businesses and plans for future attacks) do not appear in the gisted JTAC assessment disclosed in the litigation. That is his reading of a public document. Showing that a claim is absent from the open assessment does not show that a minister knew it was false: the courts also had closed material, which is not public.",
               "sources": [
                 {
                   "id": "murray",
@@ -1872,6 +1880,12 @@
                 {
                   "id": "ewhc-292",
                   "locator": "Open and closed evidence"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Yvette Cooper Is Lying",
+                  "url": "https://www.craigmurray.org.uk/archives/2025/08/yvette-cooper-is-lying/"
                 }
               ],
               "evidence": "checked"
@@ -2016,7 +2030,7 @@
               "evidence": "checked"
             },
             {
-              "text": "This matters for two donations. Research notes supplied to the Tribunal listed two Lubner donations of £28,500 each, received on 30 January and 17 April 2026 and described as ‘supporting the work of my office’, as Cooper’s. Parliament’s register shows both under member 5099, registered on 17 February and 7 May 2026. They are not on Cooper’s register and are not counted on this page.",
+              "text": "This matters for two donations. Research notes supplied to the Independent Tribunal listed two Lubner donations of £28,500 each, received on 30 January and 17 April 2026 and described as ‘supporting the work of my office’, as Cooper’s. Parliament’s register shows both under member 5099, registered on 17 February and 7 May 2026. They are not on Cooper’s register and are not counted on this page.",
               "sources": [
                 {
                   "id": "parl-interests-5099-a",
@@ -2631,7 +2645,7 @@
           "kind": "Media library",
           "paragraphs": [
             {
-              "text": "Opinion, campaign material and follow-ups that rely on the reporting above: Craig Murray: ‘Yvette Cooper is lying’ (12 August 2025) · Defend Our Juries’ complaint, as republished by JVL (17 August 2025) · The Canary on the complaint (18 August 2025) · The Canary on the CPS warning (18 May 2026) · Novara Media on the CPS warning (18 May 2026) · The Bristol Cable feature (19 February 2026) · Mishcon de Reya on the Supreme Court hearing (26 November 2026) · Jewish News: text closely matching the Independent’s, with further quotations (18 May 2026) · Morning Star on the CPS warning (18 May 2026) · CAGE on the retrial verdicts (5 May 2026).",
+              "text": "Opinion, campaign material and follow-ups that rely on the reporting above: Craig Murray: ‘Yvette Cooper is Lying’ (12 August 2025) · Defend Our Juries’ complaint, as republished by JVL (17 August 2025) · The Canary on the complaint (18 August 2025) · The Canary on the CPS warning (18 May 2026) · Novara Media on the CPS warning (18 May 2026) · The Bristol Cable feature (19 February 2026) · Mishcon de Reya on the Supreme Court hearing (26 November 2026) · Jewish News: text closely matching the Independent’s, with further quotations (18 May 2026) · Morning Star on the CPS warning (18 May 2026) · CAGE on the retrial verdicts (5 May 2026).",
               "sources": [
                 {
                   "id": "murray"
@@ -2666,7 +2680,7 @@
               ],
               "links": [
                 {
-                  "text": "Craig Murray: ‘Yvette Cooper is lying’ (12 August 2025)",
+                  "text": "Craig Murray: ‘Yvette Cooper is Lying’ (12 August 2025)",
                   "url": "https://www.craigmurray.org.uk/archives/2025/08/yvette-cooper-is-lying/"
                 },
                 {
@@ -3449,7 +3463,7 @@
     },
     {
       "id": "murray",
-      "title": "Yvette Cooper is lying",
+      "title": "Yvette Cooper is Lying",
       "publisher": "Craig Murray",
       "type": "Commentary (personal blog)",
       "url": "https://www.craigmurray.org.uk/archives/2025/08/yvette-cooper-is-lying/",

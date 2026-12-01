@@ -102,11 +102,45 @@ test("Widely reported block leads the page, attributed and framed as reported", 
   for (const outlet of ["Independent", "Jewish News", "Novara Media", "the Canary", "Morning Star"]) assert.ok(who.includes(outlet), outlet);
   assert.match(who, /Original reporting:.*Follow-ups/);
   const position = entries.get("tribunal-position").paragraphs.map((x) => x.text).join(" ");
-  assert.match(position, /The Tribunal considers it a serious question/);
+  assert.match(position, /The Independent Tribunal considers it a serious question/);
   assert.match(position, /not a finding/);
   assert.match(position, /no court has found that the article was a contempt/);
   assert.match(position, /Tribunal is following up/);
   assert.ok(entries.get("tribunal-position").paragraphs[2].links.some((l) => l.url.endsWith("#foi")));
   const html = await read(`public/research/${id}/index.html`);
   assert.ok(html.indexOf('id="widely-reported"') < html.indexOf('id="the-question"'));
+});
+
+test("Independent Tribunal naming, Palestine Action link, Murray post, disclaimer and collapsible background", async () => {
+  const p = await json(`data/profiles/${id}.json`);
+  const all = JSON.stringify(p);
+  assert.doesNotMatch(all, /(?<!Independent )(?<!and )Tribunal(?:’s|'s)?(?!s)\b/);
+  assert.equal(p.disclaimer, "This page draws only on publicly available sources and media reporting.");
+  assert.equal(p.summary_links[0].url, "/research/palestine-action/");
+  assert.match(p.summary, /Palestine Action/);
+  const bio = p.sections.find((s) => s.id === "biography");
+  assert.equal(bio.title, "Background and history");
+  assert.equal(bio.collapsed, true);
+  const murray = p.sections.flatMap((s) => s.entries).find((e) => e.id === "murray-assertions");
+  const linked = murray.paragraphs.flatMap((x) => x.links ?? []);
+  assert.ok(linked.some((l) => l.url === "https://www.craigmurray.org.uk/archives/2025/08/yvette-cooper-is-lying/" && l.text === "Yvette Cooper Is Lying"));
+  assert.equal(p.sources.find((s) => s.id === "murray").title, "Yvette Cooper is Lying");
+  assert.equal(p.sources.find((s) => s.id === "murray").date, "2025-08-12");
+
+  const html = await read(`public/research/${id}/index.html`);
+  const heroStart = html.indexOf('<div class="profile-hero">');
+  const hero = html.slice(heroStart, html.indexOf("</div>", heroStart));
+  assert.ok(hero.indexOf("profile-disclaimer") > hero.indexOf("<h1>"), "disclaimer sits under the title");
+  assert.ok(hero.indexOf("profile-disclaimer") < hero.indexOf("proscription of"), "disclaimer sits before the summary");
+  assert.match(hero, /<h1>Yvette Cooper<\/h1>/);
+  assert.match(hero, /class="profile-disclaimer" role="note"><p>This page draws only on publicly available sources and media reporting\.<\/p>/);
+  assert.match(hero, /class="lede"[^>]*>[\s\S]*href="\/research\/palestine-action\/">Palestine Action<\/a>/);
+  assert.match(hero, /href="\/research\/palestine-action\/">Palestine Action<\/a>/);
+  const bioHtml = html.slice(html.indexOf('id="biography"'), html.indexOf('id="timeline"'));
+  assert.match(bioHtml, /<details class="profile-collapse">/);
+  assert.doesNotMatch(bioHtml, /<details[^>]*\sopen/);
+  assert.match(bioHtml, /<summary>[\s\S]*Background and history[\s\S]*<\/summary>/);
+  assert.match(bioHtml, /id="career-summary"/);
+  assert.match(html, /location\.hash/);
+  assert.match(html, /href="https:\/\/www\.craigmurray\.org\.uk\/archives\/2025\/08\/yvette-cooper-is-lying\/"[^>]*>Yvette Cooper Is Lying<\/a>/);
 });
