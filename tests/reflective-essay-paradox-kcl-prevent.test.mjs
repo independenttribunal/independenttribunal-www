@@ -33,6 +33,14 @@ test("reflective essay paradox: attributed account, statute, guidance, thought e
   assert.match(blob, /not proof of discrimination/i);
   assert.match(blob, /subject access request/);
   assert.match(blob, /does not apply here/);
+  assert.equal(p.disclaimer, "This page draws only on publicly available sources and media reporting.");
+  assert.match(p.summary, /Independent Tribunal/);
+  assert.match(p.status_note, /drafts only and have not been sent/);
+  assert.match(blob, /can a student successfully complete a reflective essay by concluding, after genuine and rigorous reflection, that the university itself was wrong/i);
+  assert.match(blob, /Independent Tribunal/);
+  assert.doesNotMatch(blob, /(?<!Independent )Tribunal/);
+  assert.match(blob, /personal reflection paper/);
+  assert.match(blob, /Hypothetical illustration of the incentive structure/);
 
   const sources = new Map(p.sources.map((s) => [s.id, s]));
   assert.equal(sources.get("novara").url, "https://novaramedia.com/2026/11/26/kings-college-london-made-a-pro-palestine-student-write-an-essay-as-punishment-then-reported-her-to-prevent-for-it/");
@@ -44,11 +52,26 @@ test("reflective essay paradox: attributed account, statute, guidance, thought e
   assert.equal(table.rows.length, 7);
   assert.ok(table.rows.some((r) => /Jesus/.test(r[0])) && table.rows.some((r) => /Socrates/.test(r[0])) && table.rows.some((r) => /Martin Luther King/.test(r[0])));
   assert.equal(p.sections.find((s) => s.id === "foi").entries[0].table.rows.length, 10);
+  const practice = p.sections.find((s) => s.id === "foi").entries.find((e) => e.id === "foi-practice-drafts");
+  assert.equal(practice.table.rows.length, 12);
+  assert.match(practice.title, /not sent/);
+  const compulsory = p.sections.find((s) => s.id === "compulsory-reflection");
+  assert.match(compulsory.title, /Compulsory Reflection: the evolution of an educational tool into an instrument of institutional enforcement/);
+  assert.equal(compulsory.entries.find((e) => e.id === "compulsory-reflection-timeline").table.rows.length, 9);
+  assert.equal(compulsory.entries.find((e) => e.id === "behaviour-or-belief").table.rows.length, 3);
+  assert.equal(sources.get("kcl-outcomes").url, "https://www.kcl.ac.uk/professional-services/student-conduct-appeals/non-academic-misconduct-disciplinary-outcomes");
+  assert.equal(sources.get("asher-2008").url, "https://d-scholarship.pitt.edu/concern/etds/3848cb15-2677-4725-aa2e-c001d05a7cd3");
 
   const html = await read(`public/research/${id}/index.html`);
   assert.match(html, /<h1>The Reflective Essay Paradox: Niamh Grant, KCL and Prevent<\/h1>/);
   assert.match(html, /id="satire-clause"/);
   assert.match(html, /id="counterfactual"/);
+  assert.match(html, /id="compulsory-reflection"/);
+  assert.match(html, /id="kcl-disciplinary-outcomes"/);
+  assert.match(html, /id="foi-practice-drafts"/);
+  assert.match(html, /id="behaviour-or-belief"/);
+  assert.ok(html.includes("https://www.kcl.ac.uk/professional-services/student-conduct-appeals/non-academic-misconduct-disciplinary-outcomes"));
+  assert.doesNotMatch(html, /utm_source=chatgpt/);
   for (const href of ["speech-offences", "acquittal-legal-certainty-paradox", "collateral-purpose"]) assert.ok(html.includes(`href="/research/${href}/"`), href);
   const firstCitations = [...new Set([...html.matchAll(/aria-label="Source (\d+):/g)].map((m) => Number(m[1])))];
   assert.deepEqual(firstCitations, p.sources.map((_, i) => i + 1));
