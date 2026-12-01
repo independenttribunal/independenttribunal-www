@@ -70,6 +70,14 @@ test("reflective essay paradox: attributed account, statute, guidance, thought e
   assert.match(html, /id="kcl-disciplinary-outcomes"/);
   assert.match(html, /id="foi-practice-drafts"/);
   assert.match(html, /id="behaviour-or-belief"/);
+  assert.match(html, /id="evaluating-effectiveness"/);
+  assert.ok(p.highlights.some((h) => h.target === "evaluating-effectiveness"));
+  assert.match(p.summary, /evaluates the effectiveness of reflective essays as a disciplinary penalty/);
+  assert.equal((p.summary_links ?? []).some((l) => l.url.endsWith("#evaluating-effectiveness")), true);
+  const evalEntry = p.sections.flatMap((s) => s.entries).find((e) => e.id === "evaluating-effectiveness");
+  assert.match(evalEntry.title, /How would a university know the penalty had worked/);
+  assert.match(JSON.stringify(evalEntry), /question 12/);
+  assert.match(JSON.stringify(evalEntry), /has not found a published King/);
   assert.ok(html.includes("https://www.kcl.ac.uk/professional-services/student-conduct-appeals/non-academic-misconduct-disciplinary-outcomes"));
   assert.doesNotMatch(html, /utm_source=chatgpt/);
   for (const href of ["speech-offences", "acquittal-legal-certainty-paradox", "collateral-purpose"]) assert.ok(html.includes(`href="/research/${href}/"`), href);
