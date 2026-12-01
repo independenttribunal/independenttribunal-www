@@ -21,6 +21,18 @@ export function validateProfile(p, fail) {
   }
   if (!safeId.test(p.id) || !date.test(p.checked)) fail("safe id and checked date required");
   if (p.reader_notice !== undefined && (typeof p.reader_notice !== "string" || !p.reader_notice.trim())) fail("reader notice must be nonempty text");
+  if (p.disclaimer !== undefined && (typeof p.disclaimer !== "string" || !p.disclaimer.trim())) fail("disclaimer must be nonempty text");
+  if (p.summary_links !== undefined) {
+    if (!Array.isArray(p.summary_links) || !p.summary_links.length) fail("summary_links must be a nonempty array when set");
+    const seen = new Set();
+    for (const link of p.summary_links) {
+      if (!link?.text || typeof link.text !== "string" || !link.text.trim()) fail("each summary link needs visible text");
+      if (!p.summary.includes(link.text)) fail("summary link text must appear in the summary");
+      if (!/^(https:\/\/|\/)/.test(link.url ?? "")) fail("summary link url must be HTTPS or a site path");
+      if (seen.has(link.text)) fail("duplicate summary link text");
+      seen.add(link.text);
+    }
+  }
   if (p.category && p.category !== "legal-study") fail("unknown profile category");
   if (p.pinned !== undefined && p.pinned !== true) fail("pinned must be true when set");
   if (p.archived !== undefined && p.archived !== true) fail("archived must be true when set");
@@ -58,6 +70,7 @@ export function validateProfile(p, fail) {
       }
     }
     addAnchor(section.id);
+    if (section.collapsed !== undefined && section.collapsed !== true) fail(`section ${section.id}: collapsed must be true when set`);
     if (!section.title || !section.intro || !section.entries?.length) fail(`section ${section.id}: title, intro and entries required`);
     for (const entry of section.entries ?? []) {
       addAnchor(entry.id);
@@ -138,6 +151,7 @@ export function profileText(p) {
   const sources = new Map(p.sources.map((s) => [s.id, s]));
   return [
     ...(p.reader_notice ? [`Reader notice: ${p.reader_notice}`] : []),
+    ...(p.disclaimer ? [`Disclaimer: ${p.disclaimer}`] : []),
     `## ${p.title} — ${p.subtitle}\nURL: ${p.url}\nSource review: ${p.checked}${p.archived ? "\nArchived: not listed on the homepage. Listed at /research/archive/." : ""}\n${p.scope}\n${p.status_note}`,
     ...(p.evidence_image ? [`Image: ${p.evidence_image.src}\n${p.evidence_image.alt}\n${p.evidence_image.caption}`] : []),
     ...(p.artworks ?? []).map((image) => `Artwork after ${image.after_entry || image.after_section}: ${image.src}\n${image.alt}\n${image.caption}\n${image.content_warning ? `Content warning: ${image.content_warning}\n` : ""}Text equivalent: ${image.transcript}`),
@@ -198,7 +212,33 @@ export async function publishProfiles({ profiles, put, page, escapeHtml: e, site
       }
       return html + e(para.text.slice(cursor));
     };
-    const videoMarkup = (video) => {
+    const linkedText = (text, links) => {
+      if (!links?.length) return e(text);
+      const hits = [];
+      for (const link of links) {
+        let from = 0;
+        while (true) {
+          const i = text.indexOf(link.text, from);
+          if (i < 0) break;
+          if (!hits.some((h) => !(i + link.text.length <= h.start || i >= h.end))) {
+            hits.push({ start: i, end: i + link.text.length, text: link.text, url: link.url });
+          }
+          from = i + link.text.length;
+        }
+      }
+      hits.sort((a, b) => a.start - b.start);
+      let html = "", cursor = 0;
+      for (const h of hits) {
+        html += e(text.slice(cursor, h.start));
+        const external = /^https:\/\//.test(h.url);
+        html += external
+          ? `<a href="${e(h.url)}" target="_blank" rel="noopener noreferrer">${e(h.text)}</a>`
+          : `<a href="${e(h.url)}">${e(h.text)}</a>`;
+        cursor = h.end;
+      }
+      return html + e(text.slice(cursor));
+    };
+        const videoMarkup = (video) => {
       const src = `https://www.youtube-nocookie.com/embed/${e(video.id)}`;
       return `<div class="profile-video"><iframe src="${src}" title="${e(video.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe><p class="profile-video-fallback"><a href="${e(video.url)}" target="_blank" rel="noopener noreferrer">${e(video.title)}</a>${video.channel ? ` · ${e(video.channel)}` : ""}</p></div>`;
     };
@@ -224,7 +264,8 @@ export async function publishProfiles({ profiles, put, page, escapeHtml: e, site
       const groupHeading = startGroup ? `<header class="profile-group" id="${e(s.group.id)}"><h2>${e(s.group.title)}</h2></header>` : "";
       const heading = s.group && s.title === s.group.title ? "" : (s.group ? `<h3>${e(s.title)}</h3>` : `<h2>${e(s.title)}</h2>`);
       const entryTag = s.group ? "h4" : "h3";
-      return `${groupHeading}<section class="profile-section${s.group ? " profile-section-grouped" : ""}" id="${s.id}">${heading}<p class="attributed">${e(s.intro)}</p>${s.entries.map((entry) => `<article class="profile-entry" id="${entry.id}"><p class="meta">${e(entry.kind)}${entry.date ? ` · <time datetime="${entry.date}">${e(entry.date)}</time>` : ""}</p><${entryTag}>${e(entry.title)}</${entryTag}>${entry.citation ? `<p><strong>${e(entry.citation)}</strong></p>` : ""}${entry.table ? `<div class="profile-table-wrap" role="region" aria-label="${e(entry.table.caption)}" tabindex="0"><table class="profile-table" role="table"><caption>${e(entry.table.caption)}</caption><thead role="rowgroup"><tr role="row">${entry.table.columns.map((c) => `<th scope="col" role="columnheader">${e(c)}</th>`).join("")}</tr></thead><tbody role="rowgroup">${entry.table.rows.map((row) => `<tr role="row">${row.map((cell, i) => i === 0 ? `<th scope="row" role="rowheader">${e(cell)}</th>` : `<td role="cell" data-label="${e(entry.table.columns[i])}">${e(cell)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : ""}${entry.paragraphs.map((para) => para.embargo ? embargo(`<p>${paragraphHtml(para)}</p>${citations(para.sources, para.evidence)}`) : para.withheld ? withheld(`<p>${paragraphHtml(para)}</p>${citations(para.sources, para.evidence)}`) : `${para.quote ? `<blockquote class="profile-quotation" cite="${e(sources.get(para.sources[0].id).url)}"><p>${paragraphHtml(para)}</p></blockquote>` : `<p>${paragraphHtml(para)}</p>`}${citations(para.sources, para.evidence)}`).join("")}${entry.video ? videoMarkup(entry.video) : ""}</article>${(p.artworks ?? []).filter((image) => image.after_entry === entry.id).map(artworkMarkup).join("")}`).join("")}${p.evidence_image?.after_section === s.id ? evidenceImage : ""}${(p.artworks ?? []).filter((image) => image.after_section === s.id).map(artworkMarkup).join("")}${p.interactive?.after_section === s.id ? `<div class="profile-interactive" id="${p.interactive.id}"><p>${e(p.interactive.fallback)}</p></div><script src="${p.interactive.script}" defer></script>` : ""}</section>`;
+      const wrap = (inner) => s.collapsed && heading ? `<details class="profile-collapse"><summary>${heading}<span class="profile-collapse-hint">Show this section</span></summary>${inner}</details>` : `${heading}${inner}`;
+      return `${groupHeading}<section class="profile-section${s.group ? " profile-section-grouped" : ""}${s.collapsed ? " profile-section-collapsible" : ""}" id="${s.id}">${wrap(`<p class="attributed">${e(s.intro)}</p>${s.entries.map((entry) => `<article class="profile-entry" id="${entry.id}"><p class="meta">${e(entry.kind)}${entry.date ? ` · <time datetime="${entry.date}">${e(entry.date)}</time>` : ""}</p><${entryTag}>${e(entry.title)}</${entryTag}>${entry.citation ? `<p><strong>${e(entry.citation)}</strong></p>` : ""}${entry.table ? `<div class="profile-table-wrap" role="region" aria-label="${e(entry.table.caption)}" tabindex="0"><table class="profile-table" role="table"><caption>${e(entry.table.caption)}</caption><thead role="rowgroup"><tr role="row">${entry.table.columns.map((c) => `<th scope="col" role="columnheader">${e(c)}</th>`).join("")}</tr></thead><tbody role="rowgroup">${entry.table.rows.map((row) => `<tr role="row">${row.map((cell, i) => i === 0 ? `<th scope="row" role="rowheader">${e(cell)}</th>` : `<td role="cell" data-label="${e(entry.table.columns[i])}">${e(cell)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : ""}${entry.paragraphs.map((para) => para.embargo ? embargo(`<p>${paragraphHtml(para)}</p>${citations(para.sources, para.evidence)}`) : para.withheld ? withheld(`<p>${paragraphHtml(para)}</p>${citations(para.sources, para.evidence)}`) : `${para.quote ? `<blockquote class="profile-quotation" cite="${e(sources.get(para.sources[0].id).url)}"><p>${paragraphHtml(para)}</p></blockquote>` : `<p>${paragraphHtml(para)}</p>`}${citations(para.sources, para.evidence)}`).join("")}${entry.video ? videoMarkup(entry.video) : ""}</article>${(p.artworks ?? []).filter((image) => image.after_entry === entry.id).map(artworkMarkup).join("")}`).join("")}${p.evidence_image?.after_section === s.id ? evidenceImage : ""}${(p.artworks ?? []).filter((image) => image.after_section === s.id).map(artworkMarkup).join("")}${p.interactive?.after_section === s.id ? `<div class="profile-interactive" id="${p.interactive.id}"><p>${e(p.interactive.fallback)}</p></div><script src="${p.interactive.script}" defer></script>` : ""}`)}</section>`;
     };
     await put(`research/${p.id}/index.html`, page({
       title: p.title, description: p.summary, path: `/research/${p.id}/`,
@@ -233,6 +274,14 @@ export async function publishProfiles({ profiles, put, page, escapeHtml: e, site
       body: `<style>
         .profile-reader-notice { margin:0 0 1.5rem; padding:1rem 1.2rem; border:1px solid var(--gold); background:#eee8da; font:14px/1.7 ui-sans-serif,system-ui,sans-serif; }
         .profile-reader-notice p { margin:0; }
+        .profile-disclaimer { margin:.75rem 0 1rem; padding:.5rem 0 0; border-top:1px solid var(--line); color:var(--muted); font:13px/1.65 ui-sans-serif,system-ui,sans-serif; max-width:42rem; }
+        .profile-disclaimer p { margin:0; }
+        .profile-collapse > summary { cursor:pointer; display:flex; flex-wrap:wrap; align-items:baseline; gap:.35rem 1rem; list-style:none; }
+        .profile-collapse > summary::-webkit-details-marker, .profile-collapse > summary::marker { display:none; }
+        .profile-collapse > summary::before { content:""; display:inline-block; width:.5rem; height:.5rem; margin-right:.35rem; border-right:2px solid var(--navy); border-bottom:2px solid var(--navy); transform:rotate(-45deg) translateY(-0.15rem); }
+        .profile-collapse[open] > summary::before { transform:rotate(45deg) translateY(-0.15rem); }
+        .profile-collapse > summary h2, .profile-collapse > summary h3 { display:inline; margin:0; }
+        .profile-collapse-hint { color:var(--muted); font:13px/1.5 ui-sans-serif,system-ui,sans-serif; }
         .profile-archived { margin:0 0 1.2rem; padding:1rem 1.2rem; border-left:3px solid var(--gold); background:#eee8da; }
         .profile-archived p { margin:0; }
         .profile-hero { border-top:4px solid var(--navy); padding-top:1.6rem; }
@@ -321,7 +370,7 @@ export async function publishProfiles({ profiles, put, page, escapeHtml: e, site
       </style>
       ${p.reader_notice ? `<aside class="profile-reader-notice" aria-label="Research reading notice"><p>${e(p.reader_notice)}</p></aside>` : ""}
       ${p.archived ? `<aside class="profile-archived" role="note"><p><strong>Archived study.</strong> This page stays at this address and is listed in the <a href="/research/archive/">research archive</a>. It is not shown on the homepage.</p></aside>` : ""}
-      <div class="profile-hero"><a href="/research/" class="kicker">Independent Tribunal · Research</a><h1>${e(p.title)}</h1><p class="lede">${e(p.subtitle)}</p>${p.evidence_image?.after_section ? "" : evidenceImage}<p>${e(p.summary)}</p><p class="meta">${e(p.jurisdiction)} · Sources reviewed <time datetime="${p.checked}">${e(p.checked)}</time></p></div>
+      <div class="profile-hero"><a href="/research/" class="kicker">Independent Tribunal · Research</a><h1>${e(p.title)}</h1><p class="lede">${linkedText(p.subtitle, p.summary_links)}</p>${p.disclaimer ? `<aside class="profile-disclaimer" role="note"><p>${e(p.disclaimer)}</p></aside>` : ""}${p.evidence_image?.after_section ? "" : evidenceImage}<p>${linkedText(p.summary, p.summary_links)}</p><p class="meta">${e(p.jurisdiction)} · Sources reviewed <time datetime="${p.checked}">${e(p.checked)}</time></p></div>
       ${p.category !== "legal-study" ? '<p><a href="/people/">People &amp; public records →</a></p>' : ""}
       <aside class="profile-scope">${e(p.scope)}</aside>
       <div class="profile-status">${p.highlights.map((h) => `<a href="#${h.target}"><small>${e(h.label)}</small><strong>${e(h.value)}</strong><small>${e(h.detail)}</small></a>`).join("")}</div>
@@ -329,6 +378,7 @@ export async function publishProfiles({ profiles, put, page, escapeHtml: e, site
       ${featured ? `<p><a href="${e(featured.url)}" target="_blank" rel="noopener noreferrer">${/legislation\.gov\.uk/.test(featured.url) ? "Read the legislation on" : /caselaw\.nationalarchives|bailii\.org|supremecourt\.uk/.test(featured.url) ? "Read the judgment on" : "Read the key source from"} ${e(featured.publisher)} ↗</a> <span class="meta">(opens in a new tab)</span></p>` : ""}
       <nav class="profile-nav" aria-label="On this page">${navItems.join("")}<a href="#sources">Source register</a><a href="#related">Related</a>${p.category === "legal-study" ? '<a href="#satire-clause">Satire clause</a>' : ""}</nav>
       ${p.sections.map(sectionBlock).join("")}
+      ${p.sections.some((s) => s.collapsed) ? `<script>(function(){function openTargeted(){var id=decodeURIComponent((location.hash||"").replace(/^#/,""));if(!id)return;var el=document.getElementById(id);if(!el)return;var d=el.tagName==="DETAILS"?el:(el.querySelector("details")||el.closest("details"));if(d)d.open=true;}openTargeted();addEventListener("hashchange",openTargeted);})();</script>` : ""}
       <section class="profile-section" id="sources"><h2>Source register</h2><p>Sources are numbered in order of first citation; repeated citations keep their number. Source links open in a new tab. A source’s type matters: a campaign statement or personal account is not a judgment. The review date records this page’s source check, not a guarantee of completeness.</p><ol class="profile-sources">${orderedSources.map((s) => `<li id="source-${s.id}"><a href="${e(s.url)}" target="_blank" rel="noopener noreferrer">${e(s.title)}</a><small>${e(s.publisher)} · ${e(s.type)}${s.date ? ` · ${e(s.date)}` : ""}<br>Checked ${e(s.checked)}</small></li>`).join("")}</ol></section>
       <section class="profile-related" id="related"><h2>Related</h2><ul>${p.related?.length || p.research_links?.length ? [...(p.related ?? []), ...(p.research_links ?? [])].map((r) => `<li><a href="/research/${r.id}/">${e(r.title)}</a></li>`).join("") : '<li><a href="/people/">People &amp; public records</a></li><li><a href="/research/">Research library</a></li>'}</ul></section>
       <p><a href="${site.source_repo}/blob/main/data/profiles/${p.id}.json">View the maintained source</a> · <a href="${site.contact.issues}">Submit a source or correction</a>. Do not post private case material publicly.</p>
