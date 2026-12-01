@@ -3,12 +3,12 @@
   "title": "Rajiv Menon KC",
   "subtitle": "Defence advocacy, jury independence and the contempt proceedings",
   "summary": "A dedicated record of Menon’s work and the proceedings arising from his Filton closing speech. Court decisions, the defence position and wider professional concerns are kept distinct.",
-  "checked": "2026-10-19",
+  "checked": "2026-12-01",
   "jurisdiction": "England and Wales",
   "tags": ["uk", "palestine-action", "filton", "advocacy", "open-justice", "courts"],
   "scope": "A public-record profile, not a finding of professional misconduct. A procedural ruling, an allegation of contempt and a final determination are different things.",
-  "status_note": "Latest judicial decision located in this review: 24 July 2026, ordering a stay pending jurisdictional and procedural challenges. Later professional commentary continues to describe unresolved proceedings. No final contempt judgment or later appeal outcome has been established here as of 19 October 2026.",
-  "related": [{"id": "terrorist-connection-add-on", "title": "Terrorist connection add-on"}],
+  "status_note": "Latest judicial decision located: 24 July 2026, staying the contempt hearing until Menon’s jurisdictional and procedural appeal is decided. No final contempt judgment or later appeal outcome has been established as of 1 December 2026. The Law Gazette reports Menon saying the appeal is listed in the week beginning 14 December 2026, and three UN special rapporteurs have written to the government about the case.",
+  "related": [{"id": "terrorist-connection-add-on", "title": "Terrorist connection add-on"}, {"id": "yvette-cooper", "title": "Yvette Cooper: the contempt questions compared"}],
   "research_links": [{"id":"palestine-action","title":"Palestine Action research collection"},{"id":"filton6","title":"Filton6 and the wider proceedings"},{"id":"terrorist-connection","title":"Section 69 in Parliament: the 2021 Hansard record"}],
   "highlights": [
     {"label":"Professional background","value":"Called 1993 · silk 2011","detail":"Garden Court Chambers","target":"professional-background"},
@@ -35,7 +35,8 @@
       ]},
       {"id":"july-stay","title":"24 July 2026 · stay pending further challenges","kind":"Court of Appeal · procedural order","date":"2026-07-24","citation":"Re Rajiv Menon KC [2026] EWCA Crim 966","paragraphs":[
         {"text":"Males LJ and Cutts J allowed an appeal against the refusal to vacate the hearing and ordered a stay of the proceedings before Cheema-Grubb J. They left the existing appeal to address Menon’s jurisdictional and procedural challenges. They did not decide those challenges or the merits of the contempt allegation.","sources":[{"id":"july-ruling","locator":"Paragraphs 14–21"}]}
-      ]}
+      ]},
+      {"id":"december-listing","title":"November–December 2026 · appeal listed, UN rapporteurs write","kind":"Reported procedural position","date":"2026-11-23","paragraphs":[{"text":"Speaking at a conference on 21 November 2026, Menon said his appeal would be listed in the week beginning 14 December before three judges, and that if he lost there would be a trial. He repeated his denial that he invoked jury equity. This is his own account, reported by the Law Gazette, not a court listing.","sources":[{"id":"gazette-reblaw","locator":"Report of 23 November 2026"}]},{"text":"The Justice Gap reports that the UN special rapporteurs on the independence of judges and lawyers, on freedom of expression, and on human rights while countering terrorism wrote to the government calling the proceedings an ‘exceptional and particularly harsh’ use of the court’s powers. It also reports that the appeal is being heard from 15 December. The government’s reply, if any, has not been reported.","sources":[{"id":"justicegap-un","locator":"Report of 1 December 2026"}]}]}
     ]},
     {"id":"why-it-matters","title":"Judicial authority and independent advocacy","intro":"Competing concerns deserve to be stated accurately, without turning either side’s argument into a finding.","entries":[
       {"id":"court-position","title":"The court’s concern","kind":"Judicial reasoning","paragraphs":[
@@ -58,6 +59,8 @@
     {"id":"lag","title":"A fundamental question about the balance between judicial authority and the defence’s independence","publisher":"Legal Action Group · Raj Chada","type":"Professional commentary; updated 2 October 2026","url":"https://lag.org.uk/article/218789/-a-fundamental-question-about-the-balance-between-judicial-authority-and-the-defence-s-independence-","date":"2026-09-25","checked":"2026-10-19"},
     {"id":"may-ruling","title":"Re contempt proceedings against Rajiv Menon KC [2026] EWCA Civ 573","publisher":"Courts and Tribunals Judiciary","type":"Official judgment listing","url":"https://www.judiciary.uk/judgments/in-the-matter-of-contempt-proceedings-against-rajiv-menon-kc/","date":"2026-05-12","checked":"2026-10-19"},
     {"id":"july-ruling","title":"Re Rajiv Menon KC [2026] EWCA Crim 966","publisher":"The National Archives · Find Case Law","type":"Court of Appeal judgment","url":"https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/966","date":"2026-07-24","checked":"2026-10-19"},
-    {"id":"chambers-record","title":"Rajiv Menon KC: contempt proceedings — documents and responses","publisher":"Garden Court Chambers","type":"Chambers’ account and resource index","url":"https://gardencourtchambers.co.uk/news/rajiv-menon-kc-contempt-proceedings/","checked":"2026-10-19"}
+    {"id":"chambers-record","title":"Rajiv Menon KC: contempt proceedings — documents and responses","publisher":"Garden Court Chambers","type":"Chambers’ account and resource index","url":"https://gardencourtchambers.co.uk/news/rajiv-menon-kc-contempt-proceedings/","checked":"2026-10-19"},
+    {"id":"gazette-reblaw","title":"Rajiv Menon KC: Contempt proceedings already having ‘chilling effect’","publisher":"Law Gazette · Monidipa Fouzder","type":"Legal trade press (report of Menon’s own remarks)","url":"https://www.lawgazette.co.uk/news/rajiv-menon-kc-contempt-proceedings-already-having-chilling-effect/5128620.article","date":"2026-11-23","checked":"2026-12-01"},
+    {"id":"justicegap-un","title":"UN Special Rapporteurs condemn ‘exceptional and harsh’ contempt proceedings against barrister","publisher":"The Justice Gap · Samantha Dulieu","type":"Legal affairs reporting of a letter","url":"https://www.thejusticegap.com/un-special-rapporteurs-condemn-exceptional-and-harsh-contempt-proceedings-against-barrister/","date":"2026-12-01","checked":"2026-12-01"}
   ]
 }

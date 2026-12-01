@@ -1,0 +1,56 @@
+import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+import test from "node:test";
+import { validateProfile } from "../scripts/profiles.mjs";
+
+const read = (path) => readFile(new URL(`../${path}`, import.meta.url), "utf8");
+const json = async (path) => JSON.parse(await read(path));
+const id = "yvette-cooper";
+
+test("Yvette Cooper profile: attributed, unpinned, no finding asserted", async () => {
+  const p = await json(`data/profiles/${id}.json`);
+  validateProfile(p, (message) => assert.fail(message));
+  assert.equal(p.category, undefined, "a person profile, not a legal study");
+  assert.equal(p.pinned, undefined);
+  assert.match(p.scope, /not a finding/);
+  assert.match(p.scope, /No right of reply was sought/);
+  assert.match(p.status_note, /Health and Social Care Secretary since 20 July 2026/);
+  assert.match(p.status_note, /not yet given judgment/);
+  const all = JSON.stringify(p);
+  assert.doesNotMatch(all, /utm_source|Review log|Corrections log/);
+  assert.doesNotMatch(all, /members-api\.parliament\.uk\/api\/Members\/5099\/Biography/);
+
+  const sections = new Map(p.sections.map((s) => [s.id, s]));
+  for (const s of ["the-question", "biography", "timeline", "cps-warnings", "contempt", "statements", "lobbying", "donations", "supreme-court", "safeguards", "media", "foi", "limits"]) assert.ok(sections.has(s), s);
+  const entries = new Map(p.sections.flatMap((s) => s.entries).map((e) => [e.id, e]));
+  assert.ok(entries.get("timeline-table").table.rows.length >= 30);
+  assert.equal(entries.get("mechanisms").table.rows.length, 5);
+  assert.match(entries.get("complaint-cooper").paragraphs.map((x) => x.text).join(" "), /unknown/);
+  assert.match(entries.get("menon").paragraphs.map((x) => x.text).join(" "), /not an acquittal/);
+  // Register corrections verified against Parliament's own record
+  const donations = sections.get("donations").entries.flatMap((e) => e.paragraphs.map((x) => x.text)).join(" ");
+  assert.match(donations, /Registered 27 June 2023/);
+  assert.match(donations, /£469,242/);
+  assert.match(donations, /£79,469\.11/);
+  assert.match(donations, /£47,842\.24/);
+  assert.match(donations, /ID 5099 belongs to Miatta Fahnbulleh/);
+  // Legislation cited as legislation; judgments as judgments
+  for (const s of p.sources) {
+    if (/legislation\.gov\.uk/.test(s.url)) assert.equal(s.type, "Legislation", s.id);
+    if (/caselaw\.nationalarchives/.test(s.url)) assert.match(s.type, /^Judgment/, s.id);
+  }
+});
+
+test("Yvette Cooper page renders and is linked from related pages", async () => {
+  const html = await read(`public/research/${id}/index.html`);
+  assert.match(html, /<h1>Yvette Cooper<\/h1>/);
+  assert.match(html, /id="contempt"/);
+  assert.match(html, /id="timeline"/);
+  const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]);
+  assert.equal(new Set(ids).size, ids.length, "unique HTML anchors");
+  for (const m of html.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.includes(m[1]), m[1]);
+  for (const related of ["rajiv-menon-kc", "craig-murray"]) {
+    const p = await json(`data/profiles/${related}.json`);
+    assert.ok(p.related.some((r) => r.id === id), related);
+  }
+});
