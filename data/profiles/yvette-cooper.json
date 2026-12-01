@@ -51,6 +51,12 @@
   "featured_source": "guardian-cps",
   "highlights": [
     {
+      "label": "Widely reported",
+      "value": "CPS warnings, May 2026",
+      "detail": "Guardian, 17 May · Declassified UK, 19 May",
+      "target": "widely-reported"
+    },
+    {
       "label": "Current post",
       "value": "Health and Social Care Secretary",
       "detail": "Since 20 July 2026 · Home Secretary 2024–25",
@@ -82,6 +88,163 @@
     }
   ],
   "sections": [
+    {
+      "id": "widely-reported",
+      "title": "Widely reported: the CPS warnings",
+      "intro": "Two reports in May 2026 brought the CPS warnings to light, and other outlets carried the story within days. Both are reported accounts. The ruling and the internal documents they describe have not been published.",
+      "entries": [
+        {
+          "id": "lead-reports",
+          "title": "The two lead reports",
+          "kind": "Lead reports",
+          "paragraphs": [
+            {
+              "text": "The Guardian, 17 May 2026: Haroon Siddique reported a previously unreportable pre-trial ruling in which Mr Justice Johnson wrote that ‘it is to be taken’ that Cooper ‘was specifically advised that going ahead with the article might prejudice these proceedings, and that she went ahead anyway’. The CPS had made representations about the risk of prejudice. The judge also held that a fair trial was still possible.",
+              "sources": [
+                {
+                  "id": "guardian-cps",
+                  "locator": "Quotations from the November 2025 ruling"
+                }
+              ],
+              "links": [
+                {
+                  "text": "The Guardian, 17 May 2026",
+                  "url": "https://www.theguardian.com/uk-news/2026/may/17/yvette-cooper-palestine-action-article-despite-cps-warning-trial"
+                }
+              ],
+              "evidence": "reported_judicial"
+            },
+            {
+              "text": "Declassified UK, 19 May 2026: John McEvoy reported Home Office emails, which Declassified says it has seen, showing that on 3 April 2025 Cooper’s private secretary was told ‘CPS have advised 6 months gap between any announcement and start of the trial to minimise risk of prejudice’. Proscription was announced on 23 June 2025, less than five months before the first Filton trial began.",
+              "sources": [
+                {
+                  "id": "declassified-timing",
+                  "locator": "‘6 months gap’ section"
+                },
+                {
+                  "id": "hcws729",
+                  "locator": "Date of the announcement"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Declassified UK, 19 May 2026",
+                  "url": "https://www.declassifieduk.org/palestine-action-ban-risked-activists-right-to-fair-trial-documents-reveal/"
+                }
+              ],
+              "evidence": "reported_documentary"
+            }
+          ]
+        },
+        {
+          "id": "who-reported",
+          "title": "Who else reported it",
+          "kind": "Media coverage",
+          "paragraphs": [
+            {
+              "text": "Original reporting: the Guardian (the ruling, 17 May 2026) and Declassified UK (the timing emails, 19 May 2026). Same-day reports of the ruling: the Independent and Jewish News, both 18 May 2026, which carry closely matching text quoting the same passages and are counted here as one report, not two. Follow-ups based on that reporting: Novara Media, the Canary and the Morning Star, all 18 May 2026. Each is listed in the media library further down.",
+              "sources": [
+                {
+                  "id": "guardian-cps"
+                },
+                {
+                  "id": "declassified-timing"
+                },
+                {
+                  "id": "independent-cps"
+                },
+                {
+                  "id": "jewishnews-cps"
+                },
+                {
+                  "id": "novara-cps"
+                },
+                {
+                  "id": "canary-2026"
+                },
+                {
+                  "id": "morningstar-cps"
+                }
+              ],
+              "links": [
+                {
+                  "text": "the Independent",
+                  "url": "https://www.independent.co.uk/news/uk/politics/yvette-cooper-palestine-action-article-trial-b2978390.html"
+                },
+                {
+                  "text": "Jewish News",
+                  "url": "https://www.jewishnews.co.uk/cps-warned-yvette-cooper-that-palestine-action-article-might-prejudice-trial/"
+                },
+                {
+                  "text": "Novara Media",
+                  "url": "https://novaramedia.com/2026/05/18/yvette-coopers-palestine-action-article-risked-prejudicing-activists-trial/"
+                },
+                {
+                  "text": "the Canary",
+                  "url": "https://www.thecanary.co/uk/2026/05/18/yvette-cooper-warned-bias-jury/"
+                },
+                {
+                  "text": "the Morning Star",
+                  "url": "https://morningstaronline.co.uk/node/249545"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tribunal-position",
+          "title": "The Tribunal’s position",
+          "kind": "Tribunal’s stated position",
+          "paragraphs": [
+            {
+              "text": "The Tribunal considers it a serious question how a serving Home Secretary came to publish a newspaper article about a group whose members were awaiting trial, after the CPS had reportedly advised that it might prejudice that trial, and why the CPS’s reported advice on timing was not followed. Any participant in the justice system is expected not to prejudice a trial; the question is whether the same standard was applied to a minister. This is the Tribunal’s view, not a finding.",
+              "sources": [
+                {
+                  "id": "guardian-cps",
+                  "locator": "The reported warning"
+                },
+                {
+                  "id": "declassified-timing",
+                  "locator": "The reported timing advice"
+                }
+              ]
+            },
+            {
+              "text": "What the record does not show: no court has found that the article was a contempt of court, and no outcome of the August 2025 complaint to the Attorney General has been published. The trial judge held that a fair trial remained possible. The Home Office’s response was: ‘The judge concluded that the article did not prevent a fair trial taking place.’",
+              "sources": [
+                {
+                  "id": "guardian-cps",
+                  "locator": "Home Office response"
+                },
+                {
+                  "id": "independent-cps",
+                  "locator": "Home Office response"
+                },
+                {
+                  "id": "jvl-letter",
+                  "locator": "The complaint"
+                }
+              ]
+            },
+            {
+              "text": "The Tribunal is following up. The requests it proposes to send to the Attorney General’s Office, the CPS and the Home Office are set out under Proposed Freedom of Information requests below.",
+              "sources": [
+                {
+                  "id": "foia-s1",
+                  "locator": "Right of access"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Proposed Freedom of Information requests",
+                  "url": "https://independenttribunal.org/research/yvette-cooper/#foi"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "the-question",
       "title": "The question this page asks",
@@ -2384,7 +2547,7 @@
           "kind": "Media library",
           "paragraphs": [
             {
-              "text": "Reporting that first published new documents or rulings: Guardian: the CPS warning about the column (17 May 2026) · Declassified UK: the six-month timing advice (19 May 2026) · Independent: the same ruling, separately reported (18 May 2026) · Guardian: Ammori’s solicitors’ letter (29 August 2025) · Guardian: the inside story of the ban (28 June 2025) · Declassified UK: the December 2024 Elbit meeting (12 March 2025) · Declassified UK: Elbit’s letter on the retrial (23 June 2025) · Guardian: FOI papers on earlier ministers (30 September 2024) · BMJ: the Hearn donations (4 August 2026) · Law Gazette: Menon’s appeal listing (23 November 2026) · Jewish News: the same ruling, with further quotations (18 May 2026).",
+              "text": "Reporting that first published new documents or rulings: Guardian: the CPS warning about the column (17 May 2026) · Declassified UK: the six-month timing advice (19 May 2026) · Independent: the same ruling, separately reported (18 May 2026) · Guardian: Ammori’s solicitors’ letter (29 August 2025) · Guardian: the inside story of the ban (28 June 2025) · Declassified UK: the December 2024 Elbit meeting (12 March 2025) · Declassified UK: Elbit’s letter on the retrial (23 June 2025) · Guardian: FOI papers on earlier ministers (30 September 2024) · BMJ: the Hearn donations (4 August 2026) · Law Gazette: Menon’s appeal listing (23 November 2026).",
               "sources": [
                 {
                   "id": "guardian-cps"
@@ -2415,9 +2578,6 @@
                 },
                 {
                   "id": "lawgazette-reblaw"
-                },
-                {
-                  "id": "jewishnews-cps"
                 }
               ],
               "links": [
@@ -2460,10 +2620,6 @@
                 {
                   "text": "Law Gazette: Menon’s appeal listing (23 November 2026)",
                   "url": "https://www.lawgazette.co.uk/news/rajiv-menon-kc-contempt-proceedings-already-having-chilling-effect/5128620.article"
-                },
-                {
-                  "text": "Jewish News: the same ruling, with further quotations",
-                  "url": "https://www.jewishnews.co.uk/cps-warned-yvette-cooper-that-palestine-action-article-might-prejudice-trial/"
                 }
               ]
             }
@@ -2475,7 +2631,7 @@
           "kind": "Media library",
           "paragraphs": [
             {
-              "text": "Opinion, campaign material and follow-ups that rely on the reporting above: Craig Murray: ‘Yvette Cooper is lying’ (12 August 2025) · Defend Our Juries’ complaint, as republished by JVL (17 August 2025) · The Canary on the complaint (18 August 2025) · The Canary on the CPS warning (18 May 2026) · Novara Media on the CPS warning (18 May 2026) · The Bristol Cable feature (19 February 2026) · Mishcon de Reya on the Supreme Court hearing (26 November 2026) · Morning Star on the CPS warning (18 May 2026) · CAGE on the retrial verdicts (5 May 2026).",
+              "text": "Opinion, campaign material and follow-ups that rely on the reporting above: Craig Murray: ‘Yvette Cooper is lying’ (12 August 2025) · Defend Our Juries’ complaint, as republished by JVL (17 August 2025) · The Canary on the complaint (18 August 2025) · The Canary on the CPS warning (18 May 2026) · Novara Media on the CPS warning (18 May 2026) · The Bristol Cable feature (19 February 2026) · Mishcon de Reya on the Supreme Court hearing (26 November 2026) · Jewish News: text closely matching the Independent’s, with further quotations (18 May 2026) · Morning Star on the CPS warning (18 May 2026) · CAGE on the retrial verdicts (5 May 2026).",
               "sources": [
                 {
                   "id": "murray"
@@ -2497,6 +2653,9 @@
                 },
                 {
                   "id": "mishcon-uksc"
+                },
+                {
+                  "id": "jewishnews-cps"
                 },
                 {
                   "id": "morningstar-cps"
@@ -2533,6 +2692,10 @@
                 {
                   "text": "Mishcon de Reya on the Supreme Court hearing (26 November 2026)",
                   "url": "https://www.mishcon.com/news/ammori-in-the-supreme-court-judicial-review-of-palestine-actions-proscription"
+                },
+                {
+                  "text": "Jewish News: text closely matching the Independent’s, with further quotations",
+                  "url": "https://www.jewishnews.co.uk/cps-warned-yvette-cooper-that-palestine-action-article-might-prejudice-trial/"
                 },
                 {
                   "text": "Morning Star on the CPS warning",
@@ -3369,7 +3532,7 @@
       "id": "jewishnews-cps",
       "title": "CPS warned Yvette Cooper that Palestine Action article might prejudice trial",
       "publisher": "Jewish News · JN Reporter",
-      "type": "News report (same ruling, separately reported)",
+      "type": "News report (text closely matches the Independent’s)",
       "url": "https://www.jewishnews.co.uk/cps-warned-yvette-cooper-that-palestine-action-article-might-prejudice-trial/",
       "checked": "2026-12-01",
       "date": "2026-05-18"
