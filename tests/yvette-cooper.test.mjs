@@ -86,3 +86,27 @@ test("Evidence levels: validated, shown on the page and used with care", async (
   assert.match(html, /id="evidence-scale"/);
   assert.match(await read("public/llms-full.txt"), /Evidence level: Ruling as reported\./);
 });
+
+test("Widely reported block leads the page, attributed and framed as reported", async () => {
+  const p = await json(`data/profiles/${id}.json`);
+  assert.equal(p.sections[0].id, "widely-reported");
+  assert.equal(p.highlights[0].target, "widely-reported");
+  assert.equal(p.featured_source, "guardian-cps");
+  assert.equal(p.pinned, undefined);
+  const entries = new Map(p.sections[0].entries.map((e) => [e.id, e]));
+  const lead = entries.get("lead-reports").paragraphs;
+  assert.deepEqual(lead.map((x) => x.evidence), ["reported_judicial", "reported_documentary"]);
+  assert.match(lead[0].text, /^The Guardian, 17 May 2026/);
+  assert.match(lead[1].text, /^Declassified UK, 19 May 2026/);
+  const who = entries.get("who-reported").paragraphs[0].text;
+  for (const outlet of ["Independent", "Jewish News", "Novara Media", "the Canary", "Morning Star"]) assert.ok(who.includes(outlet), outlet);
+  assert.match(who, /Original reporting:.*Follow-ups/);
+  const position = entries.get("tribunal-position").paragraphs.map((x) => x.text).join(" ");
+  assert.match(position, /The Tribunal considers it a serious question/);
+  assert.match(position, /not a finding/);
+  assert.match(position, /no court has found that the article was a contempt/);
+  assert.match(position, /Tribunal is following up/);
+  assert.ok(entries.get("tribunal-position").paragraphs[2].links.some((l) => l.url.endsWith("#foi")));
+  const html = await read(`public/research/${id}/index.html`);
+  assert.ok(html.indexOf('id="widely-reported"') < html.indexOf('id="the-question"'));
+});
