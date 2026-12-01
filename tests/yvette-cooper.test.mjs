@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
-import { validateProfile } from "../scripts/profiles.mjs";
+import { EVIDENCE_LEVELS, validateProfile } from "../scripts/profiles.mjs";
 
 const read = (path) => readFile(new URL(`../${path}`, import.meta.url), "utf8");
 const json = async (path) => JSON.parse(await read(path));
@@ -53,4 +53,36 @@ test("Yvette Cooper page renders and is linked from related pages", async () => 
     const p = await json(`data/profiles/${related}.json`);
     assert.ok(p.related.some((r) => r.id === id), related);
   }
+});
+
+test("Evidence levels: validated, shown on the page and used with care", async () => {
+  const p = await json(`data/profiles/${id}.json`);
+  const paras = p.sections.flatMap((s) => s.entries.flatMap((e) => e.paragraphs.map((para) => ({ entry: e.id, ...para }))));
+  const labelled = paras.filter((para) => para.evidence);
+  assert.ok(labelled.length >= 60, `labelled ${labelled.length}`);
+  for (const para of labelled) assert.ok(EVIDENCE_LEVELS[para.evidence], para.entry);
+  for (const para of paras.filter((x) => ["foi-ago", "foi-cps", "foi-home-office", "lobbying-questions", "comparison"].includes(x.entry))) assert.equal(para.evidence, undefined, para.entry);
+  const level = (entry, i) => paras.filter((x) => x.entry === entry)[i].evidence;
+  assert.equal(level("warning-publication", 0), "reported_judicial");
+  assert.equal(level("warning-timing", 0), "reported_documentary");
+  assert.equal(level("complaint-cooper", 0), "signed");
+  assert.equal(level("divisional-court", 0), "found");
+  // Murray's funding and membership claims are quoted and checked, never adopted
+  const murray = paras.filter((x) => x.entry === "murray-assertions").map((x) => x.text).join(" ");
+  assert.match(murray, /gives no source/);
+  assert.match(murray, /no entry of £215,000/);
+  assert.match(murray, /LFI parliamentary supporter/);
+  assert.match(murray, /his opinion/);
+  assert.match(murray, /five days before the Observer column/);
+  // The 2026 Lubner payments belong to member 5099, not Cooper
+  assert.match(paras.filter((x) => x.entry === "register-id").map((x) => x.text).join(" "), /under member 5099[^.]*\. They are not on Cooper’s register/);
+
+  const errors = [];
+  validateProfile({ ...p, sections: [{ ...p.sections[0], entries: [{ ...p.sections[0].entries[0], paragraphs: [{ ...p.sections[0].entries[0].paragraphs[0], evidence: "proven" }] }] }] }, (m) => errors.push(m));
+  assert.ok(errors.some((m) => /unknown evidence level proven/.test(m)));
+
+  const html = await read(`public/research/${id}/index.html`);
+  assert.match(html, /class="profile-evidence-level profile-evidence-reported-judicial" title="[^"]+">Ruling as reported<\/span>/);
+  assert.match(html, /id="evidence-scale"/);
+  assert.match(await read("public/llms-full.txt"), /Evidence level: Ruling as reported\./);
 });

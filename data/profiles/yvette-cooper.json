@@ -103,7 +103,8 @@
                   "id": "observer",
                   "locator": "Article of 17 August 2025"
                 }
-              ]
+              ],
+              "evidence": "reported_judicial"
             },
             {
               "text": "This page asks one question, framed by the Tribunal: what safeguards exist to ensure that government ministers are held to the same standards concerning the administration of justice as other participants in the legal system, such as defence barristers, campaigners and journalists, and how were those safeguards applied in this case? The question stands whatever the Supreme Court decides about the proscription itself.",
@@ -134,6 +135,58 @@
               "sources": []
             }
           ]
+        },
+        {
+          "id": "evidence-scale",
+          "title": "Evidence levels on this page",
+          "kind": "Research method",
+          "paragraphs": [
+            {
+              "text": "Under each claim-bearing paragraph, before its citations, a short label says how far that paragraph has been verified. It describes the evidence, not whether the claim is true. A paragraph that mixes kinds of evidence carries the label for its weakest important claim. Analysis, questions and the media library carry no label. The scale comes from the Tribunal’s research files; the labels were applied in this review after checking each source.",
+              "sources": []
+            },
+            {
+              "text": "‘Checked’ on a quotation means that the words were checked, not the claim made in them. ‘Court finding’ covers what a court decided or recorded in a judgment, order or official summary. It also covers a court recording a party’s evidence, which is not the same as the court accepting it; the paragraph says which.",
+              "sources": []
+            }
+          ],
+          "table": {
+            "caption": "The evidence scale",
+            "columns": [
+              "Label",
+              "What it means"
+            ],
+            "rows": [
+              [
+                "Court finding",
+                "A court has decided or recorded it in a judgment, order or official summary"
+              ],
+              [
+                "Checked",
+                "Confirmed against a primary or official source in this review"
+              ],
+              [
+                "Ruling as reported",
+                "A judge’s reasoning known from media quotation; the ruling itself has not been inspected"
+              ],
+              [
+                "Documents as reported",
+                "A journalist reports documents they have seen; the documents have not been inspected here"
+              ],
+              [
+                "Signed claim",
+                "A named person or body formally put its name to it: a complaint, letter, submission or statement"
+              ],
+              [
+                "Supported",
+                "Comes with cited evidence, but not confirmed against the primary record here"
+              ],
+              [
+                "Asserted",
+                "Someone claims it; no evidence is offered"
+              ]
+            ]
+          }
         }
       ]
     },
@@ -154,7 +207,8 @@
                   "id": "parl-career",
                   "locator": "Representation and party affiliation"
                 }
-              ]
+              ],
+              "evidence": "checked"
             },
             {
               "text": "Under the Blair and Brown governments she held junior posts at Health, the Lord Chancellor’s Department and the Office of the Deputy Prime Minister. She then served as housing minister, Chief Secretary to the Treasury from January 2008 and Work and Pensions Secretary from June 2009 to May 2010.",
@@ -163,7 +217,8 @@
                   "id": "parl-career",
                   "locator": "Government posts"
                 }
-              ]
+              ],
+              "evidence": "checked"
             },
             {
               "text": "In opposition she was Shadow Work and Pensions Secretary, Shadow Foreign Secretary and Shadow Home Secretary from 2011 to 2015. She chaired the Home Affairs Committee in three periods between October 2016 and December 2021, then returned as Shadow Home Secretary from November 2021 to May 2024.",
@@ -172,7 +227,8 @@
                   "id": "parl-career",
                   "locator": "Opposition posts and committee memberships"
                 }
-              ]
+              ],
+              "evidence": "checked"
             },
             {
               "text": "Since Labour returned to government she has been Home Secretary (5 July 2024 to 5 September 2025), Foreign Secretary (5 September 2025 to 20 July 2026) and, from 20 July 2026, Secretary of State for Health and Social Care. The Health appointment is confirmed by GOV.UK’s biography, Parliament’s record and the July 2026 list of ministerial appointments. That list was issued from the Prime Minister’s Office when the new cabinet was formed on 20 July 2026.",
@@ -189,7 +245,8 @@
                   "id": "govuk-appointments",
                   "locator": "List of appointments"
                 }
-              ]
+              ],
+              "evidence": "checked"
             }
           ],
           "table": {
@@ -282,7 +339,8 @@
                   "id": "uksc-case",
                   "locator": "Parties"
                 }
-              ]
+              ],
+              "evidence": "checked"
             }
           ]
         }
@@ -514,7 +572,8 @@
                   "id": "menon-civ573-summary",
                   "locator": "Paragraph 1"
                 }
-              ]
+              ],
+              "evidence": "checked"
             }
           ],
           "date": "2024-08-06"
@@ -531,7 +590,8 @@
                   "id": "ewhc-292",
                   "locator": "Paragraphs 32–36"
                 }
-              ]
+              ],
+              "evidence": "found"
             },
             {
               "text": "Relying on JTAC, the Group concluded that Palestine Action had committed three acts of terrorism: at Thales in Glasgow in 2022, Instro Precision in Kent in June 2024 and Elbit in Bristol in August 2024. It also concluded that the group prepared for terrorism through its ‘Underground Manual’ and promoted or encouraged terrorism. The court also records the claimant’s point that only three of 385 recorded actions were assessed as acts capable of amounting to terrorism.",
@@ -540,7 +600,8 @@
                   "id": "ewhc-292",
                   "locator": "Paragraphs 28 and 36"
                 }
-              ]
+              ],
+              "evidence": "found"
             }
           ],
           "date": "2024-12-09"
@@ -557,7 +618,8 @@
                   "id": "declassified-timing",
                   "locator": "Section ‘6 months gap’"
                 }
-              ]
+              ],
+              "evidence": "reported_documentary"
             },
             {
               "text": "The emails themselves have not been published. Declassified says the Home Office was approached for comment, and no response is reported in its article.",
@@ -566,7 +628,8 @@
                   "id": "declassified-timing",
                   "locator": "Closing paragraphs"
                 }
-              ]
+              ],
+              "evidence": "reported_documentary"
             }
           ],
           "date": "2025-04-03"
@@ -587,7 +650,8 @@
                   "id": "hcws729",
                   "locator": "Full statement"
                 }
-              ]
+              ],
+              "evidence": "checked"
             },
             {
               "text": "By Declassified UK’s calculation, the announcement came less than five months before the first Filton trial began in November 2025. That was a shorter gap than the six months the CPS is reported to have advised.",
@@ -596,7 +660,18 @@
                   "id": "declassified-timing",
                   "locator": "Opening and ‘6 months gap’ sections"
                 }
-              ]
+              ],
+              "evidence": "reported_documentary"
+            },
+            {
+              "text": "On 1 July 2025 the Home Office announced that the draft order had been laid. Its press release quotes Cooper: the three groups ‘have each passed the threshold for proscription based on clear national security evidence and assessments’, and ‘violence and serious criminal damage has no place in legitimate protests’. It said that if Parliament approved the order, ‘the right to peaceful protest will remain protected’, as would ‘the ability to defend the rights of the Palestinian people’. This is the government’s stated position.",
+              "sources": [
+                {
+                  "id": "govuk-three-groups",
+                  "locator": "Press release of 1 July 2025"
+                }
+              ],
+              "evidence": "checked"
             }
           ],
           "date": "2025-06-23"
@@ -625,7 +700,8 @@
                   "id": "proscribed-list",
                   "locator": "Current list and stated reasons"
                 }
-              ]
+              ],
+              "evidence": "checked"
             }
           ],
           "date": "2025-07-01"
@@ -643,7 +719,8 @@
                   "locator": "Paragraphs 4–8"
                 }
               ],
-              "quote": true
+              "quote": true,
+              "evidence": "checked"
             },
             {
               "text": "The same column said protest about Gaza remained lawful and that proscription concerned ‘one specific organisation alone’. It gave her reason for acting: ‘For a home secretary to ignore all those security assessments, advice and recommendations would be irresponsible.’ This is Cooper’s own stated position.",
@@ -656,7 +733,8 @@
                   "id": "itv",
                   "locator": "Report of the article"
                 }
-              ]
+              ],
+              "evidence": "checked"
             }
           ],
           "date": "2025-08-17"
@@ -673,7 +751,8 @@
                   "id": "guardian-lawyers",
                   "locator": "Full report"
                 }
-              ]
+              ],
+              "evidence": "signed"
             }
           ],
           "date": "2025-08-29"
@@ -694,7 +773,26 @@
                   "id": "independent-cps",
                   "locator": "Ruling quotations"
                 }
-              ]
+              ],
+              "evidence": "reported_judicial"
+            },
+            {
+              "text": "The defence’s case, as quoted in reporting, was that the column was ‘an egregious example of contemptuous reporting which directly interferes with the court process’, and that the ‘cumulative impact’ of the proscription, its publicity and the Home Secretary’s statements had ‘deprived the defendants of the presumption of innocence’. The Canary quotes their written submissions as calling the article ‘dripping in innuendo’: ‘in one breath, she is saying that many important details cannot yet be publicly reported; in another, she is reporting some of those very details herself.’ These are advocates’ submissions, and the judge did not accept that a fair trial was impossible.",
+              "sources": [
+                {
+                  "id": "independent-cps",
+                  "locator": "Defence submissions"
+                },
+                {
+                  "id": "jewishnews-cps",
+                  "locator": "Defence submissions"
+                },
+                {
+                  "id": "canary-2026",
+                  "locator": "Written submissions as quoted"
+                }
+              ],
+              "evidence": "signed"
             },
             {
               "text": "The ruling itself has not been published. This page relies on the passages quoted in reporting, set out in the next section.",
@@ -703,7 +801,8 @@
                   "id": "guardian-cps",
                   "locator": "Ruling quotations"
                 }
-              ]
+              ],
+              "evidence": "reported_judicial"
             }
           ],
           "date": "2025-11-01"
@@ -724,7 +823,8 @@
                   "id": "independent-cps",
                   "locator": "Report of the retrial"
                 }
-              ]
+              ],
+              "evidence": "supported"
             },
             {
               "text": "Sentencing was listed for 12 June 2026. The sentences, and the part the terrorist-connection finding played in them, are set out in the Tribunal’s separate study of the terrorist connection add-on.",
@@ -733,7 +833,8 @@
                   "id": "independent-cps",
                   "locator": "Sentencing listing"
                 }
-              ]
+              ],
+              "evidence": "supported"
             }
           ],
           "date": "2026-01-08"
@@ -754,7 +855,8 @@
                   "id": "uksc-case",
                   "locator": "Case summary"
                 }
-              ]
+              ],
+              "evidence": "found"
             }
           ],
           "date": "2026-02-13",
@@ -776,7 +878,8 @@
                   "id": "ewca-721-summary",
                   "locator": "Paragraphs 5 and 31"
                 }
-              ]
+              ],
+              "evidence": "found"
             },
             {
               "text": "The Supreme Court’s case page names the judgment under appeal as [2026] EWCA Civ 659. On the National Archives, that citation is the Court of Appeal’s separate judgment of 22 May 2026 on reporting restrictions. The merits judgment of 15 June 2026 is [2026] EWCA Civ 721.",
@@ -793,7 +896,8 @@
                   "id": "ewca-721",
                   "locator": "Heading"
                 }
-              ]
+              ],
+              "evidence": "checked"
             }
           ],
           "date": "2026-06-15",
@@ -815,7 +919,8 @@
                   "id": "jc-uksc",
                   "locator": "Report of the end of the hearing"
                 }
-              ]
+              ],
+              "evidence": "checked"
             },
             {
               "text": "As of 1 December 2026 the case page still reads ‘Awaiting judgment’ and no judgment has been located. Some syndicated wire copy described the Supreme Court appeal as being on a ‘narrow procedural ground’ about the Home Office’s own criteria. That is wrong: the policy ground is the one the Supreme Court refused.",
@@ -828,7 +933,8 @@
                   "id": "euronews",
                   "locator": "Paragraph on the ground of appeal"
                 }
-              ]
+              ],
+              "evidence": "checked"
             }
           ],
           "date": "2026-11-04"
@@ -856,16 +962,18 @@
                   "id": "hcws729",
                   "locator": "Date of statement"
                 }
-              ]
+              ],
+              "evidence": "reported_documentary"
             },
             {
-              "text": "What is not known: whether Cooper personally read the reply to her private secretary’s request, what other advice she received about timing, and what reasons, if any, were recorded for going ahead inside the six-month window. Declassified frames the documents as suggesting she ‘prioritised securing and justifying the proscription … over respecting due process’. That is the publication’s inference, not a finding.",
+              "text": "What is not known: whether Cooper personally read the reply to her private secretary’s request, what other advice she received about timing, whether the CPS advice was later qualified, superseded or mitigated, and what reasons, if any, were recorded for going ahead inside the six-month window. Declassified frames the documents as suggesting she ‘prioritised securing and justifying the proscription … over respecting due process’. That is the publication’s inference, not a finding.",
               "sources": [
                 {
                   "id": "declassified-timing",
                   "locator": "Analysis paragraph"
                 }
-              ]
+              ],
+              "evidence": "reported_documentary"
             }
           ]
         },
@@ -886,7 +994,8 @@
                   "locator": "Ruling quotations"
                 }
               ],
-              "quote": true
+              "quote": true,
+              "evidence": "reported_judicial"
             },
             {
               "text": "He added that she acted ‘in the knowledge that these proceedings were extant and that there might well be a question as to the impact of her conduct and her statements on these proceedings.’ He went on to rule that the government was entitled to justify a ‘highly controversial’ decision in general terms without naming individuals, and that ‘the home secretary ran a risk of causing some prejudice to these proceedings, but that is different from deliberately flouting a reporting restriction order.’",
@@ -894,9 +1003,14 @@
                 {
                   "id": "guardian-cps",
                   "locator": "Ruling quotations"
+                },
+                {
+                  "id": "jewishnews-cps",
+                  "locator": "Quotations from the ruling"
                 }
               ],
-              "quote": true
+              "quote": true,
+              "evidence": "reported_judicial"
             },
             {
               "text": "The Home Office’s response, given to both newspapers, was: ‘The judge concluded that the article did not prevent a fair trial taking place. The trial found four Palestine Action members guilty of criminal damage, and one was also found guilty of grievous bodily harm.’",
@@ -910,7 +1024,8 @@
                   "locator": "Home Office spokesperson"
                 }
               ],
-              "quote": true
+              "quote": true,
+              "evidence": "signed"
             },
             {
               "text": "The words ‘it is to be taken’ suggest that the judge proceeded on the basis of the CPS’s account of its representations, rather than making a contested finding of fact. Whether Cooper or the Home Office disputed that account in those proceedings is not known.",
@@ -919,7 +1034,8 @@
                   "id": "guardian-cps",
                   "locator": "Ruling quotations"
                 }
-              ]
+              ],
+              "evidence": "reported_judicial"
             }
           ]
         },
@@ -1011,7 +1127,8 @@
                   "locator": "Section 5"
                 }
               ],
-              "quote": true
+              "quote": true,
+              "evidence": "checked"
             },
             {
               "text": "Under section 7, strict liability proceedings ‘shall not be instituted except by or with the consent of the Attorney General or on the motion of a court having jurisdiction to deal with it.’ GOV.UK lists ‘bringing proceedings for contempt of court’ among the Attorney General’s public interest functions. The Attorney General also superintends the Crown Prosecution Service and is the government’s principal legal adviser.",
@@ -1025,7 +1142,8 @@
                   "locator": "Role description"
                 }
               ],
-              "quote": true
+              "quote": true,
+              "evidence": "checked"
             },
             {
               "text": "Abuse of process, intentional contempt at common law, and the offence of perverting the course of justice each ask a different question again. A ruling under one does not decide the others. The CPS and judiciary guidance pages set out the general framework.",
@@ -1042,7 +1160,8 @@
                   "id": "judiciary-contempt",
                   "locator": "Overview"
                 }
-              ]
+              ],
+              "evidence": "checked"
             }
           ],
           "table": {
@@ -1101,7 +1220,8 @@
                   "id": "canary-2025",
                   "locator": "Report of the complaint"
                 }
-              ]
+              ],
+              "evidence": "signed"
             },
             {
               "text": "No response, decision, reference number or referral has been published by the Attorney General’s Office, Defend Our Juries or any outlet located in this review. Hermer left office on 20 July 2026. Ellie Reeves KC, Solicitor General from 6 September 2025, then became Attorney General. Whether the complaint was considered, by whom and with what outcome is unknown. This is a complaint by a campaign group. It is not a finding of contempt, and no court has found that Cooper was in contempt.",
@@ -1114,7 +1234,8 @@
                   "id": "govuk-reeves",
                   "locator": "Biography"
                 }
-              ]
+              ],
+              "evidence": "checked"
             }
           ]
         },
@@ -1134,7 +1255,8 @@
                   "id": "cca-s7",
                   "locator": "Section 7"
                 }
-              ]
+              ],
+              "evidence": "reported_judicial"
             },
             {
               "text": "The defence also argued that the government had colluded with the Israeli state, Elbit and pro-Israel lobby groups over proscription, and that terrorism-connected charges were pursued in order to make a ban possible. According to the Guardian, Johnson ruled that there was no political interference in the charging decision and that communications with outside groups ‘did not come close to establishing improper conduct’.",
@@ -1143,7 +1265,8 @@
                   "id": "guardian-cps",
                   "locator": "Third ground of the application"
                 }
-              ]
+              ],
+              "evidence": "reported_judicial"
             }
           ]
         },
@@ -1163,7 +1286,8 @@
                   "id": "lawgazette-reblaw",
                   "locator": "Menon’s denial"
                 }
-              ]
+              ],
+              "evidence": "found"
             },
             {
               "text": "On 12 May 2026 the Court of Appeal (Bean, Dingemans and Stuart-Smith LJJ) allowed Menon’s appeal. It set aside the Administrative Court’s directions and declared that the Administrative Court and the Divisional Court ‘have no jurisdiction, in the absence of an application by the Attorney General, to consider the allegation of contempt against Mr Menon.’ The matter went back to the trial judge. This was a ruling on jurisdiction, not an acquittal.",
@@ -1181,7 +1305,8 @@
                   "locator": "Judgment listing"
                 }
               ],
-              "quote": true
+              "quote": true,
+              "evidence": "found"
             },
             {
               "text": "On 22 June 2026 Johnson J found a case to answer and that proceedings were in the public interest. He rejected the argument that the Crown, meaning the prosecution, had no standing to raise the allegation, and chose summary proceedings of the court’s own motion over a referral to the Attorney General. On 29 June Nicklin J, as Presiding Judge, found a prima facie case and summoned Menon to a hearing before Cheema-Grubb J on 28 July 2026.",
@@ -1198,7 +1323,8 @@
                   "id": "menon-crim966",
                   "locator": "Paragraphs 2–5"
                 }
-              ]
+              ],
+              "evidence": "found"
             },
             {
               "text": "On 24 July 2026 the Court of Appeal (Males LJ and Cutts J) allowed Menon’s appeal against the refusal to vacate that hearing and stayed the proceedings, so that his jurisdictional and procedural challenges could be decided first. It did not decide those challenges or the merits.",
@@ -1211,7 +1337,8 @@
                   "id": "lawgazette-stay",
                   "locator": "Report of the stay"
                 }
-              ]
+              ],
+              "evidence": "found"
             },
             {
               "text": "Position at 1 December 2026: no final decision. The Law Gazette reports Menon saying his appeal is listed in the week beginning 14 December 2026 before three judges, and that if he loses there will be a trial. The Justice Gap reports that three UN special rapporteurs wrote to the government describing the proceedings as ‘exceptional and particularly harsh’.",
@@ -1224,7 +1351,8 @@
                   "id": "justicegap-un",
                   "locator": "Report of 1 December 2026"
                 }
-              ]
+              ],
+              "evidence": "supported"
             }
           ]
         },
@@ -1244,7 +1372,8 @@
                   "id": "cca-s4",
                   "locator": "Section 4(2)"
                 }
-              ]
+              ],
+              "evidence": "found"
             },
             {
               "text": "This is the Court of Appeal’s own view of the prejudice question in the same litigation. It concerned publication of a judgment, not a minister’s column.",
@@ -1253,7 +1382,8 @@
                   "id": "ewca-659",
                   "locator": "Paragraphs 26–27"
                 }
-              ]
+              ],
+              "evidence": "found"
             }
           ]
         },
@@ -1269,7 +1399,8 @@
                   "id": "warner",
                   "locator": "Paragraphs 1–2 and 46–47"
                 }
-              ]
+              ],
+              "evidence": "found"
             }
           ]
         },
@@ -1474,7 +1605,22 @@
                   "id": "canary-2026",
                   "locator": "Verdict detail"
                 }
-              ]
+              ],
+              "evidence": "found"
+            },
+            {
+              "text": "CAGE, an advocacy group that supported the defendants, said in a statement dated 5 May 2026 that the jury found Samuel Corner not guilty of causing grievous bodily harm with intent, ‘the most serious charge against any defendant’, and convicted him of the lesser offence of inflicting grievous bodily harm. The Court of Appeal’s press summary dates the end of the retrial to 6 May 2026. The official verdict and sentencing record has not been inspected. An acquittal on the intent count does not decide every question about intent. The conviction does mean that a jury was sure grievous bodily harm was inflicted during the Filton incident. That bears on the argument that Palestine Action’s actions did not harm people.",
+              "sources": [
+                {
+                  "id": "cage-retrial",
+                  "locator": "Summary of verdicts"
+                },
+                {
+                  "id": "menon-civ573-summary",
+                  "locator": "Paragraph 9"
+                }
+              ],
+              "evidence": "supported"
             },
             {
               "text": "Defend Our Juries’ letter quotes JTAC as assessing that ‘the majority’ of the group’s direct action ‘would not constitute an act of terrorism’ and that its media would be ‘highly unlikely’ to advocate violence against people. The Court of Appeal, reviewing the same record, concluded that the group ‘could not properly be portrayed as a non-violent organisation’.",
@@ -1487,7 +1633,8 @@
                   "id": "ewca-721-summary",
                   "locator": "Paragraph 9"
                 }
-              ]
+              ],
+              "evidence": "found"
             }
           ]
         },
@@ -1503,7 +1650,8 @@
                   "id": "guardian-inside",
                   "locator": "Section on funding"
                 }
-              ]
+              ],
+              "evidence": "supported"
             },
             {
               "text": "In August 2025 the Guardian reported that a Whitehall intelligence assessment disclosed to the High Court said the group was ‘primarily funded by donations’. In May 2026 it reported that the Home Office had later distanced itself from the Iran claim, and that Johnson J had described it as ‘misleading’. On the sources located, the claim came from unnamed officials, not from Cooper on the record.",
@@ -1516,7 +1664,8 @@
                   "id": "guardian-cps",
                   "locator": "Defence’s further submissions"
                 }
-              ]
+              ],
+              "evidence": "supported"
             }
           ]
         },
@@ -1536,7 +1685,61 @@
                   "id": "hcws729",
                   "locator": "Paragraphs on targets"
                 }
-              ]
+              ],
+              "evidence": "supported"
+            }
+          ]
+        },
+        {
+          "id": "murray-assertions",
+          "title": "What Craig Murray’s post asserted, and what can be checked",
+          "kind": "Commentary checked against the record",
+          "paragraphs": [
+            {
+              "text": "Murray’s post is dated 12 August 2025, five days before the Observer column. It responds to HCWS729 and other statements made before that date, not to the column. He argues that four ministerial claims (attacks on people, hostile-state funding, racist targeting of Jewish businesses and plans for future attacks) do not appear in the gisted JTAC assessment disclosed in the litigation. That is his reading of a public document. Showing that a claim is absent from the open assessment does not show that a minister knew it was false: the courts also had closed material, which is not public.",
+              "sources": [
+                {
+                  "id": "murray",
+                  "locator": "Post of 12 August 2025"
+                },
+                {
+                  "id": "observer",
+                  "locator": "Date of the column"
+                },
+                {
+                  "id": "ewhc-292",
+                  "locator": "Open and closed evidence"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "Near its end, the post says: ‘The reason Yvette Cooper has proscribed Palestine Action is that she is a member of Labour Friends of Israel and has received £215,000 from the Zionist lobby.’ It gives no source for either statement or for the figure.",
+              "sources": [
+                {
+                  "id": "murray",
+                  "locator": "Closing paragraphs"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "On the register for member 420 there is no entry of £215,000. The closest is Gary Lubner’s £210,000 for office staff, registered 27 June 2023 (see Donations below). The register describes Lubner as an individual donor; calling his donation ‘the Zionist lobby’ is Murray’s characterisation, not a register fact. On membership, Labour Friends of Israel’s own website described Cooper in January and April 2024 as an ‘LFI parliamentary supporter’. No membership list was inspected. Supporting a parliamentary group is lawful and is not evidence of why a decision was taken. Murray’s statement of her reason is his opinion; nothing located in this review supports it as fact.",
+              "sources": [
+                {
+                  "id": "reg-2024-10",
+                  "locator": "Lubner entry"
+                },
+                {
+                  "id": "lfi-2024-01",
+                  "locator": "Description of Cooper"
+                },
+                {
+                  "id": "lfi-2024-04",
+                  "locator": "Description of Cooper"
+                }
+              ],
+              "evidence": "checked"
             }
           ]
         }
@@ -1563,7 +1766,8 @@
                   "id": "ewhc-292",
                   "locator": "Paragraph 32"
                 }
-              ]
+              ],
+              "evidence": "reported_documentary"
             }
           ]
         },
@@ -1583,7 +1787,8 @@
                   "id": "declassified-lobbied",
                   "locator": "Letter of 15 January 2024"
                 }
-              ]
+              ],
+              "evidence": "reported_documentary"
             },
             {
               "text": "These contacts were among the claimant’s evidence when interim relief was refused in July 2025, alongside statements by We Believe in Israel claiming credit for the ban.",
@@ -1592,7 +1797,8 @@
                   "id": "ewhc-1708",
                   "locator": "Paragraph 15"
                 }
-              ]
+              ],
+              "evidence": "found"
             }
           ]
         },
@@ -1643,7 +1849,26 @@
                   "id": "parl-api-5099",
                   "locator": "Member 5099"
                 }
-              ]
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "This matters for two donations. Research notes supplied to the Tribunal listed two Lubner donations of £28,500 each, received on 30 January and 17 April 2026 and described as ‘supporting the work of my office’, as Cooper’s. Parliament’s register shows both under member 5099, registered on 17 February and 7 May 2026. They are not on Cooper’s register and are not counted on this page.",
+              "sources": [
+                {
+                  "id": "parl-interests-5099-a",
+                  "locator": "Received 30 January 2026"
+                },
+                {
+                  "id": "parl-interests-5099-b",
+                  "locator": "Received 17 April 2026"
+                },
+                {
+                  "id": "parl-interests",
+                  "locator": "Cooper’s current register"
+                }
+              ],
+              "evidence": "checked"
             }
           ]
         },
@@ -1668,7 +1893,8 @@
                   "locator": "Category 2(a)"
                 }
               ],
-              "quote": true
+              "quote": true,
+              "evidence": "checked"
             }
           ]
         },
@@ -1684,7 +1910,8 @@
                   "id": "bmj",
                   "locator": "Opening paragraphs"
                 }
-              ]
+              ],
+              "evidence": "supported"
             },
             {
               "text": "The archived register shows the 2023–24 payments in detail. MPM Connect gave £15,847 (7 February 2023), £17,000 (11 May 2023) and £17,000 (18 July 2023). OPD Group gave £17,000 on 27 November 2023 and £17,000 on 7 March 2024. Each was entered ‘to fund office staffing’ and described as from ‘a company controlled by Peter Hearn’.",
@@ -1693,7 +1920,8 @@
                   "id": "reg-2024-10",
                   "locator": "Category 2(b)"
                 }
-              ]
+              ],
+              "evidence": "checked"
             },
             {
               "text": "Cooper’s spokesperson told the BMJ: ‘As has been reported many times, Mr Hearn kindly donated money to fund Yvette’s office staff, which has all been fully declared and is compliant with all the rules. To suggest that Yvette Cooper receives money from private healthcare firms is simply nonsense.’ According to the reports, she did not rule out further donations from donors with NHS-linked commercial interests while Health Secretary. Hearn has died, the spokesperson said.",
@@ -1711,7 +1939,8 @@
                   "locator": "Opening paragraphs"
                 }
               ],
-              "quote": true
+              "quote": true,
+              "evidence": "signed"
             }
           ]
         },
@@ -1739,7 +1968,8 @@
                   "id": "parl-career",
                   "locator": "Home Secretary from 5 July 2024"
                 }
-              ]
+              ],
+              "evidence": "checked"
             },
             {
               "text": "Labour Together also provided research services valued at £33,750 between 11 January and 12 July 2024, registered on 30 January 2024. The research-services entry and the staff entry are separate items.",
@@ -1752,7 +1982,8 @@
                   "id": "parl-interests",
                   "locator": "Current register"
                 }
-              ]
+              ],
+              "evidence": "checked"
             }
           ]
         },
@@ -1768,7 +1999,8 @@
                   "id": "parl-interests",
                   "locator": "Current register"
                 }
-              ]
+              ],
+              "evidence": "checked"
             }
           ]
         },
@@ -1800,7 +2032,8 @@
                   "id": "parl-interests",
                   "locator": "Current register"
                 }
-              ]
+              ],
+              "evidence": "checked"
             }
           ],
           "table": {
@@ -1870,7 +2103,8 @@
                   "id": "uksc-case",
                   "locator": "Parties and written arguments"
                 }
-              ]
+              ],
+              "evidence": "checked"
             },
             {
               "text": "Reports of the hearing record the Home Office arguing that serious damage to property can be terrorism without any intent to endanger life. The CST and JLC argued that Jewish communal targets were attacked and that lifting the ban could ‘re-arm and revitalise a sinister and dangerous movement’. The Jewish Bloc called that characterisation a ‘fundamental misrepresentation of the underlying evidence’. Mishcon de Reya reports a further government argument: that the only remedy available would be a declaration of incompatibility, not quashing.",
@@ -1883,7 +2117,26 @@
                   "id": "mishcon-uksc",
                   "locator": "Parties’ arguments and wider significance"
                 }
-              ]
+              ],
+              "evidence": "supported"
+            },
+            {
+              "text": "The interveners’ own statements describe their cases. Deighton Pierce Glynn, solicitors for Amnesty International UK, says Amnesty and Liberty argue that meeting the statutory test is not enough and that the court must itself judge whether proscription’s consequences are proportionate. English PEN says the single question before the court is compatibility with Articles 10 and 11, and that its case concerns writers, journalists, academics and artists who report on or study a proscribed group. Garden Court North, whose barristers act for Ammori, announced the grant of permission on 3 August 2026.",
+              "sources": [
+                {
+                  "id": "dpg-interveners",
+                  "locator": "Summary of the Amnesty and Liberty case"
+                },
+                {
+                  "id": "pen-interveners",
+                  "locator": "Summary of the PEN case"
+                },
+                {
+                  "id": "gcn-permission",
+                  "locator": "Announcement"
+                }
+              ],
+              "evidence": "signed"
             }
           ],
           "table": {
@@ -1959,7 +2212,22 @@
                   "id": "ewca-721",
                   "locator": "Counsel instructed by the Government Legal Department"
                 }
-              ]
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "GOV.UK describes the Attorney General as ‘chief legal adviser to the Crown’ with ‘a number of independent public interest functions’, listing among them ‘bringing proceedings for contempt of court’. The same post-holder is the government’s principal legal adviser. A trial judge’s abuse-of-process ruling decides whether a trial can go ahead fairly. It does not exercise or end that separate public-interest function.",
+              "sources": [
+                {
+                  "id": "govuk-ag-role",
+                  "locator": "Responsibilities"
+                },
+                {
+                  "id": "cca-s7",
+                  "locator": "Section 7"
+                }
+              ],
+              "evidence": "checked"
             },
             {
               "text": "The questions are these. Was the August 2025 complaint logged, and by whom was it considered? Was any decision taken by a Law Officer, and was it recorded? Did anyone stand aside because the office had advised or represented the government on proscription? Was the outcome ever communicated to Defend Our Juries?",
@@ -1996,7 +2264,8 @@
                   "id": "cca-s7",
                   "locator": "Section 7"
                 }
-              ]
+              ],
+              "evidence": "found"
             }
           ]
         },
@@ -2013,7 +2282,8 @@
                   "locator": "Paragraph 1.6"
                 }
               ],
-              "quote": true
+              "quote": true,
+              "evidence": "checked"
             }
           ]
         },
@@ -2033,7 +2303,8 @@
                   "id": "ewhc-292",
                   "locator": "Disposal"
                 }
-              ]
+              ],
+              "evidence": "signed"
             }
           ]
         }
@@ -2113,7 +2384,7 @@
           "kind": "Media library",
           "paragraphs": [
             {
-              "text": "Reporting that first published new documents or rulings: Guardian: the CPS warning about the column (17 May 2026) · Declassified UK: the six-month timing advice (19 May 2026) · Independent: the same ruling, separately reported (18 May 2026) · Guardian: Ammori’s solicitors’ letter (29 August 2025) · Guardian: the inside story of the ban (28 June 2025) · Declassified UK: the December 2024 Elbit meeting (12 March 2025) · Declassified UK: Elbit’s letter on the retrial (23 June 2025) · Guardian: FOI papers on earlier ministers (30 September 2024) · BMJ: the Hearn donations (4 August 2026) · Law Gazette: Menon’s appeal listing (23 November 2026).",
+              "text": "Reporting that first published new documents or rulings: Guardian: the CPS warning about the column (17 May 2026) · Declassified UK: the six-month timing advice (19 May 2026) · Independent: the same ruling, separately reported (18 May 2026) · Guardian: Ammori’s solicitors’ letter (29 August 2025) · Guardian: the inside story of the ban (28 June 2025) · Declassified UK: the December 2024 Elbit meeting (12 March 2025) · Declassified UK: Elbit’s letter on the retrial (23 June 2025) · Guardian: FOI papers on earlier ministers (30 September 2024) · BMJ: the Hearn donations (4 August 2026) · Law Gazette: Menon’s appeal listing (23 November 2026) · Jewish News: the same ruling, with further quotations (18 May 2026).",
               "sources": [
                 {
                   "id": "guardian-cps"
@@ -2144,6 +2415,9 @@
                 },
                 {
                   "id": "lawgazette-reblaw"
+                },
+                {
+                  "id": "jewishnews-cps"
                 }
               ],
               "links": [
@@ -2186,6 +2460,10 @@
                 {
                   "text": "Law Gazette: Menon’s appeal listing (23 November 2026)",
                   "url": "https://www.lawgazette.co.uk/news/rajiv-menon-kc-contempt-proceedings-already-having-chilling-effect/5128620.article"
+                },
+                {
+                  "text": "Jewish News: the same ruling, with further quotations",
+                  "url": "https://www.jewishnews.co.uk/cps-warned-yvette-cooper-that-palestine-action-article-might-prejudice-trial/"
                 }
               ]
             }
@@ -2197,7 +2475,7 @@
           "kind": "Media library",
           "paragraphs": [
             {
-              "text": "Opinion, campaign material and follow-ups that rely on the reporting above: Craig Murray: ‘Yvette Cooper is lying’ (12 August 2025) · Defend Our Juries’ complaint, as republished by JVL (17 August 2025) · The Canary on the complaint (18 August 2025) · The Canary on the CPS warning (18 May 2026) · Novara Media on the CPS warning (18 May 2026) · The Bristol Cable feature (19 February 2026) · Mishcon de Reya on the Supreme Court hearing (26 November 2026).",
+              "text": "Opinion, campaign material and follow-ups that rely on the reporting above: Craig Murray: ‘Yvette Cooper is lying’ (12 August 2025) · Defend Our Juries’ complaint, as republished by JVL (17 August 2025) · The Canary on the complaint (18 August 2025) · The Canary on the CPS warning (18 May 2026) · Novara Media on the CPS warning (18 May 2026) · The Bristol Cable feature (19 February 2026) · Mishcon de Reya on the Supreme Court hearing (26 November 2026) · Morning Star on the CPS warning (18 May 2026) · CAGE on the retrial verdicts (5 May 2026).",
               "sources": [
                 {
                   "id": "murray"
@@ -2219,6 +2497,12 @@
                 },
                 {
                   "id": "mishcon-uksc"
+                },
+                {
+                  "id": "morningstar-cps"
+                },
+                {
+                  "id": "cage-retrial"
                 }
               ],
               "links": [
@@ -2249,6 +2533,14 @@
                 {
                   "text": "Mishcon de Reya on the Supreme Court hearing (26 November 2026)",
                   "url": "https://www.mishcon.com/news/ammori-in-the-supreme-court-judicial-review-of-palestine-actions-proscription"
+                },
+                {
+                  "text": "Morning Star on the CPS warning",
+                  "url": "https://morningstaronline.co.uk/node/249545"
+                },
+                {
+                  "text": "CAGE on the retrial verdicts",
+                  "url": "https://www.cage.ngo/articles/Filton-retrial-two-walk-free-as-court-stranglehold-on-jury-convicts-four"
                 }
               ]
             }
@@ -2280,7 +2572,7 @@
           "kind": "Media library",
           "paragraphs": [
             {
-              "text": "Contemporaneous news, including international outlets. Most foreign coverage is about the Supreme Court case rather than the contempt question: ITV News on the column (17 August 2025) · Financial Times on the column (paywalled) · Al Jazeera (Qatar) on the hearing (4 November 2026) · The Jewish Chronicle on the reserved judgment (5 November 2026).",
+              "text": "Contemporaneous news, including international outlets. Most foreign coverage is about the Supreme Court case rather than the contempt question: ITV News on the column (17 August 2025) · Financial Times on the column (paywalled) · Al Jazeera (Qatar) on the hearing (4 November 2026) · The Jewish Chronicle on the reserved judgment (5 November 2026) · Al Jazeera on the Court of Appeal ruling (15 June 2026).",
               "sources": [
                 {
                   "id": "itv"
@@ -2293,6 +2585,9 @@
                 },
                 {
                   "id": "jc-uksc"
+                },
+                {
+                  "id": "aljazeera-ca"
                 }
               ],
               "links": [
@@ -2311,6 +2606,10 @@
                 {
                   "text": "The Jewish Chronicle on the reserved judgment (5 November 2026)",
                   "url": "https://www.thejc.com/news/uk/supreme-court-defers-verdict-on-palestine-action-ban-appeal-bgkk0epo"
+                },
+                {
+                  "text": "Al Jazeera on the Court of Appeal ruling",
+                  "url": "https://www.aljazeera.com/news/2026/6/15/uk-court-says-proscribing-palestine-action-as-terrorist-group-was-lawful"
                 }
               ]
             }
@@ -2322,7 +2621,7 @@
           "kind": "Media library",
           "paragraphs": [
             {
-              "text": "These carry the same AFP or wire text and count as a single source. The AFP text misdescribes the ground of appeal (see the Supreme Court entry above): Euronews, with AFP (4 November 2026) · The Times of Israel, AFP copy (4 November 2026) · Local 10, Miami, wire copy (4 November 2026).",
+              "text": "These carry the same AFP or wire text and count as a single source. The AFP text misdescribes the ground of appeal (see the Supreme Court entry above): Euronews, with AFP (4 November 2026) · The Times of Israel, AFP copy (4 November 2026) · Local 10, Miami, wire copy (4 November 2026) · Al-Monitor: AFP’s own text of the hearing story (3 November 2026).",
               "sources": [
                 {
                   "id": "euronews"
@@ -2332,6 +2631,9 @@
                 },
                 {
                   "id": "local10"
+                },
+                {
+                  "id": "almonitor-afp"
                 }
               ],
               "links": [
@@ -2346,6 +2648,10 @@
                 {
                   "text": "Local 10, Miami, wire copy (4 November 2026)",
                   "url": "https://www.local10.com/news/world/2026/11/04/london-police-make-arrests-outside-court-hearing-palestine-action-ban-appeal/"
+                },
+                {
+                  "text": "Al-Monitor: AFP’s own text of the hearing story",
+                  "url": "https://www.al-monitor.com/originals/2026/11/arrests-uk-court-weighs-ban-pro-palestinian-group"
                 }
               ]
             }
@@ -2384,7 +2690,7 @@
           "kind": "Proposed request",
           "paragraphs": [
             {
-              "text": "Proposed text: ‘Please provide recorded information identifying the dates, recipients and substance of any advice or representations made to the Home Office concerning potential prejudice to the Filton criminal proceedings arising from (a) the timing of the proscription of Palestine Action and (b) the publication of the Home Secretary’s Observer article on 17 August 2025. Please provide any separable non-exempt factual information.’",
+              "text": "Proposed text: ‘Please provide recorded information identifying the dates, recipients and substance of any advice or representations made to the Home Office concerning potential prejudice to the Filton criminal proceedings arising from (a) the timing of the proscription of Palestine Action and (b) the publication of the Home Secretary’s Observer article on 17 August 2025. Please also state whether that advice was later revised, qualified or withdrawn, and provide any separable non-exempt factual information.’",
               "sources": [
                 {
                   "id": "foia-s1",
@@ -3049,6 +3355,130 @@
       "url": "https://www.local10.com/news/world/2026/11/04/london-police-make-arrests-outside-court-hearing-palestine-action-ban-appeal/",
       "checked": "2026-12-01",
       "date": "2026-11-04"
+    },
+    {
+      "id": "cage-retrial",
+      "title": "Filton retrial: two walk free as court stranglehold on jury convicts four",
+      "publisher": "CAGE",
+      "type": "Advocacy group statement",
+      "url": "https://www.cage.ngo/articles/Filton-retrial-two-walk-free-as-court-stranglehold-on-jury-convicts-four",
+      "checked": "2026-12-01",
+      "date": "2026-05-05"
+    },
+    {
+      "id": "jewishnews-cps",
+      "title": "CPS warned Yvette Cooper that Palestine Action article might prejudice trial",
+      "publisher": "Jewish News · JN Reporter",
+      "type": "News report (same ruling, separately reported)",
+      "url": "https://www.jewishnews.co.uk/cps-warned-yvette-cooper-that-palestine-action-article-might-prejudice-trial/",
+      "checked": "2026-12-01",
+      "date": "2026-05-18"
+    },
+    {
+      "id": "morningstar-cps",
+      "title": "Cooper wrote Palestine Action article despite CPS warning it could affect trial",
+      "publisher": "Morning Star · News desk",
+      "type": "Follow-up report on the Guardian (partly paywalled)",
+      "url": "https://morningstaronline.co.uk/node/249545",
+      "checked": "2026-12-01",
+      "date": "2026-05-18"
+    },
+    {
+      "id": "govuk-three-groups",
+      "title": "Three groups to be proscribed",
+      "publisher": "GOV.UK · Home Office and Yvette Cooper",
+      "type": "Government press release",
+      "url": "https://www.gov.uk/government/news/three-groups-to-be-proscribed",
+      "checked": "2026-12-01",
+      "date": "2025-07-01"
+    },
+    {
+      "id": "govuk-ag-role",
+      "title": "Attorney General — role and responsibilities",
+      "publisher": "GOV.UK",
+      "type": "Government description of a ministerial role",
+      "url": "https://www.gov.uk/government/ministers/attorney-general",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "parl-interests-5099-a",
+      "title": "Registered interest 14572 (member 5099): Gary Lubner, £28,500",
+      "publisher": "UK Parliament · Register of Members’ Financial Interests API",
+      "type": "Official register of interests (Miatta Fahnbulleh MP)",
+      "url": "https://interests-api.parliament.uk/api/v1/Interests/14572",
+      "checked": "2026-12-01",
+      "date": "2026-02-17"
+    },
+    {
+      "id": "parl-interests-5099-b",
+      "title": "Registered interest 15185 (member 5099): Gary Lubner, £28,500",
+      "publisher": "UK Parliament · Register of Members’ Financial Interests API",
+      "type": "Official register of interests (Miatta Fahnbulleh MP)",
+      "url": "https://interests-api.parliament.uk/api/v1/Interests/15185",
+      "checked": "2026-12-01",
+      "date": "2026-05-07"
+    },
+    {
+      "id": "lfi-2024-01",
+      "title": "Labour welcomes proscription of Hizb ut-Tahrir",
+      "publisher": "Labour Friends of Israel",
+      "type": "Organisation’s own website",
+      "url": "https://www.lfi.org.uk/labour-welcomes-proscription-of-hizb-ut-tahrir/",
+      "checked": "2026-12-01",
+      "date": "2024-01-15"
+    },
+    {
+      "id": "lfi-2024-04",
+      "title": "Shadow Home Secretary Yvette Cooper: Time to proscribe the IRGC",
+      "publisher": "Labour Friends of Israel",
+      "type": "Organisation’s own website",
+      "url": "https://www.lfi.org.uk/shadow-home-secretary-yvette-cooper-time-to-proscribe-the-irgc/",
+      "checked": "2026-12-01",
+      "date": "2024-04-15"
+    },
+    {
+      "id": "almonitor-afp",
+      "title": "UK court weighs ban on pro-Palestinian group",
+      "publisher": "Al-Monitor · AFP (Clara Lalanne)",
+      "type": "Syndicated AFP wire report",
+      "url": "https://www.al-monitor.com/originals/2026/11/arrests-uk-court-weighs-ban-pro-palestinian-group",
+      "checked": "2026-12-01",
+      "date": "2026-11-03"
+    },
+    {
+      "id": "aljazeera-ca",
+      "title": "UK Court of Appeal upholds ban on Palestine Action as ‘terrorist’ group",
+      "publisher": "Al Jazeera",
+      "type": "News report",
+      "url": "https://www.aljazeera.com/news/2026/6/15/uk-court-says-proscribing-palestine-action-as-terrorist-group-was-lawful",
+      "checked": "2026-12-01",
+      "date": "2026-06-15"
+    },
+    {
+      "id": "gcn-permission",
+      "title": "Supreme Court grants permission to appeal Palestine Action proscription",
+      "publisher": "Garden Court North Chambers",
+      "type": "Chambers news (counsel for the appellant)",
+      "url": "https://gcnchambers.co.uk/supreme-court-grants-permission-to-appeal-palestine-action-proscription/",
+      "checked": "2026-12-01",
+      "date": "2026-08-03"
+    },
+    {
+      "id": "dpg-interveners",
+      "title": "Supreme Court Palestine Action appeal begins: Amnesty International UK and Liberty granted permission to intervene",
+      "publisher": "Deighton Pierce Glynn",
+      "type": "Law firm news (solicitors for an intervener)",
+      "url": "https://www.dpglaw.co.uk/news/supreme-court-palestine-action-appeal-begins-amnesty-international-uk-and-liberty-granted-permission-to-intervene/",
+      "checked": "2026-12-01",
+      "date": "2026-11-04"
+    },
+    {
+      "id": "pen-interveners",
+      "title": "English PEN and PEN International to intervene in Supreme Court appeal on Palestine Action proscription",
+      "publisher": "English PEN",
+      "type": "Intervener’s statement",
+      "url": "https://www.englishpen.org/posts/campaigns/english-pen-and-pen-international-to-intervene-in-supreme-court-appeal-on-palestine-action-proscription/",
+      "checked": "2026-12-01"
     }
   ]
 }
