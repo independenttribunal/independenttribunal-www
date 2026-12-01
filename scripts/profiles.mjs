@@ -1,6 +1,17 @@
 import { readFile, readdir } from "node:fs/promises";
 import { join } from "node:path";
 
+// Optional per-paragraph evidence levels: how far a claim has been verified, not whether it is true.
+export const EVIDENCE_LEVELS = {
+  found: { label: "Court finding", note: "A court has decided or recorded it in a judgment, order or official summary." },
+  checked: { label: "Checked", note: "Confirmed against a primary or official source in this review. For a quotation, what is checked is that it was said." },
+  reported_judicial: { label: "Ruling as reported", note: "A judge’s reasoning known from media quotation; the ruling itself has not been inspected." },
+  reported_documentary: { label: "Documents as reported", note: "A journalist reports documents they have seen; the documents have not been inspected here." },
+  signed: { label: "Signed claim", note: "A named person or body formally put its name to it: a complaint, letter, submission or statement." },
+  supported: { label: "Supported", note: "Comes with cited evidence, but has not been confirmed against the primary record here." },
+  asserted: { label: "Asserted", note: "Someone claims it; no evidence is offered." },
+};
+
 // Current, individually sourced profiles are separate from the dated research imports.
 export function validateProfile(p, fail) {
   const safeId = /^[a-z0-9-]+$/;
@@ -71,6 +82,8 @@ export function validateProfile(p, fail) {
         if (paragraph.withheld !== undefined && paragraph.withheld !== true) fail(`entry ${entry.id}: withheld must be true when set`);
         if (paragraph.embargo !== undefined && paragraph.embargo !== true) fail(`entry ${entry.id}: embargo must be true when set`);
         if (paragraph.embargo && paragraph.withheld) fail(`entry ${entry.id}: a paragraph cannot be both embargoed and withheld`);
+        if (paragraph.evidence !== undefined && !Object.hasOwn(EVIDENCE_LEVELS, paragraph.evidence)) fail(`entry ${entry.id}: unknown evidence level ${paragraph.evidence}`);
+        if (paragraph.evidence !== undefined && !paragraph.sources?.length) fail(`entry ${entry.id}: an evidence level requires a source`);
         if (paragraph.links !== undefined) {
           if (!Array.isArray(paragraph.links) || !paragraph.links.length) fail(`entry ${entry.id}: links must be a nonempty array when set`);
           const seen = new Set();
@@ -130,7 +143,7 @@ export function profileText(p) {
     ...(p.artworks ?? []).map((image) => `Artwork after ${image.after_entry || image.after_section}: ${image.src}\n${image.alt}\n${image.caption}\n${image.content_warning ? `Content warning: ${image.content_warning}\n` : ""}Text equivalent: ${image.transcript}`),
     ...p.highlights.map((h) => `${h.label}: ${h.value}. ${h.detail}.`),
     ...p.sections.map((section) => `### ${section.group && section.title !== section.group.title ? `${section.group.title} · ` : ""}${section.title}\n${section.intro}\n` + section.entries.map((entry) =>
-      `#### ${entry.title}\n${entry.kind}${entry.date ? ` · ${entry.date}` : ""}${entry.citation ? ` · ${entry.citation}` : ""}\n` + (entry.video ? `Video: ${entry.video.title}${entry.video.channel ? ` · ${entry.video.channel}` : ""} <${entry.video.url}>\n` : "") + (entry.table ? `${entry.table.caption}\n${entry.table.rows.map((row) => row.map((cell, i) => `${entry.table.columns[i]}: ${cell}`).join(" · ")).join("\n")}\n\n` : "") + entry.paragraphs.map((para) => `${para.withheld ? "[Marked “This part is not published”. It is published: in law, words are published once a reader sees them.] " : ""}${para.embargo ? "[Not published until the case ends. This describes what is held back; the material itself is not on this site.] " : ""}${para.quote ? "> " : ""}${para.text}${para.links?.length ? "\n" + para.links.map((link) => `Link: ${link.text} <${link.url}>`).join("\n") : ""}\n${para.sources.map((ref) => {
+      `#### ${entry.title}\n${entry.kind}${entry.date ? ` · ${entry.date}` : ""}${entry.citation ? ` · ${entry.citation}` : ""}\n` + (entry.video ? `Video: ${entry.video.title}${entry.video.channel ? ` · ${entry.video.channel}` : ""} <${entry.video.url}>\n` : "") + (entry.table ? `${entry.table.caption}\n${entry.table.rows.map((row) => row.map((cell, i) => `${entry.table.columns[i]}: ${cell}`).join(" · ")).join("\n")}\n\n` : "") + entry.paragraphs.map((para) => `${para.withheld ? "[Marked “This part is not published”. It is published: in law, words are published once a reader sees them.] " : ""}${para.embargo ? "[Not published until the case ends. This describes what is held back; the material itself is not on this site.] " : ""}${para.quote ? "> " : ""}${para.text}${para.evidence ? `\nEvidence level: ${EVIDENCE_LEVELS[para.evidence].label}. ${EVIDENCE_LEVELS[para.evidence].note}` : ""}${para.links?.length ? "\n" + para.links.map((link) => `Link: ${link.text} <${link.url}>`).join("\n") : ""}\n${para.sources.map((ref) => {
         const s = sources.get(ref.id);
         return `Source: ${s.title} (${s.publisher}; ${s.type}; checked ${s.checked})${ref.locator ? `, ${ref.locator}` : ""} <${s.url}>`;
       }).join("\n")}`).join("\n\n")
@@ -189,7 +202,8 @@ export async function publishProfiles({ profiles, put, page, escapeHtml: e, site
       const src = `https://www.youtube-nocookie.com/embed/${e(video.id)}`;
       return `<div class="profile-video"><iframe src="${src}" title="${e(video.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe><p class="profile-video-fallback"><a href="${e(video.url)}" target="_blank" rel="noopener noreferrer">${e(video.title)}</a>${video.channel ? ` · ${e(video.channel)}` : ""}</p></div>`;
     };
-    const citations = (refs) => refs.length ? `<span class="profile-citations">${refs.map((ref) => {
+    const evidenceBadge = (level) => level ? `<span class="profile-evidence-level profile-evidence-${level.replace(/_/g, "-")}" title="${e(EVIDENCE_LEVELS[level].note)}">${e(EVIDENCE_LEVELS[level].label)}</span> ` : "";
+    const citations = (refs, level) => refs.length ? `<span class="profile-citations">${evidenceBadge(level)}${refs.map((ref) => {
       const s = sources.get(ref.id);
       return `<a href="${e(s.url)}" target="_blank" rel="noopener noreferrer" aria-label="Source ${s.number}: ${e(s.title)} (opens in a new tab)">[${s.number}] ${e(ref.locator ?? s.type)}</a>`;
     }).join(" · ")}</span>` : "";
@@ -210,7 +224,7 @@ export async function publishProfiles({ profiles, put, page, escapeHtml: e, site
       const groupHeading = startGroup ? `<header class="profile-group" id="${e(s.group.id)}"><h2>${e(s.group.title)}</h2></header>` : "";
       const heading = s.group && s.title === s.group.title ? "" : (s.group ? `<h3>${e(s.title)}</h3>` : `<h2>${e(s.title)}</h2>`);
       const entryTag = s.group ? "h4" : "h3";
-      return `${groupHeading}<section class="profile-section${s.group ? " profile-section-grouped" : ""}" id="${s.id}">${heading}<p class="attributed">${e(s.intro)}</p>${s.entries.map((entry) => `<article class="profile-entry" id="${entry.id}"><p class="meta">${e(entry.kind)}${entry.date ? ` · <time datetime="${entry.date}">${e(entry.date)}</time>` : ""}</p><${entryTag}>${e(entry.title)}</${entryTag}>${entry.citation ? `<p><strong>${e(entry.citation)}</strong></p>` : ""}${entry.table ? `<div class="profile-table-wrap" role="region" aria-label="${e(entry.table.caption)}" tabindex="0"><table class="profile-table" role="table"><caption>${e(entry.table.caption)}</caption><thead role="rowgroup"><tr role="row">${entry.table.columns.map((c) => `<th scope="col" role="columnheader">${e(c)}</th>`).join("")}</tr></thead><tbody role="rowgroup">${entry.table.rows.map((row) => `<tr role="row">${row.map((cell, i) => i === 0 ? `<th scope="row" role="rowheader">${e(cell)}</th>` : `<td role="cell" data-label="${e(entry.table.columns[i])}">${e(cell)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : ""}${entry.paragraphs.map((para) => para.embargo ? embargo(`<p>${paragraphHtml(para)}</p>${citations(para.sources)}`) : para.withheld ? withheld(`<p>${paragraphHtml(para)}</p>${citations(para.sources)}`) : `${para.quote ? `<blockquote class="profile-quotation" cite="${e(sources.get(para.sources[0].id).url)}"><p>${paragraphHtml(para)}</p></blockquote>` : `<p>${paragraphHtml(para)}</p>`}${citations(para.sources)}`).join("")}${entry.video ? videoMarkup(entry.video) : ""}</article>${(p.artworks ?? []).filter((image) => image.after_entry === entry.id).map(artworkMarkup).join("")}`).join("")}${p.evidence_image?.after_section === s.id ? evidenceImage : ""}${(p.artworks ?? []).filter((image) => image.after_section === s.id).map(artworkMarkup).join("")}${p.interactive?.after_section === s.id ? `<div class="profile-interactive" id="${p.interactive.id}"><p>${e(p.interactive.fallback)}</p></div><script src="${p.interactive.script}" defer></script>` : ""}</section>`;
+      return `${groupHeading}<section class="profile-section${s.group ? " profile-section-grouped" : ""}" id="${s.id}">${heading}<p class="attributed">${e(s.intro)}</p>${s.entries.map((entry) => `<article class="profile-entry" id="${entry.id}"><p class="meta">${e(entry.kind)}${entry.date ? ` · <time datetime="${entry.date}">${e(entry.date)}</time>` : ""}</p><${entryTag}>${e(entry.title)}</${entryTag}>${entry.citation ? `<p><strong>${e(entry.citation)}</strong></p>` : ""}${entry.table ? `<div class="profile-table-wrap" role="region" aria-label="${e(entry.table.caption)}" tabindex="0"><table class="profile-table" role="table"><caption>${e(entry.table.caption)}</caption><thead role="rowgroup"><tr role="row">${entry.table.columns.map((c) => `<th scope="col" role="columnheader">${e(c)}</th>`).join("")}</tr></thead><tbody role="rowgroup">${entry.table.rows.map((row) => `<tr role="row">${row.map((cell, i) => i === 0 ? `<th scope="row" role="rowheader">${e(cell)}</th>` : `<td role="cell" data-label="${e(entry.table.columns[i])}">${e(cell)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : ""}${entry.paragraphs.map((para) => para.embargo ? embargo(`<p>${paragraphHtml(para)}</p>${citations(para.sources, para.evidence)}`) : para.withheld ? withheld(`<p>${paragraphHtml(para)}</p>${citations(para.sources, para.evidence)}`) : `${para.quote ? `<blockquote class="profile-quotation" cite="${e(sources.get(para.sources[0].id).url)}"><p>${paragraphHtml(para)}</p></blockquote>` : `<p>${paragraphHtml(para)}</p>`}${citations(para.sources, para.evidence)}`).join("")}${entry.video ? videoMarkup(entry.video) : ""}</article>${(p.artworks ?? []).filter((image) => image.after_entry === entry.id).map(artworkMarkup).join("")}`).join("")}${p.evidence_image?.after_section === s.id ? evidenceImage : ""}${(p.artworks ?? []).filter((image) => image.after_section === s.id).map(artworkMarkup).join("")}${p.interactive?.after_section === s.id ? `<div class="profile-interactive" id="${p.interactive.id}"><p>${e(p.interactive.fallback)}</p></div><script src="${p.interactive.script}" defer></script>` : ""}</section>`;
     };
     await put(`research/${p.id}/index.html`, page({
       title: p.title, description: p.summary, path: `/research/${p.id}/`,
@@ -276,6 +290,10 @@ export async function publishProfiles({ profiles, put, page, escapeHtml: e, site
         .profile-table thead { background:var(--navy); color:white; }
         .profile-table tbody th { width:25%; }
         .profile-citations { display:block; font:12px/1.6 ui-sans-serif,system-ui,sans-serif; margin:.4rem 0 1.3rem; color:var(--muted); }
+        .profile-evidence-level { display:inline-block; margin-right:.35rem; padding:0 .45rem; border:1px solid var(--line); border-radius:999px; font-weight:600; color:var(--navy); background:#fff; white-space:nowrap; }
+        .profile-evidence-found, .profile-evidence-checked { border-color:#3f6b4f; color:#2f5a3e; }
+        .profile-evidence-reported-judicial, .profile-evidence-reported-documentary { border-color:#8a6d1f; color:#6f5614; }
+        .profile-evidence-signed, .profile-evidence-supported, .profile-evidence-asserted { border-color:#8a3b3b; color:#7a2f2f; }
         .profile-sources { padding-left:1.5rem; font-size:.95rem; }
         .profile-sources li { margin-bottom:1rem; overflow-wrap:anywhere; }
         .profile-sources small { display:block; color:var(--muted); font:12px/1.6 ui-sans-serif,system-ui,sans-serif; }
