@@ -4,7 +4,7 @@
   "title": "Who Holds the Conscience of the Law? Jury Equity and Judicial Equity",
   "subtitle": "The jury’s power to acquit against the law, the Chancellor’s court of conscience, and whether either can soften a statutory water bill",
   "summary": "English law uses the word “equity” in two senses that are easy to confuse. Jury equity is a criminal jury’s practical power to acquit against the evidence or the judge’s directions; the High Court has called it an established constitutional feature, but not a right anyone may invite the jury to use. Judicial equity is the body of rules and remedies that grew in the Court of Chancery to soften the hardness of the common law, now administered in the same courts as the common law, with equity prevailing in a conflict. This study sets both out, asks who holds the “conscience of the law” — twelve jurors or one judge — and tests the second tradition against a live question: could a court, in the name of conscience or common sense, relieve a household of a statutory sewerage bill? It makes no finding that any verdict, or any county court decision on a water bill, was wrong.",
-  "checked": "2026-11-29",
+  "checked": "2026-12-01",
   "jurisdiction": "England and Wales (with comparative notes on the United States and Canada)",
   "tags": [
     "uk",
@@ -18,7 +18,7 @@
     "appeals"
   ],
   "scope": "A legal study of jury equity and of judicial equity in England and Wales, with short comparative notes and a worked example drawn from sewerage charging cases. It relies on judgments, legislation, judicial guidance, a published anthology of Selden, news reports of unreported county court hearings, and a solicitors’ case note. It is not legal advice, does not recommend withholding bills, and does not invite anyone to ask a jury to disregard the law.",
-  "status_note": "Checked 29 November 2026. The English Reports text of the Earl of Oxford’s Case (1615) was not obtained, so that case is not quoted. R v Morgentaler [1988] 1 SCR 30 could not be retrieved in full text, so it is not quoted either. Selden’s “Chancellor’s foot” is quoted from a later anthology, not a first edition of Table Talk. No written judgment was located for the Wassmer or Stanley county court hearings; those accounts rest on contemporaneous reporting and, for Stanley, a later solicitors’ note. The original text of the Judicature Acts 1873 and 1875 was not successfully retrieved; the living fusion rule is cited from the Senior Courts Act 1981, section 49.",
+  "status_note": "Checked 1 December 2026. The English Reports text of the Earl of Oxford’s Case (1615) was not obtained, so that case is not quoted. R v Morgentaler [1988] 1 SCR 30 could not be retrieved in full text, so it is not quoted either. Selden’s “Chancellor’s foot” is quoted from a later anthology, not a first edition of Table Talk. Bushell’s Case (1670) 124 ER 1006 has not been read in the English Reports; the names of the acquitted defendants, the Latin complaint and the Court of Appeal’s reading of the case are taken from Webster, and Warner’s account is also used. No written judgment was located for the Wassmer or Stanley county court hearings; those accounts rest on contemporaneous reporting and, for Stanley, a later solicitors’ note. The original text of the Judicature Acts 1873 and 1875 was not successfully retrieved; the living fusion rule is cited from the Senior Courts Act 1981, section 49.",
   "featured_source": "warner",
   "related": [
     {
@@ -155,7 +155,7 @@
     {
       "id": "jury-equity",
       "title": "Jury equity: a power the law protects but will not invite",
-      "intro": "An acquittal is final and unexplained. That is the whole of the power, and the reason the law is uneasy about saying so out loud.",
+      "intro": "An acquittal is unexplained and, in the ordinary case, final. That is the whole of the power, and the reason the law is uneasy about saying so out loud.",
       "entries": [
         {
           "id": "bushell",
@@ -163,11 +163,20 @@
           "kind": "Judgment",
           "paragraphs": [
             {
-              "text": "Warner traces the principle to Bushell’s Case (1670). Jurors who had acquitted against the evidence and the court’s direction were fined and imprisoned, and were released on habeas corpus; a plaque at the Central Criminal Court commemorates the case. This review has not read the seventeenth-century report itself; the account here is Warner’s.",
+              "text": "Warner traces the principle to Bushell’s Case (1670). Jurors who had acquitted against the evidence and the court’s direction were fined and imprisoned, and were released on habeas corpus; a plaque at the Central Criminal Court commemorates the case. This review has not read the seventeenth-century report itself; the account in this paragraph is Warner’s.",
               "sources": [
                 {
                   "id": "warner",
                   "locator": "Paras 16–17"
+                }
+              ]
+            },
+            {
+              "text": "The Court of Appeal in Webster, which cites the English Reports text as (1670) 124 ER 1006, names the acquitted defendants as William Penn and William Mead, and records the complaint that the jury had acquitted them “contra directionem Curiae in materia legis” — “contrary to the direction given by the court on a matter of law”. Webster’s own reading is that the case “may be best understood as recognising an immunity from punishment in respect of their decision as to what verdict to return, rather than a right to return verdicts in defiance of the evidence.” The names, the Latin complaint, and that reading are Webster’s.",
+              "sources": [
+                {
+                  "id": "webster",
+                  "locator": "Para 52"
                 }
               ]
             },
@@ -181,6 +190,26 @@
                 {
                   "id": "compendium",
                   "locator": "Chapter 4, functions of judge and jury"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "finality-and-retrials",
+          "title": "No general appeal against an acquittal",
+          "kind": "Legislation",
+          "paragraphs": [
+            {
+              "text": "There is no general prosecution appeal against a jury’s not-guilty verdict. A judge may direct an acquittal where there is no case to answer, but may not direct a conviction. Part 10 of the Criminal Justice Act 2003 allows a retrial of certain serious offences after an acquittal, where there is new and compelling evidence and a retrial is in the interests of justice. That is not a general right of appeal against an acquittal.",
+              "sources": [
+                {
+                  "id": "wang2",
+                  "locator": "Para 18: no directed conviction"
+                },
+                {
+                  "id": "cja-part10",
+                  "locator": "Part 10"
                 }
               ]
             }
@@ -285,6 +314,19 @@
                 {
                   "id": "ja-s20d",
                   "locator": "Section 20D(1)"
+                }
+              ]
+            },
+            {
+              "text": "Webster was an appeal by five defendants convicted of criminal damage at Inner London Crown Court after a trial that began on 19 February 2024, with verdicts on 1 March 2024. The Court of Appeal dismissed the appeals. It held that the trial judge’s direction about the effect of section 20C “was not wrong in law”. It said his further directions, that the posters and placards “misstated the law” and “involved the commission of a criminal offence”, “are more questionable”. It did not decide that holding such a placard is a crime. On Warner, it said it did not regard that decision “as a sound guide for the decision we have to take, which concerns the meaning and effect of section 20 C of the Juries Act 1974”, an issue which Saini J “was not required to consider, or did consider.” Warner remains the decision that the placard was not a contempt.",
+              "sources": [
+                {
+                  "id": "webster",
+                  "locator": "Paras 3, 55 and 73"
+                },
+                {
+                  "id": "warner",
+                  "locator": "Para 47"
                 }
               ]
             },
@@ -804,7 +846,7 @@
           "kind": "Our analysis — not a finding",
           "paragraphs": [
             {
-              "text": "Could, Not Would is the study of judicial withdrawal of defences, and of the paradox that remains when the only defence is removed. Its section on jury equity is a summary; this page is the fuller account of that power, and of judicial equity. Judge in Your Own Cause is the companion study of the other gate: the judge who first decides whether he himself is biased. Those two pages are the same gatekeeping pattern, seen from different doors. The acquittal–legal certainty paradox asks what an unexplained acquittal tells anyone else about the law. The Thames Water legal strategy sets out lawful routes for a bill-payer, ranks them, and treats a “manifest injustice” jurisdiction as a proposal for debate, not as a power that already exists. The procedure, evidence and criminal-damage material that was in Defences removed by the judge now lives in Could, Not Would; that earlier shorter page is archived at its original address. These studies are collected in The Judiciary on Trial.",
+              "text": "Could, Not Would is the study of judicial withdrawal of defences, and of the paradox that remains when the only defence is removed. Its section on jury equity is a summary; this page is the fuller account of that power, and of judicial equity. Judge in Your Own Cause is the companion study of the other gate: the judge who first decides whether he himself is biased. Those two pages are the same gatekeeping pattern, seen from different doors. The acquittal–legal certainty paradox asks what an unexplained acquittal tells anyone else about the law. The Thames Water legal strategy sets out lawful routes for a bill-payer, ranks them, and treats a “manifest injustice” jurisdiction as a proposal for debate, not as a power that already exists. The procedure, evidence and criminal-damage material that was in Defences removed by the judge now lives in Could, Not Would; that earlier shorter page is archived at its original address. An earlier short note, Jury conscience, covered Bushell, section 20C, Warner and Webster in the site’s nuances section. Its distinctive points — including Part 10 of the 2003 Act, and Webster’s distinction between the section 20C direction and the more questionable statements about placards — have been incorporated here. That page is archived at its original address. These studies are collected in The Judiciary on Trial.",
               "sources": [
                 {
                   "id": "warner",
@@ -839,6 +881,10 @@
                 {
                   "text": "Defences removed by the judge",
                   "url": "https://independenttribunal.org/research/defences-withdrawn-from-jury/"
+                },
+                {
+                  "text": "Jury conscience",
+                  "url": "https://independenttribunal.org/nuances/jury-conscience/"
                 }
               ]
             }
@@ -857,7 +903,7 @@
           "kind": "Coverage limitation",
           "paragraphs": [
             {
-              "text": "The English Reports text of the Earl of Oxford’s Case (1615) was not obtained, so the case is not quoted and its facts are not retold. R v Morgentaler [1988] 1 SCR 30 could not be retrieved in full text and is not quoted. Selden is quoted from a later anthology, not a 1689 edition of Table Talk. Bushell’s Case, the Auld Review and Professor Spencer’s article are described as Warner describes them. No transcript or written judgment was located for Stanley (June 2025) or Wassmer (March 2026); those accounts rest on news reports and, for Stanley, a solicitors’ note of an unreported hearing. The original Judicature Acts 1873 and 1875 were not successfully retrieved; section 49 of the Senior Courts Act 1981 is cited as the living fusion rule. Leading statements on abuse of process (including Bennett) were not re-read in full for this page, so that jurisdiction is noted only in outline. Nothing here is legal advice, a recommendation to withhold charges, or a finding that any judge or jury erred.",
+              "text": "The English Reports text of the Earl of Oxford’s Case (1615) was not obtained, so the case is not quoted and its facts are not retold. R v Morgentaler [1988] 1 SCR 30 could not be retrieved in full text and is not quoted. Selden is quoted from a later anthology, not a 1689 edition of Table Talk. Bushell’s Case has not been read in the English Reports; the names of the acquitted defendants, the Latin complaint and the Court of Appeal’s reading are taken from Webster, and Warner’s account is also used. The Auld Review and Professor Spencer’s article are described as Warner describes them. No transcript or written judgment was located for Stanley (June 2025) or Wassmer (March 2026); those accounts rest on news reports and, for Stanley, a solicitors’ note of an unreported hearing. The original Judicature Acts 1873 and 1875 were not successfully retrieved; section 49 of the Senior Courts Act 1981 is cited as the living fusion rule. Leading statements on abuse of process (including Bennett) were not re-read in full for this page, so that jurisdiction is noted only in outline. Nothing here is legal advice, a recommendation to withhold charges, or a finding that any judge or jury erred.",
               "sources": []
             }
           ]
@@ -969,6 +1015,14 @@
       "url": "https://caselaw.nationalarchives.gov.uk/ewca/crim/2026/9",
       "checked": "2026-11-29",
       "date": "2026-01-20"
+    },
+    {
+      "id": "cja-part10",
+      "title": "Criminal Justice Act 2003, Part 10 (retrial for serious offences)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2003/44/part/10",
+      "checked": "2026-12-01"
     },
     {
       "id": "ja-s20d",

@@ -157,6 +157,12 @@ for (const file of nuanceFiles) {
     for (const id of h.sources ?? []) if (!refById.has(id)) fail(where, `unknown history source "${id}"`);
   }
   for (const id of n.related?.timeline ?? []) if (!timelineEntryIds.has(id)) fail(where, `unknown timeline entry "${id}"`);
+  if (n.archived !== undefined && n.archived !== true) fail(where, "archived must be true when set");
+  if (n.archived && n.featured) fail(where, "a nuance cannot be both featured and archived");
+  if (n.superseded_by) {
+    if (!n.archived) fail(where, "superseded_by is only for archived nuances");
+    if (!n.superseded_by.title || !n.superseded_by.href) fail(where, "superseded_by needs title and href");
+  }
   nuances.push(n);
 }
 nuances.sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
@@ -303,7 +309,7 @@ const tiles = [
   ...commentary.map((p) => ({ kind: "commentary", id: p.id, title: p.title, label: p.genre, summary: p.summary, tags: p.tags, href: `/research/${p.id}/`, uk: p.tags.includes("uk") })),
   ...profiles.filter((p) => !p.archived).map((p) => ({ kind: p.category === "legal-study" ? "study" : "profile", id: p.id, title: p.title, label: p.subtitle, summary: p.summary, tags: p.category === "legal-study" ? p.tags : [...new Set(["people", ...p.tags])], href: `/research/${p.id}/`, uk: p.tags.includes("uk"), ...(p.pinned ? { pinned: true } : {}) })),
   ...research.map((r) => ({ kind: "research", id: r.id, title: r.title, label: `${r.jurisdiction} · ${r.updates?.length ? "case update available" : "historical dossier"}`, summary: r.summary, tags: [...r.tags, "research"], href: `/research/${r.id}/`, uk: r.tags.includes("uk") })),
-  ...nuancesOut.map((n) => ({ kind: "nuance", id: n.id, title: n.title, label: n.label, summary: plain(n.summary), tags: n.tags ?? [], href: `/nuances/${n.id}/`, uk: true })),
+  ...nuancesOut.filter((n) => !n.archived).map((n) => ({ kind: "nuance", id: n.id, title: n.title, label: n.label, summary: plain(n.summary), tags: n.tags ?? [], href: `/nuances/${n.id}/`, uk: true })),
   ...timelinesOut.map((t) => ({ kind: "timeline", id: t.id, title: t.title, label: t.kicker, summary: plain(t.description), tags: ["protest", "timeline"], href: t.path, uk: true })),
   ...tribunalsOut.map((t) => ({ kind: "tribunal", id: t.id, title: t.name, label: `Independent tribunal · ${t.status}`, summary: plain(t.summary), tags: t.tags, href: `/independent-tribunals/${t.id}/`, uk: t.tags.includes("uk") })),
 ].sort((a, b) => Number(b.pinned ?? false) - Number(a.pinned ?? false) || Number(b.uk) - Number(a.uk));
@@ -483,6 +489,8 @@ ${image?.src ? `<meta property="og:title" content="${escapeHtml(title)} — Inde
   .tags { display: flex; flex-wrap: wrap; gap: .4rem; padding: 0; list-style: none; }
   .tags a { font: 11px/1 ui-monospace, "SF Mono", Menlo, monospace; padding: .35rem .6rem; border: 1px solid var(--line); border-radius: 999px; text-decoration: none; }
   .attributed { font-size: .9rem; color: var(--muted); }
+  .profile-archived { margin:0 0 1.2rem; padding:1rem 1.2rem; border-left:3px solid var(--gold); background:#eee8da; }
+  .profile-archived p { margin:0; }
 </style>
 <link rel="stylesheet" href="/site-shell.css">
 </head>
@@ -517,10 +525,12 @@ const srcLinks = (ids) => ids.length ? `<span class="src">Sources: ${ids.map((id
 const nuanceMeta = (n) => `<p class="meta">Checked ${escapeHtml(n.checked)} · <a href="/data/nuances.json">JSON</a> · <a href="${site.source_repo}/blob/main/data/nuances/${n.id}.json">source file</a> · <a href="${site.source_repo}/commits/main/data/nuances/${n.id}.json">change history</a></p>`;
 for (const n of nuancesOut) {
   const raw = nuances.find((x) => x.id === n.id);
+  const archivedBanner = raw.archived ? `<aside class="profile-archived" role="note"><p><strong>Archived note.</strong> This page stays at this address.${raw.superseded_by ? ` Its account has been incorporated into <a href="${escapeHtml(raw.superseded_by.href)}">${escapeHtml(raw.superseded_by.title)}</a>, which is the fuller study.` : ""} It is not shown on the homepage.</p></aside>` : "";
   await put(`nuances/${n.id}/index.html`, legalPage({
     title: n.title, description: plain(n.summary), path: `/nuances/${n.id}/`, meta: nuanceMeta(n),
     body: `<div class="kicker">${escapeHtml(n.label)} · ${escapeHtml(n.jurisdiction)}</div>
 <h1>${escapeHtml(n.title)}</h1>
+${archivedBanner}
 <p class="lede">${inline(n.summary)}</p>
 <h2 id="the-rule">The rule</h2>
 <p class="rule">${inline(n.rule)}</p>
@@ -542,7 +552,12 @@ await put("nuances/index.html", legalPage({
   body: `<div class="kicker">Independent Tribunal · Legal affairs</div>
 <h1>Legal nuances</h1>
 <p class="lede">What the rule says, the point most people miss, and how it got that way. Every claim links to the primary record.</p>
-<ul class="policy-list">${nuancesOut.map((n) => `<li><span class="src">${escapeHtml(n.label)}</span><br><a href="/nuances/${n.id}/">${escapeHtml(n.title)}</a><br>${inline(n.summary)}</li>`).join("")}</ul>`,
+${(() => {
+    const live = nuancesOut.filter((n) => !n.archived);
+    const archived = nuancesOut.filter((n) => n.archived);
+    const item = (n) => `<li><span class="src">${escapeHtml(n.label)}</span><br><a href="/nuances/${n.id}/">${escapeHtml(n.title)}</a><br>${inline(n.summary)}</li>`;
+    return `<ul class="policy-list">${live.map(item).join("")}</ul>` + (archived.length ? `<h2 id="archive">Archive</h2><p>Short notes kept at their original addresses, but not listed on the homepage.</p><ul class="policy-list">${archived.map(item).join("")}</ul>` : "");
+  })()}`,
 }));
 
 // Tribunal pages.
