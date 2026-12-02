@@ -94,6 +94,17 @@
       "target": "supreme-court"
     }
   ],
+  "artworks": [
+    {
+      "src": "/images/ministry-of-truth-compliance-authority.webp",
+      "width": 1200,
+      "height": 800,
+      "after_section": "satirical-commentary",
+      "alt": "Satirical poster in muted blue, headed Ministry of Truth Compliance Authority, with a rabbit emblem and a tick. Behind the typography, the White House stands to the left and Big Ben to the right, in fog. The poster reads: Silence is complicity. Truth will prevail. Those who deceived the public will face justice. Enabling war crimes and genocide while in public office has no expiry date. Justice will come — from the office to the jail.",
+      "caption": "Satire. The Independent Tribunal publishes this poster as commentary, not as a finding or an allegation of fact. Yvette Cooper has not been investigated or charged in connection with any matter on this page.",
+      "transcript": "MINISTRY OF TRUTH COMPLIANCE AUTHORITY\nSILENCE IS COMPLICITY. TRUTH WILL PREVAIL. THOSE WHO DECEIVED THE PUBLIC WILL FACE JUSTICE.\nEnabling war crimes and genocide while in public office has no expiry date. Justice will come —\nFROM THE OFFICE TO THE JAIL."
+    }
+  ],
   "sections": [
     {
       "id": "widely-reported",
@@ -2942,6 +2953,25 @@
             },
             {
               "text": "Not verified: the Financial Times article’s text (paywalled; only its headline was checked); the AFP original of the international wire story (its address did not load, so syndicated copies are cited instead); and any role of external lobbying in the proscription submissions. A link to an AFP mirror address in the supplied notes did not resolve and has been left out.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "satirical-commentary",
+      "title": "Satirical commentary",
+      "intro": "Published here because no investigation or charge against Yvette Cooper has been located in connection with any matter on this page. It is commentary, not evidence.",
+      "after_sources": true,
+      "entries": [
+        {
+          "id": "satire-poster",
+          "title": "Ministry of Truth Compliance Authority",
+          "kind": "Satirical commentary",
+          "paragraphs": [
+            {
+              "text": "The poster is a work of satire. The Independent Tribunal publishes it as commentary, not as a finding or an allegation of fact. It does not claim that a court, prosecutor or investigator has made any finding against Yvette Cooper, and none has been located in this review.",
               "sources": []
             }
           ]

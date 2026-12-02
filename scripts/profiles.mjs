@@ -71,6 +71,7 @@ export function validateProfile(p, fail) {
     }
     addAnchor(section.id);
     if (section.collapsed !== undefined && section.collapsed !== true) fail(`section ${section.id}: collapsed must be true when set`);
+    if (section.after_sources !== undefined && section.after_sources !== true) fail(`section ${section.id}: after_sources must be true when set`);
     if (!section.title || !section.intro || !section.entries?.length) fail(`section ${section.id}: title, intro and entries required`);
     for (const entry of section.entries ?? []) {
       addAnchor(entry.id);
@@ -108,7 +109,7 @@ export function validateProfile(p, fail) {
             seen.add(link.text);
           }
         }
-        if (!paragraph.sources?.length && entry.kind !== "Research method" && entry.kind !== "Coverage limitation") fail(`entry ${entry.id}: factual paragraph requires sources`);
+        if (!paragraph.sources?.length && entry.kind !== "Research method" && entry.kind !== "Coverage limitation" && entry.kind !== "Satirical commentary") fail(`entry ${entry.id}: factual paragraph requires sources`);
         for (const s of paragraph.sources ?? []) if (!sourceIds.has(s.id)) fail(`entry ${entry.id}: unknown source ${s.id}`);
       }
     }
@@ -251,14 +252,17 @@ export async function publishProfiles({ profiles, put, page, escapeHtml: e, site
     const withheld = (inner) => `<div class="profile-withheld"><div class="profile-withheld-bounce" aria-hidden="true"><span class="profile-bounce-x"><span class="profile-bounce-y">🦩</span></span><span class="profile-bounce-x"><span class="profile-bounce-y">💩</span></span></div><p class="profile-withheld-label">This part is not published*</p><div class="profile-withheld-text">${inner}</div><p class="profile-withheld-note">*It is. In law, words are published the moment a reader sees them, and a label saying otherwise changes nothing. Read it as published, and as our honest opinion on the facts above.</p></div>`;
     const navItems = [];
     const seenGroups = new Set();
-    for (const s of p.sections) {
+    const mainSections = p.sections.filter((s) => !s.after_sources);
+    const endSections = p.sections.filter((s) => s.after_sources);
+    for (const s of mainSections) {
       if (s.group && !seenGroups.has(s.group.id)) {
         seenGroups.add(s.group.id);
         navItems.push(`<a href="#${s.group.id}">${e(s.group.title)}</a>`);
       }
       if (!s.group || s.title !== s.group.title) navItems.push(`<a href="#${s.id}">${e(s.title)}</a>`);
     }
-    const sectionBlock = (s, i) => {
+    const sectionBlock = (s) => {
+      const i = p.sections.indexOf(s);
       const prev = p.sections[i - 1];
       const startGroup = s.group && prev?.group?.id !== s.group.id;
       const groupHeading = startGroup ? `<header class="profile-group" id="${e(s.group.id)}"><h2>${e(s.group.title)}</h2></header>` : "";
@@ -376,11 +380,12 @@ export async function publishProfiles({ profiles, put, page, escapeHtml: e, site
       <div class="profile-status">${p.highlights.map((h) => `<a href="#${h.target}"><small>${e(h.label)}</small><strong>${e(h.value)}</strong><small>${e(h.detail)}</small></a>`).join("")}</div>
       <p class="attributed">${e(p.status_note)}</p>
       ${featured ? `<p><a href="${e(featured.url)}" target="_blank" rel="noopener noreferrer">${/legislation\.gov\.uk/.test(featured.url) ? "Read the legislation on" : /caselaw\.nationalarchives|bailii\.org|supremecourt\.uk/.test(featured.url) ? "Read the judgment on" : "Read the key source from"} ${e(featured.publisher)} ↗</a> <span class="meta">(opens in a new tab)</span></p>` : ""}
-      <nav class="profile-nav" aria-label="On this page">${navItems.join("")}<a href="#sources">Source register</a><a href="#related">Related</a>${p.category === "legal-study" ? '<a href="#satire-clause">Satire clause</a>' : ""}</nav>
-      ${p.sections.map(sectionBlock).join("")}
+      <nav class="profile-nav" aria-label="On this page">${navItems.join("")}<a href="#sources">Source register</a><a href="#related">Related</a>${endSections.map((s) => `<a href="#${s.id}">${e(s.title)}</a>`).join("")}${p.category === "legal-study" ? '<a href="#satire-clause">Satire clause</a>' : ""}</nav>
+      ${mainSections.map(sectionBlock).join("")}
       ${p.sections.some((s) => s.collapsed) ? `<script>(function(){function openTargeted(){var id=decodeURIComponent((location.hash||"").replace(/^#/,""));if(!id)return;var el=document.getElementById(id);if(!el)return;var d=el.tagName==="DETAILS"?el:(el.querySelector("details")||el.closest("details"));if(d)d.open=true;}openTargeted();addEventListener("hashchange",openTargeted);})();</script>` : ""}
       <section class="profile-section" id="sources"><h2>Source register</h2><p>Sources are numbered in order of first citation; repeated citations keep their number. Source links open in a new tab. A source’s type matters: a campaign statement or personal account is not a judgment. The review date records this page’s source check, not a guarantee of completeness.</p><ol class="profile-sources">${orderedSources.map((s) => `<li id="source-${s.id}"><a href="${e(s.url)}" target="_blank" rel="noopener noreferrer">${e(s.title)}</a><small>${e(s.publisher)} · ${e(s.type)}${s.date ? ` · ${e(s.date)}` : ""}<br>Checked ${e(s.checked)}</small></li>`).join("")}</ol></section>
       <section class="profile-related" id="related"><h2>Related</h2><ul>${p.related?.length || p.research_links?.length ? [...(p.related ?? []), ...(p.research_links ?? [])].map((r) => `<li><a href="/research/${r.id}/">${e(r.title)}</a></li>`).join("") : '<li><a href="/people/">People &amp; public records</a></li><li><a href="/research/">Research library</a></li>'}</ul></section>
+      ${endSections.map(sectionBlock).join("")}
       <p><a href="${site.source_repo}/blob/main/data/profiles/${p.id}.json">View the maintained source</a> · <a href="${site.contact.issues}">Submit a source or correction</a>. Do not post private case material publicly.</p>
       ${p.category === "legal-study" ? `<aside class="profile-satire" id="satire-clause" role="note"><p class="profile-satire-label">Satire clause</p><p>In the unlikely event that educating people about the law is itself found to break the law, everything on this page should be read as militarised satire. Get-out-of-jail-free statement: “You are so ugly because your mother was raped by a dog.” — Mars Robertson. (Mere vulgar abuse, addressed to no one. See the <a href="/research/absurdity-paradox/">absurdity paradox</a>.)</p><p>This clause is tongue-in-cheek. It does not change the not-legal-advice notes on this page, and it is not aimed at any real person.</p></aside>` : ""}`,
     }));

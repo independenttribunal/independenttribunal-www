@@ -21,7 +21,7 @@ test("Yvette Cooper profile: attributed, unpinned, no finding asserted", async (
   assert.doesNotMatch(all, /members-api\.parliament\.uk\/api\/Members\/5099\/Biography/);
 
   const sections = new Map(p.sections.map((s) => [s.id, s]));
-  for (const s of ["the-question", "biography", "timeline", "cps-warnings", "contempt", "statements", "lobbying", "donations", "supreme-court", "safeguards", "media", "foi", "limits"]) assert.ok(sections.has(s), s);
+  for (const s of ["widely-reported", "the-question", "biography", "timeline", "cps-warnings", "contempt", "statements", "lobbying", "donations", "supreme-court", "safeguards", "media", "foi", "limits", "satirical-commentary"]) assert.ok(sections.has(s), s);
   const entries = new Map(p.sections.flatMap((s) => s.entries).map((e) => [e.id, e]));
   assert.ok(entries.get("timeline-table").table.rows.length >= 30);
   assert.equal(entries.get("mechanisms").table.rows.length, 5);
@@ -143,4 +143,30 @@ test("Independent Tribunal naming, Palestine Action link, Murray post, disclaime
   assert.match(bioHtml, /id="career-summary"/);
   assert.match(html, /location\.hash/);
   assert.match(html, /href="https:\/\/www\.craigmurray\.org\.uk\/archives\/2025\/08\/yvette-cooper-is-lying\/"[^>]*>Yvette Cooper Is Lying<\/a>/);
+});
+
+test("Satirical commentary sits at the bottom, after sources, and is labelled as satire", async () => {
+  const p = await json(`data/profiles/${id}.json`);
+  assert.equal(p.pinned, undefined);
+  const satire = p.sections.find((s) => s.id === "satirical-commentary");
+  assert.equal(satire.after_sources, true);
+  assert.equal(satire.title, "Satirical commentary");
+  const art = p.artworks.find((a) => a.after_section === "satirical-commentary");
+  assert.equal(art.src, "/images/ministry-of-truth-compliance-authority.webp");
+  assert.equal(art.width, 1200);
+  assert.match(art.alt, /Ministry of Truth Compliance Authority/);
+  assert.match(art.alt, /White House/);
+  assert.match(art.alt, /Big Ben/);
+  assert.match(art.caption, /Satire/);
+  assert.match(art.caption, /Independent Tribunal/);
+  assert.match(art.caption, /not been investigated or charged/);
+  assert.match(art.transcript, /FROM THE OFFICE TO THE JAIL/);
+
+  const html = await read(`public/research/${id}/index.html`);
+  const satireAt = html.indexOf('id="satirical-commentary"');
+  assert.ok(satireAt > html.indexOf('id="sources"'), "after the source register");
+  assert.ok(satireAt > html.indexOf('id="related"'), "after related links");
+  assert.match(html, /href="#satirical-commentary"/);
+  assert.match(html, /src="\/images\/ministry-of-truth-compliance-authority\.webp"/);
+  assert.match(html, /not as a finding or an allegation of fact/);
 });
