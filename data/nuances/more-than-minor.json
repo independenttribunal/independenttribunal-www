@@ -1,0 +1,581 @@
+{
+  "id": "more-than-minor",
+  "order": 6,
+  "featured": false,
+  "title": "The “More Than Minor” Paradox",
+  "label": "SI 2023/655 · Liberty v Home Secretary · 2023–2025",
+  "jurisdiction": "United Kingdom",
+  "tags": [
+    "protest",
+    "courts",
+    "parliament",
+    "secondary-legislation"
+  ],
+  "summary": "When Parliament rejected, criticised and approved the same policy — and civil society successfully challenged it. In February 2023 the House of Lords rejected a proposal to treat “more than minor” disruption as “serious disruption”. The government reintroduced substantially the same measures through secondary legislation. Both Houses approved the regulations. On 13 June 2023 the House of Lords adopted a resolution that approved them, criticised the way they had been introduced, and called on the government to withdraw them. [Liberty](https://www.libertyhumanrights.org.uk/) then brought judicial review. The High Court and the Court of Appeal held that the Home Secretary had exceeded the power granted by Parliament. The regulations were quashed in June 2025. Parliamentary approval of secondary legislation does not guarantee its legal validity.",
+  "rule": "A minister making secondary legislation must stay within the power granted by the enabling Act. Approval by both Houses under the affirmative resolution procedure is a necessary procedural step where the Act requires it. It does not enlarge that power, and it does not turn a statutory instrument into primary legislation.",
+  "nuance": [
+    "The legal question was not whether Parliament could ever set a lower threshold for police conditions on protests. It was whether the Home Secretary could do so by using a power to make regulations about the meaning of “serious disruption”. The courts held that “serious” cannot reasonably encompass anything that is merely “more than minor”. A power to define a statutory term is not automatically a power to replace it with a materially different one.",
+    "The parliamentary sequence is itself a constitutional curiosity. On 13 June 2023, after a debate from 19:32 to 21:46, the House of Lords agreed Lord Coaker’s amendment by 177 votes to 141. The amended motion began “while approving the draft Regulations” and ended by calling on the government to withdraw them. A fatal amendment from Baroness Jones of Moulsecoomb, which would have declined approval, was defeated by 154 votes to 68. The House then agreed the amended motion. A non-fatal regret motion can record an objection without blocking the instrument. The resulting resolution still approved the regulations and asked for their withdrawal.",
+    "The courts did not overturn those votes. They held that the resulting exercise of delegated power fell outside the 2022 Act. The unusual parliamentary history did not, by itself, make the regulations unlawful: the High Court dismissed the grounds that treated the earlier Lords defeat as a constitutional bar. One independently sufficient defect was enough. The Public Order Act 2023’s own “more than minor” provisions were not automatically invalidated."
+  ],
+  "why_it_matters": "The case is a working illustration of the difference between political and parliamentary approval and lawful authority. It also shows the limit of a Henry VIII power, and the role that an independent organisation — here [Liberty](https://www.libertyhumanrights.org.uk/), with [Public Law Project](https://publiclawproject.org.uk/) intervening — can play in obtaining a binding determination that a minister has exceeded the power Parliament granted. The Independent Tribunal records the episode from publicly available legislation, parliamentary records, judgments and contemporaneous reporting.",
+  "case_line": "Case references: [2024] EWHC 1181 (Admin) and [2025] EWCA Civ 571. Legislation: the Public Order Act 1986 (Serious Disruption to the Life of the Community) Regulations 2023 (Statutory Instrument 2023 No. 655). Outcome: the regulations were held to have been made outside the enabling power and were quashed in June 2025.",
+  "sections": [
+    {
+      "id": "executive-summary",
+      "title": "Executive summary",
+      "paragraphs": [
+        "One of the more remarkable recent constitutional episodes in the United Kingdom concerns three words: “more than minor”.",
+        "In February 2023, the House of Lords rejected a government proposal, in what became the Public Order Act 2023, to lower the threshold at which police could impose conditions on public processions and assemblies under the Public Order Act 1986. Instead of abandoning the proposal, the government reintroduced substantially the same measures through secondary legislation, using powers delegated to the Home Secretary by the Police, Crime, Sentencing and Courts Act 2022.",
+        "The House of Lords Secondary Legislation Scrutiny Committee examined the draft and criticised the approach. In June 2023 both Houses approved the regulations. Most strikingly, on 13 June 2023 the House of Lords adopted a resolution that approved the regulations, criticised the manner in which they had been introduced, and called on the government to withdraw them.",
+        "Ten days later, on 23 June 2023, the National Council for Civil Liberties, commonly known as [Liberty](https://www.libertyhumanrights.org.uk/), issued judicial review proceedings. In May 2024 the High Court held the regulations unlawful. In May 2025 the Court of Appeal upheld the decisive finding that the Home Secretary had exceeded her statutory powers. In June 2025 the government abandoned a further appeal, and the regulations were quashed.",
+        "The case demonstrates a basic constitutional principle: parliamentary approval of secondary legislation does not guarantee its legal validity."
+      ]
+    },
+    {
+      "id": "original-framework",
+      "title": "The original legal framework",
+      "paragraphs": [
+        "Sections 12 and 14 of the [Public Order Act 1986](https://www.legislation.gov.uk/ukpga/1986/64/contents) empower the police to impose conditions on public processions and assemblies in specified circumstances. One statutory ground is a reasonable belief that the procession or assembly may result in serious disruption to the life of the community.",
+        "The word “serious” matters. Demonstrations commonly cause some inconvenience. The original threshold did not treat every non-trivial inconvenience as enough, on the disruption ground, for police intervention. The distinction between inconvenience and serious disruption helps determine when the state may restrict freedom of assembly and expression."
+      ]
+    },
+    {
+      "id": "henry-viii-power",
+      "title": "The creation of a Henry VIII power",
+      "paragraphs": [
+        "On 28 April 2022 the [Police, Crime, Sentencing and Courts Act 2022](https://www.legislation.gov.uk/ukpga/2022/32/contents) received Royal Assent. It amended the 1986 Act and conferred on the Secretary of State a power to make regulations about the meaning of “serious disruption to the life of the community”, including by defining any aspect of that expression. The Court of Appeal identified the enabling provisions as sections 12(12) and 14(11) of the amended 1986 Act.",
+        "A power of that kind — to amend primary legislation by secondary legislation — is commonly called a Henry VIII power. The High Court and the Court of Appeal both used that description, and both cited the Supreme Court’s discussion in [R (Public Law Project) v Lord Chancellor [2016] UKSC 39](https://caselaw.nationalarchives.gov.uk/uksc/2016/39).",
+        "Such a power can be used for technical adjustment without a new Act. It is not unlimited. A minister must stay within the authority Parliament has granted. A power to define a statutory term does not necessarily include a power to alter its meaning in a fundamental way. That distinction decided the later litigation."
+      ]
+    },
+    {
+      "id": "first-attempt",
+      "title": "The first attempt: primary legislation",
+      "paragraphs": [
+        "During the passage of the Public Order Bill, later the [Public Order Act 2023](https://www.legislation.gov.uk/ukpga/2023/15/contents), the government sought to introduce additional provisions on protest-related disruption, including a change to the threshold in sections 12 and 14 of the 1986 Act, so that disruption exceeding a minor level could fall within “serious disruption”.",
+        "On 7 February 2023 the House of Lords voted on government Amendment 48. The result was 240 contents (in favour) and 254 not contents (against). The amendment was defeated by 14 votes. Related Amendment 49 was not moved. The government did not seek to restore these amendments when the Bill returned to the Commons. At that stage the attempt to introduce these particular measures through primary legislation had failed."
+      ]
+    },
+    {
+      "id": "second-attempt",
+      "title": "The second attempt: secondary legislation",
+      "paragraphs": [
+        "On 27 April 2023 the government laid draft regulations before Parliament: the Public Order Act 1986 (Serious Disruption to the Life of the Community) Regulations 2023. They sought to introduce substantially the same changes the Lords had rejected. This time the government was exercising the delegated powers created in 2022. The instrument later became [Statutory Instrument 2023 No. 655](https://www.legislation.gov.uk/uksi/2023/655/contents/made).",
+        "Parliament can ordinarily amend a Bill. It cannot normally amend a statutory instrument itself. Under the affirmative resolution procedure used here, each House had to approve the instrument before it could be made. Parliament could accept or reject it, but could not ordinarily rewrite its substantive provisions. The government had returned with substantially the same policy through a different legislative mechanism."
+      ]
+    },
+    {
+      "id": "slsc-concerns",
+      "title": "The House of Lords scrutiny committee",
+      "paragraphs": [
+        "The House of Lords Secondary Legislation Scrutiny Committee examined the draft. Its 38th Report of Session 2022–23, ordered to be printed on 9 May 2023 and published on 11 May 2023, drew the instrument to the special attention of the House. The committee said the instrument would lower the threshold for “serious” disruption; that “more than minor” was not further defined, which led to “some lack of clarity and uncertainty”; that the same changes had been rejected by the Lords during the passage of the Public Order Bill, and that the Home Office had not provided new arguments as to why they should now be approved; and that consultation had been confined to groups likely to support the measures, which the committee regarded as inadequate given the profile of the issue.",
+        "On the choice of legislative route, the committee wrote that it was “not aware of any examples of this approach being taken in the past” and that “the House may wish to verify this with the Minister”. It said this raised “possible constitutional issues that the House may wish to consider.” Later commentary sometimes described the approach as unprecedented. The committee’s own published wording was the more cautious statement that it was not aware of earlier examples.",
+        "The committee’s concerns did not themselves prevent the instrument from proceeding. They do show that objections to the mechanism were raised before the regulations became law, rather than only after the event."
+      ]
+    },
+    {
+      "id": "economic-note",
+      "title": "The government’s Economic Note",
+      "paragraphs": [
+        "As recorded in paragraph 6 of the High Court judgment, the Home Office prepared an Economic Note in March and April 2023. The Note estimated that the new definition would increase the number of occasions when the police intervened by up to 50%, and that prosecutions would also rise substantially.",
+        "The same judgment quotes the Note in more detail: it assumed that the police would impose between 20% and 50% more conditions, with a central estimate of a 35% increase. The “up to 50%” figure in paragraph 6 is therefore a forecast from the upper end of that range, not a judicial finding that interventions later increased by 50%. The forecast is still relevant context. Although the instrument was presented as defining or clarifying serious disruption, the government’s own assessment anticipated a potentially considerable expansion in the use of police powers."
+      ]
+    },
+    {
+      "id": "commons-12-june",
+      "title": "12 June 2023: the House of Commons approves the regulations",
+      "paragraphs": [
+        "On 12 June 2023 the House of Commons debated and approved the draft instrument. The division was 277 ayes to 217 noes, a government majority of 60. The regulations then went to the House of Lords."
+      ]
+    },
+    {
+      "id": "lords-13-june",
+      "title": "13 June 2023: the House of Lords criticises and approves the regulations",
+      "paragraphs": [
+        "This is the central parliamentary paradox. The House of Lords considered the regulations on 13 June 2023 between 19:32 and 21:46 — two hours and fourteen minutes. Three procedural outcomes followed."
+      ],
+      "subsections": [
+        {
+          "id": "coaker-amendment",
+          "title": "Lord Coaker’s non-fatal amendment",
+          "paragraphs": [
+            "Lord Coaker moved an amendment to the government’s approval motion. It would allow the regulations to proceed while formally recording the House’s objections. It criticised the use of secondary legislation to introduce measures recently rejected in primary legislation; the reduced scrutiny of that route; the government’s failure to address previously expressed concerns; and the absence of a full public consultation. It also called on the government to withdraw the regulations.",
+            "The official wording began “while approving the draft Regulations” and concluded by requesting their withdrawal. The vote was 177 contents to 141 not contents. The amendment was approved by 36 votes."
+          ],
+          "quote": {
+            "text": "while approving the draft Regulations laid before the House on 27 April, this House regrets that the Regulations propose as secondary legislation, which is subject to reduced scrutiny, measures that were recently rejected in primary legislation, and that His Majesty’s Government has not addressed the concerns raised in the House when the measures were in primary legislation, or undertaken a full public consultation on these controversial measures; and therefore calls on His Majesty’s Government to withdraw the Regulations",
+            "cite": "Lord Coaker’s amendment, as recorded in House of Lords Business, 13 June 2023"
+          }
+        },
+        {
+          "id": "jones-amendment",
+          "title": "Baroness Jones of Moulsecoomb’s fatal amendment",
+          "paragraphs": [
+            "Baroness Jones of Moulsecoomb then moved a different amendment. Rather than expressing regret, it would have prevented the regulations from receiving approval, on the ground that Parliament had already rejected the proposals during consideration of primary legislation. The vote was 68 contents to 154 not contents. The amendment was defeated by 86 votes. The House declined to exercise its power to block the instrument."
+          ]
+        },
+        {
+          "id": "amended-motion",
+          "title": "The amended approval motion",
+          "paragraphs": [
+            "The original motion, as amended by Lord Coaker, was then agreed. The final resolution itself both approved the regulations and called on the government to withdraw them.",
+            "This was not merely a committee criticising an instrument that another body then approved, or individual members disagreeing before a majority voted in favour. The House adopted a single amended resolution combining approval with formal criticism and a request for withdrawal.",
+            "The distinction between a fatal and a non-fatal motion explains how this was procedurally possible. A fatal motion would prevent the instrument from proceeding. A non-fatal motion allows it to proceed while expressing objections. There is no necessary logical contradiction: members can consider a legislative approach undesirable without wishing to exercise the exceptional power to block a statutory instrument. The resulting tension remains remarkable. The House of Lords approved regulations while formally calling on the government to withdraw those same regulations."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-force",
+      "title": "15 June 2023: the regulations enter into force",
+      "paragraphs": [
+        "The regulations were made on 14 June 2023 and came into force on 15 June 2023. The revised definition became part of the operative framework for police conditions on processions and assemblies. The issue was no longer a hypothetical proposal. The statutory instrument had the approval of both Houses. The next challenge arose outside Parliament."
+      ]
+    },
+    {
+      "id": "liberty-and-plp",
+      "title": "Liberty and Public Law Project",
+      "paragraphs": [
+        "The National Council for Civil Liberties, commonly known as [Liberty](https://www.libertyhumanrights.org.uk/), is an independent civil liberties organisation, founded in 1934. It has no legislative power. It cannot veto an Act, direct the Home Secretary, or overturn a parliamentary resolution. Its route was judicial review: the courts’ examination of whether a public authority has exercised its powers lawfully.",
+        "On 23 June 2023, eight days after the regulations entered into force and ten days after the Lords approval, Liberty issued proceedings challenging the Home Secretary’s decision to make them. The defendant was the Secretary of State for the Home Department. The [Public Law Project](https://publiclawproject.org.uk/) was later given permission to intervene in support of the challenge.",
+        "The litigation was not an invitation to the judges to substitute a political preference for that of elected representatives. The principal question was whether the Home Secretary had legal authority to implement the policy through the statutory power being used."
+      ]
+    },
+    {
+      "id": "four-grounds",
+      "title": "The four grounds of challenge",
+      "subsections": [
+        {
+          "id": "ground-i",
+          "title": "Ground I: ultra vires — exceeding statutory powers",
+          "paragraphs": [
+            "Liberty argued that Parliament had authorised the Home Secretary to define serious disruption, not to lower the underlying threshold below the meaning of seriousness. Disruption that is more than minor is not necessarily serious disruption. By substituting a materially lower standard, the minister had, on this argument, gone beyond the delegated power. This became the decisive ground."
+          ]
+        },
+        {
+          "id": "ground-ii",
+          "title": "Ground II: constitutional principles and parliamentary sovereignty",
+          "paragraphs": [
+            "Liberty challenged the use of secondary legislation to introduce measures already rejected during consideration of primary legislation. The High Court rejected this ground. It did not establish a general prohibition on later introducing, by secondary legislation, measures previously rejected as part of a Bill. The unusual parliamentary history did not, by itself, make the regulations unlawful."
+          ]
+        },
+        {
+          "id": "ground-iii",
+          "title": "Ground III: frustration of parliamentary intention",
+          "paragraphs": [
+            "Liberty also argued that the government had circumvented parliamentary policy and frustrated Parliament’s will without sufficient objective justification. The High Court rejected this ground too. The legal validity of the regulations turned principally on the scope of the specific delegated power, not on the choice of legislative route alone."
+          ]
+        },
+        {
+          "id": "ground-iv",
+          "title": "Ground IV: unfair and selective consultation",
+          "paragraphs": [
+            "The Home Office had sought the views of policing bodies, but had not undertaken equivalent engagement with organisations representing protesters or civil liberties interests. Liberty argued that the process was unfairly selective. The High Court accepted this ground in 2024. The Court of Appeal disagreed in 2025. The regulations were ultimately quashed on the ultra vires ground, not on the consultation ground."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "high-court",
+      "title": "21 May 2024: the High Court judgment",
+      "paragraphs": [
+        "The claim was heard on 28 and 29 February 2024. The High Court handed down judgment on 21 May 2024: *R (National Council for Civil Liberties) v Secretary of State for the Home Department* [2024] EWHC 1181 (Admin), case number AC-2023-LON-001944, before Lord Justice Green and Mr Justice Kerr.",
+        "The court upheld two of the four grounds: the Home Secretary had exceeded the scope of the delegated power (Ground I), and the consultation process had been unlawfully selective (Ground IV). Grounds II and III were dismissed. Paragraph 185 of the judgment states that the ultimate effect was that the regulations were unlawful.",
+        "The published judgment does not itself record the terms of the remedy. Subsequent reporting, and Liberty’s later account, record that a quashing order was made and suspended pending appeal, so that the regulations did not immediately cease to operate. A finding of unlawfulness and the effective date of the associated remedy are distinct. The proceedings had not yet concluded."
+      ]
+    },
+    {
+      "id": "defining-vs-redefining",
+      "title": "Defining versus redefining",
+      "paragraphs": [
+        "The central issue was not whether the Home Secretary had any power to amend the legislation. Parliament had granted such a power. The issue was its extent.",
+        "An illustrative spectrum runs: no disruption, minor disruption, moderate disruption, serious disruption, severe disruption. “Serious disruption” indicates a relatively elevated threshold. Anything exceeding a minor level potentially covers a much broader range. The government argued that the delegated power permitted the definition it had adopted. Liberty argued that the minister had gone beyond defining the original threshold and had substituted a different one. The courts agreed with Liberty.",
+        "The High Court put the point in ordinary language: “something which is ‘serious’ cannot reasonably encompass anything that is merely ‘more than minor’.” The Court of Appeal agreed, saying that “minor” inherently connotes a low threshold and “serious” a high one, and that “the upper and lower limits of the two concepts cannot meet.”",
+        "A hypothetical comparison makes the same distinction. If Parliament authorised a minister to define the circumstances constituting a high temperature, the minister might add precision about what counts as high. Depending on the enabling Act, that would not necessarily permit classifying every temperature above slightly warm as high. The power to define a concept is not automatically a power to replace it with a materially different one.",
+        "The courts were not deciding that Parliament could never legislate for police intervention at a lower threshold. They were deciding that the Home Secretary could not achieve that change with the delegated authority available to her. Had Parliament enacted the lower threshold in primary legislation, the same ultra vires argument would not have applied in the same way."
+      ]
+    },
+    {
+      "id": "government-appeals",
+      "title": "The government appeals — and the government changes",
+      "paragraphs": [
+        "The Home Secretary appealed. The regulations had been made under Conservative Home Secretary Suella Braverman. Liberty later recorded that the appeal was initially launched by then Home Secretary James Cleverly, also in the Conservative administration, and was continued under the Labour administration by [Yvette Cooper](/research/yvette-cooper/) as Home Secretary.",
+        "The appeal was due to be heard in July 2024. Contemporaneous reporting records a listing on 23 July 2024, which was adjourned after the general election of 4 July 2024 so that Liberty and the incoming Home Office could discuss a possible resolution. The incoming administration decided to proceed. The Court of Appeal heard the case on 4 and 5 December 2024. The litigation therefore crossed a change of government and was no longer confined to the administration that had made the regulations."
+      ]
+    },
+    {
+      "id": "court-of-appeal",
+      "title": "2 May 2025: the Court of Appeal judgment",
+      "paragraphs": [
+        "On 2 May 2025 the Court of Appeal handed down a unanimous judgment: *R (National Council for Civil Liberties) v Secretary of State for the Home Department* [2025] EWCA Civ 571, case number CA-2024-001242, before Lord Justice Underhill, Vice-President of the Court of Appeal (Civil Division), Lord Justice Dingemans and Lord Justice Edis.",
+        "The court upheld the High Court’s central finding that the regulations exceeded the delegated amendment powers. It held that the ordinary meaning of serious disruption could not be extended to the substantially lower threshold the government had adopted. The two concepts were materially different. The Home Secretary had acted outside the authority conferred by Parliament.",
+        "The court overturned the High Court’s additional finding of unfair consultation. Lord Justice Underhill described the government’s engagement with policing bodies as principally an exercise in obtaining operational and institutional input, “essentially intra-governmental”, rather than a formal consultation attracting the relevant common-law requirements. The absence of consultation with protest organisations did not, on the facts and arguments before the court, establish unlawfulness on that ground. That is not a finding that wider consultation would have been undesirable. It is a finding that Liberty had not established a legal obligation to conduct it.",
+        "The decisive conclusion is in paragraph 126: the appeal should be dismissed because the Divisional Court was right to hold that the amendments made to sections 12 and 14 of the 1986 Act by the regulations were outside the amendment power conferred by the 2022 Act, but the court would not uphold the further finding of unfairly selective consultation. Paragraphs 127 and 128 record the agreement of the other two judges."
+      ]
+    },
+    {
+      "id": "grounds-outcome",
+      "title": "The final outcome of all four grounds",
+      "paragraphs": [
+        "The claimant succeeded on one decisive ground out of the four originally advanced. That was sufficient. A claimant in public law does not need to establish every alleged defect. One independently sufficient legal defect can invalidate the decision."
+      ],
+      "table": {
+        "columns": [
+          "Ground",
+          "High Court",
+          "Court of Appeal",
+          "Final result"
+        ],
+        "rows": [
+          [
+            "I — Exceeding delegated powers",
+            "Succeeded",
+            "Finding upheld",
+            "The decisive ground. The regulations were unlawful."
+          ],
+          [
+            "II — Constitutional objection to reintroducing rejected measures",
+            "Dismissed",
+            "Not revived as a basis for the result",
+            "Not a basis for quashing the regulations."
+          ],
+          [
+            "III — Frustration of parliamentary intention",
+            "Dismissed",
+            "Not revived as a basis for the result",
+            "Not a basis for quashing the regulations."
+          ],
+          [
+            "IV — Unfair consultation",
+            "Succeeded",
+            "Finding overturned",
+            "Not a surviving basis for quashing the regulations."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "why-approval-did-not-save",
+      "title": "Why parliamentary approval did not save the regulations",
+      "paragraphs": [
+        "The regulations had the approval of both the Commons and the Lords. Why, then, could the courts hold them invalid?",
+        "Primary legislation derives its authority from Parliament itself. Secondary legislation derives its authority from an enabling Act. A minister making secondary legislation must act within the limits of that Act. Parliamentary approval under the affirmative procedure is a necessary procedural requirement where the enabling legislation specifies it. Approval does not automatically enlarge the minister’s delegated powers, and it does not convert a statutory instrument into primary legislation.",
+        "The question is therefore not simply whether Parliament approved the regulations. It is whether they were legally capable of being made under the statutory authority invoked. The courts concluded that they were not. The government had obtained political and parliamentary authorisation for an instrument that exceeded the legal power under which it was made.",
+        "The courts were not asserting superiority over parliamentary sovereignty. They were enforcing the limits Parliament had set in the original legislation. Parliamentary approval and statutory authority are related but distinct requirements. Both must be satisfied."
+      ]
+    },
+    {
+      "id": "parliamentary-privilege",
+      "title": "Parliamentary privilege",
+      "paragraphs": [
+        "The Court of Appeal proceedings also included written submissions from the Speaker of the House of Commons and the Clerk of the Parliaments, the “Parliamentary Authorities”, on parliamentary materials and privilege.",
+        "Parliamentary proceedings are protected against improper judicial questioning, including through Article 9 of the Bill of Rights 1689. Courts cannot simply treat debates and votes as ordinary administrative decisions subject to judicial review. Determining the legal scope of a statutory power exercised by a minister is a different matter. The Liberty case was not a judicial review of how individual MPs or peers voted. It was a review of the Home Secretary’s exercise of delegated legislative authority. That distinction allowed the courts to address the validity of the regulations without purporting to invalidate the parliamentary votes themselves."
+      ]
+    },
+    {
+      "id": "quashed-june-2025",
+      "title": "17 June 2025: the regulations are quashed",
+      "paragraphs": [
+        "After the Court of Appeal judgment, the government decided not to pursue a further appeal to the Supreme Court. On 17 June 2025, [Liberty announced](https://www.libertyhumanrights.org.uk/issue/anti-protest-law-now-void-as-government-drops-appeal-against-liberty-victory/) that the government had dropped the appeal and that the regulations had been quashed. The amendments made by the 2023 regulations to the relevant protest provisions were removed, restoring the preceding legal position in those provisions.",
+        "Liberty also called for a review of arrests and convictions associated with the unlawful regulations. The quashing does not automatically establish that every police intervention, arrest or conviction during the period of operation was unlawful. Individual cases may involve different statutory powers, facts and procedures. The use of regulations later found to have exceeded the minister’s powers does, however, raise questions about consequences for affected individuals and the availability of remedies. Those questions are set out below as lines of research, not as findings."
+      ]
+    },
+    {
+      "id": "what-was-reversed",
+      "title": "What was reversed — and what was not",
+      "paragraphs": [
+        "The successful judicial review invalidated Statutory Instrument 2023 No. 655. It did not invalidate the Public Order Act 1986, the Police, Crime, Sentencing and Courts Act 2022, or the Public Order Act 2023 as a whole.",
+        "The 2023 Act contains separate provisions using the “more than minor” formulation in relation to particular protest-related offences and powers, including the new offences of locking on and tunnelling. Those provisions were not automatically invalidated by the Liberty judgments. Police also retained other statutory grounds for imposing conditions on demonstrations.",
+        "It would therefore be inaccurate to conclude that the expression “more than minor” was declared unlawful in every context. The courts held that its introduction into the relevant provisions of the Public Order Act 1986, through this particular exercise of delegated legislative power, was unlawful. The legal mechanism, the enabling legislation and the specific statutory provisions all mattered. That precision is central to the precedent."
+      ]
+    },
+    {
+      "id": "other-instruments",
+      "title": "What the case means for other statutory instruments",
+      "paragraphs": [
+        "The judgments supply a precedent for examining the relationship between parliamentary approval and delegated executive power. When assessing another statutory instrument, several questions may be relevant. The Liberty precedent does not establish that all controversial statutory instruments are unlawful, and the absence of public consultation or the limited duration of parliamentary scrutiny does not automatically establish invalidity. Each instrument must be examined against its own enabling legislation. Approval by both Houses cannot, however, be treated as conclusive evidence that the executive acted within its lawful authority."
+      ],
+      "list": [
+        "Which Act of Parliament grants the power to make the instrument?",
+        "What is the precise wording of the enabling provision?",
+        "What statutory purpose was the delegated power intended to serve?",
+        "Does the instrument clarify existing legislation, or substantially alter its scope?",
+        "Does the enabling Act expressly permit such a substantive alteration?",
+        "Were the necessary procedural requirements satisfied?",
+        "Does the instrument affect fundamental rights, or expose individuals to additional criminal sanctions?",
+        "Was consultation legally required, or voluntarily undertaken in circumstances creating procedural obligations?",
+        "What statutory mechanisms exist for challenging the instrument?",
+        "Does parliamentary approval satisfy only a procedural requirement, or is there a separate issue about the scope of the delegated power?"
+      ]
+    },
+    {
+      "id": "plp-precedent",
+      "title": "Related Supreme Court precedent",
+      "paragraphs": [
+        "An earlier judgment relevant to the interpretation of Henry VIII powers is [R (Public Law Project) v Lord Chancellor [2016] UKSC 39](https://caselaw.nationalarchives.gov.uk/uksc/2016/39). The Supreme Court considered the limits of delegated authority in relation to proposed restrictions on access to civil legal aid. The judgment is important background to the principle that delegated legislative powers must be interpreted in the light of their statutory purpose and legal limits. The Liberty litigation shows how those principles can apply to police powers and protest rights. The Public Law Project also intervened in the Liberty proceedings."
+      ]
+    },
+    {
+      "id": "conclusion",
+      "title": "The paradox and the safeguard",
+      "paragraphs": [
+        "The complete sequence is remarkable. The government proposed a change to primary legislation. The House of Lords rejected it. The government reintroduced substantially the same measures through secondary legislation. A parliamentary scrutiny committee criticised the legislative approach. The House of Commons approved the regulations. The House of Lords formally criticised the regulations, called on the government to withdraw them, and nevertheless approved them. An independent civil society organisation challenged the Home Secretary. The High Court found the regulations unlawful. The government appealed. The Court of Appeal upheld the decisive finding. The government abandoned a further appeal. The regulations were quashed.",
+        "The most important legal lesson is that the courts did not overturn the parliamentary votes themselves. They invalidated the resulting exercise of delegated executive power.",
+        "The most important institutional lesson is that an independent organisation, without legislative authority or parliamentary representation, was able to secure a binding judicial determination that the government had exceeded its lawful powers.",
+        "The case illustrates both a potential weakness in parliamentary scrutiny and the operation of a constitutional safeguard capable of correcting an unlawful exercise of executive authority. It is an example of the practical distinction between possessing political power and possessing lawful authority. The government had parliamentary approval. It did not have sufficient statutory authority. That distinction determined the outcome."
+      ]
+    }
+  ],
+  "research_questions": {
+    "intro": "The successful challenge leaves several matters for further Independent Tribunal research. These are questions, not assertions that particular acts of misconduct occurred. Some information about government legal advice may be protected by legal professional privilege or other exemptions.",
+    "groups": [
+      {
+        "title": "Operational consequences",
+        "questions": [
+          "How many police interventions relied specifically on the expanded definition between June 2023 and June 2025?",
+          "How many arrests resulted from conditions imposed using that definition?",
+          "How many individuals were prosecuted or convicted in circumstances where the regulations were material?"
+        ]
+      },
+      {
+        "title": "Remedies and accountability",
+        "questions": [
+          "Were affected individuals subsequently notified of the judgments?",
+          "Were prosecutions reviewed by the Crown Prosecution Service?",
+          "Were relevant convictions reconsidered?",
+          "Were compensation claims made or settled?"
+        ]
+      },
+      {
+        "title": "Government decision-making",
+        "questions": [
+          "What legal advice was available to ministers before the regulations were introduced?",
+          "What assessment was made of the parliamentary scrutiny committee’s objections?",
+          "What considerations led the incoming Labour government to continue the appeal?",
+          "What considerations subsequently led the government to abandon a further appeal?"
+        ]
+      },
+      {
+        "title": "Institutional safeguards",
+        "questions": [
+          "Should the operation of disputed statutory instruments continue throughout lengthy litigation?",
+          "What mechanisms exist to minimise the consequences of regulations subsequently found unlawful?",
+          "How effectively does parliamentary scrutiny constrain the use of Henry VIII powers?",
+          "Under what circumstances should parliamentary objections lead to withdrawal rather than approval of secondary legislation?"
+        ]
+      }
+    ]
+  },
+  "history": [
+    {
+      "date": "1986",
+      "date_label": "1986",
+      "text": "The Public Order Act 1986 establishes powers to impose conditions on processions and assemblies, including where a senior officer reasonably believes that the event may result in serious disruption to the life of the community.",
+      "sources": [
+        "ukpga-1986-64"
+      ]
+    },
+    {
+      "date": "2016-07-13",
+      "date_label": "JUL 2016",
+      "text": "The Supreme Court, in R (Public Law Project) v Lord Chancellor, considers the limits of a Henry VIII power. The judgment is later cited in the Liberty litigation.",
+      "sources": [
+        "plp-v-lord-chancellor-2016"
+      ]
+    },
+    {
+      "date": "2022-04-28",
+      "date_label": "28 APR 2022",
+      "text": "The Police, Crime, Sentencing and Courts Act 2022 receives Royal Assent. It confers on the Home Secretary a delegated power to make regulations about the meaning of serious disruption, including by defining any aspect of that expression.",
+      "sources": [
+        "pcsc-2022",
+        "liberty-v-sshd-2025"
+      ]
+    },
+    {
+      "date": "2023-02-07",
+      "date_label": "7 FEB 2023",
+      "text": "The House of Lords rejects government Amendment 48 to the Public Order Bill by 254 votes to 240. Related Amendment 49 is not moved. The government does not seek to restore the amendments in the Commons.",
+      "sources": [
+        "hansard-lords-2023-02-07",
+        "lords-library-fatal-regret-2023",
+        "slsc-38th-2022-23"
+      ]
+    },
+    {
+      "date": "2023-04-27",
+      "date_label": "27 APR 2023",
+      "text": "The government lays the draft Public Order Act 1986 (Serious Disruption to the Life of the Community) Regulations 2023 before Parliament, reintroducing substantially the same measures through secondary legislation.",
+      "sources": [
+        "si-2023-655-timeline",
+        "uksi-2023-655"
+      ]
+    },
+    {
+      "date": "2023-05-02",
+      "date_label": "2 MAY 2023",
+      "text": "The Public Order Act 2023 receives Royal Assent. The Bill becomes an Act without the rejected amendments concerning sections 12 and 14 of the 1986 Act. Separate “more than minor” provisions in the 2023 Act remain.",
+      "sources": [
+        "poa-2023",
+        "slsc-38th-2022-23"
+      ]
+    },
+    {
+      "date": "2023-05-09",
+      "date_label": "9 MAY 2023",
+      "text": "The House of Lords Secondary Legislation Scrutiny Committee’s 38th Report is ordered to be printed (published 11 May). It draws the draft regulations to the special attention of the House and says the committee is not aware of earlier examples of this legislative approach.",
+      "sources": [
+        "slsc-38th-2022-23",
+        "si-2023-655-timeline"
+      ]
+    },
+    {
+      "date": "2023-06-12",
+      "date_label": "12 JUN 2023",
+      "text": "The House of Commons approves the draft regulations by 277 votes to 217.",
+      "sources": [
+        "hansard-commons-2023-06-12",
+        "si-2023-655-timeline"
+      ]
+    },
+    {
+      "date": "2023-06-13",
+      "date_label": "13 JUN 2023",
+      "text": "The House of Lords agrees Lord Coaker’s non-fatal amendment by 177 votes to 141, rejects Baroness Jones of Moulsecoomb’s fatal amendment by 154 votes to 68, and then agrees the amended motion, which both approves the regulations and calls on the government to withdraw them.",
+      "sources": [
+        "lords-business-2023-06-13",
+        "lords-library-fatal-regret-2023",
+        "si-2023-655-timeline"
+      ]
+    },
+    {
+      "date": "2023-06-14",
+      "date_label": "14 JUN 2023",
+      "text": "The regulations are made and become Statutory Instrument 2023 No. 655.",
+      "sources": [
+        "uksi-2023-655",
+        "si-2023-655-timeline"
+      ]
+    },
+    {
+      "date": "2023-06-15",
+      "date_label": "15 JUN 2023",
+      "text": "The regulations enter into force. The expanded definition becomes operative.",
+      "sources": [
+        "uksi-2023-655",
+        "si-2023-655-timeline",
+        "liberty-v-sshd-2025"
+      ]
+    },
+    {
+      "date": "2023-06-23",
+      "date_label": "23 JUN 2023",
+      "text": "Liberty issues judicial review proceedings challenging the Home Secretary’s decision to make the regulations. Public Law Project later intervenes in support.",
+      "sources": [
+        "liberty-v-sshd-2025",
+        "liberty-site",
+        "plp-site"
+      ]
+    },
+    {
+      "date": "2024-02-28",
+      "date_label": "28–29 FEB 2024",
+      "text": "The Divisional Court hears Liberty’s four grounds of challenge.",
+      "sources": [
+        "liberty-v-sshd-2024"
+      ]
+    },
+    {
+      "date": "2024-05-21",
+      "date_label": "21 MAY 2024",
+      "text": "The High Court holds the regulations unlawful on Grounds I and IV, and dismisses Grounds II and III. Subsequent reporting records that a quashing order was made and suspended pending appeal.",
+      "sources": [
+        "liberty-v-sshd-2024",
+        "liberty-coa-victory-2025-05-02"
+      ]
+    },
+    {
+      "date": "2024-07-04",
+      "date_label": "4 JUL 2024",
+      "text": "A general election produces a change of government. The Court of Appeal hearing listed for July is adjourned. Reporting records a listing on 23 July 2024. The incoming administration later decides to continue the appeal.",
+      "sources": [
+        "law-gazette-liberty-adjournment-2024",
+        "liberty-coa-victory-2025-05-02"
+      ]
+    },
+    {
+      "date": "2024-12-04",
+      "date_label": "4–5 DEC 2024",
+      "text": "The Court of Appeal hears the government’s appeal.",
+      "sources": [
+        "liberty-v-sshd-2025"
+      ]
+    },
+    {
+      "date": "2025-05-02",
+      "date_label": "2 MAY 2025",
+      "text": "The Court of Appeal unanimously upholds the ultra vires finding and reverses the finding on unfair consultation. Paragraphs 126–128 record the result and the other judges’ agreement.",
+      "sources": [
+        "liberty-v-sshd-2025",
+        "liberty-coa-victory-2025-05-02"
+      ]
+    },
+    {
+      "date": "2025-06-17",
+      "date_label": "17 JUN 2025",
+      "text": "Liberty announces that the government has abandoned a further appeal and that the regulations have been quashed.",
+      "sources": [
+        "liberty-regulations-quashed-2025-06-17"
+      ]
+    }
+  ],
+  "sources": [
+    "ukpga-1986-64",
+    "pcsc-2022",
+    "poa-2023",
+    "uksi-2023-655",
+    "si-2023-655-timeline",
+    "hansard-lords-2023-02-07",
+    "slsc-38th-2022-23",
+    "hansard-commons-2023-06-12",
+    "lords-business-2023-06-13",
+    "lords-library-fatal-regret-2023",
+    "liberty-v-sshd-2024",
+    "liberty-v-sshd-2025",
+    "liberty-coa-victory-2025-05-02",
+    "liberty-regulations-quashed-2025-06-17",
+    "plp-v-lord-chancellor-2016",
+    "liberty-site",
+    "plp-site",
+    "law-gazette-liberty-adjournment-2024"
+  ],
+  "related": {
+    "timeline": [
+      "public-order-act-2023",
+      "serious-disruption-regulations-2023",
+      "liberty-v-home-secretary-2024",
+      "liberty-v-home-secretary-2025",
+      "liberty-regulations-quashed-2025"
+    ],
+    "pages": [
+      {
+        "title": "United Kingdom legislative timeline",
+        "href": "/uk-timeline/"
+      },
+      {
+        "title": "Yvette Cooper",
+        "href": "/research/yvette-cooper/"
+      },
+      {
+        "title": "Public order and protest",
+        "href": "/research/public-order/"
+      },
+      {
+        "title": "The Judiciary on Trial",
+        "href": "/judicial-system/"
+      }
+    ]
+  },
+  "checked": "2026-12-02"
+}

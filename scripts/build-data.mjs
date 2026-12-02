@@ -157,6 +157,11 @@ for (const file of nuanceFiles) {
     for (const id of h.sources ?? []) if (!refById.has(id)) fail(where, `unknown history source "${id}"`);
   }
   for (const id of n.related?.timeline ?? []) if (!timelineEntryIds.has(id)) fail(where, `unknown timeline entry "${id}"`);
+  for (const s of n.sections ?? []) {
+    if (!s.id || !s.title) fail(where, "each section needs id and title");
+    for (const sub of s.subsections ?? []) if (!sub.id || !sub.title) fail(where, `section ${s.id} has a subsection without id or title`);
+  }
+  for (const page of n.related?.pages ?? []) if (!page.title || !page.href) fail(where, "related.pages needs title and href");
   if (n.archived !== undefined && n.archived !== true) fail(where, "archived must be true when set");
   if (n.archived && n.featured) fail(where, "a nuance cannot be both featured and archived");
   if (n.superseded_by) {
@@ -369,9 +374,11 @@ for (const t of timelines) {
 <link rel="canonical" href="${abs(t.path)}">
 <link rel="alternate" type="application/json" href="/data/timelines/${t.id}.json" title="${escapeHtml(t.title)} (JSON)">
 <title>${escapeHtml(t.seo_title)}</title>`;
+  const featuredLinks = (t.featured_links ?? []).map((l) => `<p class="hero-nuance"><a href="${escapeHtml(l.href)}">${inline(l.label)}</a>${l.title ? ` — ${inline(l.title)}` : ""}</p>`).join("\n    ");
   const hero = `<header class="hero">
   <div class="wrap">
     <div class="kicker">${escapeHtml(t.kicker)}</div>
+    ${featuredLinks}
     <h1>${escapeHtml(t.title)}</h1>
     <p class="standfirst">${inline(t.standfirst)}</p>
     <p class="cumulative">${inline(t.cumulative)}</p>
@@ -491,6 +498,16 @@ ${image?.src ? `<meta property="og:title" content="${escapeHtml(title)} — Inde
   .attributed { font-size: .9rem; color: var(--muted); }
   .profile-archived { margin:0 0 1.2rem; padding:1rem 1.2rem; border-left:3px solid var(--gold); background:#eee8da; }
   .profile-archived p { margin:0; }
+  .case-line { font: 14px/1.55 ui-sans-serif, system-ui, sans-serif; color: var(--muted); margin: 0 0 1rem; }
+  .source-quote { margin: 1.2rem 0; padding: 0.15rem 0 0.15rem 1.1rem; border-left: 3px solid var(--gold); }
+  .source-quote p { margin: 0 0 .45rem; }
+  .source-quote cite { display: block; font: 12px/1.5 ui-monospace, "SF Mono", Menlo, monospace; font-style: normal; color: var(--muted); }
+  .table-wrap { overflow-x: auto; margin: 1rem 0 1.4rem; }
+  .nuance-table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+  .nuance-table th, .nuance-table td { border: 1px solid var(--line); padding: .45rem .6rem; text-align: left; vertical-align: top; }
+  .nuance-table th { font: 700 11px/1.4 ui-sans-serif, system-ui, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  .research-q { margin: 0 0 1.2rem; }
+  .research-q h3 { margin-top: 1.2rem; }
 </style>
 <link rel="stylesheet" href="/site-shell.css">
 </head>
@@ -521,6 +538,30 @@ await put("legal/index.html", legalPage({
 }));
 
 // Nuance pages.
+const renderQuote = (quote) => {
+  if (!quote) return "";
+  const q = typeof quote === "string" ? { text: quote } : quote;
+  return `<blockquote class="source-quote"><p>${inline(q.text)}</p>${q.cite ? `<cite>${inline(q.cite)}</cite>` : ""}</blockquote>`;
+};
+const renderTable = (table) => {
+  if (!table) return "";
+  return `<div class="table-wrap"><table class="nuance-table"><thead><tr>${table.columns.map((c) => `<th>${inline(c)}</th>`).join("")}</tr></thead><tbody>${table.rows.map((row) => `<tr>${row.map((c) => `<td>${inline(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+};
+const renderBlocks = (block) => [
+  ...(block.paragraphs ?? []).map((para) => `<p>${inline(para)}</p>`),
+  renderQuote(block.quote),
+  block.list ? `<ul>${block.list.map((item) => `<li>${inline(item)}</li>`).join("")}</ul>` : "",
+  renderTable(block.table),
+].filter(Boolean).join("\n");
+const renderNuanceSections = (sections = []) => sections.map((s) => {
+  const subs = (s.subsections ?? []).map((sub) => `<h3 id="${escapeHtml(sub.id)}">${inline(sub.title)}</h3>\n${renderBlocks(sub)}`).join("\n");
+  return `<h2 id="${escapeHtml(s.id)}">${inline(s.title)}</h2>\n${renderBlocks(s)}\n${subs}`;
+}).join("\n");
+const renderResearchQuestions = (rq) => {
+  if (!rq) return "";
+  const groups = (rq.groups ?? []).map((g) => `<h3>${inline(g.title)}</h3>\n<ol>${(g.questions ?? []).map((q) => `<li>${inline(q)}</li>`).join("")}</ol>`).join("\n");
+  return `<h2 id="further-research">Questions for further Independent Tribunal research</h2>\n${rq.intro ? `<p>${inline(rq.intro)}</p>` : ""}\n<div class="research-q">${groups}</div>`;
+};
 const srcLinks = (ids) => ids.length ? `<span class="src">Sources: ${ids.map((id) => `<a href="${escapeHtml(refById.get(id).url)}" rel="noopener">${escapeHtml(refById.get(id).title)}</a>`).join(" · ")}</span>` : "";
 const nuanceMeta = (n) => `<p class="meta">Checked ${escapeHtml(n.checked)} · <a href="/data/nuances.json">JSON</a> · <a href="${site.source_repo}/blob/main/data/nuances/${n.id}.json">source file</a> · <a href="${site.source_repo}/commits/main/data/nuances/${n.id}.json">change history</a></p>`;
 for (const n of nuancesOut) {
@@ -531,6 +572,7 @@ for (const n of nuancesOut) {
     body: `<div class="kicker">${escapeHtml(n.label)} · ${escapeHtml(n.jurisdiction)}</div>
 <h1>${escapeHtml(n.title)}</h1>
 ${archivedBanner}
+${raw.case_line ? `<p class="case-line">${inline(raw.case_line)}</p>` : ""}
 <p class="lede">${inline(n.summary)}</p>
 <h2 id="the-rule">The rule</h2>
 <p class="rule">${inline(n.rule)}</p>
@@ -538,11 +580,14 @@ ${archivedBanner}
 ${n.nuance.map((p) => `<p>${inline(p)}</p>`).join("\n")}
 <h2 id="why-it-matters">Why it matters</h2>
 <p class="why">${inline(n.why_it_matters)}</p>
-<h2 id="history">History</h2>
+${renderNuanceSections(raw.sections ?? [])}
+${renderResearchQuestions(raw.research_questions)}
+<h2 id="history">Complete chronological timeline</h2>
 <ol class="history">${raw.history.map((h) => `<li><time datetime="${h.date}">${escapeHtml(h.date_label)}</time>${inline(h.text)}<br>${srcLinks(h.sources ?? [])}</li>`).join("")}</ol>
 <h2 id="sources">Primary sources</h2>
 <ul>${raw.sources.map((id) => { const r = refById.get(id); return `<li><a href="${escapeHtml(r.url)}" rel="noopener">${escapeHtml(r.title)}</a> — ${escapeHtml(r.summary)}</li>`; }).join("")}</ul>
 ${n.related.timeline.length ? `<h2 id="in-the-timeline">In the timeline</h2><ul>${n.related.timeline.map((url) => { const id = url.split("#")[1]; const e = allEntries.find((x) => x.id === id); return `<li><a href="${new URL(url).pathname}#${id}">${e ? `${escapeHtml(e.date_label)} — ${inline(e.title)}` : "How it works"}</a></li>`; }).join("")}</ul>` : ""}
+${(raw.related?.pages ?? []).length ? `<h2 id="related-pages">Related pages</h2><ul>${raw.related.pages.map((x) => `<li><a href="${escapeHtml(x.href)}">${escapeHtml(x.title)}</a></li>`).join("")}</ul>` : ""}
 <p class="src">Not legal advice. Laws change; check the primary sources and speak to a lawyer about your own situation.</p>`,
   }));
 }
@@ -702,7 +747,7 @@ const full = [
   `\n## Independent tribunals\n\nFindings below are each tribunal's own, not a court's and not ours.\n`,
   ...tribunalsOut.map((t) => `\n### ${t.name}\n\nURL: ${t.url}\nStatus: ${t.status}. Tags: ${t.tags.join(", ")}. Checked: ${t.checked}\n\n${plain(t.summary)}\n\nConvened by: ${plain(t.convened_by)}\n${t.panel ? `Panel: ${plain(t.panel)}\n` : ""}Question: ${plain(t.question)}\nLegal status: ${plain(t.legal_status)}\n\nFindings (attributed to the tribunal):\n${t.findings.map((f) => `- ${plain(f)}`).join("\n")}\n\nNuance:\n${t.nuance.map((p) => `- ${plain(p)}`).join("\n")}\n\nTimeline:\n${[...t.sat, ...t.aftermath].sort((a, b) => a.date.localeCompare(b.date)).map((h) => `- ${h.date_label}: ${plain(h.text)}${h.sources.length ? ` [${h.sources.map((x) => x.url).join(", ")}]` : ""}`).join("\n")}\n\nSources: ${t.sources.map((x) => `${x.title} <${x.url}>`).join("; ")}\n`),
   `\n## Legal nuances\n`,
-  ...nuancesOut.map((n) => `\n### ${n.title} (${n.label}; ${n.jurisdiction})\n\nURL: ${n.url}\nChecked: ${n.checked}\n\n${plain(n.summary)}\n\nThe rule: ${plain(n.rule)}\n\nThe nuance:\n${n.nuance.map((p) => `- ${plain(p)}`).join("\n")}\n\nWhy it matters: ${plain(n.why_it_matters)}\n\nHistory:\n${n.history.map((h) => `- ${h.date_label}: ${plain(h.text)}${h.sources.length ? ` [${h.sources.map((x) => x.url).join(", ")}]` : ""}`).join("\n")}\n\nSources: ${n.sources.map((x) => `${x.title} <${x.url}>`).join("; ")}\n`),
+  ...nuancesOut.map((n) => `\n### ${n.title} (${n.label}; ${n.jurisdiction})\n\nURL: ${n.url}\nChecked: ${n.checked}\n\n${plain(n.summary)}\n\nThe rule: ${plain(n.rule)}\n\nThe nuance:\n${n.nuance.map((p) => `- ${plain(p)}`).join("\n")}\n\nWhy it matters: ${plain(n.why_it_matters)}\n${(rawSections => rawSections.length ? `\nStudy:\n${rawSections.map((s) => `## ${plain(s.title)}\n${(s.paragraphs ?? []).map((para) => plain(para)).join("\n\n")}${(s.subsections ?? []).map((sub) => `\n### ${plain(sub.title)}\n${(sub.paragraphs ?? []).map((para) => plain(para)).join("\n\n")}`).join("")}`).join("\n\n")}\n` : "")(nuances.find((x) => x.id === n.id)?.sections ?? [])}\nHistory:\n${n.history.map((h) => `- ${h.date_label}: ${plain(h.text)}${h.sources.length ? ` [${h.sources.map((x) => x.url).join(", ")}]` : ""}`).join("\n")}\n\nSources: ${n.sources.map((x) => `${x.title} <${x.url}>`).join("; ")}\n`),
   ...timelines.map((t) => [
     `\n## ${t.seo_title}\n\nURL: ${abs(t.path)}\nGenre: ${t.genre}. ${t.note}\n\n${plain(t.standfirst)}\n`,
     ...t.sections.map((s) => s.type === "explainer"

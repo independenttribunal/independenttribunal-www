@@ -235,8 +235,11 @@
           "date_label": "JUN 2023",
           "kind": "statute",
           "title": "\"Serious disruption\" redefined as \"more than minor\"",
-          "body": "After Parliament rejects the change once, the government re-enacts it through secondary legislation — lowering the threshold at which police can shut a protest down to almost nothing.",
+          "body": "After the House of Lords rejects the change once, the government re-enacts it through secondary legislation — lowering the threshold at which police can impose conditions on a protest. The Independent Tribunal's [Funkylicious nuance](/nuances/more-than-minor/) sets out the parliamentary sequence, including the Lords motion that approved the regulations and called for their withdrawal.",
           "sources": [
+            "uksi-2023-655",
+            "si-2023-655-timeline",
+            "lords-business-2023-06-13",
             "liberty-v-sshd-2024"
           ]
         },
@@ -257,7 +260,7 @@
           "date_label": "MAY 2024",
           "kind": "pushback",
           "title": "High Court: that regulation was unlawful",
-          "body": "In a challenge brought by Liberty, the court finds the government acted outside its powers. The government's response is not repeal. It is an appeal.",
+          "body": "In a challenge brought by Liberty, the High Court finds the government acted outside its powers. Grounds on consultation also succeed at this stage; two other grounds do not. The government's response is not repeal. It is an appeal. See the [more than minor paradox](/nuances/more-than-minor/).",
           "sources": [
             "liberty-v-sshd-2024"
           ]
@@ -268,10 +271,22 @@
           "date_label": "MAY 2025",
           "kind": "pushback",
           "title": "Court of Appeal: \"serious\" is not \"more than minor\"",
-          "body": "The Court of Appeal upholds the quashing of the 2023 regulations. Secondary legislation cannot lower \"serious disruption\" to \"more than minor\". The Home Secretary's appeal succeeds only on the consultation ground. The police threshold remains the one Parliament enacted in 1986.",
+          "body": "The Court of Appeal upholds the finding that the 2023 regulations were outside the 2022 amendment power. Secondary legislation cannot lower “serious disruption” to “more than minor”. The Home Secretary's appeal succeeds only on the consultation ground. The regulations are finally quashed the following month, after the government abandons a further appeal — recorded in the [more than minor paradox](/nuances/more-than-minor/).",
           "sources": [
             "liberty-v-sshd-2025",
             "liberty-v-sshd-2024"
+          ]
+        },
+        {
+          "id": "liberty-regulations-quashed-2025",
+          "date": "2025-06-17",
+          "date_label": "JUN 2025",
+          "kind": "pushback",
+          "title": "The 2023 regulations are quashed",
+          "body": "The government abandons a further appeal. The Public Order Act 1986 (Serious Disruption to the Life of the Community) Regulations 2023 are quashed. What was reversed, and what was not — including the Public Order Act 2023's own “more than minor” provisions — is set out in the [more than minor paradox](/nuances/more-than-minor/).",
+          "sources": [
+            "liberty-regulations-quashed-2025-06-17",
+            "liberty-v-sshd-2025"
           ]
         }
       ]
@@ -512,6 +527,13 @@
           ]
         }
       ]
+    }
+  ],
+  "featured_links": [
+    {
+      "label": "Funkylicious nuance",
+      "href": "/nuances/more-than-minor/",
+      "title": "The “More Than Minor” Paradox"
     }
   ]
 }
