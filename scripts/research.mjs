@@ -73,12 +73,12 @@ export async function publishResearch({ records, profiles = [], commentary = [],
   }).join("");
   const nav = (current) => `<nav class="research-nav" aria-label="Research dossiers">${records.map((r) => `<a href="/research/${r.id}/"${r.id === current ? ' aria-current="page"' : ""}>${e(r.title)}</a>`).join("")}</nav>`;
   const styles = `<style>
-    .research-nav { display:flex; flex-wrap:wrap; gap:.5rem; margin:1.5rem 0 2rem; font:600 12px/1.5 ui-sans-serif,system-ui,sans-serif; }
+    .research-nav { display:flex; flex-wrap:wrap; gap:.5rem; margin:1.5rem 0 2rem; font:600 12px/1.5 var(--it-sans); }
     .research-nav a { padding:.6rem .8rem; border:1px solid var(--line); text-decoration:none; background:white; }
     .research-nav a[aria-current] { background:var(--navy); color:white; }
-    .research-notice { padding:1rem 1.3rem; border-left:3px solid var(--gold); background:#eee8da; margin:1.5rem 0; }
+    .research-notice { padding:1rem 1.3rem; border-left:3px solid var(--gold); background:var(--it-paper-2); margin:1.5rem 0; }
     .research-notice p { margin:.4rem 0; }
-    .research-notice strong { font-family:ui-sans-serif,system-ui,sans-serif; }
+    .research-notice strong { font-family:var(--it-sans); }
     .research-update { padding:1.3rem; margin:1.5rem 0; background:white; border:1px solid #bacbc7; border-top:4px solid #286355; }
     .research-update h2 { margin:.7rem 0 1rem; }
     .research-update .kicker { line-height:1.5; color:#24574c; }
@@ -87,7 +87,7 @@ export async function publishResearch({ records, profiles = [], commentary = [],
     .research-body .src { list-style:none; padding:0; font:inherit; color:inherit; }
     .research-body .src li { padding:1.4rem 0; margin:0; border-top:1px solid var(--line); }
     .research-body .title { display:block; font-weight:700; }
-    .research-body .outlet, .research-body .url { display:block; font:13px/1.65 ui-sans-serif,system-ui,sans-serif; margin-top:.3rem; color:var(--muted); }
+    .research-body .outlet, .research-body .url { display:block; font:13px/1.65 var(--it-sans); margin-top:.3rem; color:var(--muted); }
     .research-body .note { display:block; margin-top:.5rem; font-size:.95rem; }
     .research-body .lean { border:1px solid var(--line); padding:.1rem .35rem; font-size:11px; }
     .research-body blockquote { margin:1.2rem 0; padding:.2rem 1.2rem; border-left:2px solid var(--gold); }

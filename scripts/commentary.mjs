@@ -57,11 +57,11 @@ export async function publishCommentary({ commentary, put, page, escapeHtml: e }
       body: `<style>
         .essay-hero { border-top:4px solid var(--navy); padding-top:1.6rem; }
         .essay-headline { font-size:clamp(1.5rem,4vw,2.1rem); line-height:1.3; max-width:32ch; margin:1.6rem 0; }
-        .essay-notice { border-left:3px solid var(--gold); padding:1rem 1.2rem; background:#eee8da; font-size:.95rem; }
+        .essay-notice { border-left:3px solid var(--gold); padding:1rem 1.2rem; background:var(--it-paper-2); font-size:.95rem; }
         .essay-art { margin:2rem 0; }
         .essay-art img { display:block; width:100%; height:auto; border:1px solid var(--line); }
-        .essay-art figcaption { padding:.85rem 0; font:13px/1.6 ui-sans-serif,system-ui,sans-serif; color:var(--muted); }
-        .essay-nav { display:flex; flex-wrap:wrap; gap:.6rem 1.1rem; border-block:1px solid var(--line); padding:1rem 0; font:600 13px/1.6 ui-sans-serif,system-ui,sans-serif; }
+        .essay-art figcaption { padding:.85rem 0; font:13px/1.6 var(--it-sans); color:var(--muted); }
+        .essay-nav { display:flex; flex-wrap:wrap; gap:.6rem 1.1rem; border-block:1px solid var(--line); padding:1rem 0; font:600 13px/1.6 var(--it-sans); }
         .essay-section { scroll-margin-top:1.5rem; margin-top:3rem; }
         .essay-table-wrap { overflow-x:auto; }
         .essay-table { width:100%; border-collapse:collapse; font-size:.92rem; }
@@ -75,7 +75,7 @@ export async function publishCommentary({ commentary, put, page, escapeHtml: e }
         .essay-sources small { display:block; color:var(--muted); }
         .essay-unknowns { padding-left:1.2rem; }
         details { border-block:1px solid var(--line); padding:.8rem 0; }
-        summary { cursor:pointer; font:600 13px/1.6 ui-sans-serif,system-ui,sans-serif; }
+        summary { cursor:pointer; font:600 13px/1.6 var(--it-sans); }
         a:focus-visible,summary:focus-visible { outline:3px solid var(--gold); outline-offset:4px; }
         @media(max-width:480px) { .essay-table th,.essay-table td { padding:.8rem .35rem; } }
         @media print { .essay-nav,.contact { display:none; } }

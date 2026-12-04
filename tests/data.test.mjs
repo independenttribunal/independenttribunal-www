@@ -60,9 +60,9 @@ test("timeline uses the homepage primary navigation without replacing its filter
 test("timeline starts on the shared site surface and retains scroll-driven colours", async () => {
   const html = await read("uk-timeline/index.html");
   const shell = await read("site-shell.css");
-  const background = shell.match(/background:(#[\da-f]+);/)?.[1];
-  assert.ok(background);
-  assert.ok(html.includes(`--paper: ${background};`));
+  assert.match(shell, /--it-paper:#[\da-f]+;/, "the shell defines the paper token");
+  assert.match(shell, /\.global-header-surface[^{]*\{[^}]*background:var\(--it-paper\)/, "the header sits on the paper token");
+  assert.ok(html.includes("--paper: var(--it-paper);"), "the timeline starts on the same paper token");
   assert.match(html, /body\[data-era="0"\] \{ --era-bg: var\(--paper\)/);
   assert.match(html, /body\[data-era="5"\] \{ --era-bg: #131210/);
   assert.ok(html.includes('document.querySelectorAll("header.hero, section[data-era]")'));

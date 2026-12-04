@@ -10,6 +10,8 @@ and publishing details when those are relevant.
   or uncertainty require it; do not routinely read the entire repository or corpus.
 - Reuse information already available in the conversation. Re-read when files have
   changed, context is missing, or verification requires it.
+- Design: read `DESIGN.md` before changing any UI or page CSS; tokens live in
+  `public/site-shell.css`. Claude sessions can use the `site-design` skill.
 - UI: `app/`. Shared header/footer: `shared/site-shell.mjs`, `app/site-frame.tsx`,
   and `public/site-shell.css`. Navigation/contact data: `data/navigation.json` and
   `data/site.json`.

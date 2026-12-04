@@ -6,15 +6,15 @@
 {{HEAD}}
 <style>
   :root {
-    --paper: #f5f7f9;
-    --ink: #1B1A17;
-    --crimson: #A11D2E;
+    --paper: var(--it-paper);
+    --ink: var(--it-ink);
+    --crimson: var(--it-accent-ink);
     --slate: #6B7280;
     --gold: #D08A1D;
     --rule: rgba(27, 26, 23, 0.25);
-    --serif-display: "Didot", "Bodoni MT", "Playfair Display", Georgia, serif;
-    --serif-body: "Charter", "Iowan Old Style", Georgia, serif;
-    --mono: ui-monospace, "SF Mono", "Cascadia Mono", "Menlo", monospace;
+    --serif-display: var(--it-sans);
+    --serif-body: var(--it-sans);
+    --mono: var(--it-mono);
   }
 
   html { scroll-behavior: smooth; }

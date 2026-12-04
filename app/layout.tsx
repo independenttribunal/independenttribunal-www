@@ -1,9 +1,5 @@
 import type { Metadata } from "next";
-import { DM_Sans, Instrument_Serif } from "next/font/google";
 import "./globals.css";
-
-const sans = DM_Sans({ variable: "--font-sans", subsets: ["latin"] });
-const serif = Instrument_Serif({ variable: "--font-serif", subsets: ["latin"], weight: "400" });
 
 export const metadata: Metadata = {
   title: "Independent Tribunal — The law, shown openly",
@@ -12,5 +8,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en"><head><link rel="stylesheet" href="/site-shell.css" /></head><body className={`${sans.variable} ${serif.variable}`}>{children}</body></html>;
+  return <html lang="en"><head><link rel="preload" href="/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossOrigin="" /><link rel="stylesheet" href="/site-shell.css" /></head><body>{children}</body></html>;
 }

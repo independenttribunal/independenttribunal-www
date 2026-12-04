@@ -32,8 +32,8 @@ export function newSystemPage({ ns, head, siteHeader, siteFooter }) {
 ${head}
 <style>${ns.css}
 .ns { min-height: 60vh; }
-.ns-banner { max-width: 46rem; margin: 0 auto; padding: 1.4rem 1.5rem 0; font: 13px/1.5 -apple-system, "Segoe UI", Roboto, sans-serif; color: #5C6785; text-align: center; }
-.ns-banner a { color: #2F7BFF; }
+.ns-banner { max-width: 46rem; margin: 0 auto; padding: 1.4rem 1.5rem 0; font: 13px/1.5 var(--it-sans); color: var(--it-muted); text-align: center; }
+.ns-banner a { color: var(--it-accent); }
 </style>
 <link rel="stylesheet" href="/site-shell.css">
 </head>

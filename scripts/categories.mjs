@@ -60,13 +60,13 @@ export async function publishCategory({ category: c, put, page, escapeHtml: e })
     body: `<style>
       .chapter-list { list-style:none; padding:0; margin:2rem 0; counter-reset:chapter; }
       .chapter-list > li { counter-increment:chapter; border-top:1px solid var(--line); padding:1.2rem 0 1.2rem 3.2rem; position:relative; }
-      .chapter-list > li::before { content:counter(chapter); position:absolute; left:0; top:1.1rem; width:2.2rem; height:2.2rem; display:grid; place-items:center; border:1px solid var(--gold); color:var(--navy); font:600 14px/1 ui-sans-serif,system-ui,sans-serif; }
+      .chapter-list > li::before { content:counter(chapter); position:absolute; left:0; top:1.1rem; width:2.2rem; height:2.2rem; display:grid; place-items:center; border:1px solid var(--gold); color:var(--navy); font:600 14px/1 var(--it-sans); }
       .chapter-list h2 { margin:0 0 .4rem; font-size:1.3rem; }
       .chapter-list p { margin:.3rem 0; }
-      .chapter-links { display:flex; flex-wrap:wrap; gap:.3rem 1rem; padding:0; margin:.5rem 0 0; list-style:none; font:600 13px/1.6 ui-sans-serif,system-ui,sans-serif; }
+      .chapter-links { display:flex; flex-wrap:wrap; gap:.3rem 1rem; padding:0; margin:.5rem 0 0; list-style:none; font:600 13px/1.6 var(--it-sans); }
       .category-evidence { margin:1.5rem 0; }
       .category-evidence img { display:block; width:100%; height:auto; border:1px solid var(--line); }
-      .category-evidence figcaption { margin-top:.65rem; color:var(--muted); font:12px/1.6 ui-sans-serif,system-ui,sans-serif; }
+      .category-evidence figcaption { margin-top:.65rem; color:var(--muted); font:12px/1.6 var(--it-sans); }
       @media(max-width:560px) { .chapter-list > li { padding-left:2.8rem; } }
     </style>
     <p class="kicker">Independent Tribunal · Research category</p><h1>${e(c.title)}</h1><p class="lede">${e(c.lede)}</p>${imageHtml}<p>${e(c.intro)}</p>

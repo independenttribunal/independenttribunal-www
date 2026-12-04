@@ -20,13 +20,13 @@
 
   const style = document.createElement("style");
   style.textContent = `
-    .profile-interactive { margin:1.5rem 0; padding:1.25rem; border:1px solid var(--line, #d8d2c4); border-left:3px solid var(--gold, #b08d3c); background:#f7f3ea; }
+    .profile-interactive { margin:1.5rem 0; padding:1.25rem; border:1px solid var(--line, var(--it-line)); border-left:3px solid var(--gold, var(--it-accent)); background:var(--it-paper-2); }
     .profile-interactive h3 { margin-top:0; }
     .bark-row { display:flex; flex-wrap:wrap; gap:.6rem; align-items:center; margin:.8rem 0; }
-    .bark-row button, .honour button { font:600 15px/1.2 ui-sans-serif,system-ui,sans-serif; padding:.7rem 1.1rem; border:0; border-radius:4px; background:var(--navy, #14213d); color:#fff; cursor:pointer; }
-    .bark-row button.secondary { background:transparent; color:var(--navy, #14213d); border:1px solid currentColor; }
+    .bark-row button, .honour button { font:600 15px/1.2 var(--it-sans); padding:.7rem 1.1rem; border:0; border-radius:var(--it-r); background:var(--navy, var(--it-ink)); color:#fff; cursor:pointer; }
+    .bark-row button.secondary { background:transparent; color:var(--navy, var(--it-ink)); border:1px solid currentColor; }
     .bark-row button:disabled { opacity:.5; cursor:default; }
-    .bark-status { font:14px/1.5 ui-sans-serif,system-ui,sans-serif; min-height:1.5em; }
+    .bark-status { font:14px/1.5 var(--it-sans); min-height:1.5em; }
     .bark-verdict { font-weight:700; }
     .profile-interactive audio { width:100%; max-width:24rem; }
     .honour { margin-top:1rem; }
@@ -34,9 +34,9 @@
     .honour fieldset { border:0; padding:0; margin:.8rem 0; }
     .honour label { display:flex; gap:.6rem; align-items:flex-start; margin:.45rem 0; }
     .honour input[type=checkbox] { margin-top:.3rem; flex:none; }
-    .honour input[type=text] { width:100%; box-sizing:border-box; padding:.55rem; font:inherit; border:1px solid var(--line, #d8d2c4); }
+    .honour input[type=text] { width:100%; box-sizing:border-box; padding:.55rem; font:inherit; border:1px solid var(--line, var(--it-line)); }
     .honour .oath { font-weight:600; margin-top:1rem; }
-    .bark-small { font-size:.9rem; color:var(--muted, #5f6470); }
+    .bark-small { font-size:.9rem; color:var(--muted, var(--it-muted)); }
   `;
   document.head.append(style);
 
