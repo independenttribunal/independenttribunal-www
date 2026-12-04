@@ -105,6 +105,7 @@ export function validateProfile(p, fail) {
         if (!v.title?.trim()) fail(`entry ${entry.id}: video title required`);
         if (v.url !== `https://www.youtube.com/watch?v=${v.id}`) fail(`entry ${entry.id}: video url must be the canonical YouTube watch URL for that id`);
         if (v.channel !== undefined && !String(v.channel).trim()) fail(`entry ${entry.id}: video channel must be nonempty when set`);
+        if (v.orientation !== undefined && v.orientation !== "portrait") fail(`entry ${entry.id}: video orientation must be "portrait" when set`);
       }
       if (entry.tweet !== undefined) {
         const t = entry.tweet;
@@ -278,7 +279,7 @@ export async function publishProfiles({ profiles, petitions = [], put, page, esc
     };
         const videoMarkup = (video) => {
       const src = `https://www.youtube-nocookie.com/embed/${e(video.id)}`;
-      return `<div class="profile-video"><iframe src="${src}" title="${e(video.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe><p class="profile-video-fallback"><a href="${e(video.url)}" target="_blank" rel="noopener noreferrer">${e(video.title)}</a>${video.channel ? ` · ${e(video.channel)}` : ""}</p></div>`;
+      return `<div class="profile-video${video.orientation === "portrait" ? " profile-video-portrait" : ""}"><iframe src="${src}" title="${e(video.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe><p class="profile-video-fallback"><a href="${e(video.url)}" target="_blank" rel="noopener noreferrer">${e(video.title)}</a>${video.channel ? ` · ${e(video.channel)}` : ""}</p></div>`;
     };
     const evidenceBadge = (level) => level ? `<span class="profile-evidence-level profile-evidence-${level.replace(/_/g, "-")}" title="${e(EVIDENCE_LEVELS[level].note)}">${e(EVIDENCE_LEVELS[level].label)}</span> ` : "";
     const citations = (refs, level) => refs.length ? `<span class="profile-citations">${evidenceBadge(level)}${refs.map((ref) => {
@@ -409,6 +410,8 @@ export async function publishProfiles({ profiles, petitions = [], put, page, esc
         .tweet-embed { margin:1.25rem 0; max-width:min(550px, 100%); }
         .tweet-embed iframe { display:block; width:100%; height:32rem; border:1px solid var(--it-line); background:var(--it-paper); }
         .tweet-embed figcaption { margin:.65rem 0 0; color:var(--it-muted); font:12px/1.6 var(--it-sans); }
+        .profile-video-portrait { max-width:22rem; }
+        .profile-video-portrait iframe { aspect-ratio:9 / 16; }
         .profile-table-wrap { overflow-x:auto; margin:1rem 0; }
         .profile-table { width:100%; min-width:34rem; border-collapse:collapse; font-size:.95rem; }
         .profile-table caption { text-align:left; margin-bottom:.7rem; font-weight:600; }
