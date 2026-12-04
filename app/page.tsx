@@ -1,9 +1,43 @@
 import tileData from "../public/data/tiles.json";
-import { TileGrid } from "./tile-grid";
+import homeData from "../data/home-sections.json";
+import foiData from "../data/foi-requests.json";
 import { SiteFrame } from "./site-frame";
 
-// Tiles are generated from /data (nuances, tribunals, timelines) by scripts/build-data.mjs,
-// which runs before dev and build. Edit the JSON in /data, not this file.
+// The homepage index is built from the generated tiles (scripts/build-data.mjs)
+// and grouped by data/home-sections.json. Every tile appears once; tiles not
+// named in a section fall into "More from the record", so new pages are never hidden.
+
+type Tile = { kind: string; id: string; title: string; href: string; external?: boolean };
+const tiles = tileData.tiles as Tile[];
+const byId = new Map(tiles.map((t) => [t.id, t]));
+const plain = (s: string) => s.replace(/\*/g, "");
+
+const placed = new Set<string>();
+const sections = homeData.sections.map((s) => {
+  const list = s.tiles.map((id) => byId.get(id)).filter((t): t is Tile => Boolean(t) && !placed.has(t!.id));
+  list.forEach((t) => placed.add(t.id));
+  return { ...s, list };
+});
+const rest = tiles.filter((t) => !placed.has(t.id));
+if (rest.length) sections.push({ id: "more", title: "More from the record", blurb: "Recently added.", href: "/research/", tiles: [], list: rest });
+const featured = homeData.featured.map((id) => byId.get(id)).filter((t): t is Tile => Boolean(t));
+
+const comparison = [
+  ["Defers to ministers", "Answers to the evidence"],
+  ["Years per case", "Designed for minutes, for everyday disputes"],
+  ["Stops at national borders", "Built for the internet"],
+  ["Decided behind closed doors", "Decided on an open record"],
+  ["Judges appointed from above", "Jurors selected at random"],
+];
+const steps = [
+  ["Open a case", "Describe the disagreement in plain words."],
+  ["Both sides submit", "Each party puts its evidence on the record."],
+  ["Random jurors weigh it", "People selected at random, not appointed, read both sides."],
+  ["A workable fix", "A recommendation both sides can act on."],
+];
+
+const foiCounts = foiData.requests.reduce<Record<string, number>>((acc, r) => { acc[r.status] = (acc[r.status] ?? 0) + 1; return acc; }, {});
+const longDate = (iso: string) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
 const principles = [
   ["Primary sources first", "Follow the statute, judgment or official record. Historical research imports are clearly dated and marked for review."],
@@ -11,34 +45,117 @@ const principles = [
   ["Open data, AI first", "Everything here is structured JSON, regenerated on every change, free to reuse."],
 ];
 
+const ext = { target: "_blank", rel: "noopener noreferrer" } as const;
+
 export default function Home() {
   return (
-    <SiteFrame path="/"><main id="main-content">
-      <section className="hub-hero">
+    <SiteFrame path="/"><main id="main-content" className="home">
+      <section className="home-hero">
         <div className="shell">
-          <p className="overline"><span /> Part of the <a href="https://planetarycouncil.org/">Planetary Council</a> · United Kingdom first · open data</p>
-          <h1>The law,<br /><em>shown openly.</em></h1>
-          <p className="hub-intro">Legal nuances, people&apos;s tribunals and case research, brought into the open. Follow the sources, distinguish the commentary, and learn how to navigate the system yourself.</p>
-          <p className="hub-agents">Built for people and for AI: <a href="/llms.txt">llms.txt</a> · <a href="/data/index.json">open data</a> · <a href="/data/tiles.json">tiles.json</a></p>
-          <a className="hub-newsystem" href="/new-system/">
-            <span className="hub-newsystem-tag">New · The method</span>
-            <strong>The New System</strong>
-            <span>Minimal viable law, built from first principles. Life comes first · ten points · a standard record · the right to prosecute earned by evidence.</span>
-            <i>Read the New System →</i>
-          </a>
-          <p className="hub-agents">Explore: <a href="/people/">People &amp; public records</a> · <a href="/research/">Research library</a></p>
+          <p className="overline"><span /> Why this tribunal exists · Part of the <a href="https://planetarycouncil.org/">Planetary Council</a></p>
+          <h1>Fight the old system. <em>Build the new one.</em></h1>
+          <p className="home-intro">The old system closed the door. Courts defer to ministers, Parliament can question but not block, and the Government says an inquiry is not necessary. Independent Tribunal still works inside it, with petitions, Freedom of Information requests and court records, because that is how evidence gets onto the record.</p>
+          <p className="home-intro">The record is half the job. The other half is a better system: open, fast and built for the internet, where randomly selected people weigh the evidence.</p>
+          <div className="home-actions">
+            <a className="home-btn home-btn--violet" href="#new-system">See the new system</a>
+            <a className="home-btn home-btn--line" href="/uk-complicity/">UK complicity: the current focus</a>
+          </div>
+          <p className="home-stance">Independent of every government. Not neutral about the evidence.</p>
         </div>
       </section>
 
-      <section className="hub-grid shell" aria-label="Research dossiers, legal nuances, petitions, tribunals and timelines">
-        <TileGrid tiles={tileData.tiles} />
+      <section id="new-system" className="home-new">
+        <div className="shell">
+          <p className="home-label home-label--light">The new system</p>
+          <h2>A legal system for the internet, by default.</h2>
+          <p className="home-new-intro">For people doing business online: the digital economy, blockchain and AI. Built on the Kleros model of decentralised arbitration, where ordinary people, not officials, decide. Minimal viable law, built from first principles.</p>
+          <div className="home-new-grid">
+            <div className="home-compare" role="table" aria-label="Old system compared with the new system">
+              <div role="row" className="home-compare-head"><span role="columnheader">Old system</span><span role="columnheader">New system</span></div>
+              {comparison.map(([o, n]) => <div role="row" key={o}><s role="cell">{o}</s><strong role="cell">{n}</strong></div>)}
+            </div>
+            <ol className="home-steps">
+              {steps.map(([t, d], i) => <li key={t}><span>0{i + 1}</span><strong>{t}</strong><p>{d}</p></li>)}
+            </ol>
+          </div>
+          <p className="home-demo">Work in progress: the app is a demo, and there is no live juror network yet.</p>
+          <div className="home-actions">
+            <a className="home-btn home-btn--white" href="/new-system/">Read the New System</a>
+            <a className="home-btn home-btn--ghost" href="https://app.independenttribunal.org/" {...ext}>Try the demo app ↗</a>
+            <a className="home-btn home-btn--ghost" href="https://kleros.io/" {...ext}>About Kleros ↗</a>
+          </div>
+        </div>
+      </section>
+
+      <section className="shell home-block" aria-labelledby="focus-heading">
+        <h2 id="focus-heading" className="home-label">Current focus</h2>
+        <div className="home-focus">
+          <a className="home-card home-card--green" href="/uk-complicity/">
+            <small>UK complicity · Gaza</small>
+            <strong>The United Kingdom&apos;s role in Israeli operations in Gaza</strong>
+            <span>Over 113,000 people petitioned Parliament for a public inquiry. On 2 December 2026 the Government replied that one is not necessary. The record continues here.</span>
+          </a>
+          <div className="home-weasel">
+            <small>Weasel words watch</small>
+            <p>December 2023: Israel is “committed to complying” with international humanitarian law. <a href="https://www.inkl.com/news/foreign-office-lawyers-unable-to-conclude-if-israeli-bombing-was-lawful" {...ext}>Source ↗</a></p>
+            <p>September 2024: Israel is “not committed to complying”. <a href="https://bylinetimes.com/2024/11/20/uk-government-says-israel-is-not-committed-to-following-international-human-rights-law/" {...ext}>Source ↗</a></p>
+            <p><strong>The F-35 parts kept flowing either way.</strong></p>
+          </div>
+          <a className="home-card" href="/research/hamas-deproscription/">
+            <small>Case watch · Proscribed Organisations Appeal Commission</small>
+            <strong>Hamas deproscription: the legal challenge</strong>
+            <span>Application to the Home Secretary in April 2025, refused in July 2025, now on appeal. The case, the law and the arguments on both sides.</span>
+          </a>
+          <a className="home-card" href="https://petition.parliament.uk/petitions/783252" {...ext}>
+            <small>Petition 783252 · over 113,000 signatures</small>
+            <strong>Launch a public inquiry into the UK&apos;s role in Israeli operations in Gaza</strong>
+            <span>Passed 100,000 signatures on 9 November 2026 and will be considered for debate. ↗</span>
+          </a>
+        </div>
+      </section>
+
+      <section className="shell home-block" aria-labelledby="foi-heading">
+        <h2 id="foi-heading" className="home-label">The old system, asked in writing: {foiData.requests.length} Freedom of Information requests</h2>
+        <p className="home-foi-counts">{Object.entries(foiCounts).map(([s, n]) => <span key={s} data-status={s}>{s}: {n}</span>)}</p>
+        <ul className="home-foi">
+          {foiData.requests.map((r) => (
+            <li key={`${r.authority}-${r.title}`}>
+              <span className="home-foi-date">{longDate(r.date)}</span>
+              <span className="home-foi-title">{r.title}<small>{r.authority}</small></span>
+              <span className="home-foi-status" data-status={r.status}>{r.status}</span>
+            </li>
+          ))}
+        </ul>
+        <p className="home-foi-note">Status as shown on WhatDoTheyKnow on {longDate(foiData.as_of)}. <a href={foiData.profile} {...ext}>Follow every request ↗</a></p>
+      </section>
+
+      <section className="shell home-block" aria-labelledby="start-heading">
+        <h2 id="start-heading" className="home-label">Start here: the ones people remember</h2>
+        <div className="home-start">
+          {featured.map((t) => <a key={t.id} href={t.href} {...(t.external ? ext : {})}>{plain(t.title)}</a>)}
+        </div>
+      </section>
+
+      <section className="shell home-block" aria-labelledby="index-heading">
+        <h2 id="index-heading" className="home-label">Every article: {tiles.length} pieces in {sections.length} sections</h2>
+        <div className="home-index">
+          {sections.map((s) => (
+            <section key={s.id} className="home-index-section">
+              <h3><a href={s.href}>{s.title}</a> <span>{s.list.length}</span></h3>
+              <p>{s.blurb}</p>
+              {"disclaimer" in s && s.disclaimer && <p className="home-disclaimer">{s.disclaimer}</p>}
+              <ul>
+                {s.list.map((t) => <li key={t.id}><a href={t.href} {...(t.external ? ext : {})}>{plain(t.title)}</a></li>)}
+              </ul>
+            </section>
+          ))}
+        </div>
       </section>
 
       <section className="hub-principles shell" aria-label="How we work">
         {principles.map(([title, body]) => <div key={title}><h2>{title}</h2><p>{body}</p></div>)}
         <a href="/legal/editorial-standards/">Our editorial standards <i>→</i></a>
       </section>
-
     </main></SiteFrame>
   );
 }

@@ -33,17 +33,18 @@ test("server-renders the information hub homepage", async () => {
   assert.match(html, /Rajiv Menon KC/);
   assert.match(html, /href="\/research\/hamas-deproscription\/"/);
   assert.match(html, /Hamas deproscription/);
-  assert.match(html, /Public-record profile/);
+  assert.match(html, /Fight the old system/);
+  assert.match(html, /id="new-system"/);
   assert.match(html, /href="\/people\/"/);
   assert.match(html, /href="\/forensics\/sovereign-ai\/"/);
-  assert.match(html, /Forensic comparison/);
+  assert.match(html, /Every article: (<!-- -->)?\d+/);
   assert.match(html, /href="\/research\/richard-heart\/"/);
-  assert.match(html, /#people/);
+  assert.match(html, />Biographies</);
   assert.match(html, /href="\/research\/mental-health-uk\/"/);
   assert.match(html, /href="\/research\/who-decides-the-defence\/"/);
   assert.match(html, /href="\/research\/frameworks-of-truth\/"/);
   assert.match(html, /Mental health in the UK/);
-  assert.match(html, /Commentary/);
+  assert.match(html, /Freedom of Information requests/);
   assert.match(html, /href="\/research\/prairieland\/"/);
   assert.match(html, /href="\/research\/who-holds-the-conscience\/"/);
   assert.match(html, /href="\/independent-tribunals\/uyghur-tribunal\/"/);
@@ -60,18 +61,19 @@ test("server-renders the information hub homepage", async () => {
   assert.doesNotMatch(html, /12 independent jurors|applicable local minimum wage/);
 });
 
-test("homepage petition tile includes the supplied image and a safe external link", async () => {
+test("homepage lists every tile once, with safe external links", async () => {
   const html = await (await render()).text();
-  const card = html.match(/<a class="hub-tile hub-tile--petition"[\s\S]*?<\/a>/)?.[0];
-  assert.ok(card, "petition is present in the unfiltered homepage");
-  assert.match(card, /href="https:\/\/petition.parliament.uk\/petitions\/778631"/);
-  assert.match(card, /target="_blank"/);
-  assert.match(card, /rel="noopener noreferrer"/);
-  assert.match(card, /Create a taskforce to review laws containing the term “reasonable”/);
-  assert.match(card, /src="\/images\/uk-parliament-petitions.png"/);
-  assert.match(card, /alt="Petitions — UK Parliament and UK Government"/);
-  assert.match(card, /opens in a new tab/);
   const { tiles } = JSON.parse(await readFile(new URL("../public/data/tiles.json", import.meta.url), "utf8"));
+  const index = html.slice(html.indexOf('id="index-heading"'));
+  for (const tile of tiles) {
+    const href = tile.href.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    assert.match(index, new RegExp(`href="${href}"`), tile.id);
+  }
+  const link = index.match(/<a href="https:\/\/petition\.parliament\.uk\/petitions\/778631"[^>]*>/)?.[0];
+  assert.ok(link, "petition is linked in the index");
+  assert.match(link, /target="_blank"/);
+  assert.match(link, /rel="noopener noreferrer"/);
+  assert.match(index, /Create a taskforce to review laws containing the term “reasonable”/);
   const petition = tiles.find((tile) => tile.id === "reasonable-laws-petition");
   assert.equal(petition.kind, "petition");
   assert.ok(petition.tags.includes("uk"));
