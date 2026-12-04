@@ -1,0 +1,49 @@
+{
+  "_note": "Homepage index. Every tile in public/data/tiles.json is listed once on the homepage. Tiles not named here appear under 'More from the record', so new pages are never hidden.",
+  "featured": ["absurdity-paradox", "acquittal-legal-certainty-paradox", "aggressive-begging", "anarchist-cookbook-section-58", "calling-fraud-a-fraud", "not-conducive-to-the-public-good", "thames-water-legal-strategy", "sovereign-ai", "palestine-action", "mental-health-uk", "reasonable-laws-petition"],
+  "sections": [
+    {
+      "id": "uk-complicity",
+      "title": "UK complicity",
+      "blurb": "Gaza, Palestine and the British state.",
+      "href": "/uk-complicity/",
+      "tiles": ["uk-ratchet", "citizens-statement-of-concern", "palestine-action", "hamas-deproscription", "proscription-litigation", "barclays5", "filton6", "hunger-strikes", "czech-elbit-10"]
+    },
+    {
+      "id": "speech",
+      "title": "Speech, protest and terrorism law",
+      "blurb": "Where expression ends and the offence begins.",
+      "href": "/speech-offences/",
+      "tiles": ["speech-offences", "speech-law-reform", "grossly-offensive", "message-ultra", "public-order", "regulated-riots", "aggressive-begging", "anarchist-cookbook-section-58", "terrorist-connection", "terrorist-connection-add-on", "terrorism-definition", "proscription-support", "not-conducive-to-the-public-good", "reflective-essay-paradox-kcl-prevent", "jigsaw-identification", "reporting-limits", "prairieland"]
+    },
+    {
+      "id": "nuances",
+      "title": "Legal nuances",
+      "blurb": "Paradoxes, tests and edge cases.",
+      "disclaimer": "Disclaimer: intellectual masturbation. Someone enjoying the rabbit holes. Not legal advice.",
+      "href": "/nuances/",
+      "tiles": ["absurdity-paradox", "acquittal-legal-certainty-paradox", "more-than-minor", "lawful-excuse", "no-punishment-without-law", "hypothetical-reader", "judge-in-your-own-cause", "who-decides-the-defence", "who-holds-the-conscience", "collateral-purpose", "private-prosecution-staying-in-control", "calling-fraud-a-fraud", "defamation-game-theory", "mcalpine-v-bercow", "robinson-v-murphy", "disclaimer-level-three", "anonymity-orders", "super-injunctions", "ripa-2000-independent-disclosure", "new-pornography-offences", "transgender-prisoners-womens-estate-timeline", "craig-wright-docket"]
+    },
+    {
+      "id": "power",
+      "title": "Power, accountability and frameworks of truth",
+      "blurb": "What the system rewards, and who checks it.",
+      "href": "/research/frameworks-of-truth/",
+      "tiles": ["frameworks-of-truth", "hansard-record", "who-is-watching-the-watchdogs", "house-of-lords-appointments-commission", "peter-cruddas", "evgeny-lebedev-peerage-and-media-ownership", "thames-water-legal-strategy", "thames-water", "sovereign-ai", "mental-health-uk", "reasonable-laws-petition"]
+    },
+    {
+      "id": "biographies",
+      "title": "Biographies",
+      "blurb": "Public-record profiles, with dates.",
+      "href": "/people/",
+      "tiles": ["yvette-cooper", "karim-khan", "rajiv-menon-kc", "craig-murray", "roger-hallam", "sean-middlebrough", "randy-fine", "dan-bilzerian", "richard-heart"]
+    },
+    {
+      "id": "tribunals",
+      "title": "Tribunals",
+      "blurb": "People's tribunals and international courts.",
+      "href": "/independent-tribunals/",
+      "tiles": ["gaza-tribunal-uk", "gaza-tribunal", "belmarsh-tribunal", "uyghur-tribunal", "who-speaks-at-the-world-court"]
+    }
+  ]
+}
