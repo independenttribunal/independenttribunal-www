@@ -1,0 +1,1375 @@
+{
+  "id": "criminal-appeals-england-wales",
+  "category": "legal-study",
+  "title": "Criminal appeals in England and Wales: who can appeal, and is it only for errors of law?",
+  "subtitle": "The route from the Crown Court to the Court of Appeal (Criminal Division), the “unsafe” test, and who else can bring a case back",
+  "summary": "A convicted defendant in the Crown Court can appeal against conviction or sentence, but only with leave of the Court of Appeal or a trial judge’s certificate. The test for a conviction appeal is not limited to errors of law: the Court of Appeal must allow the appeal if it thinks the conviction is unsafe. That can include a misdirection, unfairness, non-disclosure or fresh evidence, and in the most exceptional cases a “lurking doubt”. But the appeal is not a second trial, and disagreeing with the jury’s view of the facts is not, by itself, a ground. This study maps the stages, the prosecution’s limited routes, the Supreme Court and the Criminal Cases Review Commission, and records where one high-profile application stands.",
+  "checked": "2026-12-04",
+  "jurisdiction": "England and Wales",
+  "tags": [
+    "uk",
+    "appeals",
+    "court-of-appeal",
+    "unsafe-conviction",
+    "criminal-procedure",
+    "ccrc",
+    "sentencing"
+  ],
+  "scope": "A legal study of criminal appeals from the Crown Court in England and Wales: who can appeal, the stages from appeal notice to full hearing, the “unsafe” test for convictions, and the further routes to the Supreme Court and through the Criminal Cases Review Commission. It is not legal advice. It uses one high-profile case only to show where an application stands in the process, and does not discuss the merits of any appeal.",
+  "status_note": "Checked 4 December 2026. The procedural position of the case mentioned in the inspiration section is as reported on 3 December 2026 and may have changed. R v Cooper [1969] 1 QB 267 is quoted from written evidence to a parliamentary committee, not from the law report.",
+  "disclaimer": "This page draws only on publicly available sources and media reporting. It is not legal advice.",
+  "featured_source": "caa-s2",
+  "related": [
+    {
+      "id": "who-holds-the-conscience",
+      "title": "Who Holds the Conscience of the Law? Jury Equity and Judicial Equity"
+    },
+    {
+      "id": "who-decides-the-defence",
+      "title": "Could, Not Would: Who Decides Whether a Defence Reaches the Jury"
+    },
+    {
+      "id": "judge-in-your-own-cause",
+      "title": "Judge in Your Own Cause? Who Decides Whether a Judge Is Biased"
+    },
+    {
+      "id": "acquittal-legal-certainty-paradox",
+      "title": "The acquittal–legal certainty paradox"
+    },
+    {
+      "id": "reporting-limits",
+      "title": "What we can say, and what we can’t: reporting a live trial"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "The core question",
+      "value": "Not only errors of law",
+      "detail": "The single test is whether the conviction is “unsafe” (Criminal Appeal Act 1968, s.2)",
+      "target": "unsafe-not-only-law"
+    },
+    {
+      "label": "Who can appeal",
+      "value": "The defendant, with leave",
+      "detail": "The prosecution has limited routes; the CCRC can refer cases back",
+      "target": "who-can-appeal"
+    },
+    {
+      "label": "The time limit",
+      "value": "28 days",
+      "detail": "From conviction, or from sentence for a sentence appeal; extendable",
+      "target": "notice-and-time"
+    },
+    {
+      "label": "The filter",
+      "value": "Single judge, then full court",
+      "detail": "Renewal within 14 days of service of a refusal",
+      "target": "the-route"
+    },
+    {
+      "label": "Inspiration",
+      "value": "A lodged application",
+      "detail": "Where one high-profile application stands, as reported",
+      "target": "brand-inspiration"
+    }
+  ],
+  "interactive": {
+    "id": "appeal-route-diagram",
+    "after_section": "who-can-appeal",
+    "script": "/appeal-route-diagram.js",
+    "fallback": "Diagram of the appeal route from the Crown Court. The convicted defendant serves an appeal notice (Form NG) within 28 days of conviction, or of sentence for a sentence appeal; late notices need an extension. A single judge of the Court of Appeal grants leave, grants limited leave, refuses leave or refers the application to the full court, usually on the papers. If leave is refused, the applicant may renew within 14 days of being served with the refusal, and the full court of two or three judges considers the renewal. At a full appeal hearing, a conviction appeal is decided by at least three judges: the conviction may be quashed, with a retrial ordered where the interests of justice require, or a lesser verdict substituted; a sentence may be reduced but not made more severe overall on a defendant’s appeal. A trial judge’s certificate that the case is fit for appeal is an alternative to leave. Beyond the Court of Appeal, a further appeal to the Supreme Court needs a certified point of law of general public importance, and the Criminal Cases Review Commission can refer a case back later."
+  },
+  "sections": [
+    {
+      "id": "the-question",
+      "title": "The question this page is asking",
+      "intro": "Can a convicted person appeal only for an error of law, or can the appeal court also look at whether the jury got the facts wrong? This study sets out the appeal route from the Crown Court in England and Wales, who can use it, and what the single statutory test — whether the conviction is “unsafe” — actually covers.",
+      "entries": [
+        {
+          "id": "why-this-page",
+          "title": "Curiosity about the route, prompted by a high-profile case",
+          "kind": "Research method",
+          "paragraphs": [
+            {
+              "text": "The questions behind this page came from Mars Robertson: “Add a page about appeals in the UK. Who can do it. Error in judgement is not? Only error in law? Curious how it works. Inspired by Russell Brand.” The Independent Tribunal has turned those questions into a sourced map of the process. It uses the case that prompted them only to show where one application stands in that process, not to judge it.",
+              "sources": []
+            },
+            {
+              "text": "The short answer to the core question is no: a conviction appeal is not limited to errors of law. The Criminal Appeal Act 1968 sets a single test. The Court of Appeal “shall allow an appeal against conviction if they think that the conviction is unsafe; and shall dismiss such an appeal in any other case.” An error of law, such as a misdirection to the jury, is one way a conviction can become unsafe. So are procedural unfairness, failures of disclosure and fresh evidence. But the appeal is not a second trial, and disagreeing with the jury’s view of the facts is not, by itself, a ground.",
+              "sources": [
+                {
+                  "id": "caa-s2"
+                },
+                {
+                  "id": "pendleton"
+                },
+                {
+                  "id": "pope"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "a-court-not-a-tribunal",
+          "title": "The appeal body is a court: the Court of Appeal (Criminal Division)",
+          "kind": "Official court information",
+          "paragraphs": [
+            {
+              "text": "Appeals from the Crown Court against conviction or sentence go to the Court of Appeal (Criminal Division), which the judiciary describes as hearing “applications and appeals relating to convictions and sentences” and as “providing a check on the decisions of lower courts”. It is a senior court, not a tribunal in the administrative sense. The phrase “Independent Tribunal” is sometimes used loosely for the court that hears an appeal. It is not the court’s name. On this site, the Independent Tribunal is the research project publishing the page, so this page calls the court by its official name throughout.",
+              "sources": [
+                {
+                  "id": "jud-cacd"
+                },
+                {
+                  "id": "caa-s1"
+                }
+              ]
+            },
+            {
+              "text": "The court’s composition is set by legislation. A court of the criminal division is normally constituted by an uneven number of judges, not fewer than three. Two judges may sit for some purposes, including sentence appeals and renewed applications for leave, but not to determine a conviction appeal. A judge may not sit on an appeal against a conviction before, or a sentence passed by, that judge. No judge of the trial court therefore reviews their own decision.",
+              "sources": [
+                {
+                  "id": "sca-s55"
+                },
+                {
+                  "id": "sca-s56"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unsafe-not-only-law",
+      "title": "Error of law, or error of judgment? The “unsafe” test",
+      "intro": "The statute asks one question about a conviction: is it unsafe? The case law explains how far that question reaches into the jury’s assessment of the facts, and where it stops.",
+      "entries": [
+        {
+          "id": "the-statutory-test",
+          "title": "One statutory test for convictions",
+          "kind": "Legislation",
+          "paragraphs": [
+            {
+              "text": "Section 2(1) of the Criminal Appeal Act 1968 provides that the Court of Appeal “shall allow an appeal against conviction if they think that the conviction is unsafe; and shall dismiss such an appeal in any other case.” If the appeal is allowed, the conviction is quashed. Unless a retrial is ordered, the quashing operates as a direction to enter a judgment and verdict of acquittal.",
+              "sources": [
+                {
+                  "id": "caa-s2"
+                }
+              ]
+            },
+            {
+              "text": "The Act does not define “unsafe”, and it does not divide appeals into errors of law and errors of fact. The Court of Appeal has said that “the sole statutory test for the Court of Appeal Criminal Division is now one of safety of the conviction”, and that whether a misdirection makes a conviction unsafe “must depend on the facts of individual cases”.",
+              "sources": [
+                {
+                  "id": "white",
+                  "locator": "Para 20, citing R v Hunter [2015] EWCA Crim 631, para 89"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "what-can-make-a-conviction-unsafe",
+          "title": "What can make a conviction unsafe",
+          "kind": "Legislation and case law, summarised",
+          "paragraphs": [
+            {
+              "text": "In practice, grounds of appeal fall into broad groups: a wrong direction on the law, or a wrong ruling on evidence or procedure; unfairness or a material irregularity in the trial; failures of disclosure; fresh evidence that was not before the jury; and, exceptionally, a “lurking doubt” about the verdict even where the trial itself was properly conducted. Each is a route to the same statutory question, not a separate test.",
+              "sources": [
+                {
+                  "id": "caa-s23"
+                },
+                {
+                  "id": "pope"
+                }
+              ]
+            },
+            {
+              "text": "Fresh evidence is governed by section 23. The Court of Appeal may receive evidence that was not adduced at trial if it thinks it necessary or expedient in the interests of justice. In deciding whether to receive it, the court must have regard in particular to whether the evidence appears capable of belief, whether it may afford any ground for allowing the appeal, whether it would have been admissible at trial on an issue in the appeal, and whether there is a reasonable explanation for the failure to adduce it earlier. The court may also order a witness to attend and be examined.",
+              "sources": [
+                {
+                  "id": "caa-s23"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pendleton-fresh-evidence",
+          "title": "Fresh evidence: the court decides safety, and does not retry guilt",
+          "kind": "Judgment (House of Lords)",
+          "paragraphs": [
+            {
+              "text": "In R v Pendleton, decided on 13 December 2001, the House of Lords considered how the Court of Appeal should approach fresh evidence. Lord Bingham said he was “not persuaded that the House laid down any incorrect principle in Stafford, so long as the Court of Appeal bears very clearly in mind that the question for its consideration is whether the conviction is safe and not whether the accused is guilty.”",
+              "sources": [
+                {
+                  "id": "pendleton",
+                  "locator": "Lord Bingham, para 19"
+                }
+              ],
+              "quote": true
+            },
+            {
+              "text": "The Court of Appeal has since summarised the position this way: “The responsibility for deciding whether fresh material renders a conviction unsafe is laid inescapably on this court, which must make up its own mind.” Asking what impact the fresh material might have had on the jury is a check, not a substitute for the court’s own judgment. The court is a court of review; it does not hold a second trial.",
+              "sources": [
+                {
+                  "id": "white",
+                  "locator": "Paras 16–18, quoting R v Ahmed [2010] EWCA Crim 2899 and R v Pendleton"
+                },
+                {
+                  "id": "pendleton",
+                  "locator": "Appellant’s submission recorded at para 12: “The Court of Appeal is a court of review, not a court of trial.”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lurking-doubt",
+          "title": "“Lurking doubt”: rare, and narrowed",
+          "kind": "Judgment (Court of Appeal, Criminal Division)",
+          "paragraphs": [
+            {
+              "text": "The idea of a “lurking doubt” comes from R v Cooper [1969] 1 QB 267. In that case Widgery LJ said that, where every issue was before the jury and the jury was properly instructed, the court “will be very reluctant indeed to intervene”, but that the court “must in the end ask itself a subjective question, whether we are content to let the matter stand as it is, or whether there is not some lurking doubt in our minds which makes us wonder whether an injustice has been done.” The words are quoted here from written evidence to a parliamentary committee, which reproduces the passage; this review has not read the 1969 law report itself.",
+              "sources": [
+                {
+                  "id": "ccrc-evidence",
+                  "locator": "Para 2, quoting Widgery LJ in R v Cooper"
+                }
+              ],
+              "evidence": "supported"
+            },
+            {
+              "text": "In Pope v R, decided on 1 November 2012, the Court of Appeal narrowed that idea. It said that “the constitutional primacy and public responsibility for the verdict rests not with the judge, nor indeed with this court, but with the jury”, and that if there is a case to answer and, after proper directions, the jury has convicted, “it is not open to the court to set aside the verdict on the basis of some collective, subjective judicial hunch that the conviction is or maybe unsafe.” A lurking doubt requires “reasoned analysis of the evidence or the trial process, or both, which leads to the inexorable conclusion that the conviction is unsafe”, so that a conviction will be quashed on this ground alone “only … in the most exceptional circumstances”.",
+              "sources": [
+                {
+                  "id": "pope",
+                  "locator": "Para 14"
+                }
+              ],
+              "quote": true
+            }
+          ]
+        },
+        {
+          "id": "sentence-appeals-test",
+          "title": "Sentence appeals: wrong in principle or manifestly excessive",
+          "kind": "Legal explainer",
+          "paragraphs": [
+            {
+              "text": "A sentence appeal is different. The Criminal Appeal Act 1968 gives a person convicted on indictment a right to appeal against sentence, with leave, but does not state a test. The conventional formulations are that the sentence was “manifestly excessive” or “wrong in principle” or “wrong in law”. The Sentencing Academy explains that “manifestly excessive” applies where a sentence “exceeded the proper range of sentences when all relevant factors are taken into account”, and that the court “should not … intervene to reduce a sentence simply on the grounds that it is slightly more severe than it would have imposed”.",
+              "sources": [
+                {
+                  "id": "caa-s9"
+                },
+                {
+                  "id": "caa-s11"
+                },
+                {
+                  "id": "sentencing-academy"
+                }
+              ]
+            },
+            {
+              "text": "On a defendant’s appeal against sentence, the court may quash the sentence and pass another, “but the Court shall so exercise their powers … that, taking the case as a whole, the appellant is not more severely dealt with on appeal than he was dealt with by the court below.” The route by which a sentence can be increased is a separate one: an Attorney General’s reference of an unduly lenient sentence.",
+              "sources": [
+                {
+                  "id": "caa-s11"
+                },
+                {
+                  "id": "cja1988-s36"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "law-or-fact-table",
+          "title": "Error of law and error of judgment, side by side",
+          "kind": "Our analysis — not a judicial finding",
+          "paragraphs": [
+            {
+              "text": "The table separates what the appeal court can review from what it generally leaves to the jury. It is a summary of the sources cited above, not a statement of law in its own right.",
+              "sources": [
+                {
+                  "id": "caa-s2"
+                },
+                {
+                  "id": "pendleton"
+                },
+                {
+                  "id": "pope"
+                }
+              ]
+            }
+          ],
+          "table": {
+            "caption": "What a conviction appeal can and cannot usually do",
+            "columns": [
+              "Question",
+              "Position on the sources reviewed"
+            ],
+            "rows": [
+              [
+                "Is the test limited to errors of law?",
+                "No. The single test is whether the conviction is unsafe (Criminal Appeal Act 1968, s.2)."
+              ],
+              [
+                "Can an error of law make a conviction unsafe?",
+                "Yes. A wrong direction on the law or a wrong ruling can do so, depending on its effect in the particular case."
+              ],
+              [
+                "Can facts be revisited through fresh evidence?",
+                "Yes, within section 23. The court decides whether the fresh evidence makes the conviction unsafe."
+              ],
+              [
+                "Can the court quash a conviction because it would have reached a different verdict?",
+                "Generally no. The jury’s primacy is respected; a “lurking doubt” succeeds only in the most exceptional circumstances (Pope, para 14)."
+              ],
+              [
+                "Is it a second trial?",
+                "No. The Court of Appeal is a court of review (Pendleton)."
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "who-can-appeal",
+      "title": "Who can appeal, and who else can bring a case back",
+      "intro": "The ordinary appeal belongs to the convicted defendant. The prosecution has only specific, limited routes, and most of them do not undo an acquittal. The Criminal Cases Review Commission can refer cases back later.",
+      "entries": [
+        {
+          "id": "the-defendant",
+          "title": "The convicted defendant",
+          "kind": "Legislation",
+          "paragraphs": [
+            {
+              "text": "“A person convicted of an offence on indictment may appeal to the Court of Appeal against his conviction.” The appeal lies only with the leave of the Court of Appeal, or if, within 28 days from the date of the conviction, the judge of the court of trial grants a certificate that the case is fit for appeal. A person convicted on indictment may also appeal against sentence, again only with leave unless the sentencing judge certifies the case fit for appeal within 28 days.",
+              "sources": [
+                {
+                  "id": "caa-s1"
+                },
+                {
+                  "id": "caa-s9"
+                },
+                {
+                  "id": "caa-s11"
+                }
+              ]
+            },
+            {
+              "text": "GOV.UK’s guidance says a person can appeal against a Crown Court conviction, sentence or both, and that “it does not matter if you pleaded guilty or not guilty”. It adds that no legal representative is needed to apply. An appeal after a guilty plea raises its own issues, such as whether the plea was valid, which this page does not examine.",
+              "sources": [
+                {
+                  "id": "govuk-appeal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "prosecution-rulings",
+          "title": "The prosecution: appeals against rulings during a trial",
+          "kind": "Legislation",
+          "paragraphs": [
+            {
+              "text": "Part 9 of the Criminal Justice Act 2003 gives the prosecution rights of appeal against certain rulings in a trial on indictment, including a ruling that there is no case to answer. Such an appeal may be brought only with the leave of the judge or the Court of Appeal, and only before the judge starts summing up to the jury. There is no prosecution appeal under Part 9 against a ruling that a jury be discharged.",
+              "sources": [
+                {
+                  "id": "cja2003-p9"
+                }
+              ]
+            },
+            {
+              "text": "The prosecution cannot appeal unless it informs the court that it agrees the defendant should be acquitted of the offence concerned if leave to appeal is not obtained or the appeal is abandoned. If the Court of Appeal confirms the ruling, it must order the defendant’s acquittal. If it reverses or varies the ruling, it may order that proceedings resume or that a fresh trial take place, or order an acquittal if it considers the defendant could not receive a fair trial.",
+              "sources": [
+                {
+                  "id": "cja2003-p9"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "unduly-lenient",
+          "title": "The prosecution: unduly lenient sentences",
+          "kind": "Legislation",
+          "paragraphs": [
+            {
+              "text": "Under section 36 of the Criminal Justice Act 1988, if it appears to the Attorney General that a Crown Court sentence has been unduly lenient, and the case is one to which the scheme applies, the Attorney General may, with the leave of the Court of Appeal, refer the case to the court to review the sentence. The court may quash the sentence and pass such sentence as it thinks appropriate and as the court below had power to pass.",
+              "sources": [
+                {
+                  "id": "cja1988-s36"
+                }
+              ]
+            },
+            {
+              "text": "GOV.UK explains that anyone can ask for a Crown Court sentence to be reviewed if they think it is too low, that only certain types of case can be reviewed, such as murder, rape and sexual offences and robbery, and that the deadline to send a request is 11:59pm on the 28th day after sentencing. This is not the defendant’s route, and it is the route by which a sentence can go up.",
+              "sources": [
+                {
+                  "id": "uls-govuk"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ag-reference-acquittal",
+          "title": "The prosecution: an Attorney General’s reference on a point of law after an acquittal",
+          "kind": "Legislation",
+          "paragraphs": [
+            {
+              "text": "Where a person tried on indictment has been acquitted, section 36 of the Criminal Justice Act 1972 allows the Attorney General to refer to the Court of Appeal a point of law which has arisen in the case, and the court gives its opinion on it. The legislation states that “a reference under this section shall not affect the trial in relation to which the reference is made or any acquittal in that trial.” It clarifies the law for future cases; it does not overturn the acquittal.",
+              "sources": [
+                {
+                  "id": "cja1972-s36"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "retrial-serious-offences",
+          "title": "The prosecution: retrial after acquittal for serious offences",
+          "kind": "Legislation",
+          "paragraphs": [
+            {
+              "text": "Part 10 of the Criminal Justice Act 2003 allows a prosecutor to apply to the Court of Appeal for an order quashing an acquittal of a qualifying serious offence and ordering a retrial. An application needs the written consent of the Director of Public Prosecutions. The court must make the order if it is satisfied that there is new and compelling evidence against the acquitted person and that a retrial is in the interests of justice. Evidence is compelling if it is reliable, substantial and, in the context of the outstanding issues, appears highly probative.",
+              "sources": [
+                {
+                  "id": "cja2003-p10"
+                }
+              ]
+            },
+            {
+              "text": "This is a narrow exception, not a general prosecution appeal against an acquittal. The Independent Tribunal’s study of jury equity and judicial equity makes the same point: there is no general prosecution appeal against a jury’s not-guilty verdict.",
+              "sources": [
+                {
+                  "id": "cja2003-p10"
+                }
+              ],
+              "links": [
+                {
+                  "text": "study of jury equity and judicial equity",
+                  "url": "https://independenttribunal.org/research/who-holds-the-conscience/#finality-and-retrials"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ccrc",
+          "title": "The Criminal Cases Review Commission",
+          "kind": "Legislation and official guidance",
+          "paragraphs": [
+            {
+              "text": "The Criminal Cases Review Commission is an independent statutory body, not a court. It can refer a conviction or sentence to the Court of Appeal, but it cannot quash anything itself. Under section 13 of the Criminal Appeal Act 1995, a reference shall not be made unless the Commission considers there is a real possibility that the conviction or sentence would not be upheld, because of an argument or evidence not raised before, and an appeal has been determined or leave to appeal refused. Exceptional circumstances can justify a reference even where the new-material or prior-appeal conditions are not met.",
+              "sources": [
+                {
+                  "id": "caa1995-s13"
+                }
+              ]
+            },
+            {
+              "text": "The Commission says it “will almost always need to identify some new evidence or other new issue that might give reasons for a fresh appeal”, and that “it will not be any use simply to apply to the CCRC saying that the jury got it wrong … unless there is convincing new information to support that idea.”",
+              "sources": [
+                {
+                  "id": "ccrc-powers"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "who-table",
+          "title": "The routes at a glance",
+          "kind": "Our analysis — not a judicial finding",
+          "paragraphs": [
+            {
+              "text": "The table collects the routes described above. It covers appeals from the Crown Court in England and Wales; appeals from magistrates’ courts, which go to the Crown Court, are outside its scope.",
+              "sources": [
+                {
+                  "id": "caa-s1"
+                },
+                {
+                  "id": "cja2003-p9"
+                },
+                {
+                  "id": "cja1988-s36"
+                },
+                {
+                  "id": "cja1972-s36"
+                },
+                {
+                  "id": "cja2003-p10"
+                },
+                {
+                  "id": "caa1995-s13"
+                },
+                {
+                  "id": "caa-s33"
+                }
+              ]
+            }
+          ],
+          "table": {
+            "caption": "Who can bring a case to the Court of Appeal (Criminal Division)",
+            "columns": [
+              "Who",
+              "Route",
+              "What it can achieve"
+            ],
+            "rows": [
+              [
+                "Convicted defendant",
+                "Appeal against conviction or sentence, with leave or a trial judge’s certificate",
+                "Conviction quashed, retrial ordered or lesser verdict substituted; sentence reduced but not increased overall"
+              ],
+              [
+                "Prosecution",
+                "Appeal against a ruling during the trial (Part 9, Criminal Justice Act 2003)",
+                "Ruling confirmed, reversed or varied; acquittal if the ruling stands or a fair trial is impossible"
+              ],
+              [
+                "Attorney General",
+                "Reference of an unduly lenient sentence (section 36, Criminal Justice Act 1988)",
+                "Sentence reviewed, and possibly increased"
+              ],
+              [
+                "Attorney General",
+                "Reference of a point of law after acquittal (section 36, Criminal Justice Act 1972)",
+                "An opinion on the law; the acquittal stands"
+              ],
+              [
+                "Prosecution, with the DPP’s written consent",
+                "Retrial after acquittal for a serious offence (Part 10, Criminal Justice Act 2003)",
+                "Acquittal quashed and retrial ordered, if there is new and compelling evidence and it is in the interests of justice"
+              ],
+              [
+                "Criminal Cases Review Commission",
+                "Referral of a conviction or sentence",
+                "A fresh appeal before the Court of Appeal"
+              ],
+              [
+                "Defendant or prosecution",
+                "Further appeal to the Supreme Court (section 33, Criminal Appeal Act 1968)",
+                "A ruling on a certified point of law of general public importance"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "the-route",
+      "title": "The route, stage by stage",
+      "intro": "For a convicted defendant, the route runs from the appeal notice, through a single judge, to the full court. Renewal is a second chance at leave, not a compulsory stage.",
+      "entries": [
+        {
+          "id": "route-diagram",
+          "title": "A map of the route",
+          "kind": "Our analysis — not a judicial finding",
+          "paragraphs": [
+            {
+              "text": "The diagram above follows the ordinary defendant’s route and marks the separate ways in: a trial judge’s certificate, the Supreme Court and the Criminal Cases Review Commission. Each step is explained and sourced in the entries that follow.",
+              "sources": [
+                {
+                  "id": "caa-s1"
+                },
+                {
+                  "id": "caa-s18"
+                },
+                {
+                  "id": "caa-s31"
+                },
+                {
+                  "id": "cacd-guide"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "notice-and-time",
+          "title": "The appeal notice and the 28-day limit",
+          "kind": "Legislation and procedural rules",
+          "paragraphs": [
+            {
+              "text": "A person who wishes to appeal, or to obtain leave to appeal, must give notice of appeal or notice of application for leave to appeal. The notice must be given “within twenty-eight days from the date of the conviction, verdict or finding appealed against, or in the case of appeal against sentence, from the date on which sentence was passed”. The time “may be extended, either before or after it expires, by the Court of Appeal.” The conviction clock therefore runs from conviction, even if sentence comes later.",
+              "sources": [
+                {
+                  "id": "caa-s18"
+                }
+              ]
+            },
+            {
+              "text": "The Criminal Procedure Rules 2025 require the appeal notice to be in the form issued under the Practice Direction, known as Form NG, with separate forms for conviction and sentence. The notice must identify each ground of appeal. The grounds must include, in no more than the first two pages, a summary that makes what follows easy to understand, identify the event or decision each ground relates to, and identify any relevant authority. The court’s guide says time limits “are intentionally strict” and that an extension application must set out “cogent reasons for the delay for the whole period”.",
+              "sources": [
+                {
+                  "id": "crimpr-39"
+                },
+                {
+                  "id": "govuk-ng-conviction"
+                },
+                {
+                  "id": "govuk-ng-sentence"
+                },
+                {
+                  "id": "cacd-guide",
+                  "locator": "B.3, B.4.1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "single-judge",
+          "title": "The single judge",
+          "kind": "Legislation and judicial guidance",
+          "paragraphs": [
+            {
+              "text": "Section 31 of the Criminal Appeal Act 1968 allows a single judge to exercise certain powers of the court, including the power to give leave to appeal and to extend time. If the single judge refuses an application, “the appellant shall be entitled to have the application determined by the Court of Appeal.” The court’s guide says the single judge may grant leave, grant limited leave, refuse leave or refer leave to the full court, and that this is generally done on the papers.",
+              "sources": [
+                {
+                  "id": "caa-s31"
+                },
+                {
+                  "id": "cacd-guide",
+                  "locator": "C.3"
+                }
+              ]
+            },
+            {
+              "text": "The statute does not state a separate test for leave. The court’s guide describes an appeal as something that “must be justified on properly arguable grounds”, and says public funding will only cover grounds “which the single judge or the full Court say are arguable”. Leave is a filter: it asks whether there is an arguable case, before any full hearing on the merits.",
+              "sources": [
+                {
+                  "id": "cacd-guide",
+                  "locator": "C.5.1, D.2.1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "renewal",
+          "title": "Renewal to the full court",
+          "kind": "Judicial guidance and procedural rules",
+          "paragraphs": [
+            {
+              "text": "Where the single judge refuses leave, the Registrar sends a notification of the refusal and advises that any renewal notice must be served within 14 days from the date the notice was served on the applicant. The court’s guide adds that the application “automatically lapses after 28 days from refusal if there is no renewal”. GOV.UK describes renewal as the right “to ask for permission to appeal a second time”, reviewed by “a ‘full court’ of 2 or 3 judges”.",
+              "sources": [
+                {
+                  "id": "cacd-guide",
+                  "locator": "C.4.1"
+                },
+                {
+                  "id": "govuk-appeal"
+                }
+              ]
+            },
+            {
+              "text": "A person in custody “has a right to attend a hearing in public unless … it is a hearing preliminary or incidental to an appeal, including the hearing of an application for permission to appeal”. The court’s guide says that at a renewal an applicant in custody is not entitled to be present unless the court gives leave, but may be represented by an advocate on a privately paying or pro bono basis. Renewal is therefore not accurately described as always a paper exercise or always an oral hearing attended by the applicant.",
+              "sources": [
+                {
+                  "id": "crimpr-39"
+                },
+                {
+                  "id": "cacd-guide",
+                  "locator": "E.1.2.1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "loss-of-time",
+          "title": "Loss-of-time directions",
+          "kind": "Legislation and judicial guidance",
+          "paragraphs": [
+            {
+              "text": "Under section 29, time spent in custody pending the determination of an appeal is normally reckoned as part of the sentence, “subject to any direction which the Court of Appeal may give to the contrary”. Where the court gives a contrary direction, it must state its reasons. It may not give one where leave to appeal has been granted, where the trial judge has certified the case fit for appeal, or where the case has been referred by the Criminal Cases Review Commission.",
+              "sources": [
+                {
+                  "id": "caa-s29"
+                }
+              ]
+            },
+            {
+              "text": "The court’s guide says the power is used “to deter unmeritorious applications”, that it is now the practice of the court not to make loss-of-time orders at the single judge stage, but that “where an application is wholly without merit and has been renewed to the full Court, the applicant is clearly at risk of such an order being made”. GOV.UK puts it simply: a loss-of-time order “means you will spend longer in custody and the time will be added to your sentence.”",
+              "sources": [
+                {
+                  "id": "cacd-guide",
+                  "locator": "C.5.1"
+                },
+                {
+                  "id": "govuk-appeal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "full-hearing-and-outcomes",
+          "title": "The full hearing and the possible outcomes",
+          "kind": "Legislation",
+          "paragraphs": [
+            {
+              "text": "If leave is granted, or the trial judge has certified the case, the appeal is heard by the full court. For a conviction, the court allows the appeal if it thinks the conviction is unsafe and dismisses it otherwise. If it allows the appeal it quashes the conviction. Where the interests of justice so require, it may order the appellant to be retried, but only for the offence of which they were convicted, an offence of which they could have been convicted on that indictment, or an alternative count on which no verdict was given.",
+              "sources": [
+                {
+                  "id": "caa-s2"
+                },
+                {
+                  "id": "caa-s7"
+                }
+              ]
+            },
+            {
+              "text": "Instead of allowing or dismissing a conviction appeal, the court may substitute a verdict of guilty of another offence of which the jury could have convicted the appellant, where it appears the jury must have been satisfied of facts which proved that other offence, and pass a sentence for it “not being a sentence of greater severity”. On a sentence appeal, as noted above, the overall result cannot be more severe than before.",
+              "sources": [
+                {
+                  "id": "caa-s3"
+                },
+                {
+                  "id": "caa-s11"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "why-so-many-layers",
+      "title": "Why so many layers?",
+      "intro": "The permission stage is a deliberate filter. The court’s own statistics show how it works in practice, and how long cases can wait.",
+      "entries": [
+        {
+          "id": "the-filter",
+          "title": "The single judge as a filter",
+          "kind": "Official statistics",
+          "paragraphs": [
+            {
+              "text": "The Court of Appeal (Criminal Division)’s review of the year October 2024 to September 2025 says the statistics on the single-judge leave stage “demonstrate the effectiveness of the Section 31 stage in acting as an important filter for the court.” It received 1,117 conviction applications and 2,580 sentence applications in that year. The same review reports that, “out of 1117 conviction applications received (all applications), this resulted in 57 conviction appeals which were allowed by the court.” Applications received and appeals decided in the same year are not a matched group, so this is not a success rate for a single cohort.",
+              "sources": [
+                {
+                  "id": "cacd-review",
+                  "locator": "Summary and Statistics, Annexes A and F"
+                }
+              ]
+            },
+            {
+              "text": "Once a case reaches a full appeal hearing, the review says, “37% of conviction appeals were allowed by the court and 54% of sentence appeals were allowed.” Its chart of appeals heard shows 57 conviction appeals allowed and 99 dismissed, and 387 sentence appeals allowed and 335 dismissed, in October 2024 to September 2025. At the renewal stage, the review’s chart of court time records 70 conviction renewals granted and 302 refused, and 216 sentence renewals granted and 361 refused.",
+              "sources": [
+                {
+                  "id": "cacd-review",
+                  "locator": "Summary and Statistics; Annexes D and E"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "waiting-times",
+          "title": "Waiting times, and the difference between targets and actual waits",
+          "kind": "Official statistics",
+          "paragraphs": [
+            {
+              "text": "The review’s chart of average waiting times labels targets of 10 months for conviction grant or referral, 13 months for conviction renewal and 5 months for sentence. By September 2025 the plotted average waiting times were higher than those targets, including a conviction grant-or-referral line well above its 10-month target. The review also records “a marked increase in the number of outstanding old conviction cases (cases over 10/13 months)”. The 5-month and 10-to-13-month figures are therefore the court’s targets for old cases, not typical times to resolution.",
+              "sources": [
+                {
+                  "id": "cacd-review",
+                  "locator": "Annexes B and H, Summary and Statistics"
+                }
+              ]
+            },
+            {
+              "text": "The Lady Chief Justice’s Report 2025 says the proportion of applications lodged by litigants in person “has remained consistent and amounts to around 40% of conviction applications received”, and that a rise in applications awaiting allocation to a single judge reflects the complexity and length of grounds of appeal as well as that proportion. A filter saves full-court time, but it also creates a queue of its own.",
+              "sources": [
+                {
+                  "id": "lcj-2025",
+                  "locator": "Court of Appeal Criminal Division section"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rationales",
+          "title": "The reasons usually given for the filter",
+          "kind": "Our analysis — not a judicial finding",
+          "paragraphs": [
+            {
+              "text": "The reasons usually given for requiring leave are practical: the volume of applications, the cost of full hearings before two or three senior judges, and the value of finality for jury verdicts. Renewal gives a second look if the single judge refuses. These are plausible rationales, and the judiciary itself describes the single-judge stage as an important filter. They are not proof that the design is optimal, and the waiting times above show that filtering does not remove delay.",
+              "sources": [
+                {
+                  "id": "cacd-review",
+                  "locator": "Summary and Statistics"
+                },
+                {
+                  "id": "caa-s31"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beyond-the-court-of-appeal",
+      "title": "Beyond the Court of Appeal",
+      "intro": "Two further routes exist after the Court of Appeal: a further appeal to the Supreme Court on a point of law, and a later referral by the Criminal Cases Review Commission.",
+      "entries": [
+        {
+          "id": "supreme-court",
+          "title": "The Supreme Court: a certified point of law",
+          "kind": "Legislation",
+          "paragraphs": [
+            {
+              "text": "An appeal lies to the Supreme Court, at the instance of the defendant or the prosecutor, from any decision of the Court of Appeal on an appeal to that court. It lies only with leave, and leave “shall not be granted unless it is certified by the Court of Appeal that a point of law of general public importance is involved in the decision and it appears to the Court of Appeal or the Supreme Court … that the point is one which ought to be considered by the Supreme Court.” An application to the Court of Appeal for leave must be made within 28 days beginning with the relevant date, and an application to the Supreme Court within 28 days of a refusal by the Court of Appeal.",
+              "sources": [
+                {
+                  "id": "caa-s33"
+                },
+                {
+                  "id": "caa-s34"
+                }
+              ]
+            },
+            {
+              "text": "This is not a general second appeal on the facts, and it should not be assumed to be available after a mere refusal of leave. The Independent Tribunal has not verified in this review whether, or in what circumstances, a refusal of leave can itself be taken further.",
+              "sources": [
+                {
+                  "id": "caa-s33"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ccrc-later",
+          "title": "The Criminal Cases Review Commission: a later safety valve",
+          "kind": "Legislation and official guidance",
+          "paragraphs": [
+            {
+              "text": "GOV.UK advises people who think there has been a miscarriage of justice, for example because evidence was not presented, to contact the Criminal Cases Review Commission. As set out above, the Commission refers cases; it does not decide them. GOV.UK also says that an appeal can be stopped at any time by notice of abandonment, and that “you cannot usually restart your appeal once it’s been stopped.”",
+              "sources": [
+                {
+                  "id": "govuk-appeal"
+                },
+                {
+                  "id": "caa1995-s13"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "brand-inspiration",
+      "title": "The case that prompted the question: where the application stands",
+      "intro": "This page was prompted by the case of Russell Brand. It records only the publicly reported procedural position, and uses it to show how the route described above applies in general. It does not discuss the merits of any appeal.",
+      "entries": [
+        {
+          "id": "brand-trial-and-sentence",
+          "title": "Verdict and sentence, as officially stated",
+          "kind": "Official prosecution statement and news report",
+          "paragraphs": [
+            {
+              "text": "The Crown Prosecution Service said that on 5 November 2026, following a four-week trial at Southwark Crown Court, Russell Brand, 51, was found guilty of one count of rape and three counts of sexual assault, concerning four women, with offences between 2004 and 2009. The BBC reported that he was found not guilty of two other counts of rape and one count of attempted indecent assault, and that he denied all the charges; his barrister told jurors that “none of it was unlawful”.",
+              "sources": [
+                {
+                  "id": "cps-brand-conviction"
+                },
+                {
+                  "id": "bbc-brand-verdict"
+                }
+              ]
+            },
+            {
+              "text": "The Crown Prosecution Service said that on 9 November 2026 he was sentenced at Southwark Crown Court to 10 years and six months’ imprisonment.",
+              "sources": [
+                {
+                  "id": "cps-brand-sentence"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "brand-appeal-lodged",
+          "title": "An application for leave to appeal has been lodged",
+          "kind": "News report",
+          "paragraphs": [
+            {
+              "text": "On 3 December 2026, the BBC reported that the Court of Appeal had told it an application had been submitted on Brand’s behalf, and that the Metropolitan Police said it was aware he had “lodged notice of an appeal against his conviction and sentence”. The police added: “As the matter remains subject to legal proceedings, it would not be appropriate to comment on the details of this.” The BBC reported that the application came within the 28-day window, that a judge will review it and decide whether it merits a full hearing, a process that can take several months, and that if it is refused he can accept the decision or renew it before a full court of two or three judges.",
+              "sources": [
+                {
+                  "id": "bbc-brand-appeal"
+                },
+                {
+                  "id": "guardian-brand-appeal"
+                }
+              ]
+            },
+            {
+              "text": "The grounds of the application have not been made public in the reports reviewed here. No decision on leave has been reported.",
+              "sources": [
+                {
+                  "id": "bbc-brand-appeal"
+                },
+                {
+                  "id": "guardian-brand-appeal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "brand-uls-requests",
+          "title": "Requests to review the sentence as unduly lenient",
+          "kind": "News report quoting an official spokesperson",
+          "paragraphs": [
+            {
+              "text": "GB News reported on 3 December 2026 that a spokesperson for the Attorney General’s Office confirmed: “We have received multiple requests for Russell Brand’s sentence to be considered under the Unduly Lenient Sentence scheme.” GB News reported that the office had until Monday 7 December 2026 to decide whether to refer the sentence to the Court of Appeal. A request is not a referral, and no decision had been reported when this page was checked on 4 December 2026.",
+              "sources": [
+                {
+                  "id": "gbnews-brand-uls"
+                },
+                {
+                  "id": "uls-govuk"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "how-the-route-applies",
+          "title": "How the route applies, in general terms",
+          "kind": "Our analysis — not a judicial finding",
+          "paragraphs": [
+            {
+              "text": "In general, an application of this kind would be considered first by a single judge, usually on the papers. If leave were refused, it could be renewed to the full court within 14 days of service of the refusal. If leave were granted, the full court would decide the conviction appeal by asking whether the conviction is unsafe, and any sentence appeal by the conventional tests for sentence. A defendant’s sentence appeal cannot make the overall sentence more severe, but an Attorney General’s reference under the unduly lenient sentence scheme is a separate route that can. Nothing here predicts or comments on the outcome of any application.",
+              "sources": [
+                {
+                  "id": "cacd-guide"
+                },
+                {
+                  "id": "caa-s2"
+                },
+                {
+                  "id": "caa-s11"
+                },
+                {
+                  "id": "cja1988-s36"
+                }
+              ]
+            },
+            {
+              "text": "While proceedings remain active, the Contempt of Court Act 1981 applies the strict liability rule to “a publication which creates a substantial risk that the course of justice in the proceedings in question will be seriously impeded or prejudiced”. That is one reason this page describes the process and not the merits. The Independent Tribunal’s page on reporting a live trial explains the rule and its limits.",
+              "sources": [
+                {
+                  "id": "cca1981"
+                }
+              ],
+              "links": [
+                {
+                  "text": "page on reporting a live trial",
+                  "url": "https://independenttribunal.org/research/reporting-limits/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Limits of this review",
+      "intro": "What this page covers, what it has not checked, and what it does not do.",
+      "entries": [
+        {
+          "id": "limits-scope",
+          "title": "Scope and limits",
+          "kind": "Coverage limitation",
+          "paragraphs": [
+            {
+              "text": "This page covers ordinary appeals from the Crown Court in England and Wales, and the main prosecution and Commission routes. It does not cover appeals from magistrates’ courts, Scotland or Northern Ireland, contempt appeals, or special statutory appeals. It is not legal advice, and anyone facing a deadline should seek advice from a qualified lawyer.",
+              "sources": []
+            },
+            {
+              "text": "The text of R v Cooper [1969] 1 QB 267 was read only as quoted in written evidence to a parliamentary committee. The House of Lords judgment in R v Pendleton was read on the UK Parliament website. The statistics come from charts in the Court of Appeal (Criminal Division)’s review for October 2024 to September 2025 and are reported as plotted. This review has not established whether a refusal of leave can be taken to the Supreme Court. On the case that prompted the page, it relies on official prosecution statements and news reports; the grounds of any application have not been published in the sources reviewed. No Freedom of Information requests have been made, and no right of reply has been sought.",
+              "sources": []
+            },
+            {
+              "text": "Where this page sits on this site: it follows on from the Independent Tribunal’s studies of who holds the conscience of the law, including its note that there is no general appeal against an acquittal, and of who decides whether a defence reaches the jury. The “More Than Minor” nuance is a worked example of a different route of challenge, judicial review of secondary legislation, which is not a criminal appeal.",
+              "sources": [],
+              "links": [
+                {
+                  "text": "who holds the conscience of the law",
+                  "url": "https://independenttribunal.org/research/who-holds-the-conscience/#finality-and-retrials"
+                },
+                {
+                  "text": "who decides whether a defence reaches the jury",
+                  "url": "https://independenttribunal.org/research/who-decides-the-defence/"
+                },
+                {
+                  "text": "“More Than Minor” nuance",
+                  "url": "https://independenttribunal.org/nuances/more-than-minor/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "caa-s1",
+      "title": "Criminal Appeal Act 1968, section 1: right of appeal against conviction on indictment",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1968/19/section/1",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "caa-s2",
+      "title": "Criminal Appeal Act 1968, section 2: grounds for allowing an appeal against conviction",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1968/19/section/2",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "caa-s3",
+      "title": "Criminal Appeal Act 1968, section 3: power to substitute conviction of alternative offence",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1968/19/section/3",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "caa-s7",
+      "title": "Criminal Appeal Act 1968, section 7: power to order retrial",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1968/19/section/7",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "caa-s9",
+      "title": "Criminal Appeal Act 1968, section 9: appeal against sentence following conviction on indictment",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1968/19/section/9",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "caa-s11",
+      "title": "Criminal Appeal Act 1968, section 11: supplementary provisions as to appeal against sentence",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1968/19/section/11",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "caa-s18",
+      "title": "Criminal Appeal Act 1968, section 18: initiating procedure and time limits",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1968/19/section/18",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "caa-s23",
+      "title": "Criminal Appeal Act 1968, section 23: evidence",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1968/19/section/23",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "caa-s29",
+      "title": "Criminal Appeal Act 1968, section 29: effect of appeal on sentence (loss of time)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1968/19/section/29",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "caa-s31",
+      "title": "Criminal Appeal Act 1968, section 31: powers of the Court of Appeal exercisable by a single judge",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1968/19/section/31",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "caa-s33",
+      "title": "Criminal Appeal Act 1968, section 33: right of appeal to the Supreme Court",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1968/19/section/33",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "caa-s34",
+      "title": "Criminal Appeal Act 1968, section 34: application for leave to appeal to the Supreme Court",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1968/19/section/34",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "sca-s55",
+      "title": "Senior Courts Act 1981, section 55: composition of the Court of Appeal, criminal division",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1981/54/section/55",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "sca-s56",
+      "title": "Senior Courts Act 1981, section 56: judges not to sit on appeal from their own judgments",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1981/54/section/56",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "crimpr-39",
+      "title": "Criminal Procedure Rules 2025 (SI 2025/909), Part 39: appeal to the Court of Appeal about conviction or sentence",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/uksi/2025/909/part/39",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "cacd-guide",
+      "title": "Guide to proceedings in the Court of Appeal, Criminal Division (March 2026)",
+      "publisher": "Courts and Tribunals Judiciary",
+      "type": "Judicial guidance",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2026/03/Guide-to-proceedings-in-the-CACD-March-2026.pdf",
+      "date": "2026-03-01",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "govuk-appeal",
+      "title": "Appeal a Crown Court decision",
+      "publisher": "GOV.UK",
+      "type": "Official guidance",
+      "url": "https://www.gov.uk/appeal-against-crown-court-verdict/appeal-a-crown-court-decision",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "govuk-ng-conviction",
+      "title": "Criminal Appeal Office Form NG (conviction)",
+      "publisher": "GOV.UK",
+      "type": "Official form",
+      "url": "https://www.gov.uk/government/publications/criminal-appeal-office-form-ng-conviction",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "govuk-ng-sentence",
+      "title": "Criminal Appeal Office Form NG (sentence)",
+      "publisher": "GOV.UK",
+      "type": "Official form",
+      "url": "https://www.gov.uk/government/publications/criminal-appeal-office-form-ng-sentence",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "cacd-review",
+      "title": "A Review of the Year in the Court of Appeal, Criminal Division 2024–2025",
+      "publisher": "Courts and Tribunals Judiciary",
+      "type": "Official statistics",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2026/07/46.51_JO_CoA-Criminal-Division-Report-24-25_v4_Web.pdf",
+      "date": "2026-07-01",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "lcj-2025",
+      "title": "The Lady Chief Justice’s Report 2025",
+      "publisher": "Courts and Tribunals Judiciary",
+      "type": "Official report",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2025/11/35.96_JO_LCJ-Annual-Report-2025_WEB2.pdf",
+      "date": "2025-11-01",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "pendleton",
+      "title": "R v Pendleton [2001] UKHL 66, House of Lords, 13 December 2001",
+      "publisher": "UK Parliament (House of Lords judgments)",
+      "type": "Judgment (House of Lords)",
+      "url": "https://publications.parliament.uk/pa/ld200102/ldjudgmt/jd011213/pendle-1.htm",
+      "date": "2001-12-13",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "pope",
+      "title": "Pope v R [2012] EWCA Crim 2241, Court of Appeal (Criminal Division), 1 November 2012",
+      "publisher": "The National Archives, Find Case Law",
+      "type": "Judgment (Court of Appeal, Criminal Division)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/crim/2012/2241",
+      "date": "2012-11-01",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "white",
+      "title": "R v White [2021] EWCA Crim 1423, Court of Appeal (Criminal Division), 22 September 2021",
+      "publisher": "The National Archives, Find Case Law",
+      "type": "Judgment (Court of Appeal, Criminal Division)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/crim/2021/1423",
+      "date": "2021-09-22",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "ccrc-evidence",
+      "title": "Written evidence from Clifford Chance LLP (CCR 36) to the House of Commons Justice Committee inquiry on the Criminal Cases Review Commission, quoting R v Cooper [1969] 1 QB 267",
+      "publisher": "UK Parliament committees",
+      "type": "Written evidence quoting a judgment",
+      "url": "https://committees.parliament.uk/writtenevidence/55132/html/",
+      "date": "2014-12-01",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "sentencing-academy",
+      "title": "Appeals against sentence",
+      "publisher": "Sentencing Academy",
+      "type": "Legal explainer",
+      "url": "https://www.sentencingacademy.org.uk/sentencinghub/sentences-explained/appeals-against-sentence/",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "cja2003-p9",
+      "title": "Criminal Justice Act 2003, Part 9: prosecution appeals",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2003/44/part/9",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "cja2003-p10",
+      "title": "Criminal Justice Act 2003, Part 10: retrial for serious offences",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2003/44/part/10",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "cja1988-s36",
+      "title": "Criminal Justice Act 1988, section 36: reviews of sentencing (unduly lenient sentences)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1988/33/section/36",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "cja1972-s36",
+      "title": "Criminal Justice Act 1972, section 36: reference to the Court of Appeal of a point of law following acquittal on indictment",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1972/71/section/36",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "uls-govuk",
+      "title": "Ask for a Crown Court sentence to be reviewed",
+      "publisher": "GOV.UK",
+      "type": "Official guidance",
+      "url": "https://www.gov.uk/ask-crown-court-sentence-review",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "caa1995-s13",
+      "title": "Criminal Appeal Act 1995, section 13: conditions for making of references by the CCRC",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1995/35/section/13",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "ccrc-powers",
+      "title": "Our powers and practices",
+      "publisher": "Criminal Cases Review Commission",
+      "type": "Official guidance",
+      "url": "https://ccrc.gov.uk/our-powers-practices/",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "jud-cacd",
+      "title": "The Court of Appeal, Criminal Division",
+      "publisher": "Courts and Tribunals Judiciary",
+      "type": "Official court page",
+      "url": "https://www.judiciary.uk/courts-and-tribunals/court-of-appeal-home/the-court-of-appeal-criminal-division/",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "cca1981",
+      "title": "Contempt of Court Act 1981, section 1: the strict liability rule",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1981/49/section/1",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "cps-brand-conviction",
+      "title": "Russell Brand convicted of non-recent sexual offences against four women",
+      "publisher": "Crown Prosecution Service",
+      "type": "Official prosecution statement",
+      "url": "https://www.cps.gov.uk/national-news-london-south/news/russell-brand-convicted-non-recent-sexual-offences-against-four",
+      "date": "2026-11-05",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "cps-brand-sentence",
+      "title": "CPS statement following the sentencing of Russell Brand",
+      "publisher": "Crown Prosecution Service",
+      "type": "Official prosecution statement",
+      "url": "https://www.cps.gov.uk/national-news-london-south/news/statement-following-sentencing-russell-brand",
+      "date": "2026-11-09",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "bbc-brand-verdict",
+      "title": "Russell Brand found guilty of rape and sexual assault",
+      "publisher": "BBC News",
+      "type": "News report",
+      "url": "https://www.bbc.com/news/articles/ckyvrze96y70o",
+      "date": "2026-11-06",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "bbc-brand-appeal",
+      "title": "Russell Brand lodges appeal after rape and sexual assault convictions",
+      "publisher": "BBC News",
+      "type": "News report",
+      "url": "https://www.bbc.com/news/articles/c63egd49k3x5o",
+      "date": "2026-12-03",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "guardian-brand-appeal",
+      "title": "Russell Brand to appeal against conviction for rape and sexual assault",
+      "publisher": "The Guardian",
+      "type": "News report",
+      "url": "https://www.theguardian.com/news/2026/dec/03/russell-brand-lodges-appeal-against-conviction-for-and-sexual-assault",
+      "date": "2026-12-03",
+      "checked": "2026-12-04"
+    },
+    {
+      "id": "gbnews-brand-uls",
+      "title": "Russell Brand ‘could have sentence extended’ after complaints lodged over ‘lenient’ time frame",
+      "publisher": "GB News",
+      "type": "News report",
+      "url": "https://www.gbnews.com/celebrity/russell-brand-sentence-extended-length-complaints",
+      "date": "2026-12-03",
+      "checked": "2026-12-04"
+    }
+  ]
+}
