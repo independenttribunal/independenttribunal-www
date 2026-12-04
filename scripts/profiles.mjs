@@ -88,6 +88,7 @@ export function validateProfile(p, fail) {
         if (!v.title?.trim()) fail(`entry ${entry.id}: video title required`);
         if (v.url !== `https://www.youtube.com/watch?v=${v.id}`) fail(`entry ${entry.id}: video url must be the canonical YouTube watch URL for that id`);
         if (v.channel !== undefined && !String(v.channel).trim()) fail(`entry ${entry.id}: video channel must be nonempty when set`);
+        if (v.orientation !== undefined && v.orientation !== "portrait") fail(`entry ${entry.id}: video orientation must be "portrait" when set`);
       }
       for (const paragraph of entry.paragraphs ?? []) {
         if (!paragraph.text || !Array.isArray(paragraph.sources)) fail(`entry ${entry.id}: text and source array required`);
@@ -241,7 +242,7 @@ export async function publishProfiles({ profiles, put, page, escapeHtml: e, site
     };
         const videoMarkup = (video) => {
       const src = `https://www.youtube-nocookie.com/embed/${e(video.id)}`;
-      return `<div class="profile-video"><iframe src="${src}" title="${e(video.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe><p class="profile-video-fallback"><a href="${e(video.url)}" target="_blank" rel="noopener noreferrer">${e(video.title)}</a>${video.channel ? ` · ${e(video.channel)}` : ""}</p></div>`;
+      return `<div class="profile-video${video.orientation === "portrait" ? " profile-video-portrait" : ""}"><iframe src="${src}" title="${e(video.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe><p class="profile-video-fallback"><a href="${e(video.url)}" target="_blank" rel="noopener noreferrer">${e(video.title)}</a>${video.channel ? ` · ${e(video.channel)}` : ""}</p></div>`;
     };
     const evidenceBadge = (level) => level ? `<span class="profile-evidence-level profile-evidence-${level.replace(/_/g, "-")}" title="${e(EVIDENCE_LEVELS[level].note)}">${e(EVIDENCE_LEVELS[level].label)}</span> ` : "";
     const citations = (refs, level) => refs.length ? `<span class="profile-citations">${evidenceBadge(level)}${refs.map((ref) => {
@@ -335,6 +336,8 @@ export async function publishProfiles({ profiles, put, page, escapeHtml: e, site
         .profile-quotation p { margin:0; }
         .profile-video { margin:1.25rem 0; max-width:40rem; }
         .profile-video iframe { display:block; width:100%; aspect-ratio:16 / 9; height:auto; border:0; background:#111; }
+        .profile-video-portrait { max-width:22rem; }
+        .profile-video-portrait iframe { aspect-ratio:9 / 16; }
         .profile-video-fallback { margin:.65rem 0 0; font:12px/1.6 ui-sans-serif,system-ui,sans-serif; }
         .profile-table-wrap { overflow-x:auto; margin:1rem 0; }
         .profile-table { width:100%; min-width:34rem; border-collapse:collapse; font-size:.95rem; }
