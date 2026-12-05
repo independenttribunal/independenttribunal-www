@@ -1,5 +1,5 @@
 {
-  "_note": "Homepage index. Every tile in public/data/tiles.json is listed once on the homepage. Tiles not named here appear under 'More from the record', so new pages are never hidden.",
+  "_note": "Homepage index. Featured tiles are listed once under Start here and are not repeated in the sections below. Every other tile in public/data/tiles.json is listed once in a section; tiles not named here appear under 'More from the record', so new pages are never hidden.",
   "featured": ["absurdity-paradox", "acquittal-legal-certainty-paradox", "aggressive-begging", "anarchist-cookbook-section-58", "calling-fraud-a-fraud", "not-conducive-to-the-public-good", "thames-water-legal-strategy", "sovereign-ai", "palestine-action", "mental-health-uk", "reasonable-laws-petition"],
   "sections": [
     {
