@@ -1,0 +1,1318 @@
+{
+  "id": "judicial-epistemic-integrity",
+  "category": "legal-study",
+  "title": "Judicial Integrity: When a Judgment Contradicts Reality",
+  "subtitle": "The Court of Appeal said the suffragettes operated “transparently in the open”. The record says otherwise. What should a proven error do to confidence in the rest of a judgment?",
+  "summary": "In its June 2026 Palestine Action judgment, the Court of Appeal said the group had “little or nothing in common with the suffragettes”, and described a protest group “like the suffragettes operating transparently in the open”. The suffragettes’ own leader called their 1913 campaign “guerilla warfare”, and the people who bombed the house being built for Lloyd George were never caught. This study quotes the judgment exactly, sets out the historical record on both sides, explains what English law already does about material errors of fact, and puts forward a proposal, by the Independent Tribunal, for a Principle of Judicial Epistemic Integrity. The comparison is now argued before the Supreme Court, which has reserved judgment.",
+  "checked": "2026-12-05",
+  "jurisdiction": "England and Wales (with the UK Supreme Court)",
+  "tags": [
+    "uk",
+    "judicial-reasoning",
+    "palestine-action",
+    "suffragettes",
+    "appeals",
+    "mistake-of-fact",
+    "proscription",
+    "legal-reform"
+  ],
+  "scope": "A legal study of how English law treats factual errors in judgments, using the Court of Appeal’s comparison with the suffragettes in SSHD v Ammori [2026] EWCA Civ 721 as the case study. It quotes judgments, procedure rules, published Supreme Court submissions, archive records and historical sources, and labels the Independent Tribunal’s own analysis and proposals as such. It is not legal advice, does not predict the Supreme Court’s decision, and does not invite support for any proscribed organisation.",
+  "status_note": "Checked 5 December 2026. The Supreme Court heard the appeal on 4–5 November 2026 and has reserved judgment. Lord Hoffmann’s speech in Jones and Leggatt LJ’s judgment in Cuadrilla are quoted as the Court of Appeal quoted them.",
+  "disclaimer": "This page draws only on publicly available sources and media reporting. It is not legal advice.",
+  "featured_source": "ammori-ca",
+  "related": [
+    {
+      "id": "who-holds-the-conscience",
+      "title": "Who holds the conscience of the law?"
+    },
+    {
+      "id": "criminal-appeals-england-wales",
+      "title": "Criminal appeals in England and Wales"
+    },
+    {
+      "id": "who-decides-the-defence",
+      "title": "Could, Not Would: Who Decides Whether a Defence Reaches the Jury"
+    },
+    {
+      "id": "judge-in-your-own-cause",
+      "title": "Judge in Your Own Cause? Who Decides Whether a Judge Is Biased"
+    },
+    {
+      "id": "hypothetical-reader",
+      "title": "The hypothetical reader and the real judge"
+    },
+    {
+      "id": "terrorist-connection-add-on",
+      "title": "Terrorist connection add-on"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "The words",
+      "value": "“operating transparently in the open”",
+      "detail": "The Court of Appeal’s description of the suffragettes, [2026] EWCA Civ 721 at [205]",
+      "target": "para-205"
+    },
+    {
+      "label": "The record",
+      "value": "“guerilla warfare”",
+      "detail": "Emmeline Pankhurst’s own description of the 1913 campaign; the Walton bombers were never caught",
+      "target": "the-record"
+    },
+    {
+      "label": "Existing law",
+      "value": "Material, not necessarily decisive",
+      "detail": "E v SSHD [2004] EWCA Civ 49 at [66]",
+      "target": "e-v-sshd"
+    },
+    {
+      "label": "Supreme Court",
+      "value": "Awaiting judgment",
+      "detail": "UKSC/2026/0099, heard 4–5 November 2026; the comparison is argued in the written cases",
+      "target": "supreme-court"
+    }
+  ],
+  "interactive": {
+    "id": "severability-diagram",
+    "after_section": "severability",
+    "script": "/severability-diagram.js",
+    "fallback": "Proposed judicial severability framework (a proposal by the Independent Tribunal, not an existing legal test). Step 1: is the error objectively verifiable? If not, it is a matter of evaluation for an ordinary appeal. Step 2: did it play a material part in the reasoning? If not, it is a localised error: correct it. Step 3: can the conclusion stand on reasons genuinely independent of the error? If yes, it is a material but severable error: acknowledge it and let the conclusion stand. If no or unclear, it is a systemic integrity failure: a rebuttable presumption of compromised reliability applies, a reviewing court re-examines the whole judgment, and the judgment is set aside if the reasoning cannot safely be separated from the error."
+  },
+  "artworks": [
+    {
+      "src": "/images/suffragette-surveillance-holloway-1913.webp",
+      "width": 428,
+      "height": 321,
+      "after_entry": "secret-side",
+      "alt": "Black-and-white photograph of four women in long skirts and jackets, one in a wide-brimmed hat, walking side by side across a prison exercise yard towards the camera.",
+      "caption": "Police surveillance photograph, 1913: Margaret Scott, Jane Short, May McFarlane and Olive Hockin, photographed covertly in the yard of Holloway Prison so they could be identified after release. The police suspected Olive Hockin of the Walton bombing, but no one was ever caught for it. Metropolitan Police, via the Museum of London. Public domain, Wikimedia Commons.",
+      "transcript": "No text in the image. It shows four suffragette prisoners walking abreast in the exercise yard at Holloway Prison in 1913, photographed without their knowledge by the police for later identification."
+    },
+    {
+      "src": "/images/pankhurst-arrest-buckingham-palace-1914.webp",
+      "width": 720,
+      "height": 975,
+      "after_entry": "open-side",
+      "alt": "Black-and-white photograph of Emmeline Pankhurst, in a dark coat and hat, being lifted off her feet by a uniformed police officer outside the gates of Buckingham Palace, with men in bowler hats around them. The photograph is dated May 21 1914 in the corner.",
+      "caption": "Emmeline Pankhurst arrested in public outside Buckingham Palace while trying to present a petition to King George V, 21 May 1914. Imperial War Museums, Q 81486. Public domain, Wikimedia Commons.",
+      "transcript": "Handwritten date in the lower right corner: May 21 1914. The photograph shows Mrs Pankhurst being carried away by a police officer in front of the palace gates."
+    }
+  ],
+  "sections": [
+    {
+      "id": "the-question",
+      "title": "The question",
+      "intro": "When a judgment contains a demonstrably false factual assertion, at what point does it stop being a slip and start undermining confidence in the judgment as a whole? English law has answers for incidental mistakes and for material errors. This study asks whether those answers are enough, using one sentence from the Court of Appeal’s Palestine Action judgment as the case study.",
+      "entries": [
+        {
+          "id": "why-this-page",
+          "title": "Where the question came from",
+          "kind": "Research method",
+          "paragraphs": [
+            {
+              "text": "The question came from Mars Robertson, who asked what should happen when a judgment contradicts the historical record, and put it bluntly: “When a judge makes argument so bizarre and disconnected it is unhinged.” The starting draft was AI-written research. The Independent Tribunal treated it as a set of leads and checked each one against the judgment, the published Supreme Court submissions, the legislation and the historical sources. Where the draft and the sources differ, this page follows the sources.",
+              "sources": []
+            },
+            {
+              "text": "There is no automatic rule in English law that one false statement invalidates a whole judgment. There are established routes for challenging decisions based on material factual errors, irrational reasoning and procedural unfairness. The open question is whether those routes adequately protect what this study calls judicial epistemic integrity: the obligation of judicial reasoning to stay grounded in verifiable reality.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-case",
+      "title": "The case study: what the Court of Appeal actually said",
+      "intro": "Exact words from the approved open judgment, with their context. The comparison with the suffragettes appears inside the court’s substantive reasoning, but as one strand of one factor among several, and alongside closed evidence the public cannot see.",
+      "entries": [
+        {
+          "id": "the-judgment",
+          "title": "The judgment",
+          "kind": "Judgment (Court of Appeal)",
+          "date": "2026-06-15",
+          "citation": "Secretary of State for the Home Department v R (Huda Ammori) [2026] EWCA Civ 721",
+          "paragraphs": [
+            {
+              "text": "On 15 June 2026 the Court of Appeal, sitting as a panel of five (the Lady Chief Justice, the Master of the Rolls, Edis LJ, Lewis LJ and Whipple LJ), allowed the Home Secretary’s appeal and held that the decision to proscribe Palestine Action under the Terrorism Act 2000 was not unlawful. The judgment of the court was delivered by Lady Carr CJ. It set aside the Divisional Court’s quashing order of 25 February 2026.",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "cover, [7], [208]"
+                }
+              ],
+              "evidence": "found"
+            },
+            {
+              "text": "The court recorded that there were “currently over 700 cases pending in the criminal courts of England and Wales, and many more at the pre-charge stage” for offences under the 2000 Act relating to Palestine Action.",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[6]"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        },
+        {
+          "id": "para-160",
+          "title": "Paragraph 160: the nature of the organisation is the first factor",
+          "kind": "Judgment (Court of Appeal)",
+          "paragraphs": [
+            {
+              "text": "“The first factor to be considered in favour of proscription is the nature of Palestine Action. As we have explained above, Palestine Action is not a transparent non-violent direct action protest group as it claims (see [149]-[150] above). It is a covert organisation that has revealed little about itself in these proceedings. The Underground Manual reveals that its activities are carried out by unidentifiable cells, whose objective is to avoid detection.”",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[160]"
+                }
+              ],
+              "evidence": "checked",
+              "quote": true
+            }
+          ]
+        },
+        {
+          "id": "para-161",
+          "title": "Paragraph 161: “little or nothing in common with the suffragettes”",
+          "kind": "Judgment (Court of Appeal)",
+          "paragraphs": [
+            {
+              "text": "“The essential characteristics of Palestine Action are, in fact, the antithesis of the kind of civil disobedience protest group explained in Jones and Cuadrilla at [145]-[146] above. First, Palestine Action’s activities are planned and undertaken secretly with the objective of avoiding detection (see, for example, the Underground Manual at Annex A advocating creating cells to take “actions without detection as part of Palestine Action Underground”, and explaining “how to get to the site and leave undetected”). Secondly, the members of Palestine Action do not vouch their sincerity by accepting the penalties imposed by the law. Thirdly, on a fair analysis, Palestine Action has little or nothing in common with the suffragettes or the anti-apartheid or Iraq War protest groups (see [149]-[150] above).”",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[161]"
+                }
+              ],
+              "evidence": "checked",
+              "quote": true
+            },
+            {
+              "text": "The court gives three reasons, in this order: secrecy aimed at avoiding detection, not accepting the legal penalties, and no real resemblance to the suffragettes and the anti-apartheid and Iraq War protest groups. The comparison with the suffragettes is the third reason, not the first.",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[161]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "para-205",
+          "title": "Paragraph 205: “like the suffragettes operating transparently in the open”",
+          "kind": "Judgment (Court of Appeal)",
+          "paragraphs": [
+            {
+              "text": "“It is, nonetheless, a fundamental mistake to overlook the fact that Palestine Action overtly promotes unlawful violence amounting to terrorism. It is not, as it claims, a direct action civil disobedience protest group like the suffragettes operating transparently in the open. It is a covert organisation that operates using secret cells to avoid the detection and prosecution of those using violence to destroy the property of third parties. Palestine Action’s activities have caused injury as well as property damage.”",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[205]"
+                }
+              ],
+              "evidence": "checked",
+              "quote": true
+            },
+            {
+              "text": "The words “operating transparently in the open” are in paragraph 205. Strictly, the sentence describes the kind of group Palestine Action claimed to be. But it uses the suffragettes as the model of such a group, so it presents them as having operated transparently in the open. Palestine Action had described itself as following “in the footsteps of the suffragettes”, and its co-founder said she was “inspired by the long tradition of direct action in this country: from suffragettes to anti-apartheid activists to Iraq war activists”.",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[147], [149], [205]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "where-the-test-comes-from",
+          "title": "Where the court’s test comes from: Lord Hoffmann in Jones (2006)",
+          "kind": "Judgment (Court of Appeal), quoting the House of Lords",
+          "paragraphs": [
+            {
+              "text": "The court measured Palestine Action against Lord Hoffmann’s description of civil disobedience in R v Jones (Margaret), which names the suffragettes as the example: “civil disobedience on conscientious grounds has a long and honourable history in this country. People who break the law to affirm their belief in the injustice of a law or government action are sometimes vindicated by history. The suffragettes are an example which comes immediately to mind. … The protesters behave with a sense of proportion and do not cause excessive damage or inconvenience. And they vouch the sincerity of their beliefs by accepting the penalties imposed by the law.”",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[145], quoting Jones [2007] 1 AC 136 at [89]"
+                }
+              ],
+              "evidence": "checked",
+              "quote": true
+            },
+            {
+              "text": "The court also relied on Leggatt LJ in Cuadrilla: “The public nature of the act – in contrast to the actions of other-law-breakers who generally seek to avoid detection – is a demonstration of the protester’s sincerity and willingness to accept the legal consequences of their actions.”",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[146], quoting Cuadrilla [2020] EWCA Civ 9 at [97]"
+                }
+              ],
+              "evidence": "checked",
+              "quote": true
+            },
+            {
+              "text": "So the court’s distinction rests on three features drawn from those authorities: the act is open rather than secret, the protester accepts the penalty, and the harm is restrained and proportionate. The court was applying a description of the suffragettes that the House of Lords gave in 2006. The court did not invent it.",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[145]-[146], [161]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "other-grounds",
+          "title": "The comparison is one strand among many, and closed evidence was used",
+          "kind": "Judgment (Court of Appeal)",
+          "paragraphs": [
+            {
+              "text": "The court weighed seven headings in favour of proscription: the nature of Palestine Action; the level of the threat; the Underground Manual; the escalating trajectory of its activities; the damage to lawful business and key national infrastructure; the benefit of degrading the organisation and its finances; and the margin of appreciation owed to the Home Secretary.",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[159]"
+                }
+              ],
+              "evidence": "found"
+            },
+            {
+              "text": "In its summary the court relied on Palestine Action being outside “the well-established tradition of peaceful protest”, being “concerned in terrorism” and “causing serious damage to property using weapons, including sledgehammers”, the Underground Manual, an escalating campaign pursued without restraint, attacks on lawful businesses including defence firms, and the benefit of degrading its “covert infrastructure characterised by secret cells”.",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[13]"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "The court also produced “a closed judgment dealing with the closed materials that were relied upon by the Home Secretary”, and said it had “looked afresh at all the materials available to the Home Secretary (both closed and open)”. The public can test the history in paragraph 205, but cannot test the closed material.",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[16], [175]"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "The open judgment does not show that the outcome depended on the comparison with the suffragettes. This page does not claim that it did. Its question is about how far the public should trust the rest of the reasoning.",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[13], [159]-[175]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-record",
+      "title": "The historical record",
+      "intro": "What the archive, the museum, a government-hosted history and Emmeline Pankhurst herself say about the militant campaign of 1912–14, including the evidence that cuts the other way. For a fair comparison, both the secret side and the open side of the campaign are set out here.",
+      "entries": [
+        {
+          "id": "guerilla-warfare",
+          "title": "“Guerilla warfare”, in Mrs Pankhurst’s own words",
+          "kind": "Primary historical source (autobiography, 1914)",
+          "paragraphs": [
+            {
+              "text": "Emmeline Pankhurst dated the real start of militancy to February 1913: “militancy in the sense of continued, destructive, guerilla warfare against the Government through injury to private property. … Now we indeed lighted the torch, and we did it with the absolute conviction that no other course was open to us.”",
+              "sources": [
+                {
+                  "id": "pankhurst",
+                  "locator": "p. 280"
+                }
+              ],
+              "evidence": "checked",
+              "quote": true
+            },
+            {
+              "text": "She wrote: “In the first month of guerilla warfare an enormous amount of property was damaged and destroyed.” Her list for that month includes putting greens burned with acid, telegraph and telephone wires cut, the orchid houses at Kew wrecked, a refreshment house in Regent’s Park burned to the ground, and the house at Walton-on-the-Hill.",
+              "sources": [
+                {
+                  "id": "pankhurst",
+                  "locator": "pp. 282–283"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        },
+        {
+          "id": "arson-campaign",
+          "title": "A concerted arson and bombing campaign",
+          "kind": "Historical record",
+          "paragraphs": [
+            {
+              "text": "A No 10 Guest Historian article by Elizabeth Crawford, hosted on the government’s History of government blog, says: “In 1913 the militants began a concerted arson campaign, which included setting fire to residential houses, golf courses, schools and even churches. The bombing of David Lloyd George’s house was part of this campaign.”",
+              "sources": [
+                {
+                  "id": "gov-blog"
+                }
+              ],
+              "evidence": "checked",
+              "quote": true
+            },
+            {
+              "text": "The London Museum says the arson and bombing campaign was “orchestrated between 1912 and 1914. Churches, recreation grounds and houses of politicians were targeted. Bombs were planted at places like St Paul’s Cathedral and the Bank of England, but they failed to explode.” It records letter bombs sent to Lloyd George and the Prime Minister, Asquith, in January 1913, and a photograph of the home of Arthur du Cros MP in St Leonards, Hastings, “Burned down by Suffragettes, April 1913”.",
+              "sources": [
+                {
+                  "id": "lm"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "The London Museum also records an “orchestrated window-smashing campaign” in March 1912, in which more than 200 suffragettes smashed windows at 270 premises, causing about £6,600 of damage.",
+              "sources": [
+                {
+                  "id": "lm"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        },
+        {
+          "id": "walton-bombing",
+          "title": "19 February 1913: the bombing of the house being built for Lloyd George",
+          "kind": "Historical record",
+          "date": "1913-02-19",
+          "paragraphs": [
+            {
+              "text": "The Times reported an attempt “to blow up a house which is being built for Mr Lloyd George near Walton Heath Golf Links”. One device exploded, causing about £500 of damage; another failed to ignite. The police had only “discarded hairpins, hatpins and the sound of a motor car” as clues. (Mrs Pankhurst’s own book dates the explosion to 18 February; The Times report places it on the morning of the 19th.)",
+              "sources": [
+                {
+                  "id": "gov-blog"
+                },
+                {
+                  "id": "pankhurst",
+                  "locator": "p. 282"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "The bombs had been hidden. The article quotes the diary of Sir George Riddell, who recorded Lloyd George’s complaint that “the bombs had been concealed in cupboards”, which “must have resulted in the death of 12 men” had the second bomb not been discovered before it went off.",
+              "sources": [
+                {
+                  "id": "gov-blog"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "“Although police suspected two WSPU members, Olive Hockin and Norah Smyth, the perpetrators were never caught.” The London Museum agrees: “no Suffragette was arrested for the attack”.",
+              "sources": [
+                {
+                  "id": "gov-blog"
+                },
+                {
+                  "id": "lm"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        },
+        {
+          "id": "secret-side",
+          "title": "The secret side: surveillance, aliases and flight abroad",
+          "kind": "Historical record",
+          "paragraphs": [
+            {
+              "text": "The London Museum records that undercover police attended suffragette meetings, the WSPU headquarters was raided, and from 1913 Scotland Yard used a telephoto lens “to capture secret images of the Suffragettes” in the yard of Holloway Prison. Identifying them “was complicated by the fact that many of the women used aliases.”",
+              "sources": [
+                {
+                  "id": "lm"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "An archived statement shows the window-smashing raids were directed. Lillian Ball said that in March 1912 a woman at a meeting asked her “Are you prepared for a long or short sentence?”, then “told me just where to go and find a small window”, gave her a hammer and “advised me to put the hammer up my sleeve.” The statement was taken as evidence for Emmeline Pankhurst’s trial for conspiracy.",
+              "sources": [
+                {
+                  "id": "tna-onfile",
+                  "locator": "source 16, HO 144/1194/220196"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "After the Walton bombing, Christabel Pankhurst gave an interview in Paris, “where she had gone to escape prosecution back home”. Asked whether the WSPU feared being called anarchists, she answered: “We do not mind at all …we are fighting a revolution”.",
+              "sources": [
+                {
+                  "id": "gov-blog"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        },
+        {
+          "id": "open-side",
+          "title": "The open side: claiming responsibility and serving sentences",
+          "kind": "Historical record",
+          "paragraphs": [
+            {
+              "text": "Within a day of the explosion, Mrs Pankhurst told a meeting in Cardiff: “we have blown up the Chancellor of Exchequer’s house” and “for all that has been done in the past I accept responsibility. I have advised, I have incited, I have conspired”. She was prosecuted for procuring and inciting offences, and on 3 April 1913 was sentenced to three years’ penal servitude.",
+              "sources": [
+                {
+                  "id": "gov-blog"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "In her own account she “publicly accepted responsibility for all militant acts done in the past, and even for what had been done at Walton.”",
+              "sources": [
+                {
+                  "id": "pankhurst",
+                  "locator": "p. 283"
+                }
+              ],
+              "evidence": "checked",
+              "quote": true
+            },
+            {
+              "text": "The historian adds that her claim “reduced pressure on the Home Office to bring the real culprits to trial”. The leader acted openly, while the people who carried out the bombing were never identified.",
+              "sources": [
+                {
+                  "id": "gov-blog"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "The National Archives notes that by summer 1914 “over a thousand British suffragettes had acquired a criminal record and many were imprisoned for demanding the vote”. The WSPU also published its own weekly paper, The Suffragette, whose March 1913 issue declared: “The law is powerless to repress the militant women.”",
+              "sources": [
+                {
+                  "id": "tna-onfile"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        },
+        {
+          "id": "side-by-side",
+          "title": "Side by side: the court’s description and the record",
+          "kind": "Comparison (Independent Tribunal)",
+          "table": {
+            "caption": "The Court of Appeal’s description of the suffragettes, set against the historical record",
+            "columns": [
+              "The court’s test or words",
+              "What the record shows",
+              "Does it support the court?"
+            ],
+            "rows": [
+              [
+                "“operating transparently in the open” ([205])",
+                "Bombs concealed in cupboards at Walton; bombs planted at St Paul’s and the Bank of England; the Walton bombers were never caught; secret police photography; many women used aliases.",
+                "No, not for the 1912–14 militant campaign."
+              ],
+              [
+                "Activity not planned secretly to avoid detection ([161], first reason)",
+                "Window-smashing targets and hammers were handed out at a meeting, with advice to hide the hammer up a sleeve; arson and bombing were “orchestrated”.",
+                "No."
+              ],
+              [
+                "Protesters “vouch the sincerity of their beliefs by accepting the penalties” (Jones [89], applied at [161])",
+                "Mrs Pankhurst publicly accepted responsibility and was sentenced; over a thousand suffragettes had criminal records. But Christabel Pankhurst went to Paris to escape prosecution, and the Walton perpetrators were never tried.",
+                "Partly. The leadership accepted penalties, but not every perpetrator did."
+              ],
+              [
+                "Protesters “do not cause excessive damage” (Jones [89])",
+                "Mrs Pankhurst called it “destructive, guerilla warfare” against property; houses, churches, a racecourse stand and an MP’s home were burned.",
+                "No."
+              ],
+              [
+                "“Eschewing violence and showing some measure of moderation in the level of harm intended” (Cuadrilla [97], quoted at [146])",
+                "The WSPU said its actions would never harm individuals, and Mrs Pankhurst wrote that care was taken not to endanger lives at Walton. The historian notes that workmen could have been killed.",
+                "Partly. The stated aim was no harm to people, but the methods carried real risk."
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "Each row sets the court’s words beside what the sources say. Where the record supports the court, the table says so.",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[145], [161], [205]"
+                },
+                {
+                  "id": "gov-blog"
+                },
+                {
+                  "id": "lm"
+                },
+                {
+                  "id": "pankhurst"
+                },
+                {
+                  "id": "tna-onfile"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "our-view",
+      "title": "The Independent Tribunal’s view",
+      "intro": "Opinion, clearly marked as such. It is the Independent Tribunal’s position, based on the sources above. It is not a court finding.",
+      "entries": [
+        {
+          "id": "unhinged",
+          "title": "When the argument detaches from the record",
+          "kind": "Analysis (Independent Tribunal)",
+          "paragraphs": [
+            {
+              "text": "In the Independent Tribunal’s view, paragraph 205 is the weakest sentence in the judgment. The movement it presents as “operating transparently in the open” bombed a house being built for the Chancellor of the Exchequer, planted bombs at St Paul’s Cathedral and the Bank of England, burned churches and an MP’s home, and called what it was doing “guerilla warfare”. The people who planted the Walton bombs were never caught. Five of the most senior judges in England and Wales looked at that history and found “little or nothing in common” with Palestine Action. In the Independent Tribunal’s view, an argument that far removed from the historical record is not merely mistaken. It looks unhinged.",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[161], [205]"
+                },
+                {
+                  "id": "gov-blog"
+                },
+                {
+                  "id": "lm"
+                },
+                {
+                  "id": "pankhurst"
+                }
+              ]
+            },
+            {
+              "text": "That leads to a harder question. The public cannot see the closed evidence the court relied on. If the part of the reasoning that anyone can check against a library fails that check, why should the public assume the part it cannot check is sound?",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[16], [175], [205]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fair-reading",
+          "title": "What the Independent Tribunal is not saying",
+          "kind": "Analysis (Independent Tribunal)",
+          "paragraphs": [
+            {
+              "text": "This page does not allege dishonesty. The description of the suffragettes came from Lord Hoffmann’s 2006 speech in Jones, which the court applied. The court’s first two reasons were about the Underground Manual’s advice on avoiding detection and about members not accepting penalties. On the open judgment, the comparison is not shown to be decisive.",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[145], [161]"
+                }
+              ]
+            },
+            {
+              "text": "The suffragette record cuts both ways, and this page says so. The leaders openly claimed responsibility and went to prison. On the court’s own account, Palestine Action did not disown the three incidents treated as terrorism and “lauded those who took part”. In both movements, public endorsement sat alongside acts carried out in secret. The Independent Tribunal’s point is narrower and harder to answer: whichever way the overall comparison falls, “operating transparently in the open” does not accurately describe the militant campaign of 1912–14.",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[150], [206]"
+                },
+                {
+                  "id": "gov-blog"
+                },
+                {
+                  "id": "tna-onfile"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "existing-law",
+      "title": "Does English law already deal with this?",
+      "intro": "In part. Judgments and procedure rules already let a court correct a decision built on a material mistake of fact. Each is quoted exactly below, with its limits. Judgments are labelled as judgments, and the Civil Procedure Rules as legislation.",
+      "entries": [
+        {
+          "id": "e-v-sshd",
+          "title": "E v Secretary of State for the Home Department: mistake of fact giving rise to unfairness",
+          "kind": "Judgment (Court of Appeal)",
+          "date": "2004-02-02",
+          "citation": "E v Secretary of State for the Home Department [2004] EWCA Civ 49",
+          "paragraphs": [
+            {
+              "text": "“In our view, the time has now come to accept that a mistake of fact giving rise to unfairness is a separate head of challenge in an appeal on a point of law, at least in those statutory contexts where the parties share an interest in co-operating to achieve the correct result. … First, there must have been a mistake as to an existing fact, including a mistake as to the availability of evidence on a particular matter. Secondly, the fact or evidence must have been “established”, in the sense that it was uncontentious and objectively verifiable. Thirdly, the appellant (or his advisers) must not been have been responsible for the mistake. Fourthly, the mistake must have played a material (not necessarily decisive) part in the Tribunal’s reasoning.”",
+              "sources": [
+                {
+                  "id": "e-sshd",
+                  "locator": "[66]"
+                }
+              ],
+              "evidence": "checked",
+              "quote": true
+            },
+            {
+              "text": "Two points matter here. First, the mistake need only play a “material (not necessarily decisive)” part in the reasoning. Second, the test has limits. It was stated for appeals on a point of law from a statutory decision-maker (the “Tribunal” in that case was the Immigration Appeal Tribunal), and “at least” where the parties share an interest in reaching the correct result. Applying it to a historical description in an appellate judgment is the Independent Tribunal’s analogy, not settled law.",
+              "sources": [
+                {
+                  "id": "e-sshd",
+                  "locator": "[66]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "henderson",
+          "title": "Henderson v Foxworth: when an appeal court may disturb findings of fact",
+          "kind": "Judgment (Supreme Court)",
+          "date": "2014-07-02",
+          "citation": "Henderson v Foxworth Investments Ltd [2014] UKSC 41",
+          "paragraphs": [
+            {
+              "text": "“It follows that, in the absence of some other identifiable error, such as (without attempting an exhaustive account) a material error of law, or the making of a critical finding of fact which has no basis in the evidence, or a demonstrable misunderstanding of relevant evidence, or a demonstrable failure to consider relevant evidence, an appellate court will interfere with the findings of fact made by a trial judge only if it is satisfied that his decision cannot reasonably be explained or justified.”",
+              "sources": [
+                {
+                  "id": "henderson",
+                  "locator": "[67] (Lord Reed)"
+                }
+              ],
+              "evidence": "checked",
+              "quote": true
+            },
+            {
+              "text": "Paragraph 67 is mainly a rule of restraint: appeal courts should not disturb a trial judge’s findings of fact unless one of these errors is shown. It came in a Scottish appeal about findings made on evidence at trial. In Ammori, the Court of Appeal did not review the Divisional Court’s balance. It carried out the proportionality balance afresh, so the suffragette passage is the Court of Appeal’s own reasoning, not a trial judge’s finding.",
+              "sources": [
+                {
+                  "id": "henderson",
+                  "locator": "[67]"
+                },
+                {
+                  "id": "ammori-ca",
+                  "locator": "[10]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cpr-52",
+          "title": "Civil Procedure Rules 52.20 and 52.21: setting aside, and when an appeal succeeds",
+          "kind": "Legislation (procedure rules)",
+          "paragraphs": [
+            {
+              "text": "Rule 52.20(2): “The appeal court has power to— (a) affirm, set aside or vary any order or judgment made or given by the lower court; (b) refer any claim or issue for determination by the lower court; (c) order a new trial or hearing …”",
+              "sources": [
+                {
+                  "id": "cpr52",
+                  "locator": "r 52.20(2)"
+                }
+              ],
+              "evidence": "checked",
+              "quote": true
+            },
+            {
+              "text": "Rule 52.21(3): “The appeal court will allow an appeal where the decision of the lower court was— (a) wrong; or (b) unjust because of a serious procedural or other irregularity in the proceedings in the lower court.”",
+              "sources": [
+                {
+                  "id": "cpr52",
+                  "locator": "r 52.21(3)"
+                }
+              ],
+              "evidence": "checked",
+              "quote": true
+            },
+            {
+              "text": "Part 52 applies to appeals to the Civil Division of the Court of Appeal, the High Court and the County Court. It does not govern appeals to the Supreme Court, which has its own procedure. Rule 52.30 lets the Court of Appeal or the High Court reopen a final appeal only where that is “necessary to do so in order to avoid real injustice”, the circumstances are “exceptional”, and “there is no alternative effective remedy”.",
+              "sources": [
+                {
+                  "id": "cpr52",
+                  "locator": "rr 52.1(1), 52.30(1)"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        },
+        {
+          "id": "the-gap",
+          "title": "The gap",
+          "kind": "Analysis (Independent Tribunal)",
+          "paragraphs": [
+            {
+              "text": "Existing law asks whether an error affected the result. It does not ask what a proven error says about the reliability of the rest of the judgment, particularly parts resting on closed evidence that no one outside the court can check. An error can be “severable” in the narrow sense, so that the order stands without it, and still leave the public with good reason to doubt the reasoning. That is the gap the proposal below is meant to fill.",
+              "sources": [
+                {
+                  "id": "e-sshd",
+                  "locator": "[66]"
+                },
+                {
+                  "id": "cpr52",
+                  "locator": "r 52.21(3)"
+                },
+                {
+                  "id": "ammori-ca",
+                  "locator": "[175]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "three-categories",
+      "title": "Three categories of error",
+      "intro": "A way of sorting errors in a judgment. The first two categories match existing law. The third is a proposal by the Independent Tribunal and is not current doctrine.",
+      "entries": [
+        {
+          "id": "categories-table",
+          "title": "Localised, material and systemic",
+          "kind": "Framework (Independent Tribunal)",
+          "table": {
+            "caption": "Three categories of judicial error and the response each calls for",
+            "columns": [
+              "Category",
+              "What it is",
+              "Response",
+              "Status"
+            ],
+            "rows": [
+              [
+                "Localised error",
+                "An incorrect date, name or incidental detail that does not affect the reasoning.",
+                "Correction.",
+                "Ordinary practice."
+              ],
+              [
+                "Material error",
+                "A false factual premise influences a substantive conclusion, even if it is not decisive.",
+                "Appellate examination and possible reversal.",
+                "Existing law: E v SSHD [66]; CPR 52.21(3)."
+              ],
+              [
+                "Systemic integrity failure",
+                "An exceptionally serious, objectively verifiable error calls the reliability of the reasoning process itself into question.",
+                "Independent examination of the whole judgment.",
+                "PROPOSAL by the Independent Tribunal. Not existing doctrine."
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "The third category does not exist in English law today. It is the Independent Tribunal’s proposal, set out in the next two sections.",
+              "sources": [
+                {
+                  "id": "e-sshd",
+                  "locator": "[66]"
+                },
+                {
+                  "id": "cpr52",
+                  "locator": "r 52.21(3)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "severability",
+      "title": "A severability framework",
+      "intro": "Borrowed from the contract-law idea of severance: can the defective part be removed without bringing the rest down? The diagram below is a PROPOSAL by the Independent Tribunal. It is not an existing legal test.",
+      "entries": [
+        {
+          "id": "severability-test",
+          "title": "The judicial severability test (proposed)",
+          "kind": "Proposal (Independent Tribunal)",
+          "paragraphs": [
+            {
+              "text": "If a judgment contains a fundamentally defective premise, can that premise be removed without compromising the remaining reasoning? The proposed test asks four questions in order. Is the error objectively verifiable? Did it play a material part in the reasoning? Can the conclusion stand on reasons that are genuinely independent of it? And if it cannot, or the answer is unclear, who carries the burden of showing the rest is reliable?",
+              "sources": [
+                {
+                  "id": "e-sshd",
+                  "locator": "[66]"
+                },
+                {
+                  "id": "cpr52",
+                  "locator": "r 52.20(2)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rebuttable-presumption",
+          "title": "A rebuttable presumption of compromised reliability (proposed)",
+          "kind": "Proposal (Independent Tribunal)",
+          "paragraphs": [
+            {
+              "text": "PROPOSAL. Where an objectively verifiable and exceptionally serious factual error is shown in material judicial reasoning, the Independent Tribunal proposes a rebuttable presumption that the reliability of the reasoning is compromised. This would not automatically invalidate everything. It would require an independent reviewing court to establish whether the remaining conclusions can safely stand, rather than presuming that they can.",
+              "sources": [
+                {
+                  "id": "e-sshd",
+                  "locator": "[66]"
+                },
+                {
+                  "id": "cpr52",
+                  "locator": "r 52.21(3)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "proposal",
+      "title": "PROPOSAL: the Principle of Judicial Epistemic Integrity",
+      "intro": "A reform proposal by the Independent Tribunal. It is not existing law, and no court has adopted it.",
+      "entries": [
+        {
+          "id": "central-proposition",
+          "title": "The central proposition",
+          "kind": "Proposal (Independent Tribunal)",
+          "paragraphs": [
+            {
+              "text": "A judgment should not be presumed reliable merely because its errors are individually severable. Where a fundamental factual error undermines the integrity of the reasoning process, the reliability of the entire judgment deserves independent examination.",
+              "sources": [
+                {
+                  "id": "e-sshd",
+                  "locator": "[66]"
+                },
+                {
+                  "id": "henderson",
+                  "locator": "[67]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "four-steps",
+          "title": "The proposed principle, in four steps",
+          "kind": "Proposal (Independent Tribunal)",
+          "paragraphs": [
+            {
+              "text": "Where an egregious and objectively verifiable factual error materially contributes to a judicial judgment: (1) the error should be formally acknowledged; (2) its influence on the wider reasoning should be independently assessed; (3) the remaining conclusions should be examined for their independence from the defective premise; (4) where the reasoning cannot safely be separated from the error, the judgment should be set aside in its entirety.",
+              "sources": [
+                {
+                  "id": "e-sshd",
+                  "locator": "[66]"
+                },
+                {
+                  "id": "cpr52",
+                  "locator": "r 52.20(2)"
+                }
+              ]
+            },
+            {
+              "text": "The original judgment should remain publicly accessible as part of the historical record, with its later legal status clearly identified.",
+              "sources": [
+                {
+                  "id": "ammori-ca"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "supreme-court",
+      "title": "The argument has reached the Supreme Court",
+      "intro": "The objection to the comparison with the suffragettes is not only outside criticism. Ms Ammori’s lawyers have put it to the Supreme Court in writing and orally, and the Home Secretary has answered it. Status as at 5 December 2026.",
+      "entries": [
+        {
+          "id": "permission",
+          "title": "Permission to appeal: Articles 10 and 11 only",
+          "kind": "Official court information",
+          "date": "2026-07-29",
+          "paragraphs": [
+            {
+              "text": "On 29 July 2026 the Supreme Court granted permission “in relation to Ground 1 only: whether the proscription of Palestine Action is compatible with Articles 10 and 11 ECHR”, and refused permission on Ground 2, the interpretation and application of the Home Secretary’s policy.",
+              "sources": [
+                {
+                  "id": "uksc-case"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "The case page lists the judgment appealed as “[2026] EWCA Civ 659”. That citation belongs to the Court of Appeal’s separate judgment on reporting restrictions of 22 May 2026. Both parties’ written cases identify the judgment under appeal as [2026] EWCA Civ 721.",
+              "sources": [
+                {
+                  "id": "uksc-case"
+                },
+                {
+                  "id": "ammori-rr"
+                },
+                {
+                  "id": "awc"
+                },
+                {
+                  "id": "sshd-wc"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "written-cases",
+          "title": "The written cases: the comparison is directly in issue",
+          "kind": "Party submissions",
+          "paragraphs": [
+            {
+              "text": "Ms Ammori’s written case argues that the Court of Appeal’s “error in casting PA as outwith this tradition is neatly exemplified” by its statement that Palestine Action had “little or nothing in common with the suffragettes”. It says that “if anything, PA’s activities were of a substantially lesser degree of severity and reflected significantly more “restraint” than the suffragettes”, who conducted “arson and bombing attacks, including at Westminster Abbey and then Chancellor of the Exchequer, David Lloyd George’s uncompleted house.”",
+              "sources": [
+                {
+                  "id": "awc",
+                  "locator": "§33"
+                }
+              ],
+              "evidence": "signed"
+            },
+            {
+              "text": "The Home Secretary’s open written case replies that the comparison is “irrelevant”. It says the suffragettes were “not, of course, subject to the TA 2000”, and that neither the Act nor the proportionality test “required PA’s conduct to be set against historical comparators”. It adds that “any historical comparison ought properly to consider PA in the round, including its clandestine structure, its obscure membership, the breadth of its targets, and the trajectory of its activities.”",
+              "sources": [
+                {
+                  "id": "sshd-wc",
+                  "locator": "§59"
+                }
+              ],
+              "evidence": "signed"
+            }
+          ]
+        },
+        {
+          "id": "hearing",
+          "title": "The hearing on 4 and 5 November 2026",
+          "kind": "News report",
+          "date": "2026-11-04",
+          "paragraphs": [
+            {
+              "text": "The Guardian reported that on 4 November 2026 Raza Husain KC told the court: “The uncontroverted evidence shows moreover that [the] suffragettes, anti-war groups, environmental groups, animal rights protesters all used tactics similar to or more extreme than Palestine Action yet they were not regarded as terrorists or proscribed.” He said the Court of Appeal had erred in saying that Palestine Action’s tactics had “little or nothing in common with the suffragettes … or Iraq war protest groups”.",
+              "sources": [
+                {
+                  "id": "guardian-uksc"
+                }
+              ],
+              "evidence": "reported_judicial"
+            },
+            {
+              "text": "Lord Reed, Lord Sales, Lord Lloyd-Jones, Lord Briggs and Lord Stephens heard the appeal. The court announced that the afternoon session on 5 November would be closed to the public. The Jewish Chronicle reported that at the end of the public hearing Lord Reed said: “We will adjourn to consider the judgment we will give.”",
+              "sources": [
+                {
+                  "id": "uksc-case"
+                },
+                {
+                  "id": "jc-uksc"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "status",
+          "title": "Current status: awaiting judgment",
+          "kind": "Official court information",
+          "paragraphs": [
+            {
+              "text": "As at 5 December 2026 the Supreme Court’s case page says “Awaiting judgment”. Palestine Action remains proscribed, and the Court of Appeal’s judgment stands unless and until the Supreme Court decides otherwise. Nothing on this page predicts the outcome.",
+              "sources": [
+                {
+                  "id": "uksc-case"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "title": "Questions for legal scholars and the judiciary",
+      "intro": "Open questions. The Independent Tribunal would welcome answers from any side.",
+      "entries": [
+        {
+          "id": "the-questions",
+          "title": "Five questions",
+          "kind": "Research questions (Independent Tribunal)",
+          "paragraphs": [
+            {
+              "text": "At what threshold does factual inaccuracy become a failure of judicial integrity? Can an exceptionally serious factual error justify reconsidering the entire judgment? Should the burden shift towards showing that the remaining reasoning is reliable? Is it reasonable to expect public confidence in judicial findings that cannot be checked, when findings that can be checked are shown to be defective? Should a formal doctrine of judicial severability be developed?",
+              "sources": [
+                {
+                  "id": "e-sshd",
+                  "locator": "[66]"
+                },
+                {
+                  "id": "henderson",
+                  "locator": "[67]"
+                },
+                {
+                  "id": "ammori-ca",
+                  "locator": "[175], [205]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "title": "Conclusion",
+      "intro": "Respect for judicial authority must be matched by an equally basic respect for truth.",
+      "entries": [
+        {
+          "id": "independence-and-reality",
+          "title": "Independence from politics, not from reality",
+          "kind": "Conclusion (Independent Tribunal)",
+          "paragraphs": [
+            {
+              "text": "Judicial independence must include independence from political pressure. It cannot mean independence from factual reality.",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[205]"
+                },
+                {
+                  "id": "gov-blog"
+                }
+              ]
+            },
+            {
+              "text": "This publication is independent research and a discussion of legal reform. It does not endorse unlawful activity, does not claim to decide the validity of any existing judgment, and does not allege deliberate judicial dishonesty. Palestine Action remains a proscribed organisation, and nothing on this page invites support for it.",
+              "sources": [
+                {
+                  "id": "uksc-case"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "where-this-sits",
+      "title": "Where this sits on the site",
+      "intro": "Related research from the Independent Tribunal.",
+      "entries": [
+        {
+          "id": "related-pages",
+          "title": "Read next",
+          "kind": "Site navigation",
+          "paragraphs": [
+            {
+              "text": "This study is a chapter of The Judiciary on Trial. The Palestine Action collection holds the case records and the legal status. Who holds the conscience of the law? deals with jury equity and finality. Criminal appeals in England and Wales maps the appeal routes. The “More Than Minor” Paradox shows the courts correcting the executive in the protest context.",
+              "sources": [
+                {
+                  "id": "ammori-ca"
+                }
+              ],
+              "links": [
+                {
+                  "text": "The Judiciary on Trial",
+                  "url": "https://independenttribunal.org/judicial-system/"
+                },
+                {
+                  "text": "Palestine Action collection",
+                  "url": "https://independenttribunal.org/research/palestine-action/"
+                },
+                {
+                  "text": "Who holds the conscience of the law?",
+                  "url": "https://independenttribunal.org/research/who-holds-the-conscience/"
+                },
+                {
+                  "text": "Criminal appeals in England and Wales",
+                  "url": "https://independenttribunal.org/research/criminal-appeals-england-wales/"
+                },
+                {
+                  "text": "The “More Than Minor” Paradox",
+                  "url": "https://independenttribunal.org/nuances/more-than-minor/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Limits of this study",
+      "intro": "What was checked, and what was not.",
+      "entries": [
+        {
+          "id": "coverage",
+          "title": "Coverage",
+          "kind": "Coverage limitation",
+          "paragraphs": [
+            {
+              "text": "Checked against primary text on 5 December 2026: the open Court of Appeal judgment ([2026] EWCA Civ 721), E v SSHD, Henderson v Foxworth, CPR Part 52, the Supreme Court case page, and both parties’ main written cases. Lord Hoffmann’s speech in Jones and Leggatt LJ’s judgment in Cuadrilla are quoted as the Court of Appeal quoted them. The original reports were not read for this page.",
+              "sources": []
+            },
+            {
+              "text": "The closed judgment is not public. The archived hearing videos were not watched: the oral submissions come from news reports. The supplementary written cases and interveners’ cases were not reviewed. Two items in the starting draft could not be verified and have been left out: an attribution of a photograph to The Illustrated London News of 24 May 1913, and an unnamed Cambridge University Press study. The National Archives address the draft cited for a “campaign in photographs” now redirects to “Suffragettes on file, 1840–1912”, which ends before the 1913 arson campaign. It is cited here only for what it contains.",
+              "sources": []
+            },
+            {
+              "text": "This page draws only on publicly available sources and media reporting. It is not legal advice.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ammori-ca",
+      "title": "Secretary of State for the Home Department v R (Huda Ammori) [2026] EWCA Civ 721, approved open judgment of 15 June 2026",
+      "publisher": "The National Archives (Find Case Law)",
+      "type": "Judgment (Court of Appeal)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/721",
+      "date": "2026-06-15",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "ammori-rr",
+      "title": "Secretary of State for the Home Department v R (Huda Ammori) [2026] EWCA Civ 659, judgment on reporting restrictions of 22 May 2026",
+      "publisher": "The National Archives (Find Case Law)",
+      "type": "Judgment (Court of Appeal)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/659",
+      "date": "2026-05-22",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "uksc-case",
+      "title": "R (on the application of Ammori) v Secretary of State for the Home Department, UKSC/2026/0099: case page",
+      "publisher": "The Supreme Court of the United Kingdom",
+      "type": "Official court information",
+      "url": "https://www.supremecourt.uk/cases/uksc-2026-0099",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "awc",
+      "title": "Written case of the Appellant (Huda Ammori), UKSC/2026/0099",
+      "publisher": "The Supreme Court of the United Kingdom (published written arguments)",
+      "type": "Party submission (appellant)",
+      "url": "https://supremecourt.uk/uploads/Ammori_v_SSHD_Appellant_s_written_case_3d0a287c45.pdf",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "sshd-wc",
+      "title": "Secretary of State’s open written case, UKSC/2026/0099",
+      "publisher": "The Supreme Court of the United Kingdom (published written arguments)",
+      "type": "Party submission (respondent)",
+      "url": "https://supremecourt.uk/uploads/Ammori_v_SSHD_Respondent_s_written_case_69caff573f.pdf",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "guardian-uksc",
+      "title": "Palestine Action activists used similar tactics to the suffragettes, court told",
+      "publisher": "The Guardian (Haroon Siddique)",
+      "type": "News report",
+      "url": "https://www.theguardian.com/uk-news/2026/nov/04/palestine-action-tactics-suffragettes-uk-supreme-court",
+      "date": "2026-11-04",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "jc-uksc",
+      "title": "Supreme Court defers verdict on Palestine Action ban appeal",
+      "publisher": "The Jewish Chronicle",
+      "type": "News report",
+      "url": "https://www.thejc.com/news/uk/supreme-court-defers-verdict-on-palestine-action-ban-appeal-bgkk0epo",
+      "date": "2026-11-05",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "gov-blog",
+      "title": "We wanted to wake him up: Lloyd George and suffragette militancy (Elizabeth Crawford, No 10 Guest Historian series)",
+      "publisher": "History of government blog, GOV.UK",
+      "type": "Historical article (guest historian)",
+      "url": "https://history.blog.gov.uk/2013/07/04/mrs-pankhurst-lloyd-george-suffragette-militancy/",
+      "date": "2013-07-04",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "lm",
+      "title": "Why were some Suffragettes under surveillance?",
+      "publisher": "London Museum",
+      "type": "Museum historical account",
+      "url": "https://www.londonmuseum.org.uk/collections/london-stories/why-some-suffragettes-under-surveillance/",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "pankhurst",
+      "title": "Emmeline Pankhurst, My Own Story (1914)",
+      "publisher": "Project Gutenberg (eBook 34856)",
+      "type": "Primary historical source (autobiography)",
+      "url": "https://www.gutenberg.org/files/34856/34856-h/34856-h.htm",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "tna-onfile",
+      "title": "Suffragettes on file, 1840–1912 (teaching resource with transcribed records)",
+      "publisher": "The National Archives",
+      "type": "Archive records (official)",
+      "url": "https://www.nationalarchives.gov.uk/education/teaching-resources/suffragettes-on-file-1840-1912/",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "e-sshd",
+      "title": "E v Secretary of State for the Home Department [2004] EWCA Civ 49, judgment of 2 February 2004",
+      "publisher": "The National Archives (Find Case Law)",
+      "type": "Judgment (Court of Appeal)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2004/49",
+      "date": "2004-02-02",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "henderson",
+      "title": "Henderson v Foxworth Investments Ltd [2014] UKSC 41, judgment of 2 July 2014",
+      "publisher": "The National Archives (Find Case Law)",
+      "type": "Judgment (Supreme Court)",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2014/41",
+      "date": "2014-07-02",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "cpr52",
+      "title": "Civil Procedure Rules, Part 52: Appeals",
+      "publisher": "Ministry of Justice (justice.gov.uk)",
+      "type": "Legislation (procedure rules, secondary legislation)",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part52",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "commons-surveillance",
+      "title": "Margaret Scott, Jane Short, May McFarlane, Olive Hockin (surveillance photograph, 1913)",
+      "publisher": "Wikimedia Commons (public domain; source: Museum of London prints)",
+      "type": "Photograph (public domain)",
+      "url": "https://commons.wikimedia.org/wiki/File:Margaret_Scott,_Jane_Short,_May_McFarlane,_Olive_Hockin.jpg",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "commons-pankhurst",
+      "title": "Mrs Emmeline Pankhurst is arrested outside Buckingham Palace, May 1914 (IWM Q 81486)",
+      "publisher": "Wikimedia Commons (public domain; Imperial War Museums collection)",
+      "type": "Photograph (public domain)",
+      "url": "https://commons.wikimedia.org/wiki/File:Mrs_Emmeline_Pankhurst,_Leader_of_the_Women%27s_Suffragette_movement,_is_arrested_outside_Buckingham_Palace_while_trying_to_present_a_petition_to_King_George_V_in_May_1914._Q81486.jpg",
+      "checked": "2026-12-05"
+    }
+  ]
+}

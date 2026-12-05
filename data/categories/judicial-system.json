@@ -3,8 +3,8 @@
   "path": "/judicial-system/",
   "title": "The Judiciary on Trial",
   "lede": "The judge as gatekeeper: of the defence, of his own conflict, and of what a jury may hear.",
-  "intro": "The Independent Tribunal’s position is that the judicial system of England and Wales is collapsing under the weight of its own design, and that setting that design out in public — against the statutes, the judgments and the open data — helps the collapse become visible sooner. The chapters collected here are that record: who decides whether a defence reaches the jury; who decides whether a judge is biased; who holds the conscience of the law; what an acquittal actually tells anyone else; the speech-offence register; and who decides a prisoner’s sex. The position is the Independent Tribunal’s. The sources are in the chapters.",
-  "checked": "2026-12-01",
+  "intro": "The Independent Tribunal’s position is that the judicial system of England and Wales is collapsing under the weight of its own design, and that setting that design out in public — against the statutes, the judgments and the open data — helps the collapse become visible sooner. The chapters collected here are that record: who decides whether a defence reaches the jury; who decides whether a judge is biased; who holds the conscience of the law; what an acquittal actually tells anyone else; the speech-offence register; who decides a prisoner’s sex; and what a proven error of fact should do to confidence in the rest of a judgment. The position is the Independent Tribunal’s. The sources are in the chapters.",
+  "checked": "2026-12-05",
   "chapters": [
     {
       "title": "Could, Not Would: who decides whether a defence reaches the jury",
@@ -224,6 +224,29 @@
         {
           "label": "Why so many layers?",
           "href": "/research/criminal-appeals-england-wales/#why-so-many-layers"
+        }
+      ]
+    },
+    {
+      "title": "Judicial Integrity: When a Judgment Contradicts Reality",
+      "href": "/research/judicial-epistemic-integrity/",
+      "summary": "The Court of Appeal said Palestine Action had “little or nothing in common with the suffragettes”, a movement it described as “operating transparently in the open”. The suffragettes’ leader called their campaign “guerilla warfare”. This study quotes the judgment, sets out the historical record and proposes a Principle of Judicial Epistemic Integrity.",
+      "links": [
+        {
+          "label": "Paragraphs 161 and 205",
+          "href": "/research/judicial-epistemic-integrity/#para-205"
+        },
+        {
+          "label": "The historical record",
+          "href": "/research/judicial-epistemic-integrity/#the-record"
+        },
+        {
+          "label": "The severability framework",
+          "href": "/research/judicial-epistemic-integrity/#severability"
+        },
+        {
+          "label": "The proposal",
+          "href": "/research/judicial-epistemic-integrity/#proposal"
         }
       ]
     }
