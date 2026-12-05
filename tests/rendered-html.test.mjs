@@ -148,6 +148,50 @@ test("homepage article listings have no duplicate links or slugs", async () => {
   }
 });
 
+function focusCards(html) {
+  const startAt = html.indexOf('id="focus-heading"');
+  const endAt = html.indexOf('id="foi-heading"');
+  assert.ok(startAt >= 0 && endAt > startAt, "Current focus section is present");
+  const block = html.slice(startAt, endAt);
+  const cards = [...block.matchAll(/<(a|div) (?=[^>]*\bclass="[^"]*\bhome-card\b)[^>]*>[\s\S]*?<\/\1>/g)].map((m) => {
+    const html = m[0];
+    const wrapHref = html.match(/^<a[^>]*href="([^"]+)"/)?.[1];
+    const titleHref = html.match(/<strong>\s*<a href="([^"]+)"/)?.[1];
+    const hrefs = [...html.matchAll(/href="([^"]+)"/g)].map((x) => x[1]);
+    const petitions = [...new Set(hrefs.flatMap((href) => {
+      const id = href.match(/petition\.parliament\.uk\/petitions\/(\d+)/)?.[1];
+      return id ? [id] : [];
+    }))];
+    return { html, target: wrapHref || titleHref || hrefs[0], hrefs, petitions };
+  });
+  return { block, cards };
+}
+
+test("homepage focus cards do not share a target or petition", async () => {
+  const html = await (await render()).text();
+  const { block, cards } = focusCards(html);
+
+  assert.ok(cards.length >= 2, "Current focus has more than one card");
+  assertUnique(cards.map((c) => c.target), "focus card target");
+  assertUnique(cards.flatMap((c) => c.petitions), "focus card petition");
+
+  const inquiry = cards.filter((c) => c.petitions.includes("783252") || /uk-complicity/.test(c.target) || /public inquiry into the UK/.test(c.html));
+  assert.equal(inquiry.length, 1, "the Gaza inquiry is one focus card, not two");
+  assert.equal(inquiry[0].target, "/uk-complicity/");
+  assert.ok(inquiry[0].petitions.includes("783252"), "petition 783252 is inside the merged card");
+  assert.ok(inquiry[0].hrefs.includes("https://petition.parliament.uk/petitions/783252"));
+  assert.match(inquiry[0].html, /petition 783252/);
+  assert.ok(inquiry[0].hrefs.includes("/research/dispatches-britains-gaza-secrets-exposed/"));
+  assert.match(inquiry[0].html, /Channel 4 Dispatches/);
+  assert.match(inquiry[0].html, /Britain(?:&apos;|&#x27;|&#39;|'|’)s Gaza Secrets Exposed/);
+  assert.match(inquiry[0].html, /24 September 2026/);
+  assert.match(inquiry[0].html, /reports that Foreign Office assessments found “insufficient information” in most cases/);
+
+  assert.ok(!cards.some((c) => c.target.includes("petitions/783252")), "petition 783252 is not a separate focus card");
+  assert.doesNotMatch(block, /Launch a public inquiry into the UK/);
+  assert.ok(cards.some((c) => c.target === "/research/hamas-deproscription/"), "Hamas deproscription remains a separate case-watch card");
+});
+
 test("server-renders the origins and acknowledgements page", async () => {
   const response = await render("/about");
   assert.equal(response.status, 200);

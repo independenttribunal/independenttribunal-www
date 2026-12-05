@@ -99,3 +99,5 @@ body { margin:0; }
 @media print { .ra-bar { display:none; } }
 .ra-bar.ra-floating { position:fixed; right:16px; bottom:16px; left:auto; transform:none; width:auto; z-index:50; margin:0; max-width:calc(100% - 32px); border-color:var(--it-ink); }
 .ra-bar.ra-floating:not(.ra-active) .ra-opt,.ra-bar.ra-floating:not(.ra-active) .ra-time,.ra-bar.ra-floating:not(.ra-active) .ra-progress { display:none; }
+body:has(.ra-bar.ra-floating) { padding-bottom:5.5rem; scroll-padding-bottom:5.5rem; }
+body:has(.ra-bar.ra-floating.ra-active) { padding-bottom:9rem; scroll-padding-bottom:9rem; }

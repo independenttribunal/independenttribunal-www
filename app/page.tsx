@@ -98,11 +98,12 @@ export default function Home() {
       <section className="shell home-block" aria-labelledby="focus-heading">
         <h2 id="focus-heading" className="home-label">Current focus</h2>
         <div className="home-focus">
-          <a className="home-card home-card--green" href="/uk-complicity/">
+          <div className="home-card home-card--green">
             <small>UK complicity · Gaza</small>
-            <strong>The United Kingdom&apos;s role in Israeli operations in Gaza</strong>
-            <span>Over 113,000 people petitioned Parliament for a public inquiry. On 2 December 2026 the Government replied that one is not necessary. The record continues here.</span>
-          </a>
+            <strong><a href="/uk-complicity/">The United Kingdom&apos;s role in Israeli operations in Gaza</a></strong>
+            <span>Over 113,000 people petitioned Parliament for a public inquiry (<a href="https://petition.parliament.uk/petitions/783252" {...ext}>petition 783252</a>). On 2 December 2026 the Government replied that one is not necessary. The record continues <a href="/uk-complicity/">here</a>.</span>
+            <span>Channel 4 Dispatches&apos; <a href="/research/dispatches-britains-gaza-secrets-exposed/">Britain&apos;s Gaza Secrets Exposed</a> (24 September 2026) reports that Foreign Office assessments found “insufficient information” in most cases.</span>
+          </div>
           <div className="home-weasel">
             <small>Weasel words watch</small>
             <p>December 2023: Israel is “committed to complying” with international humanitarian law. <a href="https://www.inkl.com/news/foreign-office-lawyers-unable-to-conclude-if-israeli-bombing-was-lawful" {...ext}>Source ↗</a></p>
@@ -113,11 +114,6 @@ export default function Home() {
             <small>Case watch · Proscribed Organisations Appeal Commission</small>
             <strong>Hamas deproscription: the legal challenge</strong>
             <span>Application to the Home Secretary in April 2025, refused in July 2025, now on appeal. The case, the law and the arguments on both sides.</span>
-          </a>
-          <a className="home-card" href="https://petition.parliament.uk/petitions/783252" {...ext}>
-            <small>Petition 783252 · over 113,000 signatures</small>
-            <strong>Launch a public inquiry into the UK&apos;s role in Israeli operations in Gaza</strong>
-            <span>Passed 100,000 signatures on 9 November 2026 and will be considered for debate. ↗</span>
           </a>
         </div>
       </section>
