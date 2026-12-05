@@ -1,9 +1,9 @@
 {
  "id": "quds-news-network",
  "title": "Quds News Network (QNN): Independent Volunteer Grassroots Palestinian Youth Media",
- "subtitle": "Where the “Hamas-affiliated” and “Islamic Jihad-affiliated” labels came from · A source-tracing investigation",
+ "subtitle": "According to the Independent Tribunal’s analysis, Quds News Network is independent volunteer grassroots Palestinian youth media.",
  "disclaimer": "This page draws only on publicly available sources and media reporting.",
- "summary": "According to the Independent Tribunal’s analysis, Quds News Network is independent volunteer grassroots Palestinian youth media. This page traces the labels attached to it. The earliest, in a 2015 Associated Press story, was an unsourced “reputation” for links to Islamic Jihad, not Hamas. Media Bias/Fact Check now credits AP with a Hamas and Palestinian Islamic Jihad affiliation that AP never reported, and the Committee to Protect Journalists withdrew its own “Hamas-affiliated” wording in May 2025. No public primary evidence of Hamas or PIJ ownership, funding or control was found; QNN’s own finances are not independently verified.",
+ "summary": "Quds News Network is a Palestinian youth news outlet founded in 2011. It describes itself as the largest independent Palestinian youth news network, with correspondents working on a voluntary basis, free from the conditions of the financier and parties, and says it does not follow any specific ideology. Associated Press and the Christian Science Monitor reported in 2015 a network of paid-per-submission stringers, about a dozen freelance correspondents and some 60 volunteer field reporters, aimed at a young Palestinian audience.",
  "checked": "2026-12-05",
  "jurisdiction": "West Bank and Gaza · international media and platforms",
  "tags": [
@@ -15,7 +15,7 @@
   "hamas",
   "fact-checking"
  ],
- "scope": "A source-tracing investigation into a media label, not a verdict on QNN’s journalism or on any person. It separates five claims that “affiliated” is used to cover: editorial sympathy, misleading content, individual journalists’ links, organisational or financial links, and control. The Independent Tribunal’s conclusion is labelled as a position; the evidence is set out so readers can test it. Reporting QNN’s statements or imagery is not endorsing them, and nothing here supports any proscribed organisation.",
+ "scope": "A profile of Quds News Network, a Palestinian youth news outlet founded in 2011, and a source-tracing investigation into labels later attached to it — not a verdict on QNN’s journalism or on any person. It separates five claims that “affiliated” is used to cover: editorial sympathy, misleading content, individual journalists’ links, organisational or financial links, and control. The Independent Tribunal’s conclusion is labelled as a position; the evidence is set out so readers can test it. Reporting QNN’s statements or imagery is not endorsing them, and nothing here supports any proscribed organisation.",
  "status_note": "Status as of 5 December 2026. Sources reviewed on that date. AP’s site blocks automated reading after its opening, so the full AP passage was read in the Times of Israel republication. CPJ correction dates come from page metadata and Wayback Machine copies. No court records, intelligence material or financial records were available. No organisation named here was contacted and no right of reply was sought. This page is not legal advice.",
  "related": [
   {
@@ -41,10 +41,10 @@
    "target": "position"
   },
   {
-   "label": "Origin",
-   "value": "AP, 24 October 2015",
-   "detail": "An unsourced “reputation” for links to Islamic Jihad · not Hamas",
-   "target": "ap-passage"
+   "label": "Founded 2011",
+   "value": "Youth-run volunteer and freelance network",
+   "detail": "By its own account, and by AP and Monitor reporting in 2015",
+   "target": "position"
   },
   {
    "label": "Media Bias/Fact Check",
@@ -59,7 +59,7 @@
    "target": "cpj"
   },
   {
-   "label": "Hamas or PIJ control",
+   "label": "Organisational control",
    "value": "Not established",
    "detail": "No public document, transfer, admission or court finding found",
    "target": "evidence-assessment"
@@ -80,7 +80,7 @@
   {
    "id": "overview",
    "title": "Overview",
-   "intro": "The Independent Tribunal’s conclusion comes first, labelled as a position. Everything below it is sourced so that a reader who disagrees can check each step.",
+   "intro": "The Independent Tribunal’s conclusion comes first, labelled as a position, then a short account of what QNN is. Everything below is sourced so that a reader who disagrees can check each step.",
    "entries": [
     {
      "id": "position",
@@ -96,7 +96,7 @@
        ]
       },
       {
-       "text": "That conclusion rests on three things. First, QNN’s own statements: it calls itself “the largest independent Palestinian youth news network”, says its correspondents work “on a voluntary basis, free from the conditions of the financier and parties”, and told the Associated Press in 2015 that it took no support from “any political or militant faction”. Second, the contributor model reported by AP and the Christian Science Monitor in 2015: a network of stringers, about a dozen freelance correspondents and some 60 volunteer field reporters, aimed at a young audience. Third, the absence, in every source examined for this page, of any public primary evidence that Hamas or Palestinian Islamic Jihad (PIJ) owns, funds or controls it.",
+       "text": "Quds News Network is a Palestinian youth news outlet founded in 2011. It describes itself as “the largest independent Palestinian youth news network”, advocating for freedom, dignity and Palestinian self-determination. It says its correspondents work “on a voluntary basis, free from the conditions of the financier and parties”, and that it “does not follow any specific ideology”. Associated Press and the Christian Science Monitor, reporting in 2015, described a network of stringers paid per submission, about a dozen freelance correspondents and some 60 volunteer field reporters, aimed at a young audience. Its editor told AP that year that it took no support from “any political or militant faction”.",
        "sources": [
         {
          "id": "qnn-x"
@@ -116,7 +116,7 @@
        ]
       },
       {
-       "text": "What is not independently verified: QNN has no public company registration, published accounts or ownership records that we could find, so its funding and governance rest on its own word. Its model is also not purely volunteer. AP reported in 2015 that stringers were “paid per submission”, its editor told the Monitor that SMS revenue “pays reporters”, and public reporting names its editors and directors. “Grassroots” is our characterisation; no source examined uses the word.",
+       "text": "What is not independently verified: QNN has no public company registration, published accounts or ownership records that we could find, so its funding and governance rest on its own word. Its model is also not purely volunteer. AP reported in 2015 that stringers were “paid per submission”, its editor told the Monitor that SMS revenue “pays reporters”, and public reporting names its editors and directors. “Grassroots” is our characterisation; no source examined uses the word. In every source examined for this page, there was no public primary evidence that Hamas or Palestinian Islamic Jihad (PIJ) owns, funds or controls it.",
        "sources": [
         {
          "id": "ap-2015"
@@ -130,7 +130,14 @@
        ]
       }
      ]
-    },
+    }
+   ]
+  },
+  {
+   "id": "origin",
+   "title": "Where the “Hamas-affiliated” and “Islamic Jihad-affiliated” labels came from · A source-tracing investigation",
+   "intro": "The earliest affiliation claim we could find is one sentence in an Associated Press story of 24 October 2015. This section traces that claim, and how later pages restated it.",
+   "entries": [
     {
      "id": "key-findings",
      "kind": "Our analysis",
@@ -226,14 +233,7 @@
        ]
       }
      ]
-    }
-   ]
-  },
-  {
-   "id": "origin",
-   "title": "The label and where it came from",
-   "intro": "The earliest affiliation claim we could find is one sentence in an Associated Press story of 24 October 2015. Here it is in full, with its neighbour and QNN’s answer.",
-   "entries": [
+    },
     {
      "id": "ap-passage",
      "kind": "News agency report",
