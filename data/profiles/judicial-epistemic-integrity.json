@@ -217,7 +217,7 @@
               "quote": true
             },
             {
-              "text": "The words “operating transparently in the open” are in paragraph 205. Strictly, the sentence describes the kind of group Palestine Action claimed to be. But it uses the suffragettes as the model of such a group, so it presents them as having operated transparently in the open. Palestine Action had described itself as following “in the footsteps of the suffragettes”, and its co-founder said she was “inspired by the long tradition of direct action in this country: from suffragettes to anti-apartheid activists to Iraq war activists”.",
+              "text": "The words “operating transparently in the open” are in paragraph 205. Strictly, the sentence describes the kind of group Palestine Action claimed to be. But it uses the suffragettes as the model of such a group, so it presents them as having operated transparently in the open. The court had summarised Palestine Action’s case as that it “follows in the footsteps of the suffragettes”, and its co-founder had said she was “inspired by the long tradition of direct action in this country: from suffragettes to anti-apartheid activists to Iraq war activists”.",
               "sources": [
                 {
                   "id": "ammori-ca",
@@ -233,7 +233,16 @@
           "kind": "Judgment (Court of Appeal), quoting the House of Lords",
           "paragraphs": [
             {
-              "text": "The court measured Palestine Action against Lord Hoffmann’s description of civil disobedience in R v Jones (Margaret), which names the suffragettes as the example: “civil disobedience on conscientious grounds has a long and honourable history in this country. People who break the law to affirm their belief in the injustice of a law or government action are sometimes vindicated by history. The suffragettes are an example which comes immediately to mind. … The protesters behave with a sense of proportion and do not cause excessive damage or inconvenience. And they vouch the sincerity of their beliefs by accepting the penalties imposed by the law.”",
+              "text": "The court measured Palestine Action against Lord Hoffmann’s description of civil disobedience in R v Jones (Margaret), which names the suffragettes as the example.",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[145]"
+                }
+              ]
+            },
+            {
+              "text": "“… civil disobedience on conscientious grounds has a long and honourable history in this country. People who break the law to affirm their belief in the injustice of a law or government action are sometimes vindicated by history. The suffragettes are an example which comes immediately to mind. … The protesters behave with a sense of proportion and do not cause excessive damage or inconvenience. And they vouch the sincerity of their beliefs by accepting the penalties imposed by the law.”",
               "sources": [
                 {
                   "id": "ammori-ca",
@@ -244,7 +253,16 @@
               "quote": true
             },
             {
-              "text": "The court also relied on Leggatt LJ in Cuadrilla: “The public nature of the act – in contrast to the actions of other-law-breakers who generally seek to avoid detection – is a demonstration of the protester’s sincerity and willingness to accept the legal consequences of their actions.”",
+              "text": "The court also relied on Leggatt LJ in Cuadrilla.",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[146]"
+                }
+              ]
+            },
+            {
+              "text": "“The public nature of the act – in contrast to the actions of other-law-breakers who generally seek to avoid detection – is a demonstration of the protester’s sincerity and willingness to accept the legal consequences of their actions.”",
               "sources": [
                 {
                   "id": "ammori-ca",
@@ -324,7 +342,16 @@
           "kind": "Primary historical source (autobiography, 1914)",
           "paragraphs": [
             {
-              "text": "Emmeline Pankhurst dated the real start of militancy to February 1913: “militancy in the sense of continued, destructive, guerilla warfare against the Government through injury to private property. … Now we indeed lighted the torch, and we did it with the absolute conviction that no other course was open to us.”",
+              "text": "Emmeline Pankhurst dated the real start of militancy to February 1913.",
+              "sources": [
+                {
+                  "id": "pankhurst",
+                  "locator": "pp. 279–280"
+                }
+              ]
+            },
+            {
+              "text": "“… militancy in the sense of continued, destructive, guerilla warfare against the Government through injury to private property. … Now we indeed lighted the torch, and we did it with the absolute conviction that no other course was open to us.”",
               "sources": [
                 {
                   "id": "pankhurst",
@@ -352,7 +379,15 @@
           "kind": "Historical record",
           "paragraphs": [
             {
-              "text": "A No 10 Guest Historian article by Elizabeth Crawford, hosted on the government’s History of government blog, says: “In 1913 the militants began a concerted arson campaign, which included setting fire to residential houses, golf courses, schools and even churches. The bombing of David Lloyd George’s house was part of this campaign.”",
+              "text": "A No 10 Guest Historian article by Elizabeth Crawford, hosted on the government’s History of government blog, says:",
+              "sources": [
+                {
+                  "id": "gov-blog"
+                }
+              ]
+            },
+            {
+              "text": "“In 1913 the militants began a concerted arson campaign, which included setting fire to residential houses, golf courses, schools and even churches. The bombing of David Lloyd George’s house was part of this campaign.”",
               "sources": [
                 {
                   "id": "gov-blog"
@@ -473,15 +508,14 @@
               "evidence": "checked"
             },
             {
-              "text": "In her own account she “publicly accepted responsibility for all militant acts done in the past, and even for what had been done at Walton.”",
+              "text": "In her own account, she made a speech the day after the explosion “in which I publicly accepted responsibility for all militant acts done in the past, and even for what had been done at Walton.”",
               "sources": [
                 {
                   "id": "pankhurst",
                   "locator": "p. 283"
                 }
               ],
-              "evidence": "checked",
-              "quote": true
+              "evidence": "checked"
             },
             {
               "text": "The historian adds that her claim “reduced pressure on the Home Office to bring the real culprits to trial”. The leader acted openly, while the people who carried out the bombing were never identified.",
