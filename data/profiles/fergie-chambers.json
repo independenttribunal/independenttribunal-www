@@ -1,9 +1,9 @@
 {
   "id": "fergie-chambers",
   "title": "James “Fergie” Chambers",
-  "subtitle": "American activist, donor and Cox family heir · Extradition proceedings ongoing",
+  "subtitle": "American activist, donor and Cox family heir · Extradition proceedings ongoing · Case record and legal analysis",
   "disclaimer": "This page draws only on publicly available sources and media reporting.",
-  "summary": "An individual profile and case record for James Cox Chambers Jr., known as Fergie Chambers: a self-described Marxist-Leninist who, as reported, sold his Cox Enterprises stake in 2023 for at least $250 million and funded left-wing, anti-imperialist and Palestinian causes. He was arrested in Ibiza on 10 July 2026 on a United States extradition request, and released on conditional bail by Spain’s Audiencia Nacional on 20 November 2026 after the US acknowledged substantial translation errors in its supporting documents. He denies wrongdoing and calls the case political persecution. Defending someone’s fundamental rights does not require endorsing their political beliefs.",
+  "summary": "An individual profile and case record for James Cox Chambers Jr., known as Fergie Chambers: a self-described Marxist-Leninist who, as reported, sold his Cox Enterprises stake in 2023 for at least $250 million and funded left-wing, anti-imperialist and Palestinian causes. He was arrested in Ibiza on 10 July 2026 on a United States extradition request and held for 133 days, until Spain’s Audiencia Nacional released him on conditional bail on 20 November 2026 after the US acknowledged substantial errors in the Spanish translation of its supporting documents. He denies wrongdoing and calls the case political persecution. Independent Tribunal supports him and believes he is innocent; the legal framework, the translation evidence and the case against him are set out so readers can judge for themselves.",
   "checked": "2026-12-05",
   "jurisdiction": "Spain · United States · Ireland",
   "tags": [
@@ -14,8 +14,8 @@
     "political-persecution",
     "due-process"
   ],
-  "scope": "A public-record profile and case record, not a verdict and not a court. It reports what the US authorities allege, what Chambers and his lawyers say, and what Spanish judges have decided so far. An allegation is not a charge, a charge is not a conviction, and nothing here finds that Chambers is, or is not, guilty of anything. Reporting his political statements is not endorsing them.",
-  "status_note": "Sources reviewed on 5 December 2026. The US criminal complaint is sealed, and the Interpol notice, the FBI affidavit, its Spanish translation and the Spanish court orders have not been inspected here: those parts rely on published reporting. Reuters’ site refuses automated reading, so its 20 November report was checked against the identical Reuters wire text republished by syndication partners. No right of reply has been sought from Chambers, his lawyers or the US Department of Justice. This page is not legal advice.",
+  "scope": "A public-record profile and case record, not a verdict and not a court. It reports what the US authorities allege, what Chambers and his lawyers say, and what Spanish judges have decided so far, and it sets out Independent Tribunal’s own position in a clearly labelled section. An allegation is not a charge, a charge is not a conviction, and no court has found that Chambers is, or is not, guilty of anything. Reporting his political statements is not endorsing them.",
+  "status_note": "Status as of 5 December 2026. Sources reviewed on that date. The US criminal complaint is sealed, and the Interpol notice, the FBI affidavit, its Spanish translation and the Spanish court orders have not been inspected here: those parts rely on published reporting (see the evidence register). Legislation, the treaty texts and STC 32/2003 were read in the original. Reuters’ site refuses automated reading, so its 20 November report was checked against the identical wire text republished by syndication partners. No right of reply has been sought. This page is not legal advice.",
   "research_links": [
     {
       "id": "palestine-action",
@@ -34,6 +34,10 @@
     {
       "id": "criminal-appeals-england-wales",
       "title": "Criminal appeals in England and Wales"
+    },
+    {
+      "id": "craig-murray",
+      "title": "Craig Murray"
     }
   ],
   "highlights": [
@@ -50,6 +54,12 @@
       "target": "arrest"
     },
     {
+      "label": "Custody",
+      "value": "133 days",
+      "detail": "10 July to 20 November 2026",
+      "target": "detention"
+    },
+    {
       "label": "Reported US charges",
       "value": "Money laundering, riot, conspiracy to riot",
       "detail": "Per the Interpol notice seen by El País · the Hamas allegation is not one of them",
@@ -60,6 +70,12 @@
       "value": "US admits “substantial” errors",
       "detail": "Called “inadvertent” by the US · bad faith alleged by the defence",
       "target": "translation"
+    },
+    {
+      "label": "Independent Tribunal",
+      "value": "Supports Chambers",
+      "detail": "Believes he is innocent; calls for refusal or asylum",
+      "target": "position"
     }
   ],
   "sections": [
@@ -139,6 +155,58 @@
               "sources": [
                 {
                   "id": "editorial"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "position",
+      "title": "The Independent Tribunal’s position",
+      "intro": "This section is advocacy and is labelled as such. The sections that follow report the facts, including the case against him, so readers who disagree can check them.",
+      "entries": [
+        {
+          "id": "position-text",
+          "kind": "Independent Tribunal position",
+          "title": "We support Fergie Chambers",
+          "paragraphs": [
+            {
+              "text": "Independent Tribunal supports James “Fergie” Chambers. It believes he is innocent of the charges of money laundering, riot and conspiracy to riot on which the United States seeks him, and it sees the extradition request as politically driven: an attempt to punish a US citizen for funding humanitarian aid in Gaza, Palestinian solidarity and protest against an Israeli weapons maker, and for saying things the US government does not like.",
+              "sources": [
+                {
+                  "id": "editorial"
+                }
+              ]
+            },
+            {
+              "text": "Independent Tribunal calls on Spain to refuse the extradition, as Ley 4/1985 and the treaty allow, or to grant him asylum. A request that reached a Spanish court with “fires” and “detonated” in it, words the US now admits were substantial errors, should not be the basis for sending anyone to face charges carrying a combined maximum reported as up to 30 years in prison.",
+              "sources": [
+                {
+                  "id": "ley-4-1985",
+                  "locator": "Arts. 5.1, 6"
+                },
+                {
+                  "id": "ley-12-2009",
+                  "locator": "Art. 19.2"
+                },
+                {
+                  "id": "guardian-2026-11-18"
+                },
+                {
+                  "id": "elpais-2026-08-16"
+                }
+              ]
+            },
+            {
+              "text": "This is a position, not a finding. No court has ruled on the charges, the US calls the errors inadvertent, and the Spanish prosecutor supports extradition. Supporting his rights does not mean endorsing everything he has said: his post of a week after 7 October 2023 is quoted in full below. Defending someone’s fundamental rights does not require endorsing their political beliefs.",
+              "sources": [
+                {
+                  "id": "guardian-2026-11-18"
+                },
+                {
+                  "id": "elmundo-2026-11-20"
                 }
               ]
             }
@@ -352,7 +420,8 @@
             }
           ]
         }
-      ]
+      ],
+      "collapsed": true
     },
     {
       "id": "documentary",
@@ -424,7 +493,7 @@
               ],
               [
                 "Defence counsel",
-                "Baltasar Garzón (leading) and Aitor Martínez; Ciarán Mulholland in Ireland"
+                "Baltasar Garzón (leading), Aitor Martínez and Josep Riba in Spain; Barry Pollack (US lawyer, per Craig Murray); Ciarán Mulholland in Ireland"
               ],
               [
                 "Reported charges",
@@ -432,7 +501,7 @@
               ],
               [
                 "Basis in the US",
-                "A sealed criminal complaint filed in New Hampshire, based on one FBI agent’s affidavit; no indictment, as reported"
+                "A sealed criminal complaint filed in New Hampshire, supported by one FBI agent’s affidavit; no indictment, as reported"
               ],
               [
                 "Hamas allegation",
@@ -455,8 +524,12 @@
                 "20 November 2026, over the prosecutor’s objection"
               ],
               [
+                "Time in custody",
+                "133 days, 10 July to 20 November 2026"
+              ],
+              [
                 "Asylum",
-                "Applied from prison; pending as reported on 1 December 2026"
+                "Applied from prison; pending as reported on 1 December 2026. Suspends execution of any extradition (Ley 12/2009, art. 19.2)"
               ],
               [
                 "Final decision",
@@ -485,6 +558,12 @@
                 },
                 {
                   "id": "national-2026-12-01"
+                },
+                {
+                  "id": "murray-2026-11-15"
+                },
+                {
+                  "id": "ley-12-2009"
                 }
               ],
               "evidence": "supported"
@@ -532,7 +611,7 @@
               "evidence": "reported_documentary"
             },
             {
-              "text": "As reported, the money-laundering charge concerns $7.5 million he wired from a US bank account to Tunisia, which the US alleges was used to support Hamas. The riot and conspiracy-to-riot charges relate to late-2023 protests against Elbit Systems sites in New England; The Guardian reports they concern allegations that he helped fund protesters’ legal fees. The charges were filed under seal in New Hampshire, and The Guardian reports there is no indictment: the request rests on the affidavit of a single FBI agent.",
+              "text": "As reported, the money-laundering charge concerns about $7.5 million he wired from a US bank account to Tunisia, which the US alleges was used to support Hamas; Craig Murray, who attended the hearing, describes it as $7.2–7.5 million sent in ten payments between March 2024 and April 2025. The riot and conspiracy-to-riot charges relate to late-2023 protests against Elbit Systems sites in New England; The Guardian reports they concern allegations that he helped fund protesters’ legal fees. The charges were filed under seal in New Hampshire, and the request rests on a criminal complaint supported by the affidavit of a single FBI agent rather than a grand-jury indictment.",
               "sources": [
                 {
                   "id": "guardian-2026-09-22"
@@ -542,9 +621,29 @@
                 },
                 {
                   "id": "guardian-2026-11-25"
+                },
+                {
+                  "id": "murray-2026-11-15"
                 }
               ],
               "evidence": "reported_documentary"
+            },
+            {
+              "text": "A complaint is not a lesser kind of charge for extradition purposes. The US Justice Manual lists “certified copies of the arrest warrant and complaint or indictment” among the usual supporting documents, so the absence of an indictment does not by itself make the request invalid. What the treaty does require, for a person not yet convicted, is “a warrant of arrest issued by a judge or other judicial officer” (see the legal framework below). Murray reports that the request says an indictment will be sought only if Spain surrenders Chambers, and that the defence argued no judicial warrant was supplied; the prosecutor replied that the issuing authority counted as a “judicial authority”. Those are accounts of the hearing, not documents seen here.",
+              "sources": [
+                {
+                  "id": "doj-jm-9-15",
+                  "locator": "JM 9-15.240"
+                },
+                {
+                  "id": "treaty-integrated",
+                  "locator": "Art. X(D)"
+                },
+                {
+                  "id": "murray-2026-11-15"
+                }
+              ],
+              "evidence": "supported"
             },
             {
               "text": "The distinction matters. The formal charges, as reported, are money laundering, riot and conspiracy to riot. Support for Hamas is an allegation attached to them in reporting and in the notice; no terrorism charge has been reported. Without the charging documents the two should not be treated as interchangeable.",
@@ -587,7 +686,7 @@
           "title": "His denial and the defence case",
           "paragraphs": [
             {
-              "text": "Chambers denies wrongdoing. On his release he called the accusations “baseless” and politically motivated. His lawyers, led by the former Audiencia Nacional judge Baltasar Garzón with Aitor Martínez, say the request is political persecution for his support of Palestine, which would make it unlawful under Spanish law. Garzón said the government’s September decision “sets a dangerous precedent regarding the defense of the Palestinian cause”.",
+              "text": "Chambers denies wrongdoing. On his release he called the accusations “baseless” and politically motivated. His lawyers, led by the former Audiencia Nacional judge Baltasar Garzón with Aitor Martínez and Josep Riba, say the request is political persecution for his support of Palestine and that Spain should refuse it on that ground. Garzón said the government’s September decision “sets a dangerous precedent regarding the defense of the Palestinian cause”.",
               "sources": [
                 {
                   "id": "reuters-2026-11-20"
@@ -600,6 +699,9 @@
                 },
                 {
                   "id": "elpais-2026-08-16"
+                },
+                {
+                  "id": "murray-2026-11-15"
                 }
               ],
               "evidence": "signed"
@@ -648,13 +750,57 @@
           ]
         },
         {
+          "id": "hearing-account",
+          "kind": "Court observation and commentary",
+          "title": "The 13 November hearing, as Craig Murray saw it",
+          "date": "2026-11-13",
+          "paragraphs": [
+            {
+              "text": "Craig Murray, the former British ambassador (see his Independent Tribunal profile), attended the hearing and published an account on 15 November. It is court observation and commentary by a supporter of Chambers, not a court record. He reports that no one from the US Justice Department, the FBI or the US embassy attended; that Josep Riba opened for the defence, arguing the request was incompatible with the European Convention on Human Rights; and that the court allowed Chambers to testify on whether the request was “manifestly ill-founded” and politically motivated, but not on guilt.",
+              "sources": [
+                {
+                  "id": "murray-2026-11-15"
+                }
+              ],
+              "evidence": "asserted"
+            },
+            {
+              "text": "According to Murray, Chambers testified that he did pay protesters’ bail; that he never set or saw any fire; that his donations were checked against US Treasury (OFAC) sanctions lists; that over $4 million of the Tunisia transfers went to Club Africain; that a visit to the Iranian embassy was only to obtain a visa; and that he gave $20,000 to the Alliance for Global Justice. A defence forensic accountant said he found no illegal or suspicious transactions. The prosecutor, Juan Hernández Villalba, supported extradition, matched the request to the Spanish offences of public disorder and terrorist financing, and argued that the issuing US authority counted as a judicial authority.",
+              "sources": [
+                {
+                  "id": "murray-2026-11-15"
+                }
+              ],
+              "evidence": "asserted"
+            },
+            {
+              "text": "Murray’s own conclusions, which are his and are contested: that the request lacks a judge-issued warrant as Article X(D) of the treaty requires; and that the inserted “fires” and “detonate” matter because the 1988 supplementary treaty takes incendiary and explosive offences outside the political-offence exception. He also writes that protesters tried over the New Hampshire actions were acquitted of felonies and given six-month sentences for a misdemeanour; El País reported 60-day sentences for others at the protests, and Independent Tribunal has not resolved the difference.",
+              "sources": [
+                {
+                  "id": "murray-2026-11-15"
+                },
+                {
+                  "id": "treaty-1988"
+                },
+                {
+                  "id": "elpais-2026-08-16"
+                }
+              ],
+              "evidence": "asserted"
+            }
+          ]
+        },
+        {
           "id": "bail-history",
           "kind": "Ruling as reported",
           "title": "Bail refused, then granted",
           "paragraphs": [
             {
-              "text": "Spanish judges refused bail three times. At the first hearing, about six days after the government’s decision, the Audiencia Nacional refused release on the ground that his wealth increased the risk of flight, as El País and The Guardian report.",
+              "text": "Spanish judges refused bail three times. By 22 September his lawyer said earlier release requests had been denied and a third was pending. At the first Audiencia Nacional hearing, about six days after the government’s decision, release was refused on the ground that his wealth increased the risk of flight, and The Guardian reported in October that a judge had again refused provisional release earlier that month. The dates of the individual orders have not been published.",
               "sources": [
+                {
+                  "id": "guardian-2026-09-22"
+                },
                 {
                   "id": "elpais-2026-10-23"
                 },
@@ -693,14 +839,28 @@
           "title": "The asylum application",
           "paragraphs": [
             {
-              "text": "Chambers applied for political asylum in Spain from prison. As his lawyers explain it and the reporting repeats, he cannot be extradited while the application is pending, nor if asylum is granted. After the 29 November 2026 general election, which The National reports was won by right-wing parties, campaigners including Palestine Action co-founder Huda Ammori urged the outgoing Sánchez government to grant him asylum. As of 1 December no decision had been reported.",
+              "text": "Chambers applied for international protection (asylum) in Spain from prison. The legal effect is set by statute, not only by his lawyers’ account: under article 19.2 of Ley 12/2009, an application “suspenderá, hasta la decisión definitiva, la ejecución del fallo de cualquier proceso de extradición de la persona interesada que se halle pendiente” (will suspend, until the final decision, the execution of the ruling in any pending extradition process). It suspends the carrying out of an extradition, not the court proceedings themselves, which have continued. The exceptions in article 19.3 cover surrender under a European Arrest Warrant and transfer to international criminal courts, neither of which applies here. If asylum is granted, article 4.8 of Ley 4/1985 bars extradition outright.",
               "sources": [
+                {
+                  "id": "ley-12-2009",
+                  "locator": "Art. 19.2–19.3"
+                },
+                {
+                  "id": "ley-4-1985",
+                  "locator": "Art. 4.8"
+                },
                 {
                   "id": "guardian-2026-09-22"
                 },
                 {
                   "id": "guardian-2026-11-07"
-                },
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "After the 29 November 2026 general election, which The National reports was won by right-wing parties, campaigners including Palestine Action co-founder Huda Ammori urged the outgoing Sánchez government to grant him asylum. As of 1 December no decision had been reported.",
+              "sources": [
                 {
                   "id": "national-2026-12-01"
                 }
@@ -712,14 +872,197 @@
       ]
     },
     {
-      "id": "procedural-concerns",
-      "title": "Documented procedural concerns",
-      "intro": "Points in the proceedings that the reporting documents and that bear on fairness. What is acknowledged, by whom, is kept separate from what is alleged.",
+      "id": "legal-framework",
+      "title": "Legal framework",
+      "intro": "The rules that govern the case, read from the primary texts. Spanish quotations are from the official consolidated texts; English renderings are Independent Tribunal’s working translations. How each rule applies to Chambers is analysis, and some of it is uncertain.",
+      "entries": [
+        {
+          "id": "lep",
+          "kind": "Legislation",
+          "citation": "Ley 4/1985, de 21 de marzo, de Extradición Pasiva (BOE-A-1985-4816)",
+          "title": "Spain’s Passive Extradition Act",
+          "paragraphs": [
+            {
+              "text": "Article 1: the Act governs extradition “excepto en lo expresamente previsto en los Tratados en los que España sea parte” (except where treaties to which Spain is party expressly provide otherwise), so the US–Spain treaty takes precedence where it speaks. Article 2 requires double criminality: the conduct must carry at least one year’s imprisonment under both Spanish law and the requesting state’s law. Article 3.3: where the offence was committed outside the requesting state, extradition “podrá ser denegada” (may be refused) if Spanish law would not allow prosecution of a similar offence committed outside Spain.",
+              "sources": [
+                {
+                  "id": "ley-4-1985",
+                  "locator": "Arts. 1–3"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "Article 4 lists cases where extradition “no se concederá” (shall not be granted). 4.1: “delitos de carácter político, no considerándose como tales los actos de terrorismo” (offences of a political character, acts of terrorism not counting as such). 4.2 includes offences “cometidos a través de los medios de comunicación social en el ejercicio de la libertad de expresión” (committed through the media in the exercise of freedom of expression). 4.8: where the person “le hubiere sido reconocida la condición de asilado” (has been recognised as an asylee).",
+              "sources": [
+                {
+                  "id": "ley-4-1985",
+                  "locator": "Art. 4"
+                }
+              ],
+              "evidence": "checked",
+              "quote": true
+            },
+            {
+              "text": "Article 5.1 is discretionary: “Asimismo podrá denegarse la extradición: 1.º Si se tuvieran razones fundadas para creer que la solicitud de extradición, motivada por un delito de naturaleza común, se ha presentado con el fin de perseguir o castigar a una persona por consideraciones de raza, religión, nacionalidad u opiniones políticas…” (Extradition may also be refused if there are well-founded reasons to believe that a request for an ordinary offence was made to persecute or punish a person on grounds of race, religion, nationality or political opinions.) “Podrá” means may: a finding of political motivation permits refusal; under this article it does not compel it.",
+              "sources": [
+                {
+                  "id": "ley-4-1985",
+                  "locator": "Art. 5.1"
+                }
+              ],
+              "evidence": "checked",
+              "quote": true
+            },
+            {
+              "text": "Article 6 divides power between court and government: “Si la resolución firme del Tribunal denegare la extradición, dicha resolución, será definitiva y no podrá concederse aquélla” (a final court refusal is definitive and extradition cannot then be granted), while a court decision that extradition is lawful “no será vinculante para el Gobierno, que podrá denegarla” (does not bind the government, which may refuse it) on grounds of reciprocity, security, public order or Spain’s other essential interests. No appeal lies against the government’s decision.",
+              "sources": [
+                {
+                  "id": "ley-4-1985",
+                  "locator": "Art. 6"
+                }
+              ],
+              "evidence": "checked",
+              "quote": true
+            },
+            {
+              "text": "The procedure, in order: the government first decides whether the request should continue in the courts (article 9.3–9.4), which is what the Council of Ministers did on 22 September. Article 7 requires the request to include the warrant or equivalent decision with a summary of the facts, the legal texts and penalties, and (7.2) “una traducción oficial al español” (an official translation into Spanish). Article 8.3 lets the judge release the person on conditions such as reporting periodically and surrendering a passport, the conditions later imposed on Chambers. At the hearing (article 14.2) evidence is admitted only on the conditions set by the treaty or the Act, not on guilt. Article 15: the court rules by reasoned order within three days of the hearing, also deciding on any money or objects seized, and the only appeal is súplica to the full Criminal Chamber of the Audiencia Nacional. Article 18: if the court approves, the government decides on surrender. Article 19.1: on surrender, documents, effects and money are handed over with the person.",
+              "sources": [
+                {
+                  "id": "ley-4-1985",
+                  "locator": "Arts. 7–9, 14, 15, 18, 19"
+                },
+                {
+                  "id": "abc-2026-11-20"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "Why this matters here: the page previously said political persecution would make the request unlawful. The more precise position is that a political offence is excluded (article 4.1, and article 13.3 of the Constitution), while a politically motivated request for an ordinary offence is a ground on which the court or government may refuse (article 5.1). Whether the 19 November pause or the timetable in article 15 has been affected by the translation issue is not yet known. The phone handed to the FBI in October raises the question whether it was surrendered before any decision under articles 15 and 19.",
+              "sources": [
+                {
+                  "id": "ley-4-1985",
+                  "locator": "Arts. 4, 5, 15, 19"
+                },
+                {
+                  "id": "constitution-es",
+                  "locator": "Art. 13.3"
+                },
+                {
+                  "id": "guardian-2026-10-25"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "constitution",
+          "kind": "Constitution",
+          "citation": "Constitución Española, arts. 13.3, 17 and 24",
+          "title": "The Spanish Constitution",
+          "paragraphs": [
+            {
+              "text": "Article 13.3: “La extradición sólo se concederá en cumplimiento de un tratado o de la ley, atendiendo al principio de reciprocidad. Quedan excluidos de la extradición los delitos políticos, no considerándose como tales los actos de terrorismo.” (Extradition is granted only under a treaty or the law, on the principle of reciprocity. Political offences are excluded, acts of terrorism not counting as such.) Article 17 guarantees liberty. Article 24.1 guarantees effective judicial protection “sin que, en ningún caso, pueda producirse indefensión” (without, in any case, the person being left defenceless); article 24.2 guarantees the rights to a defence, to be informed of the accusation, to use relevant evidence, to a process with all guarantees, and to the presumption of innocence. Article 24 is the basis of STC 32/2003 (below).",
+              "sources": [
+                {
+                  "id": "constitution-es",
+                  "locator": "Arts. 13.3, 17, 24"
+                }
+              ],
+              "evidence": "checked",
+              "quote": true
+            }
+          ]
+        },
+        {
+          "id": "treaty",
+          "kind": "Treaty",
+          "citation": "US–Spain Extradition Treaty of 29 May 1970, as amended in 1975, 1988 and 1996 and applied with the 2003 US–EU Extradition Agreement (integrated text in force 1 February 2010)",
+          "title": "The US–Spain extradition treaty",
+          "paragraphs": [
+            {
+              "text": "Political offences: Article V(A)(4) says extradition “shall not be granted” when the offence “is regarded by the requested Party as an offense of a political character, or that Party has substantial grounds for believing that the request for extradition has been made for the purpose of trying or punishing a person for an offense of the above mentioned character”, adding that “the authorities of the Government on which the requisition is made shall decide”. The 1988 Second Supplementary Treaty narrowed the exception: offences including “illegal use of explosives, automatic weapons, and incendiary or destructive devices or substances”, and conspiracy to commit them, cannot be treated as political, nor can offences covered by a multilateral treaty obligation to extradite or prosecute.",
+              "sources": [
+                {
+                  "id": "treaty-integrated",
+                  "locator": "Art. V"
+                },
+                {
+                  "id": "treaty-1988",
+                  "locator": "Art. 4 and analysis"
+                }
+              ],
+              "evidence": "checked",
+              "quote": true
+            },
+            {
+              "text": "Double criminality: since 1988 the treaty covers conduct punishable in both states by more than one year’s imprisonment, including conspiracy and participation. Documents: under the integrated Article X(D), a request for an unconvicted person “must also be accompanied by a warrant of arrest issued by a judge or other judicial officer of the requesting Party and such information as would justify the committal for trial of the person if the offense had been committed in the requested State”, and Spain “may refuse the extradition request if an examination of the case in question shows that the warrant is manifestly ill-founded”. Speciality: Article XIII provides that an extradited person “shall not be detained, tried or punished in the territory of the requesting Party for an offense other than that for which extradition has been granted”, with limited exceptions.",
+              "sources": [
+                {
+                  "id": "treaty-1988",
+                  "locator": "Art. 2 and analysis"
+                },
+                {
+                  "id": "treaty-integrated",
+                  "locator": "Arts. X, XIII"
+                },
+                {
+                  "id": "doj-jm-9-15",
+                  "locator": "JM 9-15.500"
+                }
+              ],
+              "evidence": "checked",
+              "quote": true
+            },
+            {
+              "text": "Relevance and uncertainty: the explosive and incendiary carve-out explains why the inserted “fires” and “detonated” matter; if the conduct were described accurately as smoke canisters and property damage, the political-offence argument would face fewer obstacles. Whether the warrant supplied meets Article X(D) is contested (see the hearing account). Speciality would limit any later US prosecution to the offences for which Spain grants extradition, which bears on Murray’s report that an indictment would be sought only after surrender. Independent Tribunal read the integrated Articles V, X and XIII as published by the US State Department and the 1988 treaty’s official analysis; it has not compared the Spanish-language integrated text.",
+              "sources": [
+                {
+                  "id": "treaty-integrated"
+                },
+                {
+                  "id": "treaty-1988"
+                },
+                {
+                  "id": "murray-2026-11-15"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "echr",
+          "kind": "Human rights law",
+          "citation": "European Convention on Human Rights, arts. 5 and 6",
+          "title": "The European Convention on Human Rights",
+          "paragraphs": [
+            {
+              "text": "Article 5(1)(f) permits detention of a person “against whom action is being taken with a view to … extradition”, but the Strasbourg court has held that such detention is justified only while the proceedings are in progress and pursued with due diligence (Chahal v. the United Kingdom, § 113, applied in Sadaykov v. Bulgaria). Article 6’s fair-trial guarantees do not, as a rule, apply to extradition proceedings themselves (Mamatkulov and Askarov v. Turkey, §§ 82–83, and Peñafiel Salgado v. Spain), although extradition can breach Article 6 where the person risks a “flagrant denial of justice” in the requesting state, a stringent test. Spain’s own Constitution, article 24, therefore does more work in the Spanish proceedings than Article 6 does.",
+              "sources": [
+                {
+                  "id": "sadaykov"
+                },
+                {
+                  "id": "echr-guide-art6",
+                  "locator": "§ 50"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "translation-forensics",
+      "title": "Translation forensics",
+      "intro": "The four disputed passages, with exact wording only where a source quotes it. Paraphrases are labelled. Independent Tribunal has not seen the English affidavit or either Spanish version.",
       "entries": [
         {
           "id": "translation",
           "kind": "Documents as reported",
-          "title": "The translation of the extradition documents",
+          "title": "What happened, and who acknowledged what",
           "paragraphs": [
             {
               "text": "Spanish law and the US–Spain extradition treaty require the requesting state to translate its request into Spanish. On 3 November 2026 the defence asked the court for a new translation, saying the Spanish version added incriminating acts “in presumed bad faith”. The examples it gave: “direct action events” became “acts of direct violence”; “the three caused significant damage” became “three fires”, though nothing was set on fire; “trespassing” became allanamiento de morada (which can mean breaking and entering); and “set off smoke canisters” became “detonated” them. The judges at first said the requesting state’s translation “should be considered trustworthy”.",
@@ -749,7 +1092,7 @@
               "evidence": "reported_documentary"
             },
             {
-              "text": "What remains in dispute: the defence says a 345-page report by a certified translator found 30 “incriminating changes” to a machine translation, and that they reached the prosecutor’s report. The court did not admit that report or hear the translator at the 13 November hearing. On 19 November it paused its decision to examine the issue. The US calls the errors unintentional; the defence alleges bad faith. No court has decided which is right.",
+              "text": "What remains in dispute: the defence says a 345-page report by a certified translator found 30 “incriminating changes” to a machine translation (The Guardian names the tool as DeepL), and that they reached the prosecutor’s report. That report has not been published. The court did not admit it or hear the translator at the 13 November hearing. On 19 November it paused its decision to examine the issue and asked the prosecutor to respond on hearing the expert and commissioning a new translation. The US calls the errors unintentional; the defence alleges bad faith. No court has decided which is right, and The Guardian’s own reports differ on whether the US letter accepted three examples or addressed all four.",
               "sources": [
                 {
                   "id": "guardian-2026-11-18"
@@ -762,6 +1105,159 @@
                 }
               ],
               "evidence": "supported"
+            }
+          ]
+        },
+        {
+          "id": "translation-table",
+          "kind": "Documents as reported",
+          "title": "The four disputed passages",
+          "table": {
+            "caption": "Disputed translation pairs, as reported to 5 December 2026",
+            "columns": [
+              "Passage",
+              "English original (as reported)",
+              "Spanish version (as reported)",
+              "US response",
+              "Why it may matter"
+            ],
+            "rows": [
+              [
+                "1. Direct action",
+                "Quoted: “Throughout October and November 2023, multiple direct action events occurred at Elbit facilities, causing significant damage”",
+                "Quoted: actos de violencia directo (“acts of direct violence”)",
+                "Accepted as a substantial, inadvertent error (El Mundo: the DoJ letter says “violencia” replaced “acción directa”)",
+                "Turns protest into violence"
+              ],
+              [
+                "2. Damage",
+                "Quoted: “the three caused significant damage to the building”",
+                "Quoted: tres incendios (“three fires”)",
+                "Accepted",
+                "Adds conduct no one alleges: The Guardian reports nothing was set on fire. Incendiary offences fall outside the treaty’s political-offence exception"
+              ],
+              [
+                "3. Trespass",
+                "Quoted: “risk[ing] arrest for trespassing”",
+                "Quoted: allanamiento de morada (unlawful entry into a dwelling; can mean breaking and entering)",
+                "Defended as “an acceptable translation” (inferred: the one example the US did not accept)",
+                "A more serious offence category under Spanish law"
+              ],
+              [
+                "4. Smoke canisters",
+                "Quoted: “set off smoke canisters”",
+                "Quoted: detonaron botes de humo (“detonated smoke canisters”)",
+                "Accepted (the US letter cites the added word “detonate”)",
+                "Suggests explosives; explosive offences also fall outside the political-offence exception"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "Sources for each pair: The Guardian (7 and 18 November) quotes the English and Spanish wording; El Mundo reports the DoJ letter on the first pair. Which example the US defended is inferred from The Guardian’s list of the three it accepted (fire, violent, detonate). The significance column is Independent Tribunal analysis, drawing on Craig Murray’s account and the 1988 supplementary treaty.",
+              "sources": [
+                {
+                  "id": "guardian-2026-11-07"
+                },
+                {
+                  "id": "guardian-2026-11-18"
+                },
+                {
+                  "id": "elmundo-2026-11-20"
+                },
+                {
+                  "id": "treaty-1988"
+                },
+                {
+                  "id": "murray-2026-11-15"
+                }
+              ],
+              "evidence": "reported_documentary"
+            }
+          ]
+        },
+        {
+          "id": "translation-chain",
+          "kind": "Research questions",
+          "title": "Chain of custody: questions for investigation",
+          "paragraphs": [
+            {
+              "text": "General practice, not this case: the US Justice Manual says the Office of International Affairs “can submit the package for translation on behalf of the prosecutor”, and warns that fugitives “may be able to contest extradition on the basis of minor inconsistencies resulting from clerical or typographical errors”. Spanish reporting of the bail order says the affidavit was translated by a private company.",
+              "sources": [
+                {
+                  "id": "doj-jm-9-15",
+                  "locator": "JM 9-15.240, 9-15.250"
+                },
+                {
+                  "id": "abc-2026-11-20"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "Who commissioned the translation, and which company performed it? Was it a machine translation, and who edited the machine output? Who certified the final Spanish version as an official translation, as Ley 4/1985 article 7.2 requires? Did the FBI agent who swore the affidavit approve the Spanish text? Did the Spanish prosecutor rely on the added wording? Was the same wording sent to Interpol? When did the US first know of the errors, and why did its 12 November notice reach the parties only on 17 November? Has the Justice Department opened an internal review? Has the same provider translated other extradition requests? These are research questions, not allegations.",
+              "sources": [
+                {
+                  "id": "ley-4-1985",
+                  "locator": "Art. 7.2"
+                },
+                {
+                  "id": "guardian-2026-11-18"
+                },
+                {
+                  "id": "guardian-2026-11-20"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "procedural-concerns",
+      "title": "Other procedural concerns",
+      "intro": "Interpol, the phone and the Dublin search, and the questions the case raises. What is acknowledged, by whom, is kept separate from what is alleged.",
+      "entries": [
+        {
+          "id": "interpol",
+          "kind": "Official guidance and research questions",
+          "title": "Interpol and the Red Notice",
+          "paragraphs": [
+            {
+              "text": "A Red Notice is not an international arrest warrant. Interpol describes it as “a request to law enforcement worldwide to locate and provisionally arrest a person pending extradition”, based on a warrant or court order issued in the requesting country, and says “member countries apply their own laws in deciding whether to arrest a person”. Interpol cannot compel any country to arrest. Ley 4/1985 article 8.2 allows a provisional-arrest request to reach Spain through Interpol.",
+              "sources": [
+                {
+                  "id": "interpol-red-notices"
+                },
+                {
+                  "id": "ley-4-1985",
+                  "locator": "Art. 8.2"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "Article 3 of Interpol’s Constitution forbids the organisation to undertake activities of a political, military, religious or racial character, and its Notices and Diffusions Task Force reviews notices against that rule, including whether the subject is a political activist or refugee. A person can apply to the independent Commission for the Control of Interpol’s Files (CCF), free and in confidence.",
+              "sources": [
+                {
+                  "id": "interpol-compliance"
+                },
+                {
+                  "id": "interpol-red-notices"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "Open questions: did the Red Notice, which El País saw, contain any of the disputed wording? Was Interpol told of the acknowledged translation errors or of the asylum application? Has the notice been reviewed, or a CCF application made? Nothing found so far suggests Interpol acted improperly; these are lines of inquiry.",
+              "sources": [
+                {
+                  "id": "elpais-2026-08-16"
+                },
+                {
+                  "id": "interpol-compliance"
+                }
+              ]
             }
           ]
         },
@@ -825,8 +1321,16 @@
               ]
             },
             {
-              "text": "Political persecution: is the request motivated, wholly or partly, by his political beliefs, speech or solidarity with Palestine, which would bar extradition under Spanish law?",
+              "text": "Political persecution: is the request motivated, wholly or partly, by his political beliefs, speech or solidarity with Palestine? That is a ground on which Spain may refuse (Ley 4/1985, article 5.1), and the treaty requires refusal if Spain regards the offence as political or has substantial grounds to believe the request is aimed at punishing a political offence.",
               "sources": [
+                {
+                  "id": "ley-4-1985",
+                  "locator": "Art. 5.1"
+                },
+                {
+                  "id": "treaty-integrated",
+                  "locator": "Art. V(A)(4)"
+                },
                 {
                   "id": "guardian-2026-09-22"
                 }
@@ -869,6 +1373,417 @@
                   "id": "editorial"
                 }
               ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "precedent",
+      "title": "Precedent: STC 32/2003 (Turkey, translations)",
+      "intro": "A Constitutional Court judgment on an extradition built on documents the court could not understand. Read from the full text of the judgment.",
+      "entries": [
+        {
+          "id": "stc-32-2003-case",
+          "kind": "Judgment",
+          "citation": "STC 32/2003, de 13 de febrero, ECLI:ES:TC:2003:32 (First Chamber, rapporteur Pablo García Manzano)",
+          "title": "Nejat Das: what the court decided",
+          "paragraphs": [
+            {
+              "text": "Facts: Turkey sought the extradition of Nejat Das, a Kurd, to serve two drug-trafficking sentences from Istanbul State Security Courts (five years ten months, and thirty years). The Spanish translation of the Turkish documents, especially the judgments, was described in the judgment’s own account of the facts as “de muy difícil comprensión, llegando incluso en muchos momentos a ser ésta imposible” (very hard to understand, at many points impossible). From October 1997 his lawyers repeatedly asked for a proper official translation; he also alleged torture, political and ethnic persecution, and had applied for asylum. The Audiencia Nacional granted extradition (orders of 30 July and 4 December 1998) without ever ruling on the translation request.",
+              "sources": [
+                {
+                  "id": "stc-32-2003",
+                  "locator": "Antecedentes; FJ 8"
+                }
+              ],
+              "evidence": "found",
+              "quote": true
+            },
+            {
+              "text": "Reasoning: the court found it “llama poderosamente la atención” (strikingly notable) that, despite the complaints, the lower courts “nunca se pronunciaron sobre tal solicitud de traducción, ni la acordaron” (never ruled on the translation request, nor ordered it), even though the documents were practically incomprehensible (FJ 8). Extradition courts must examine concrete, reasonably supported claims rather than dismiss them as unproven (FJ 4, FJ 9).",
+              "sources": [
+                {
+                  "id": "stc-32-2003",
+                  "locator": "FJ 4, 8, 9"
+                }
+              ],
+              "evidence": "found",
+              "quote": true
+            },
+            {
+              "text": "Ruling (fallo): amparo granted; the rights to effective judicial protection (art. 24.1) and to a process with all guarantees (art. 24.2) were recognised as violated; both Audiencia Nacional orders were annulled; and the case was sent back so the court could decide again “con plena jurisdicción”, starting by obtaining “la adecuada traducción oficial al idioma castellano” of the Turkish judgments (FJ 10). The Constitutional Court did not itself refuse extradition and expressly left the outcome to the ordinary courts.",
+              "sources": [
+                {
+                  "id": "stc-32-2003",
+                  "locator": "Fallo; FJ 10"
+                }
+              ],
+              "evidence": "found",
+              "quote": true
+            }
+          ]
+        },
+        {
+          "id": "stc-32-2003-comparison",
+          "kind": "Independent Tribunal analysis",
+          "title": "How far it helps Chambers",
+          "paragraphs": [
+            {
+              "text": "The Guardian reported that Martínez’s motion cites a 2003 extradition request from Turkey that was “denied due to errors in translation” after the defence went to the Constitutional Court. STC 32/2003 appears to be that case, but the description needs correcting: the Constitutional Court annulled the approval and ordered a fresh decision with a proper translation; it did not deny extradition. What happened after the remittal has not been found.",
+              "sources": [
+                {
+                  "id": "guardian-2026-11-18"
+                },
+                {
+                  "id": "stc-32-2003"
+                }
+              ],
+              "evidence": "supported"
+            },
+            {
+              "text": "Similarities: the requesting state’s Spanish translation was defective; the defence asked repeatedly for a new one; and the person alleged political persecution and sought asylum. Differences: Das was wanted to serve sentences after conviction, Chambers is wanted for trial; the Das documents were unintelligible, while the Chambers dispute is about wording that allegedly made the conduct sound worse, and the US has acknowledged three substantial errors; the Audiencia Nacional in the Chambers case has not ignored the issue but paused to examine it; and no final order has been made, so a constitutional appeal (amparo) is not yet available. The precedent supports the principle that a translation defect affecting the defence must be addressed; it does not decide this case.",
+              "sources": [
+                {
+                  "id": "stc-32-2003"
+                },
+                {
+                  "id": "guardian-2026-11-20"
+                },
+                {
+                  "id": "abc-2026-11-20"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "detention",
+      "title": "Deprivation of liberty",
+      "intro": "How long he was held, on what reported grounds, and what is not yet known about cause and effect.",
+      "entries": [
+        {
+          "id": "detention-record",
+          "kind": "Chronology",
+          "title": "133 days in custody",
+          "table": {
+            "caption": "Detention and release, 2026",
+            "columns": [
+              "Date",
+              "Event"
+            ],
+            "rows": [
+              [
+                "10 July",
+                "Arrested in Ibiza on a US request; detained, later held in Aranjuez prison"
+              ],
+              [
+                "Before 22 September",
+                "Earlier release requests denied; a third pending (per his lawyer)"
+              ],
+              [
+                "22 September",
+                "Government sends the request to the courts"
+              ],
+              [
+                "c. 28 September",
+                "First Audiencia Nacional hearing; release refused on flight risk"
+              ],
+              [
+                "October",
+                "Provisional release refused again"
+              ],
+              [
+                "3 November",
+                "Defence motion on the translation; the judges at first treat the US translation as trustworthy"
+              ],
+              [
+                "12 / 17 November",
+                "US notice of substantial errors dated 12 November; reaches the parties 17 November"
+              ],
+              [
+                "20 November",
+                "Conditional release over the prosecutor’s objection"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "From 10 July to 20 November 2026 is 133 days (134 calendar days counting both the day of arrest and the day of release). Sources: El País, The Guardian and Spanish reporting of the release order.",
+              "sources": [
+                {
+                  "id": "elpais-2026-08-16"
+                },
+                {
+                  "id": "guardian-2026-09-22"
+                },
+                {
+                  "id": "elpais-2026-10-23"
+                },
+                {
+                  "id": "guardian-2026-10-25"
+                },
+                {
+                  "id": "guardian-2026-11-18"
+                },
+                {
+                  "id": "abc-2026-11-20"
+                }
+              ],
+              "evidence": "supported"
+            }
+          ]
+        },
+        {
+          "id": "detention-questions",
+          "kind": "Research questions",
+          "title": "Causation: what is not established",
+          "paragraphs": [
+            {
+              "text": "Translation errors are acknowledged; that they caused or lengthened his detention is not established. Open questions: would the English documents alone have justified detention? Did any bail refusal rely on the inaccurate wording, or only on flight risk, as reported? When did each authority first learn of the discrepancies? Was the detention pursued with the due diligence that Article 5(1)(f) of the Convention requires? And would any period of detention support a compensation claim under Spanish law? These are questions for a legal investigation, not findings that the detention was unlawful.",
+              "sources": [
+                {
+                  "id": "elpais-2026-10-23"
+                },
+                {
+                  "id": "guardian-2026-11-18"
+                },
+                {
+                  "id": "sadaykov"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutions",
+      "title": "Institutional responsibility map",
+      "intro": "Who did what, as established, and what remains to be answered. Participation is not wrongdoing.",
+      "entries": [
+        {
+          "id": "institutions-table",
+          "kind": "Analysis",
+          "title": "Roles and open questions",
+          "table": {
+            "caption": "Institutions involved in the Chambers case, to 5 December 2026",
+            "columns": [
+              "Institution",
+              "Established role (as reported or by law)",
+              "Open questions"
+            ],
+            "rows": [
+              [
+                "FBI",
+                "An agent swore the affidavit supporting the sealed complaint; his lawyers say the FBI received his phone from the court’s custody in October",
+                "On what legal basis was the phone requested and transferred, and has it been accessed?"
+              ],
+              [
+                "US Department of Justice",
+                "Requesting authority; sent the 12 November notice of “substantial [and] inadvertent” translation errors; spokesperson declined to comment",
+                "Who prepared and checked the translation? Is any review under way? Will an indictment follow surrender?"
+              ],
+              [
+                "US and Spanish justice ministries",
+                "Spanish law requires a request through the diplomatic channel or minister to minister; the US notice of errors went to Spain’s justice ministry",
+                "Which certifications accompanied the documents, and when was the court told?"
+              ],
+              [
+                "Translation provider",
+                "A private company, per the release order; a DeepL machine translation then altered, per the defence",
+                "Identity, instructions, certification and editing history"
+              ],
+              [
+                "Interpol",
+                "Published the Red Notice seen by El País",
+                "Did it carry disputed wording? Any review or CCF application?"
+              ],
+              [
+                "Spanish police",
+                "Arrested him in Ibiza on 10 July",
+                "None identified beyond the arrest itself"
+              ],
+              [
+                "Spanish prosecutor (Fiscalía)",
+                "Supports extradition; opposed bail; called the errors “supposed”",
+                "Did its report rely on the altered wording? Its written response on the translation is pending"
+              ],
+              [
+                "Audiencia Nacional",
+                "Refused bail, held the 13 November hearing, paused on 19 November, granted conditional release 20 November",
+                "When will it rule, and will it order a new translation?"
+              ],
+              [
+                "Spanish government",
+                "Sent the request to the courts on 22 September; has the last word if the court approves",
+                "How will a new government after the 29 November election act?"
+              ],
+              [
+                "Asylum office (Ministry of the Interior)",
+                "Received his application, which suspends execution of extradition",
+                "Status and timetable of the decision"
+              ],
+              [
+                "Irish police",
+                "Searched the Dublin house on 18 November at the US request (a mutual legal assistance request, per his Irish lawyer)",
+                "Was there a warrant? What was taken, and has it been sent to the US?"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "Sources as cited in the sections above. The Asylum office row reflects Ley 12/2009; the article 19.2 duty to notify the court applies to whichever body is handling the extradition at the time.",
+              "sources": [
+                {
+                  "id": "guardian-2026-10-25"
+                },
+                {
+                  "id": "guardian-2026-11-18"
+                },
+                {
+                  "id": "guardian-2026-11-20"
+                },
+                {
+                  "id": "elpais-2026-08-16"
+                },
+                {
+                  "id": "abc-2026-11-20"
+                },
+                {
+                  "id": "ley-12-2009",
+                  "locator": "Art. 19.2"
+                },
+                {
+                  "id": "ley-4-1985",
+                  "locator": "Art. 7.1"
+                }
+              ],
+              "evidence": "supported"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evidence-register",
+      "title": "Evidence register",
+      "intro": "The primary documents that matter, and whether Independent Tribunal has them. It holds none of the case documents below; “Reported” means a journalist or observer describes having seen or heard it.",
+      "entries": [
+        {
+          "id": "evidence-register-table",
+          "kind": "Evidence register",
+          "title": "Primary documents: 0 of 16 obtained",
+          "table": {
+            "caption": "Primary evidence register, 5 December 2026",
+            "columns": [
+              "Document",
+              "Status",
+              "What is known and from where"
+            ],
+            "rows": [
+              [
+                "1. US criminal complaint (New Hampshire)",
+                "Reported · sealed",
+                "Described by The Guardian and Craig Murray"
+              ],
+              [
+                "2. US arrest warrant",
+                "Not obtained",
+                "Whether a judge-issued warrant exists is disputed (Murray’s account of the defence case)"
+              ],
+              [
+                "3. FBI agent’s sworn affidavit (English)",
+                "Reported",
+                "Quoted in part by The Guardian"
+              ],
+              [
+                "4. Machine-generated Spanish translation",
+                "Reported",
+                "Named as DeepL output by The Guardian"
+              ],
+              [
+                "5. Final Spanish translation as submitted",
+                "Reported",
+                "Quoted in part by The Guardian; made by a private company per the release order"
+              ],
+              [
+                "6. Translation commissioning and certification records",
+                "Not obtained",
+                "Nothing published"
+              ],
+              [
+                "7. Defence translator’s 345-page report",
+                "Reported",
+                "Described by The Guardian; not public"
+              ],
+              [
+                "8. Interpol Red Notice",
+                "Reported",
+                "Seen by El País"
+              ],
+              [
+                "9. Spanish prosecutor’s submissions",
+                "Reported",
+                "Summarised by El Mundo, The Guardian and Murray"
+              ],
+              [
+                "10. Three bail refusal orders",
+                "Reported",
+                "Grounds reported (flight risk); dates not published"
+              ],
+              [
+                "11. DoJ notification of 12 November",
+                "Reported",
+                "Seen by The Guardian; cited by the court"
+              ],
+              [
+                "12. Court order of 19 November (pause)",
+                "Reported",
+                "Described by The Guardian and El Mundo"
+              ],
+              [
+                "13. Conditional release order of 20 November",
+                "Reported",
+                "Quoted by ABC, El Mundo and Reuters"
+              ],
+              [
+                "14. Phone transfer and chain-of-custody records",
+                "Not obtained",
+                "Requested by the defence from the appeals court"
+              ],
+              [
+                "15. Irish search warrant and US legal-assistance request",
+                "Not obtained",
+                "Requested by Ciarán Mulholland"
+              ],
+              [
+                "16. Asylum application acknowledgement",
+                "Not obtained",
+                "Application reported by his lawyers"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "Public primary law used on this page is listed in the source register: Ley 4/1985, Ley 12/2009, the Spanish Constitution, the US–Spain treaty texts, STC 32/2003, Interpol and US Justice Department guidance, and the European Court of Human Rights material. Independent Tribunal has sent no requests for documents.",
+              "sources": [
+                {
+                  "id": "ley-4-1985"
+                },
+                {
+                  "id": "ley-12-2009"
+                },
+                {
+                  "id": "stc-32-2003"
+                },
+                {
+                  "id": "treaty-integrated"
+                }
+              ],
+              "evidence": "checked"
             }
           ]
         }
@@ -943,12 +1858,16 @@
                 "Council of Ministers lets the request go to the courts"
               ],
               [
+                "c. 28 Sep 2026",
+                "First Audiencia Nacional hearing; release refused (flight risk)"
+              ],
+              [
                 "By Sep 2026",
                 "Asylum application begun from prison"
               ],
               [
-                "Late Sep – Oct 2026",
-                "Bail refused, including on flight risk"
+                "Oct 2026",
+                "Provisional release refused again"
               ],
               [
                 "20 Oct 2026",
@@ -959,8 +1878,16 @@
                 "Defence motion on the translation"
               ],
               [
+                "12 Nov 2026",
+                "Date of the US notice of translation errors to Spain’s justice ministry"
+              ],
+              [
                 "13 Nov 2026",
                 "Extradition hearing at the Audiencia Nacional"
+              ],
+              [
+                "15 Nov 2026",
+                "Craig Murray publishes his account of the hearing"
               ],
               [
                 "17 Nov 2026",
@@ -1028,6 +1955,9 @@
                 },
                 {
                   "id": "national-2026-12-01"
+                },
+                {
+                  "id": "murray-2026-11-15"
                 }
               ],
               "evidence": "supported"
@@ -1073,12 +2003,59 @@
           ]
         },
         {
+          "id": "evidential-integrity",
+          "kind": "Independent Tribunal position",
+          "title": "Evidential integrity and the exercise of state power",
+          "paragraphs": [
+            {
+              "text": "The acknowledged translation errors in the extradition proceedings concerning James “Fergie” Chambers raise questions extending beyond the circumstances of one individual.",
+              "sources": [
+                {
+                  "id": "guardian-2026-11-18"
+                }
+              ]
+            },
+            {
+              "text": "When documents supplied by one sovereign state are used by another to justify deprivation of liberty, the accuracy, provenance and integrity of those documents are matters of fundamental public importance.",
+              "sources": [
+                {
+                  "id": "editorial"
+                }
+              ]
+            },
+            {
+              "text": "Whether inaccuracies arise through negligence, technical failure or deliberate intervention, their potential consequences for the individual remain significant.",
+              "sources": [
+                {
+                  "id": "editorial"
+                }
+              ]
+            },
+            {
+              "text": "Independent Tribunal seeks to establish an auditable record of the evidence, the decisions made in reliance upon it, and the mechanisms available to correct errors and establish accountability.",
+              "sources": [
+                {
+                  "id": "editorial"
+                }
+              ]
+            },
+            {
+              "text": "The objective is not to prejudge criminal liability or establish political agreement, but to examine whether the exercise of state power complies with its own declared legal standards.",
+              "sources": [
+                {
+                  "id": "editorial"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "id": "limits",
           "kind": "Coverage limitation",
           "title": "Limits of this page",
           "paragraphs": [
             {
-              "text": "This page relies on published reporting, not on the primary documents, which are sealed or unpublished. Reported court orders are quoted from press accounts. Reporting by different outlets sometimes differs on detail (for example, whether the arrest came on holiday or during a move to Spain), and those differences are noted where they matter. No one named here has been asked for comment by Independent Tribunal. Nothing on this page is a finding of guilt or innocence, and it is not legal advice.",
+              "text": "Status as of 5 December 2026: no final extradition decision; conditional release in force; asylum application pending. This page relies on published reporting and public law, not on the case documents, which are sealed or unpublished (see the evidence register). Reported court orders are quoted from press accounts. Craig Murray’s account is that of an observer and advocate. Outlets sometimes differ on detail (for example, whether the arrest came on holiday or during a move to Spain), and those differences are noted where they matter. No one named here has been asked for comment by Independent Tribunal, and no document requests have been sent. Nothing on this page is a court finding of guilt or innocence, and it is not legal advice.",
               "sources": []
             }
           ]
@@ -1246,6 +2223,110 @@
       "publisher": "Independent Tribunal",
       "type": "Our policy",
       "url": "https://independenttribunal.org/legal/editorial-standards/",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "ley-4-1985",
+      "title": "Ley 4/1985, de 21 de marzo, de Extradición Pasiva (consolidated text)",
+      "publisher": "Boletín Oficial del Estado (BOE-A-1985-4816)",
+      "type": "Legislation (Spain)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-4816",
+      "date": "1985-03-21",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "ley-12-2009",
+      "title": "Ley 12/2009, de 30 de octubre, reguladora del derecho de asilo y de la protección subsidiaria (consolidated text)",
+      "publisher": "Boletín Oficial del Estado (BOE-A-2009-17242)",
+      "type": "Legislation (Spain)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-17242",
+      "date": "2009-10-30",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "constitution-es",
+      "title": "Constitución Española (consolidated text), articles 13, 17 and 24",
+      "publisher": "Boletín Oficial del Estado (BOE-A-1978-31229)",
+      "type": "Constitution (Spain)",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229",
+      "date": "1978-12-29",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "treaty-integrated",
+      "title": "Instrument amending the US–Spain Extradition Treaty of 29 May 1970 and its Supplementary Treaties of 1975, 1988 and 1996, applying the 2003 US–EU Extradition Agreement, with integrated text (TIAS 10-201.21)",
+      "publisher": "US Department of State",
+      "type": "Treaty",
+      "url": "https://www.state.gov/wp-content/uploads/2019/02/10-201.21-Spain-EU-Extradition-Treaty.pdf",
+      "date": "2004-12-17",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "treaty-1988",
+      "title": "Second Supplementary Extradition Treaty with Spain, signed at Madrid 9 February 1988 (Senate Treaty Document, with the State Department’s article-by-article analysis)",
+      "publisher": "US Government Publishing Office (govinfo)",
+      "type": "Treaty",
+      "url": "https://www.govinfo.gov/content/pkg/SERIALSET-14092_00_00-005-0024-0000/pdf/SERIALSET-14092_00_00-005-0024-0000.pdf",
+      "date": "1988-02-09",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "stc-32-2003",
+      "title": "STC 32/2003, de 13 de febrero (recurso de amparo 179/99, Nejat Das), ECLI:ES:TC:2003:32",
+      "publisher": "Spanish Constitutional Court",
+      "type": "Judgment",
+      "url": "https://hj.tribunalconstitucional.es/es/Resolucion/Show/4807",
+      "date": "2003-02-13",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "interpol-red-notices",
+      "title": "About Red Notices",
+      "publisher": "INTERPOL",
+      "type": "Official guidance",
+      "url": "https://www.interpol.int/How-we-work/Notices/Red-Notices",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "interpol-compliance",
+      "title": "Compliance and review",
+      "publisher": "INTERPOL",
+      "type": "Official guidance",
+      "url": "https://www.interpol.int/How-we-work/Notices/Compliance-and-review",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "doj-jm-9-15",
+      "title": "Justice Manual 9-15.000: International Extradition and Related Matters",
+      "publisher": "US Department of Justice",
+      "type": "Official guidance",
+      "url": "https://www.justice.gov/jm/jm-9-15000-international-extradition-and-related-matters",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "echr-guide-art6",
+      "title": "Guide on Article 6 of the Convention: Right to a fair trial (criminal limb)",
+      "publisher": "European Court of Human Rights",
+      "type": "Official case-law guide",
+      "url": "https://ks.echr.coe.int/documents/d/echr-ks/guide_art_6_criminal_eng",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "sadaykov",
+      "title": "Sadaykov v. Bulgaria, no. 75157/01, 22 May 2008 (applying Chahal v. the United Kingdom, § 113)",
+      "publisher": "European Court of Human Rights (via BAILII)",
+      "type": "Judgment",
+      "url": "https://www.bailii.org/eu/cases/ECHR/2008/427.html",
+      "date": "2008-05-22",
+      "checked": "2026-12-05"
+    },
+    {
+      "id": "murray-2026-11-15",
+      "title": "Fergie Chambers Extradition",
+      "publisher": "Craig Murray (blog)",
+      "type": "Court observation and commentary",
+      "url": "https://www.craigmurray.org.uk/archives/2026/11/fergie-chambers-extradition/",
+      "date": "2026-11-15",
       "checked": "2026-12-05"
     }
   ]
