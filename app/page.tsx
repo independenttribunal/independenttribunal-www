@@ -3,9 +3,9 @@ import homeData from "../data/home-sections.json";
 import foiData from "../data/foi-requests.json";
 import { SiteFrame } from "./site-frame";
 
-// The homepage index is built from the generated tiles (scripts/build-data.mjs)
-// and grouped by data/home-sections.json. Every tile appears once; tiles not
-// named in a section fall into "More from the record", so new pages are never hidden.
+// The homepage lists every tile once. Featured tiles go in "Start here".
+// The rest are grouped by data/home-sections.json; tiles not named in a
+// section fall into "More from the record", so new pages are never hidden.
 
 type Tile = { kind: string; id: string; title: string; href: string; external?: boolean };
 const tiles = tileData.tiles as Tile[];
@@ -13,14 +13,22 @@ const byId = new Map(tiles.map((t) => [t.id, t]));
 const plain = (s: string) => s.replace(/\*/g, "");
 
 const placed = new Set<string>();
+const featured: Tile[] = [];
+for (const id of homeData.featured) {
+  const t = byId.get(id);
+  if (t && !placed.has(t.id)) {
+    featured.push(t);
+    placed.add(t.id);
+  }
+}
 const sections = homeData.sections.map((s) => {
-  const list = s.tiles.map((id) => byId.get(id)).filter((t): t is Tile => Boolean(t) && !placed.has(t!.id));
+  const list = s.tiles.map((id) => byId.get(id)).filter((t): t is Tile => Boolean(t) && !placed.has(t.id));
   list.forEach((t) => placed.add(t.id));
   return { ...s, list };
 });
 const rest = tiles.filter((t) => !placed.has(t.id));
 if (rest.length) sections.push({ id: "more", title: "More from the record", blurb: "Recently added.", href: "/research/", tiles: [], list: rest });
-const featured = homeData.featured.map((id) => byId.get(id)).filter((t): t is Tile => Boolean(t));
+const indexCount = sections.reduce((n, s) => n + s.list.length, 0);
 
 const comparison = [
   ["Defers to ministers", "Answers to the evidence"],
@@ -137,7 +145,7 @@ export default function Home() {
       </section>
 
       <section className="shell home-block" aria-labelledby="index-heading">
-        <h2 id="index-heading" className="home-label">Every article: {tiles.length} pieces in {sections.length} sections</h2>
+        <h2 id="index-heading" className="home-label">The rest of the record: {indexCount} pieces in {sections.length} sections</h2>
         <div className="home-index">
           {sections.map((s) => (
             <section key={s.id} className="home-index-section">

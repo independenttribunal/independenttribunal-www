@@ -37,7 +37,7 @@ test("server-renders the information hub homepage", async () => {
   assert.match(html, /id="new-system"/);
   assert.match(html, /href="\/people\/"/);
   assert.match(html, /href="\/forensics\/sovereign-ai\/"/);
-  assert.match(html, /Every article: (<!-- -->)?\d+/);
+  assert.match(html, /The rest of the record: (<!-- -->)?\d+/);
   assert.match(html, /href="\/research\/richard-heart\/"/);
   assert.match(html, />Biographies</);
   assert.match(html, /href="\/research\/mental-health-uk\/"/);
@@ -64,16 +64,18 @@ test("server-renders the information hub homepage", async () => {
 test("homepage lists every tile once, with safe external links", async () => {
   const html = await (await render()).text();
   const { tiles } = JSON.parse(await readFile(new URL("../public/data/tiles.json", import.meta.url), "utf8"));
+  const start = html.slice(html.indexOf('id="start-heading"'), html.indexOf('id="index-heading"'));
   const index = html.slice(html.indexOf('id="index-heading"'));
+  const listings = start + index;
   for (const tile of tiles) {
     const href = tile.href.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-    assert.match(index, new RegExp(`href="${href}"`), tile.id);
+    assert.match(listings, new RegExp(`href="${href}"`), tile.id);
   }
-  const link = index.match(/<a href="https:\/\/petition\.parliament\.uk\/petitions\/778631"[^>]*>/)?.[0];
-  assert.ok(link, "petition is linked in the index");
+  const link = start.match(/<a href="https:\/\/petition\.parliament\.uk\/petitions\/778631"[^>]*>/)?.[0];
+  assert.ok(link, "petition is linked in Start here");
   assert.match(link, /target="_blank"/);
   assert.match(link, /rel="noopener noreferrer"/);
-  assert.match(index, /Create a taskforce to review laws containing the term “reasonable”/);
+  assert.match(start, /Create a taskforce to review laws containing the term “reasonable”/);
   const petition = tiles.find((tile) => tile.id === "reasonable-laws-petition");
   assert.equal(petition.kind, "petition");
   assert.ok(petition.tags.includes("uk"));
@@ -81,6 +83,69 @@ test("homepage lists every tile once, with safe external links", async () => {
   const image = await readFile(new URL(`../public${petition.image.src}`, import.meta.url));
   assert.equal(image.readUInt32BE(16), petition.image.width);
   assert.equal(image.readUInt32BE(20), petition.image.height);
+});
+
+function listingHrefs(html) {
+  const startAt = html.indexOf('id="start-heading"');
+  const indexAt = html.indexOf('id="index-heading"');
+  const afterIndex = html.indexOf('class="hub-principles');
+  assert.ok(startAt >= 0 && indexAt > startAt && afterIndex > indexAt, "homepage listing sections are present");
+  const start = html.slice(startAt, indexAt);
+  const index = html.slice(indexAt, afterIndex);
+  const startBlock = start.match(/class="home-start"[^>]*>([\s\S]*?)<\/div>/)?.[1];
+  assert.ok(startBlock, "Start here block is present");
+  const startHrefs = startBlock.matchAll(/<a href="([^"]+)"/g);
+  const indexHrefs = index.matchAll(/<li>\s*<a href="([^"]+)"/g);
+  return {
+    start: [...startHrefs].map((m) => m[1]),
+    index: [...indexHrefs].map((m) => m[1]),
+  };
+}
+
+function slugOf(href) {
+  try {
+    const url = href.startsWith("http") ? new URL(href) : new URL(href, "https://independenttribunal.org/");
+    const parts = url.pathname.replace(/\/$/, "").split("/").filter(Boolean);
+    return parts.at(-1) ?? href;
+  } catch {
+    return href;
+  }
+}
+
+function assertUnique(values, label) {
+  const seen = new Map();
+  for (const value of values) {
+    assert.equal(seen.has(value), false, `${label} duplicated: ${value}`);
+    seen.set(value, true);
+  }
+}
+
+test("homepage article listings have no duplicate links or slugs", async () => {
+  const html = await (await render()).text();
+  const { tiles } = JSON.parse(await readFile(new URL("../public/data/tiles.json", import.meta.url), "utf8"));
+  const home = JSON.parse(await readFile(new URL("../data/home-sections.json", import.meta.url), "utf8"));
+  const { start, index } = listingHrefs(html);
+  const combined = [...start, ...index];
+
+  assertUnique(tiles.map((t) => t.id), "tiles.json id");
+  assertUnique(tiles.map((t) => t.href), "tiles.json href");
+  assertUnique(home.featured, "home-sections featured id");
+  for (const section of home.sections) assertUnique(section.tiles, `home-sections ${section.id} id`);
+
+  assertUnique(start, "Start here href");
+  assertUnique(index, "section list href");
+  assertUnique(combined, "Start here + section list href");
+  assertUnique(combined.map(slugOf), "Start here + section list slug");
+  assert.equal(combined.length, tiles.length, "every tile appears exactly once across Start here and the section lists");
+
+  const tileHrefs = new Set(tiles.map((t) => t.href));
+  for (const href of combined) assert.ok(tileHrefs.has(href), `listing href is a tile: ${href}`);
+  for (const tile of tiles) assert.ok(combined.includes(tile.href), `tile listed: ${tile.id}`);
+
+  const featuredHrefs = new Set(start);
+  for (const href of index) {
+    assert.equal(featuredHrefs.has(href), false, `featured tile repeated in the index: ${href}`);
+  }
 });
 
 test("server-renders the origins and acknowledgements page", async () => {
