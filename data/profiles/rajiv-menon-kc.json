@@ -15,6 +15,9 @@
     {"label":"12 May 2026","value":"Jurisdiction ruling","detail":"Not a final decision on contempt","target":"may-appeal"},
     {"label":"24 July 2026","value":"Proceedings stayed","detail":"Further challenges left to be decided","target":"july-stay"}
   ],
+  "artworks": [
+    {"src":"/images/barristers-on-trial.webp","width":1200,"height":1200,"after_section":"satirical-commentary","alt":"Satirical poster in a dark, glitch-distorted courtroom style. A barrister in a full-bottomed wig and black gown stands with his back to the viewer, facing two judges on the bench. CCTV cameras sit at both sides. The headline reads: We are entering a phase when barristers go on trial for a closing speech. Side labels read: Speech: under review; Right to advocate: revoked; Jury conscience: invalid; Verdict: pending approval; Thought crime: procedural; Law: selectively applied. The footer is Planetary Council, Ministry of Memes and Better Propaganda, with a laurel-wreathed globe emblem.","caption":"Satire. The Independent Tribunal publishes this poster from the Planetary Council’s Ministry of Memes and Better Propaganda as commentary, not as a finding or an allegation of fact. The contempt proceedings arising from Rajiv Menon KC’s Filton closing speech remain stayed pending his jurisdictional appeal. No final contempt judgment has been given.","transcript":"WE ARE ENTERING A PHASE WHEN BARRISTERS GO ON TRIAL FOR A CLOSING SPEECH.\n\nSPEECH: UNDER REVIEW\nRIGHT TO ADVOCATE: REVOKED\nJURY CONSCIENCE: INVALID\nVERDICT: PENDING APPROVAL\nTHOUGHT CRIME: PROCEDURAL\nLAW: SELECTIVELY APPLIED\n\nPLANETARY COUNCIL\nMINISTRY OF MEMES AND BETTER PROPAGANDA"}
+  ],
   "sections": [
     {"id":"the-person","title":"The advocate","intro":"Professional background from his chambers, separated from the disputed proceedings.","entries":[
       {"id":"professional-background","title":"Criminal defence and public-interest cases","kind":"Chambers biography","paragraphs":[
@@ -50,6 +53,11 @@
       {"id":"coverage-limits","title":"Outstanding source checks","kind":"Coverage limitation","paragraphs":[
         {"text":"The next decisive documents would be a judgment on the outstanding jurisdictional appeal, an order changing the stay, or a final contempt decision. None has been located in this review. A planned hearing or public meeting is not evidence that a hearing took place or that an allegation was proved.","sources":[]},
         {"text":"Garden Court maintains a dedicated page linking judgments, the closing-speech transcript and professional responses. It is a useful source index from Menon’s chambers, rather than an independent adjudication of his case.","sources":[{"id":"chambers-record","locator":"Useful links and resources"}]}
+      ]}
+    ]},
+    {"id":"satirical-commentary","title":"Satirical commentary","intro":"Published here as commentary on the idea that a barrister may face contempt proceedings for a closing speech. The proceedings against Rajiv Menon KC remain stayed. It is commentary, not evidence.","after_sources":true,"entries":[
+      {"id":"satire-poster","title":"Barristers go on trial for a closing speech","kind":"Satirical commentary","paragraphs":[
+        {"text":"The poster is a work of satire from the Planetary Council’s Ministry of Memes and Better Propaganda. The Independent Tribunal publishes it as commentary, not as a finding or an allegation of fact. It does not claim that Menon has been found in contempt. The proceedings arising from his Filton closing speech remain stayed pending his jurisdictional appeal, and no final contempt judgment has been located in this review.","sources":[],"links":[{"text":"Ministry of Memes and Better Propaganda","url":"https://github.com/PlanetaryCouncil/ministry-of-memes-and-better-propaganda"}]}
       ]}
     ]}
   ],
