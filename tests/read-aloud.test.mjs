@@ -45,6 +45,8 @@ test("read-aloud has a keyboard-accessible seek bar that jumps to a text chunk",
   assert.match(css, /@media\(max-width:580px\)/);
   assert.match(css, /\.ra-bar\.ra-floating:not\(\.ra-active\).*?\.ra-progress/);
   assert.match(css, /prefers-reduced-motion:reduce/);
+  // Keep the floating Listen control clear of the last lines of the page.
+  assert.match(css, /body:has\(\.ra-bar\.ra-floating\) \{ padding-bottom:/);
 });
 
 test("read-aloud stays a free in-browser speech player", async () => {
