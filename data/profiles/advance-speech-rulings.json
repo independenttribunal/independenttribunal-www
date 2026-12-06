@@ -9,7 +9,7 @@
     "width": 1200,
     "height": 630
   },
-  "summary": "Whether a message is criminally “grossly offensive” is judged by “reasonably enlightened, but not perfectionist, contemporary standards”. Terrorism law and defamation use different imagined readers. This page sets out the three tests, explains why they are hard for satirists and performance artists to apply in advance, and presents a draft petition for voluntary, confidential and binding advance rulings, with the strongest objections.",
+  "summary": "Whether a message is criminally “grossly offensive” is judged by “reasonably enlightened, but not perfectionist, contemporary standards”. Terrorism law uses a reasonable person, and defamation an ordinary reasonable reader. This page compares the three tests, explains why they are hard for satirists and performance artists to apply in advance, and presents a draft petition for voluntary, confidential and binding advance rulings on terrorism and offensive communications laws. Defamation is outside the petition.",
   "checked": "2026-12-06",
   "jurisdiction": "United Kingdom · cases mainly from England and Wales",
   "tags": [
@@ -163,7 +163,7 @@
           "title": "Whose reading counts, and does the artist’s intention matter?",
           "paragraphs": [
             {
-              "text": "The table simplifies. Each offence or claim has further elements and defences, and meaning alone never completes a defamation claim: serious harm to reputation is also required.",
+              "text": "The petition covers the first two rows, which are criminal law. Defamation is a civil claim and is outside it; it is shown for comparison. The table simplifies. Each offence or claim has further elements and defences, and meaning alone never completes a defamation claim: serious harm to reputation is also required.",
               "sources": [
                 {
                   "id": "collins",
@@ -300,7 +300,7 @@
     {
       "id": "paradox",
       "title": "The interpretation paradox",
-      "intro": "The artist decides first. The law interprets later.",
+      "intro": "The artist decides first. The law interprets later, with the benefit of hindsight. The petition is about obtaining legal certainty, not obtaining permission to speak.",
       "entries": [
         {
           "id": "in-my-words",
@@ -437,7 +437,7 @@
               ]
             },
             {
-              "text": "PROPOSAL. 3. Binding one way: clearance protects the applicant. A refusal is not a finding of guilt and bans nothing.",
+              "text": "PROPOSAL. 3. Binding one way: clearance protects the applicant from prosecution for material published as approved. A refusal is not a finding of guilt and bans nothing.",
               "sources": [
                 {
                   "id": "pet-text"
@@ -508,8 +508,8 @@
                 "This is the most serious objection. The statute must say that not applying never counts against anyone. If that cannot be guaranteed, the service should not exist."
               ],
               [
-                "Defamation involves somebody else. Clearance would remove their right to sue without hearing them.",
-                "A real problem, and the petition leaves it for Parliament. One answer is to protect against damages but keep correction and removal. Another is to begin with criminal offences only."
+                "Why leave out defamation, where the artist’s intention counts for least?",
+                "Because defamation involves somebody else. Clearance would remove that person’s right to sue without hearing them. The petition is limited to terrorism and offensive communications laws, where the state brings the case."
               ],
               [
                 "Context cannot be judged in advance. Improvisation and audience reaction are part of performance.",
@@ -656,7 +656,7 @@
     },
     {
       "id": "pet-text",
-      "title": "Draft petition: “Create a statutory service giving binding advance rulings on planned speech”",
+      "title": "Draft petition: “Create a binding advance ruling service for planned speech and expression”",
       "publisher": "Mars Robertson (petition creator)",
       "type": "Draft petition text, not yet submitted",
       "url": "https://independenttribunal.org/research/advance-speech-rulings/",
