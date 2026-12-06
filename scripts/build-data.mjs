@@ -212,15 +212,30 @@ for (const p of profiles) for (const related of p.research_links ?? []) {
 const commentary = await loadCommentary(dataDir, fail);
 const petitions = await readJson(join(dataDir, "petitions.json"));
 const petitionIds = new Set();
+const SIGN_URL = /^https:\/\/petition\.parliament\.uk\/petitions\/\d+\/sponsors\/new\?token=[A-Za-z0-9_-]+$/;
 for (const p of petitions) {
   const where = `petitions/${p.id}`;
   if (!/^[a-z0-9-]+$/.test(p.id) || petitionIds.has(p.id)) fail(where, "unique safe id required");
   petitionIds.add(p.id);
   for (const key of ["title", "label", "summary"]) if (!p[key]?.trim()) fail(where, `missing ${key}`);
-  if (!/^https:\/\/petition\.parliament\.uk\/petitions\/\d+$/.test(p.href)) fail(where, "official petition URL required");
+  if (p.page === undefined) {
+    // A published petition on petition.parliament.uk: the tile opens it in a new tab.
+    if (!/^https:\/\/petition\.parliament\.uk\/petitions\/\d+$/.test(p.href)) fail(where, "official petition URL required");
+  } else {
+    // A petition we describe on our own page (for example one still gathering its first supporters).
+    // The tile opens that page. signUrl is the one place the sponsor link goes: null until it is known.
+    const page = profiles.find((x) => x.id === p.page);
+    if (!page) fail(where, `page ${p.page} must be a profile`);
+    else if (page.petition_id !== p.id) fail(where, `profile ${p.page} must set petition_id to ${p.id}`);
+    if (p.href !== `/research/${p.page}/`) fail(where, "href must be the page address");
+    for (const key of ["action", "details", "status", "stage"]) if (!p[key]?.trim()) fail(where, `missing ${key}`);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(p.submitted)) fail(where, "submitted date required");
+    if (p.signUrl === undefined || (p.signUrl !== null && !SIGN_URL.test(p.signUrl))) fail(where, "signUrl must be null or a petition.parliament.uk sponsors/new?token= link");
+  }
   if (!/^\d{4}-\d{2}-\d{2}$/.test(p.checked) || !Array.isArray(p.tags) || !p.tags.length) fail(where, "checked date and tags required");
-  if (!/^\/images\/[a-z0-9-]+\.png$/.test(p.image?.src) || !p.image?.alt?.trim() || ![p.image?.width, p.image?.height].every((n) => Number.isInteger(n) && n > 0)) fail(where, "local image, alt text and dimensions required");
+  if (!/^\/images\/[a-z0-9-]+\.(png|webp)$/.test(p.image?.src) || !p.image?.alt?.trim() || ![p.image?.width, p.image?.height].every((n) => Number.isInteger(n) && n > 0)) fail(where, "local image, alt text and dimensions required");
 }
+for (const p of profiles) if (p.petition_id !== undefined && !petitions.some((x) => x.id === p.petition_id && x.page === p.id)) fail(`profiles/${p.id}`, `petition ${p.petition_id} must exist in petitions.json with page ${p.id}`);
 for (const p of commentary) if ([...research, ...profiles].some((r) => r.id === p.id)) fail(`commentary/${p.id}`, "commentary id conflicts with a research page");
 for (const p of profiles) if (research.some((r) => r.id === p.id)) fail(`profiles/${p.id}`, "profile id conflicts with a research dossier");
 
@@ -297,6 +312,7 @@ await put("data/tribunals.json", { generated: built, license: site.license, abou
 const profilesOut = profiles.map((p) => ({
   ...p,
   url: abs(`/research/${p.id}/`),
+  ...(p.petition_id ? { petition: petitions.find((x) => x.id === p.petition_id) } : {}),
   sections: p.sections.map((s) => ({ ...s, entries: s.entries.map((entry) => ({ ...entry, paragraphs: entry.paragraphs.map((para) => ({
     ...para, sources: para.sources.map((ref) => ({ ...p.sources.find((source) => source.id === ref.id), ...(ref.locator ? { locator: ref.locator } : {}) })),
   })) })) })),
@@ -309,10 +325,11 @@ for (const p of commentaryOut) await put(`data/commentary/${p.id}.json`, p);
 
 const tiles = [
   forensicTile(forensics),
-  ...petitions.map((p) => ({ ...p, kind: "petition", external: true, uk: p.tags.includes("uk") })),
+  ...petitions.map(({ action, details, status, stage, submitted, signUrl, page, petitionNumber, ...p }) => ({ ...p, kind: "petition", external: page === undefined, uk: p.tags.includes("uk") })),
   palestineActionTile,
   ...commentary.map((p) => ({ kind: "commentary", id: p.id, title: p.title, label: p.genre, summary: p.summary, tags: p.tags, href: `/research/${p.id}/`, uk: p.tags.includes("uk") })),
-  ...profiles.filter((p) => !p.archived).map((p) => ({ kind: p.category === "legal-study" ? "study" : "profile", id: p.id, title: p.title, label: p.subtitle, summary: p.summary, tags: p.category === "legal-study" ? p.tags : [...new Set(["people", ...p.tags])], href: `/research/${p.id}/`, uk: p.tags.includes("uk"), ...(p.pinned ? { pinned: true } : {}) })),
+  // A page that belongs to a petition is listed once, as the petition's tile.
+  ...profiles.filter((p) => !p.archived && !p.petition_id).map((p) => ({ kind: p.category === "legal-study" ? "study" : "profile", id: p.id, title: p.title, label: p.subtitle, summary: p.summary, tags: p.category === "legal-study" ? p.tags : [...new Set(["people", ...p.tags])], href: `/research/${p.id}/`, uk: p.tags.includes("uk"), ...(p.pinned ? { pinned: true } : {}) })),
   ...research.map((r) => ({ kind: "research", id: r.id, title: r.title, label: `${r.jurisdiction} · ${r.updates?.length ? "case update available" : "historical dossier"}`, summary: r.summary, tags: [...r.tags, "research"], href: `/research/${r.id}/`, uk: r.tags.includes("uk") })),
   ...nuancesOut.filter((n) => !n.archived).map((n) => ({ kind: "nuance", id: n.id, title: n.title, label: n.label, summary: plain(n.summary), tags: n.tags ?? [], href: `/nuances/${n.id}/`, uk: true })),
   ...timelinesOut.map((t) => ({ kind: "timeline", id: t.id, title: t.title, label: t.kicker, summary: plain(t.description), tags: ["protest", "timeline"], href: t.path, uk: true })),
@@ -658,7 +675,7 @@ await put("independent-tribunals/index.html", legalPage({
 // Dated research imports, with provenance and status separate from verified references.
 await publishResearch({ records: research, profiles, commentary, categories, put, page: legalPage, escapeHtml, site });
 await publishPalestineAction({ collection: palestineAction, records: research, put, page: legalPage, escapeHtml });
-await publishProfiles({ profiles, put, page: legalPage, escapeHtml, site });
+await publishProfiles({ profiles, petitions, put, page: legalPage, escapeHtml, site });
 for (const category of categories) {
   const { file, ...data } = category;
   await put(`data/categories/${category.id}.json`, { generated: built, about: "A research category: ordered chapters linking to sourced pages. It contains no findings of its own.", ...data, url: abs(category.path) });

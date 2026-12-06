@@ -38,7 +38,13 @@ test("people category contains people, not legal studies, and is discoverable", 
   const content = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1];
   assert.ok(content);
   for (const p of profiles) {
-    assert.equal(content.includes(`href="/research/${p.id}/"`), p.category !== "legal-study", p.id);
+    assert.equal(content.includes(`href="/research/${p.id}/"`), p.category !== "legal-study" && !p.petition_id, p.id);
+    if (p.petition_id) {
+      // A petition's page is listed once, as the petition's own tile.
+      assert.equal(tiles.find((t) => t.id === p.id), undefined, `${p.id} has no separate tile`);
+      assert.equal(tiles.find((t) => t.id === p.petition_id)?.href, `/research/${p.id}/`);
+      continue;
+    }
     const tile = tiles.find((t) => t.id === p.id);
     if (p.archived) {
       assert.equal(tile, undefined, `${p.id} should not have a homepage tile`);
@@ -173,7 +179,7 @@ test("profiles are discoverable and preserve paragraph-level attribution in expo
   const p = await json("public/data/profiles/roger-hallam.json");
   const collection = await json("public/data/profiles.json");
   assert.deepEqual(collection.profiles.find((profile) => profile.id === p.id), p);
-  assert.equal(collection.profiles.length, 61);
+  assert.equal(collection.profiles.length, 62);
   assert.equal(p.url, "https://independenttribunal.org/research/roger-hallam/");
   for (const s of p.sections) for (const entry of s.entries) for (const para of entry.paragraphs) for (const ref of para.sources) {
     assert.ok(ref.title && ref.type && ref.publisher && ref.checked);
