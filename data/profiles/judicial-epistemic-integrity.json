@@ -122,6 +122,20 @@
             {
               "text": "There is no automatic rule in English law that one false statement invalidates a whole judgment. There are established routes for challenging decisions based on material factual errors, irrational reasoning and procedural unfairness. The open question is whether those routes adequately protect what this study calls judicial epistemic integrity: the obligation of judicial reasoning to stay grounded in verifiable reality.",
               "sources": []
+            },
+            {
+              "text": "Mars Robertson also asked whether, if the historical premise cannot stand, the judgment should fall as a whole, rather than having the defective part cut away and the rest left standing. The Independent Tribunal’s question, put in those terms, is this: when an open historical premise in a judgment is this far from the verifiable record, can the rest of the reasoning be treated as neatly severable, or should the reliability of the judgment as a whole be examined, without assuming that the defective part can simply be removed?",
+              "sources": [
+                {
+                  "id": "ammori-ca"
+                },
+                {
+                  "id": "e-sshd"
+                },
+                {
+                  "id": "cpr52"
+                }
+              ]
             }
           ]
         },
@@ -164,14 +178,29 @@
           "citation": "Secretary of State for the Home Department v R (Huda Ammori) [2026] EWCA Civ 721",
           "paragraphs": [
             {
-              "text": "On 15 June 2026 the Court of Appeal, sitting as a panel of five (the Lady Chief Justice, the Master of the Rolls, Edis LJ, Lewis LJ and Whipple LJ), allowed the Home Secretary’s appeal and held that the decision to proscribe Palestine Action under the Terrorism Act 2000 was not unlawful. The judgment of the court was delivered by Lady Carr CJ. It set aside the Divisional Court’s quashing order of 25 February 2026.",
+              "text": "On 15 June 2026 the Court of Appeal, sitting as a panel of five — the Lady Carr of Walton-on-the-Hill, Lady Chief Justice of England and Wales; Sir Geoffrey Vos, Master of the Rolls; Lord Justice Edis, Vice-President of the Court of Appeal (Criminal Division); Lord Justice Lewis; and Lady Justice Whipple — allowed the Home Secretary’s appeal and held that the decision to proscribe Palestine Action under the Terrorism Act 2000 was not unlawful. The judgment of the court was delivered by Lady Carr CJ. It set aside the Divisional Court’s quashing order of 25 February 2026. An approved open judgment PDF is published on the judiciary’s website, alongside the official text on the National Archives’ Find Case Law service.",
               "sources": [
                 {
-                  "id": "ammori-ca",
-                  "locator": "cover, [7], [208]"
+                  "id": "ammori-ca"
+                },
+                {
+                  "id": "judiciary-page"
+                },
+                {
+                  "id": "judiciary-pdf"
                 }
               ],
-              "evidence": "found"
+              "evidence": "found",
+              "links": [
+                {
+                  "text": "approved open judgment PDF",
+                  "url": "https://www.judiciary.uk/wp-content/uploads/2026/06/Final-open-judgment-Ammori-v-SSHD.pdf"
+                },
+                {
+                  "text": "National Archives’ Find Case Law service",
+                  "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/721"
+                }
+              ]
             },
             {
               "text": "The court recorded that there were “currently over 700 cases pending in the criminal courts of England and Wales, and many more at the pre-charge stage” for offences under the 2000 Act relating to Palestine Action.",
@@ -182,6 +211,44 @@
                 }
               ],
               "evidence": "checked"
+            }
+          ]
+        },
+        {
+          "id": "paras-149-150",
+          "title": "Paragraphs 149 and 150: the “footsteps of the suffragettes” and a “seriously flawed” premise",
+          "kind": "Judgment (Court of Appeal)",
+          "paragraphs": [
+            {
+              "text": "“It can be seen from this summary of Ms Ammori’s submissions that Palestine Action characterises itself as a non-violent “direct action protest group” which follows in the footsteps of the suffragettes, and the campaigns against apartheid and the Iraq war.”",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[149]"
+                }
+              ],
+              "evidence": "checked",
+              "quote": true
+            },
+            {
+              "text": "“In our judgment, that premise is seriously flawed. First, the Divisional Court analysed the same submission at [J15]-[J30] concluding at [J29]-[J30] that (i) it was not a sustainable proposition to portray Palestine Action as a non-violent organisation, and (ii) it was not accurate for Ms Ammori to paint Palestine Action as an “ordinary protest group engaged in activities that fall within the well-established tradition of peaceful protest”. We agree with this analysis.”",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[150]"
+                }
+              ],
+              "evidence": "checked",
+              "quote": true
+            },
+            {
+              "text": "The two passages follow one another. “Follows in the footsteps of the suffragettes” is the Court of Appeal’s summary of Ms Ammori’s case, not a quotation from Palestine Action itself. The words “that premise is seriously flawed” open paragraph 150. The phrase “not a sustainable proposition to portray Palestine Action as a non-violent organisation” is the Divisional Court’s conclusion, which the Court of Appeal expressly agreed with.",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[147], [149], [150]"
+                }
+              ]
             }
           ]
         },
@@ -263,7 +330,7 @@
           "kind": "Judgment (Court of Appeal), quoting the House of Lords",
           "paragraphs": [
             {
-              "text": "The court measured Palestine Action against Lord Hoffmann’s description of civil disobedience in R v Jones (Margaret), which names the suffragettes as the example.",
+              "text": "The court measured Palestine Action against Lord Hoffmann’s description of civil disobedience in R v Jones (Margaret) [2007] 1 AC 136 at [89], which names the suffragettes as the example. The Court of Appeal used that law-report citation. The decision is the House of Lords judgment of 2006.",
               "sources": [
                 {
                   "id": "ammori-ca",
@@ -314,10 +381,52 @@
           ]
         },
         {
+          "id": "courts-distinction",
+          "title": "How the court distinguished Palestine Action",
+          "kind": "Judgment (Court of Appeal)",
+          "paragraphs": [
+            {
+              "text": "Presented fairly, the court’s reasons for distinguishing Palestine Action from that picture of civil disobedience were these. Palestine Action’s activities were “planned and undertaken secretly with the objective of avoiding detection”, including through “unidentifiable cells”. Its members, the court said, “do not vouch their sincerity by accepting the penalties imposed by the law”. The Underground Manual, the court said, encouraged cell members “to carry and use lethal weapons such as sledgehammers”. The court also found a “very real” risk of injury, and said in its conclusions that “Palestine Action’s activities have caused injury as well as property damage” and that the Manual showed an intention “to promote the use of violence regardless of the risk that this will result in serious damage to property or serious violence against members of the public.”",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[13], [160], [161], [168], [205], [206]"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "Those are the court’s reasons, taken from the open judgment. The next sections set them against the historical record of the militant Suffragette campaign, including its clandestine side. Similar methods still do not mean identical legal treatment.",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[161], [205]"
+                },
+                {
+                  "id": "gov-blog"
+                },
+                {
+                  "id": "pankhurst"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "id": "other-grounds",
           "title": "The comparison is one strand among many, and closed evidence was used",
           "kind": "Judgment (Court of Appeal)",
           "paragraphs": [
+            {
+              "text": "The Court of Appeal’s decision did not turn on the Suffragette comparison alone. The appeal raised the interpretation of the Home Secretary’s Proscription Policy and, once Article 17 of the European Convention on Human Rights was held not to take the case outside Articles 10 and 11, a fresh proportionality balance under those articles. The court also proceeded on the basis that Palestine Action was “concerned in terrorism” as defined in the Terrorism Act 2000, including serious damage to property. The historical comparison sits inside one factor — the nature of the organisation — in that balance. It is one element of the open reasoning, not a demonstrated decisive ground.",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[5], [7]–[14], [159]"
+                }
+              ],
+              "evidence": "checked"
+            },
             {
               "text": "The court weighed seven headings in favour of proscription: the nature of Palestine Action; the level of the threat; the Underground Manual; the escalating trajectory of its activities; the damage to lawful business and key national infrastructure; the benefit of degrading the organisation and its finances; and the margin of appreciation owed to the Home Secretary.",
               "sources": [
@@ -349,7 +458,7 @@
               "evidence": "checked"
             },
             {
-              "text": "The open judgment does not show that the outcome depended on the comparison with the suffragettes. This page does not claim that it did. Its question is about how far the public should trust the rest of the reasoning.",
+              "text": "The open judgment does not show that the outcome depended on the comparison with the suffragettes. This page does not claim that it did, and it does not argue that correcting the historical description would, by itself, decide the appeal. Its question is about how far the public should trust the rest of the reasoning, including the parts that cannot be checked.",
               "sources": [
                 {
                   "id": "ammori-ca",
@@ -447,6 +556,89 @@
           ]
         },
         {
+          "id": "historical-scale",
+          "title": "The scale of the militant campaign, as later historians and the archives record it",
+          "kind": "Historical record",
+          "paragraphs": [
+            {
+              "text": "C. J. Bearman, in a 2005 article in The English Historical Review, set out to establish a minimum reliable figure for bombing and arson incidents claimed by the WSPU in 1913–14. His count, taken from the weekly catalogues in The Suffragette plus a year-end list, was 337 incidents. He added that bombings and fires attributed to suffragettes in national and local newspapers “could easily exceed 500”, but that a definitive total would need a major research project. The official text of the article is behind a publisher paywall and was not opened for this page; those figures are from the article as it is publicly discussed, and they are used here only as a historian’s minimum count, not as a court finding.",
+              "sources": [
+                {
+                  "id": "bearman"
+                }
+              ]
+            },
+            {
+              "text": "Bearman’s breakdown of those 337 claimed incidents is dominated by houses, hotels and other domestic buildings (96), followed by farm stacks and buildings (36), private sports pavilions, boathouses and shelters (34), churches (32), railway stations and other rail targets (31), public buildings including post offices (22) and public refreshment or resort buildings (20). That list matches, in kind, the targets already documented by the government’s history blog, the London Museum and Pankhurst: houses, churches, stations, pavilions, glasshouses and letter boxes.",
+              "sources": [
+                {
+                  "id": "bearman"
+                },
+                {
+                  "id": "gov-blog"
+                },
+                {
+                  "id": "lm"
+                },
+                {
+                  "id": "pankhurst"
+                }
+              ]
+            },
+            {
+              "text": "Specific episodes already on this page can be fixed to archive records. The National Archives holds a Home Office file, HO 144/1205/221873, described as “Arson of Tea Pavilion, Kew Gardens.” Emmeline Pankhurst recorded that in the first month of “guerilla warfare” the orchid houses at Kew were wrecked and “the refreshment house in Regents Park was burned to the ground.” A National Archives “Campaign in photographs” page transcribes a contemporary newspaper spread whose captions include “the burnt-out tea pavilion in Kew Gardens”, “the Walton Heath House, leased by Mr. Lloyd George, damaged in explosion”, orchids destroyed at Kew, railway stations burnt, pavilions burnt, the house of Arthur du Cros at St Leonards, a bomb at St Paul’s, and damage figures given in the captions, including “a £2000 house at Cheam burnt out”, “Lady White’s house, Staines burnt (£3000)” and “Farington Hall, near Dundee, burnt with damage estimated at £20,000.” Those figures are the newspaper’s estimates, not an official total.",
+              "sources": [
+                {
+                  "id": "tna-kew-tea"
+                },
+                {
+                  "id": "pankhurst",
+                  "locator": "pp. 282–283"
+                },
+                {
+                  "id": "tna-campaign-photos"
+                },
+                {
+                  "id": "lm"
+                },
+                {
+                  "id": "gov-blog"
+                }
+              ]
+            },
+            {
+              "text": "The British Newspaper Archive lists an Illustrated London News feature of 24 May 1913 under the title “From pavement chalking to arson, window breaking, and bombing: the progress of militant suffragism.” The Independent Tribunal has not inspected that issue itself. The wording of the National Archives transcript, which begins with pavement chalking and turns to broken windows, arson and bombs, is consistent with that title, but the two have not been matched page by page.",
+              "sources": [
+                {
+                  "id": "bna-iln"
+                },
+                {
+                  "id": "tna-campaign-photos"
+                }
+              ]
+            },
+            {
+              "text": "The London Museum records that letter bombs were sent to Lloyd George and to the Prime Minister, Asquith, in January 1913, “though they ignited in transit.” The Independent Tribunal has not, for this page, independently verified later claims that postal workers were injured, or claims that people were killed in the campaign, and it does not repeat those claims here.",
+              "sources": [
+                {
+                  "id": "lm"
+                }
+              ]
+            },
+            {
+              "text": "Police, prosecution and Home Office papers on the militant campaign are held at the National Archives. The Archives’ research guide to women’s suffrage explains that the collection is strongest on the government’s response to destruction of property and other militant activity, that Metropolitan Police files are searchable under the department code MEPO, and that Home Office files are searchable under HO. Case papers of the Director of Public Prosecutions from the same period are also held there. This page cites that guide, and the Kew tea-pavilion Home Office file above, rather than claiming to have read the underlying bundles.",
+              "sources": [
+                {
+                  "id": "tna-suffrage-guide"
+                },
+                {
+                  "id": "tna-kew-tea"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "id": "walton-bombing",
           "title": "19 February 1913: the bombing of the house being built for Lloyd George",
           "kind": "Historical record",
@@ -520,6 +712,49 @@
                 }
               ],
               "evidence": "checked"
+            }
+          ]
+        },
+        {
+          "id": "wspu-organisation",
+          "title": "The tension: a clandestine campaign, directed from the leadership",
+          "kind": "Historical record",
+          "paragraphs": [
+            {
+              "text": "The court’s picture of conscientious civil disobedience, drawn from Lord Hoffmann, is of protesters who act in the open, accept the penalty, and do not cause excessive damage. The militant campaign of 1912–14 only partly fits that picture. Mrs Pankhurst publicly accepted responsibility and went to prison. Many others were imprisoned. But the arson and bombing campaign itself involved concealment and evasion: bombs hidden in cupboards at Walton, perpetrators who were never caught, hammers hidden up a sleeve, aliases, secret police photography, and Christabel Pankhurst remaining in Paris “to escape prosecution back home.”",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[145], [161]"
+                },
+                {
+                  "id": "gov-blog"
+                },
+                {
+                  "id": "pankhurst"
+                },
+                {
+                  "id": "lm"
+                },
+                {
+                  "id": "tna-onfile"
+                }
+              ]
+            },
+            {
+              "text": "Bearman, quoting Annie Kenney, Mrs Pankhurst’s lieutenant, records Kenney’s account of the turn to arson: “Both Christabel and her mother were against the taking of human life, but Christabel felt the times demanded sterner measures, and burning she knew would frighten both the public and Parliament.” The official text of Bearman’s article was not opened for this page; the quotation is given as Bearman attributes it to Kenney’s memoirs. The point is not that the two movements were the same, or that they must be treated the same in law. It is that a description of the Suffragettes as “operating transparently in the open” leaves out the organised, clandestine side of their own campaign.",
+              "sources": [
+                {
+                  "id": "bearman"
+                },
+                {
+                  "id": "ammori-ca",
+                  "locator": "[205]"
+                },
+                {
+                  "id": "gov-blog"
+                }
+              ]
             }
           ]
         },
@@ -1306,7 +1541,7 @@
           "kind": "Research questions (Independent Tribunal)",
           "paragraphs": [
             {
-              "text": "At what threshold does factual inaccuracy become a failure of judicial integrity? Can an exceptionally serious factual error justify reconsidering the entire judgment? Should the burden shift towards showing that the remaining reasoning is reliable? Is it reasonable to expect public confidence in judicial findings that cannot be checked, when findings that can be checked are shown to be defective? Should a formal doctrine of judicial severability be developed?",
+              "text": "At what threshold does factual inaccuracy become a failure of judicial integrity? Can an exceptionally serious factual error justify reconsidering the entire judgment? Should the burden shift towards showing that the remaining reasoning is reliable? Is it reasonable to expect public confidence in judicial findings that cannot be checked, when findings that can be checked are shown to be defective? Should a formal doctrine of judicial severability be developed? When an open historical premise is shown to be this far from the record, should the rest of the judgment be treated as neatly severable, or should the reliability of the judgment as a whole be examined, without assuming that the defective part can simply be removed?",
               "sources": [
                 {
                   "id": "e-sshd",
@@ -1415,7 +1650,7 @@
           "kind": "Research method",
           "paragraphs": [
             {
-              "text": "Court of Appeal judgment, 15 June 2026. National Archives — Suffragette campaign in photographs (this address now redirects to Suffragettes on file, 1840–1912, which ends before the 1913 arson campaign and is cited only for what it contains). UK Government History of government blog — Lloyd George and suffragette militancy (Elizabeth Crawford, 2013). Emmeline Pankhurst, My Own Story (Project Gutenberg). London Museum — Why were some Suffragettes under surveillance? E v Secretary of State for the Home Department. Henderson v Foxworth Investments Ltd. Civil Procedure Rules, Part 52. UK Supreme Court case page, UKSC/2026/0099.",
+              "text": "Court of Appeal judgment, 15 June 2026. Approved open judgment PDF, Courts and Tribunals Judiciary. National Archives — Suffragette campaign in photographs (this address now redirects to Suffragettes on file, 1840–1912, which ends before the 1913 arson campaign and is cited only for what it contains). National Archives — Campaign in photographs (transcript of a contemporary newspaper spread). UK Government History of government blog — Lloyd George and suffragette militancy (Elizabeth Crawford, 2013). Emmeline Pankhurst, My Own Story (Project Gutenberg). London Museum — Why were some Suffragettes under surveillance? E v Secretary of State for the Home Department. Henderson v Foxworth Investments Ltd. Civil Procedure Rules, Part 52. UK Supreme Court case page, UKSC/2026/0099. C. J. Bearman, “An Examination of Suffragette Violence”, English Historical Review 120 (2005) 365–97. National Archives research guide to women’s suffrage. Home Office file HO 144/1205/221873 (Kew tea pavilion).",
               "sources": [
                 {
                   "id": "ammori-ca"
@@ -1446,6 +1681,21 @@
                 },
                 {
                   "id": "uksc-case"
+                },
+                {
+                  "id": "judiciary-pdf"
+                },
+                {
+                  "id": "tna-campaign-photos"
+                },
+                {
+                  "id": "bearman"
+                },
+                {
+                  "id": "tna-suffrage-guide"
+                },
+                {
+                  "id": "tna-kew-tea"
                 }
               ],
               "links": [
@@ -1484,6 +1734,26 @@
                 {
                   "text": "UK Supreme Court case page, UKSC/2026/0099",
                   "url": "https://www.supremecourt.uk/cases/uksc-2026-0099"
+                },
+                {
+                  "text": "Approved open judgment PDF, Courts and Tribunals Judiciary",
+                  "url": "https://www.judiciary.uk/wp-content/uploads/2026/06/Final-open-judgment-Ammori-v-SSHD.pdf"
+                },
+                {
+                  "text": "National Archives — Campaign in photographs (transcript of a contemporary newspaper spread)",
+                  "url": "https://www.nationalarchives.gov.uk/image/2a76d4a9-2733-4527-a485-d1085f58c093/"
+                },
+                {
+                  "text": "C. J. Bearman, “An Examination of Suffragette Violence”, English Historical Review 120 (2005) 365–97",
+                  "url": "https://doi.org/10.1093/ehr/cei119"
+                },
+                {
+                  "text": "National Archives research guide to women’s suffrage",
+                  "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/womens-suffrage/"
+                },
+                {
+                  "text": "Home Office file HO 144/1205/221873 (Kew tea pavilion)",
+                  "url": "https://discovery.nationalarchives.gov.uk/details/r/C4151728"
                 }
               ]
             }
@@ -1502,11 +1772,11 @@
           "kind": "Coverage limitation",
           "paragraphs": [
             {
-              "text": "Checked against primary text on 6 December 2026: the open Court of Appeal judgment ([2026] EWCA Civ 721), E v SSHD, Henderson v Foxworth, CPR Part 52, the Supreme Court case page (still marked “Awaiting judgment”), and both parties’ main written cases. The Guardian report of the 4 November 2026 hearing was re-read on the same date. Lord Hoffmann’s speech in Jones and Leggatt LJ’s judgment in Cuadrilla are quoted as the Court of Appeal quoted them. The original reports were not read for this page.",
+              "text": "Checked against primary text on 6 December 2026: the open Court of Appeal judgment ([2026] EWCA Civ 721), the judiciary’s approved open judgment PDF (the URL resolves), E v SSHD, Henderson v Foxworth, CPR Part 52, the Supreme Court case page (still marked “Awaiting judgment”), and both parties’ main written cases. The Guardian report of the 4 November 2026 hearing was re-read on the same date. Lord Hoffmann’s speech in Jones and Leggatt LJ’s judgment in Cuadrilla are quoted as the Court of Appeal quoted them. The original reports were not read for this page.",
               "sources": []
             },
             {
-              "text": "The closed judgment is not public. The archived hearing videos were not watched: the oral submissions come from news reports. The supplementary written cases and interveners’ cases were not reviewed. Two items in the starting draft could not be verified and have been left out: an attribution of a photograph to The Illustrated London News of 24 May 1913, and an unnamed Cambridge University Press study. The National Archives address the draft cited for a “campaign in photographs” now redirects to “Suffragettes on file, 1840–1912”, which ends before the 1913 arson campaign. It is cited here only for what it contains.",
+              "text": "The closed judgment is not public. The archived hearing videos were not watched: the oral submissions come from news reports. The supplementary written cases and interveners’ cases were not reviewed. C. J. Bearman’s 2005 article in The English Historical Review is behind a publisher paywall and was not opened from the official site; the 337-incident minimum and the “could easily exceed 500” remark are used as that article is publicly discussed, and are labelled as such. Claims that “at least four people were killed” in the militant campaign, and claims that letter bombs injured postal workers, were not independently verified against a primary or official source for this page and have been left out. The Illustrated London News feature title of 24 May 1913 is taken from a British Newspaper Archive blog, not from an inspection of the issue. An unnamed Cambridge University Press study mentioned in an earlier draft has been left out. The National Archives address the draft cited for a “campaign in photographs” now redirects to “Suffragettes on file, 1840–1912”, which ends before the 1913 arson campaign; a separate National Archives image page, also titled “Campaign in photographs”, transcribes a contemporary newspaper spread and is cited for that transcript.",
               "sources": []
             },
             {
@@ -1661,6 +1931,66 @@
       "type": "Photograph (public domain)",
       "url": "https://commons.wikimedia.org/wiki/File:Mrs_Emmeline_Pankhurst,_Leader_of_the_Women%27s_Suffragette_movement,_is_arrested_outside_Buckingham_Palace_while_trying_to_present_a_petition_to_King_George_V_in_May_1914._Q81486.jpg",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "judiciary-pdf",
+      "title": "Home Secretary v Huda Ammori: approved open judgment PDF, 15 June 2026",
+      "publisher": "Courts and Tribunals Judiciary",
+      "type": "Judgment (Court of Appeal)",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2026/06/Final-open-judgment-Ammori-v-SSHD.pdf",
+      "date": "2026-06-15",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "judiciary-page",
+      "title": "Home Secretary -v- Huda Ammori, judgment summary page",
+      "publisher": "Courts and Tribunals Judiciary",
+      "type": "Official court information",
+      "url": "https://www.judiciary.uk/judgments/home-secretary-v-huda-ammori/",
+      "date": "2026-06-15",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "bearman",
+      "title": "C. J. Bearman, “An Examination of Suffragette Violence”, English Historical Review 120 (2005) 365–97",
+      "publisher": "Oxford University Press (The English Historical Review)",
+      "type": "Peer-reviewed historical article",
+      "url": "https://doi.org/10.1093/ehr/cei119",
+      "date": "2005-04-01",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "tna-suffrage-guide",
+      "title": "How to look for records of women’s suffrage",
+      "publisher": "The National Archives",
+      "type": "Official research guide",
+      "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/womens-suffrage/",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "tna-kew-tea",
+      "title": "HO 144/1205/221873: DISTURBANCES: Suffragette. Arson of Tea Pavilion, Kew Gardens. Hunger striker. (1912–1914)",
+      "publisher": "The National Archives (Discovery)",
+      "type": "Archive catalogue record",
+      "url": "https://discovery.nationalarchives.gov.uk/details/r/C4151728",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "tna-campaign-photos",
+      "title": "Campaign in photographs (transcript of a contemporary newspaper spread of militant incidents)",
+      "publisher": "The National Archives",
+      "type": "Archive records (official)",
+      "url": "https://www.nationalarchives.gov.uk/image/2a76d4a9-2733-4527-a485-d1085f58c093/",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "bna-iln",
+      "title": "175th anniversary of the Illustrated London News (listing an ILN feature of 24 May 1913)",
+      "publisher": "The British Newspaper Archive",
+      "type": "Archive blog",
+      "url": "https://www.britishnewspaperarchive.com/blog/175th-anniversary-of-the-illustrated-london-news",
+      "date": "2017-05-14",
+      "checked": "2026-12-06"
     }
   ]
 }
