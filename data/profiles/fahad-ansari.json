@@ -1,0 +1,157 @@
+{
+  "id": "fahad-ansari",
+  "title": "Fahad Ansari",
+  "subtitle": "The Hamas deproscription solicitor, the Holyhead stop and the Schedule 7 challenge",
+  "summary": "A sourced profile of Fahad Ansari, the solicitor whose work phone was seized and downloaded under Schedule 7 of the Terrorism Act 2000 after he acted in the Hamas deproscription application. It sets his challenge beside two other border device cases and a crossing guide.",
+  "checked": "2026-12-04",
+  "jurisdiction": "United Kingdom · Schedule 7 border powers",
+  "tags": ["uk", "terrorism-law", "legal-process", "courts", "privacy", "research"],
+  "scope": "Legal-process reporting. Acting as a solicitor for a proscribed organisation in a statutory application is not membership of it, and this page does not support any proscribed organisation. Court decisions, counsel's summaries, campaign statements and Independent Tribunal's own reading are labelled separately. The crossing guide is public legal information, not legal advice.",
+  "status_note": "Checked 4 December 2026: the Court of Appeal has granted permission to appeal the March 2026 High Court ruling. No hearing date or appeal outcome was located in this review.",
+  "related": [
+    { "id": "hamas-deproscription", "title": "Hamas deproscription: the application he brought" },
+    { "id": "ripa-2000-independent-disclosure", "title": "RIPA 2000 and compelled disclosure" }
+  ],
+  "highlights": [
+    { "label": "Stopped", "value": "6 August 2025", "detail": "Holyhead · Schedule 7", "target": "the-stop" },
+    { "label": "High Court", "value": "Claim refused on disclosure", "detail": "[2026] EWHC 472 (Admin) · 4 March 2026", "target": "high-court" },
+    { "label": "Crowdfunding", "value": "£74,030", "detail": "of £75,000 · 895 pledges · checked 4 December 2026", "target": "crowdfunding" }
+  ],
+  "sections": [
+    {
+      "id": "the-case",
+      "title": "A lawyer's work phone, downloaded, with the reasons kept secret",
+      "intro": "Ansari was principal solicitor at Riverway Law, which filed the April 2025 application to the Home Secretary to remove Hamas from the proscribed list. That application has its own page, linked below.",
+      "entries": [
+        {
+          "id": "the-stop",
+          "title": "6 August 2025 · Stopped at Holyhead",
+          "kind": "Case summary by counsel and campaign",
+          "date": "2025-08-06",
+          "paragraphs": [
+            { "text": "Counter-terrorism police stopped and detained Ansari at Holyhead port under Schedule 7 of the Terrorism Act 2000. His work mobile phone, which held legally privileged client material, was seized, downloaded and copied. Police have refused to give any reason for the stop or the download, even in general terms.", "sources": [{ "id": "doughty" }, { "id": "crowdjustice" }], "evidence": "supported" }
+          ]
+        },
+        {
+          "id": "hamas-entry",
+          "title": "The risk-assessment entry",
+          "kind": "Court documents as reported",
+          "date": "2026-05-05",
+          "paragraphs": [
+            { "text": "Documents disclosed in his legal challenge show that a detective inspector entered \"Hamas\" under \"membership of a known group\" on the risk-assessment form that authorised his detention. Ansari says he is not a member; his lawyer says his only link to the group was acting as its solicitor in the deproscription application. The officer later said the entry was inaccurate, that he had meant to record Ansari as Hamas's solicitor, and that the error affected no decision.", "sources": [{ "id": "new-arab" }], "evidence": "reported_documentary" }
+          ]
+        },
+        {
+          "id": "high-court",
+          "title": "4 March 2026 · High Court ruling",
+          "kind": "Judgment as summarised by counsel",
+          "date": "2026-03-04",
+          "paragraphs": [
+            { "text": "In R (Fahad Ansari) v North Wales Police and Secretary of State for the Home Department [2026] EWHC 472 (Admin), the Administrative Court held that the minimum-disclosure standard from Secretary of State for the Home Department v AF (No. 3) does not apply where police use the suspicion-less Schedule 7 powers to stop, detain, seize and download. Ansari is therefore not told even the gist of the closed case behind his stop.", "sources": [{ "id": "blackstone" }], "evidence": "supported" },
+            { "text": "CAGE, the campaign group, called the ruling a normalisation of secret evidence and argued that the state examined privileged communications and can justify doing so in secret. That is an advocacy position, not a finding.", "sources": [{ "id": "cage" }], "evidence": "signed" }
+          ]
+        },
+        {
+          "id": "appeal",
+          "title": "2026 · Permission to appeal",
+          "kind": "Counsel's case report",
+          "paragraphs": [
+            { "text": "The Court of Appeal granted permission to appeal on the correct approach to AF (No. 3) disclosure. It will decide, for the first time, whether that disclosure is required when Schedule 7 is used to detain travellers or to seize and download their phones. The chambers report was published on 6 August 2026; it does not give the date permission was granted or a hearing date.", "sources": [{ "id": "doughty" }, { "id": "blackstone" }], "evidence": "supported" }
+          ]
+        },
+        {
+          "id": "crowdfunding",
+          "title": "Funding the challenge",
+          "kind": "Campaign page",
+          "paragraphs": [
+            { "text": "His CrowdJustice campaign, Defend legal privilege, had raised £74,030 of a £75,000 stretch target from 895 pledges when checked on 4 December 2026.", "sources": [{ "id": "crowdjustice" }], "evidence": "checked" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-power",
+      "title": "The power: suspicion-less, time-limited, backed by a criminal offence",
+      "intro": "Schedule 7 applies at ports, airports and international rail terminals. These points are read from the legislation itself.",
+      "entries": [
+        {
+          "id": "schedule-7-rules",
+          "title": "What the Schedule says",
+          "kind": "Legislation",
+          "paragraphs": [
+            { "text": "A traveller must give the examining officer any information in their possession that the officer requests, and hand over documents on request. After 1 hour of questioning, the person must be formally detained for questioning to continue, and must be released no later than 6 hours after questioning began.", "sources": [{ "id": "schedule-7", "locator": "Paragraphs 5 and 6A" }], "evidence": "checked" },
+            { "text": "Property may be held for examination for up to 7 days. Copies of data may be kept longer, for example while needed as evidence. Wilfully failing to comply, or obstructing or seeking to frustrate an examination, is an offence carrying up to 3 months' imprisonment, a fine, or both.", "sources": [{ "id": "schedule-7", "locator": "Paragraphs 11, 11A and 18" }], "evidence": "checked" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comparison-cases",
+      "title": "Two other device cases",
+      "intro": "One United Kingdom conviction for refusing passcodes, and one United States prosecution over a phone wiped during a border search.",
+      "entries": [
+        {
+          "id": "rabbani",
+          "title": "Muhammad Rabbani · refusing the passcode on principle",
+          "kind": "Court reporting",
+          "date": "2017-09-25",
+          "paragraphs": [
+            { "text": "Rabbani, international director of CAGE, refused to unlock his phone and laptop at Heathrow, saying they held confidential testimony from a torture survivor. Westminster Magistrates' Court convicted him of wilful obstruction under paragraph 18(1)(c) of Schedule 7, with a 12-month conditional discharge and £620 costs.", "sources": [{ "id": "register" }] },
+            { "text": "Independent Tribunal's reading: a principled reason is not a defence to this offence, though it may count at sentencing.", "sources": [{ "id": "register" }] }
+          ]
+        },
+        {
+          "id": "tunick",
+          "title": "Samuel Tunick · the GrapheneOS duress code",
+          "kind": "Reporting and court records as reported",
+          "date": "2025-01-24",
+          "paragraphs": [
+            { "text": "Tunick, an Atlanta activist, is being prosecuted in the United States after allegedly giving border officers a GrapheneOS code that wiped his phone instead of unlocking it. His lawyers confirmed the phone ran GrapheneOS. He was not under arrest at the time.", "sources": [{ "id": "schneier" }], "evidence": "supported" },
+            { "text": "404 Media reported that court records show the alert to stop him gave suspected \"terrorist activities\" as the reason, while officers told him during questioning that they were searching for child abuse material.", "sources": [{ "id": "media-404" }], "evidence": "reported_documentary" },
+            { "text": "Independent Tribunal's reading: United States law does not apply here, but triggering a wipe during a Schedule 7 examination would very likely count as seeking to frustrate it. Wipe before travelling, never at the desk.", "sources": [{ "id": "schedule-7", "locator": "Paragraph 18" }] }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossing-guide",
+      "title": "Crossing guide: carry nothing worth taking, comply, then challenge",
+      "intro": "At a United Kingdom border, refusing is the offence and encryption does not help. The reliable protection is not carrying the data.",
+      "entries": [
+        {
+          "id": "guide",
+          "title": "Before, during and after",
+          "kind": "Practical guide",
+          "table": {
+            "caption": "Border device checklist",
+            "columns": ["When", "What to do"],
+            "rows": [
+              ["Before", "1. Use a separate travel phone and laptop, wiped before each trip, signed out of main email, cloud and messaging accounts."],
+              ["Before", "2. Keep the password manager's master password, and any privileged legal material, off travel devices."],
+              ["Before", "3. Use hardware security keys, keep 3 backups on 2 kinds of storage with 1 kept elsewhere, and write a solicitor's number on paper."],
+              ["At the border", "4. Ask whether you are being examined under Schedule 7; if detained, ask to consult a solicitor."],
+              ["At the border", "5. Answer the required questions and give passcodes if demanded, or decide openly in advance to accept the consequences of refusing. Never trigger a wipe during the examination."],
+              ["At the border", "6. Note officers' names or numbers, times and every device taken."],
+              ["After", "7. Write a full account the same day, get a receipt for seized property, and change passwords for accounts the device could reach."],
+              ["After", "8. Ask a solicitor about a complaint or judicial review promptly; deadlines are short."]
+            ]
+          },
+          "paragraphs": [
+            { "text": "The time limits and the offence behind this checklist are in Schedule 7. Police can also demand passwords away from the border, with a written notice under Part III of the Regulation of Investigatory Powers Act 2000.", "sources": [{ "id": "schedule-7" }] }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    { "id": "schedule-7", "title": "Terrorism Act 2000, Schedule 7", "publisher": "legislation.gov.uk", "type": "Legislation", "checked": "2026-12-04", "url": "https://www.legislation.gov.uk/ukpga/2000/11/schedule/7" },
+    { "id": "blackstone", "title": "R (Fahad Ansari) v North Wales Police and Secretary of State for the Home Department", "publisher": "Blackstone Chambers", "type": "Counsel's case summary", "date": "2026-03-04", "checked": "2026-12-04", "url": "https://www.blackstonechambers.com/news/r-fahad-ansari-v-north-wales-police-and-secretary-of-state-for-the-home-department/" },
+    { "id": "doughty", "title": "Court of Appeal to decide approach to minimum disclosure in national security cases", "publisher": "Doughty Street Chambers", "type": "Counsel's case report", "date": "2026-08-06", "checked": "2026-12-04", "url": "https://www.doughtystreet.co.uk/news/court-appeal-decide-approach-minimum-disclosure-national-security-cases-and-whether-person" },
+    { "id": "cage", "title": "High Court ruling normalises secret evidence use in Fahad Ansari case", "publisher": "CAGE", "type": "Campaign statement", "date": "2026-03-04", "checked": "2026-12-04", "url": "https://www.cage.ngo/articles/high-court-ruling-normalises-secret-evidence-use-in-fahad-ansari-case" },
+    { "id": "crowdjustice", "title": "Defend legal privilege", "publisher": "CrowdJustice", "type": "Crowdfunding campaign page", "checked": "2026-12-04", "url": "https://www.crowdjustice.com/case/defend-legal-privilege/" },
+    { "id": "new-arab", "title": "UK lawyer Fahad Ansari says police wrongly listed him as 'Hamas member' after detention", "publisher": "The New Arab", "type": "Reporting of court documents", "date": "2026-05-05", "checked": "2026-12-04", "url": "https://www.newarab.com/news/uk-lawyer-says-police-wrongly-listed-him-hamas-member" },
+    { "id": "register", "title": "Brit broke anti-terror law by refusing to cough up passwords to cops", "publisher": "The Register", "type": "Court reporting", "date": "2017-09-25", "checked": "2026-12-04", "url": "https://www.theregister.com/2017/09/25/rabbani_guilty_of_terrorism_charge_for_refusing_to_give_uk_police_iphone_password/" },
+    { "id": "schneier", "title": "American Being Prosecuted for Wiping His Phone Before Handing It Over to Border Officials", "publisher": "Schneier on Security", "type": "Commentary on reporting", "date": "2026-07-30", "checked": "2026-12-04", "url": "https://www.schneier.com/blog/archives/2026/07/american-being-prosecuted-for-wiping-his-phone-before-handing-it-over-to-border-officials.html" },
+    { "id": "media-404", "title": "DHS Said They Searched Man Who Wiped GrapheneOS Phone for Child Abuse Material. They Lied", "publisher": "404 Media", "type": "Reporting of court records", "date": "2026-10-20", "checked": "2026-12-04", "url": "https://404media.co/dhs-said-they-searched-man-who-wiped-grapheneos-phone-for-child-abuse-material-they-lied" }
+  ]
+}
