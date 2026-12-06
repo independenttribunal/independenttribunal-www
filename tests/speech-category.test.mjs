@@ -82,7 +82,8 @@ test("the speech offences category links only to pages and anchors that exist", 
   assert.ok((await read("public/llms.txt")).includes("[Speech offences](https://independenttribunal.org/speech-offences/)"));
   assert.ok((await read("public/llms-full.txt")).includes("Message ultra <https://independenttribunal.org/research/message-ultra/>"));
   assert.equal((await json("public/data/categories/speech-offences.json")).chapters.length, 10);
-  assert.ok((await json("data/navigation.json")).links.some((l) => l.href === "/speech-offences/"));
+  // Reached through the Freedom of speech category, which holds the menu slot.
+  assert.ok((await json("data/categories/freedom-of-speech.json")).chapters.some((ch) => ch.href === "/speech-offences/"));
   // The validator rejects a missing page and a missing anchor.
   const errors = [];
   const targets = new Map([["/research/grossly-offensive/", new Set(["private"])]]);

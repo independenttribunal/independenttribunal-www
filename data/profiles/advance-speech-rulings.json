@@ -1,15 +1,15 @@
 {
   "id": "advance-speech-rulings",
   "title": "Ask before you speak: a petition for advance rulings on speech",
-  "subtitle": "Artists must decide before they publish. Courts decide what it meant afterwards. A draft UK Parliament petition by Mars Robertson asks for a voluntary service that answers the legal question first.",
+  "subtitle": "Artists must decide before they publish. Courts decide afterwards, with the benefit of hindsight. A UK Parliament petition by Mars Robertson asks for a voluntary service that answers the legal question first.",
   "disclaimer": "This page draws only on publicly available sources and media reporting.",
   "og_image": {
     "src": "/images/advance-speech-rulings-preview.jpg",
-    "alt": "Independent Tribunal. “Reasonably enlightened, but not perfectionist.” Would you know if your words were a crime? A petition for advance rulings on speech.",
+    "alt": "Independent Tribunal. “Reasonably enlightened, but not perfectionist.” Would you know if your words were a crime? Petition 789876: advance rulings on speech.",
     "width": 1200,
     "height": 630
   },
-  "summary": "Whether a message is criminally “grossly offensive” is judged by “reasonably enlightened, but not perfectionist, contemporary standards”. Terrorism law uses a reasonable person, and defamation an ordinary reasonable reader. This page compares the three tests, explains why they are hard for satirists and performance artists to apply in advance, and presents a draft petition for voluntary, confidential and binding advance rulings on terrorism and offensive communications laws. Defamation is outside the petition.",
+  "summary": "Petition 789876 asks for an independent statutory body giving confidential, binding advance rulings on planned speech, publications and art. At least eight areas of law restrict expression, and each has its own test. One of them asks whether a message offends “reasonably enlightened, but not perfectionist, contemporary standards”. This page gives the exact petition text, compares the tests, explains why satirists and performance artists struggle to apply them in advance, and sets out a proposed design and the strongest objections.",
   "checked": "2026-12-06",
   "jurisdiction": "United Kingdom · cases mainly from England and Wales",
   "tags": [
@@ -19,8 +19,8 @@
     "law-reform"
   ],
   "petition_id": "advance-speech-rulings-petition",
-  "scope": "A sourced page on one draft petition: its text, the legal tests behind it, a proposed design and the objections. It is not legal advice.",
-  "status_note": "Status as of 6 December 2026. The petition is a draft and has not been submitted to Parliament. Opinions about the wording of the law are attributed to Mars Robertson or labelled as our commentary.",
+  "scope": "A sourced page on one petition: its exact text, the legal tests behind it, a proposed design and the objections. It is not legal advice.",
+  "status_note": "Status as of 6 December 2026. Petition 789876 was submitted on 6 December 2026 and is at the sponsor stage: it needs five supporters before it is checked against the petition standards, and it is not yet published. Opinions about the wording of the law are attributed to Mars Robertson or labelled as our commentary.",
   "related": [
     {
       "id": "grossly-offensive",
@@ -41,6 +41,12 @@
   ],
   "featured_source": "collins",
   "highlights": [
+    {
+      "label": "Petition",
+      "value": "789876 · sponsor stage",
+      "detail": "Needs five supporters before it is checked",
+      "target": "petition-text"
+    },
     {
       "label": "The criminal yardstick",
       "value": "“Reasonably enlightened, but not perfectionist”",
@@ -154,16 +160,102 @@
     },
     {
       "id": "three-tests",
-      "title": "Three laws, three imagined judges of your words",
-      "intro": "There is no single “reasonable person” across speech law. The same performance can be measured in three different ways.",
+      "title": "Eight areas of law, eight different tests",
+      "intro": "The petition names eight areas of law. There is no single “reasonable person” across them, so the same performance can be measured in many different ways.",
       "entries": [
+        {
+          "id": "eight-areas",
+          "kind": "Comparison of legal tests",
+          "title": "What each law asks about your words",
+          "paragraphs": [
+            {
+              "text": "One example is given for each area the petition names. The table covers England and Wales, is simplified, and leaves out defences and other offences. Some of these are crimes, defamation is a civil claim, and harassment can be both.",
+              "sources": [
+                {
+                  "id": "ta06-s1"
+                },
+                {
+                  "id": "collins"
+                },
+                {
+                  "id": "poa5"
+                },
+                {
+                  "id": "poa18"
+                },
+                {
+                  "id": "pha-1"
+                },
+                {
+                  "id": "cca-s2"
+                },
+                {
+                  "id": "opa-1"
+                },
+                {
+                  "id": "da-s1"
+                }
+              ]
+            }
+          ],
+          "table": {
+            "caption": "The eight areas of law named in the petition",
+            "columns": [
+              "Area",
+              "Example",
+              "The question it asks"
+            ],
+            "rows": [
+              [
+                "Terrorism",
+                "Terrorism Act 2006, section 1",
+                "Would a reasonable person be likely to understand this as encouraging terrorism?"
+              ],
+              [
+                "Communications",
+                "Communications Act 2003, section 127",
+                "Is it grossly offensive by “reasonably enlightened, but not perfectionist, contemporary standards”?"
+              ],
+              [
+                "Public order",
+                "Public Order Act 1986, section 5",
+                "Are the words threatening or abusive, within the hearing or sight of a person likely to be caused harassment, alarm or distress?"
+              ],
+              [
+                "Hatred",
+                "Public Order Act 1986, section 18",
+                "Are the words threatening, abusive or insulting, and intended or likely to stir up racial hatred?"
+              ],
+              [
+                "Harassment",
+                "Protection from Harassment Act 1997, section 1",
+                "Would a reasonable person with the same information think the course of conduct amounted to harassment?"
+              ],
+              [
+                "Contempt",
+                "Contempt of Court Act 1981, section 2",
+                "Does it create a substantial risk that active proceedings will be seriously impeded or prejudiced?"
+              ],
+              [
+                "Obscenity",
+                "Obscene Publications Act 1959, section 1",
+                "Does it, taken as a whole, tend to deprave and corrupt the people likely to see it?"
+              ],
+              [
+                "Defamation",
+                "Defamation Act 2013, section 1",
+                "In its single meaning to an ordinary reasonable reader, has it caused, or is it likely to cause, serious harm to reputation?"
+              ]
+            ]
+          }
+        },
         {
           "id": "tests-table",
           "kind": "Comparison of legal tests",
-          "title": "Whose reading counts, and does the artist’s intention matter?",
+          "title": "Three tests up close: does the artist’s intention matter?",
           "paragraphs": [
             {
-              "text": "The petition covers the first two rows, which are criminal law. Defamation is a civil claim and is outside it; it is shown for comparison. The table simplifies. Each offence or claim has further elements and defences, and meaning alone never completes a defamation claim: serious harm to reputation is also required.",
+              "text": "The table simplifies. Each offence or claim has further elements and defences, and meaning alone never completes a defamation claim: serious harm to reputation is also required.",
               "sources": [
                 {
                   "id": "collins",
@@ -437,7 +529,7 @@
               ]
             },
             {
-              "text": "PROPOSAL. 3. Binding one way: clearance protects the applicant from prosecution for material published as approved. A refusal is not a finding of guilt and bans nothing.",
+              "text": "PROPOSAL. 3. Binding one way: clearance protects the applicant for material published as approved. A refusal is not a finding of guilt and bans nothing.",
               "sources": [
                 {
                   "id": "pet-text"
@@ -505,11 +597,11 @@
             "rows": [
               [
                 "This is a state censor. Voluntary clearance becomes expected, and publishers start to demand it.",
-                "This is the most serious objection. The statute must say that not applying never counts against anyone. If that cannot be guaranteed, the service should not exist."
+                "This is the most serious objection. The petition asks for a voluntary service. The statute should also say that not applying never counts against anyone."
               ],
               [
-                "Why leave out defamation, where the artist’s intention counts for least?",
-                "Because defamation involves somebody else. Clearance would remove that person’s right to sue without hearing them. The petition is limited to terrorism and offensive communications laws, where the state brings the case."
+                "Defamation involves somebody else. A binding ruling would remove that person’s right to sue without hearing them.",
+                "A real problem, which the petition leaves for Parliament to resolve. One answer is to protect the applicant against damages but keep correction and removal. Another is to let the affected person ask for the ruling to be reviewed."
               ],
               [
                 "Context cannot be judged in advance. Improvisation and audience reaction are part of performance.",
@@ -527,15 +619,15 @@
     {
       "id": "petition-text",
       "title": "The petition",
-      "intro": "Status on 6 December 2026: drafted, not yet submitted to Parliament.",
+      "intro": "Submitted on 6 December 2026. Petition 789876 is at the sponsor stage.",
       "entries": [
         {
           "id": "the-text",
-          "kind": "Petition text",
-          "title": "Read the draft",
+          "kind": "Petition text and request",
+          "title": "Here is the exact text. Please sign.",
           "paragraphs": [
             {
-              "text": "The full draft is in the box at the top of this page. It has not been submitted, so it has no number and cannot be signed yet. The wording may change before submission, and this page will then carry the exact submitted text.",
+              "text": "The exact text of the petition is in the box at the top of this page, word for word, copied from Parliament’s confirmation email. The signing page itself does not show it, so please read it here first.",
               "sources": [
                 {
                   "id": "pet-text"
@@ -543,7 +635,18 @@
               ]
             },
             {
-              "text": "After submission a petition needs five supporters before it is checked against Parliament’s standards. At 10,000 signatures the Government responds. At 100,000 it is considered for debate.",
+              "text": "Petition 789876 needs five supporters before it is checked against Parliament’s standards. Only British citizens and UK residents can sign. Parliament asks supporters to wait until it has been checked and published before sharing it more widely.",
+              "sources": [
+                {
+                  "id": "pet-help"
+                },
+                {
+                  "id": "pet-text"
+                }
+              ]
+            },
+            {
+              "text": "Once it is published, 10,000 signatures bring a Government response, and at 100,000 it is considered for debate.",
               "sources": [
                 {
                   "id": "pet-help"
@@ -559,7 +662,7 @@
           "title": "What this page does not do",
           "paragraphs": [
             {
-              "text": "This is legal research and advocacy, not legal advice. It covers three areas of speech law in outline and leaves out others, including threats, harassment, public order and contempt of court. The Rusbridger judgment was read in a reproduction, because the official copies could not be opened during this review. Collins, Cobban, Stocker, Lachaux, Chambers and the Law Commission report rely on earlier checks recorded on this site in November 2026.",
+              "text": "This is legal research and advocacy, not legal advice. It covers eight areas of law in outline, with one example each, and leaves out many other offences and defences. The Rusbridger judgment was read in a reproduction, because the official copies could not be opened during this review. Collins, Cobban, Stocker, Lachaux, Chambers and the Law Commission report rely on earlier checks recorded on this site in November 2026.",
               "sources": []
             }
           ]
@@ -656,10 +759,10 @@
     },
     {
       "id": "pet-text",
-      "title": "Draft petition: “Create a binding advance ruling service for planned speech and expression”",
-      "publisher": "Mars Robertson (petition creator)",
-      "type": "Draft petition text, not yet submitted",
-      "url": "https://independenttribunal.org/research/advance-speech-rulings/",
+      "title": "Petition 789876 as submitted: “Create a statutory body to give binding advance rulings on planned expression”",
+      "publisher": "Mars Robertson (petition creator); UK Parliament Petitions",
+      "type": "Petition text (Petitions Team confirmation email, 6 December 2026)",
+      "url": "https://petition.parliament.uk/",
       "checked": "2026-12-06",
       "date": "2026-12-06"
     },
@@ -679,6 +782,54 @@
       "url": "https://independenttribunal.org/research/advance-speech-rulings/",
       "checked": "2026-12-06",
       "date": "2026-12-06"
+    },
+    {
+      "id": "poa5",
+      "title": "Public Order Act 1986, section 5 (harassment, alarm or distress)",
+      "publisher": "legislation.gov.uk",
+      "type": "Statute",
+      "url": "https://www.legislation.gov.uk/ukpga/1986/64/section/5",
+      "checked": "2026-10-29"
+    },
+    {
+      "id": "pha-1",
+      "title": "Protection from Harassment Act 1997, section 1: prohibition of harassment",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1997/40/section/1",
+      "checked": "2026-11-23"
+    },
+    {
+      "id": "cca-s2",
+      "title": "Contempt of Court Act 1981, section 2 (limitation of scope of strict liability)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1981/49/section/2",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "opa-1",
+      "title": "Obscene Publications Act 1959, section 1: test of obscenity",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/Eliz2/7-8/66/section/1",
+      "checked": "2026-11-23"
+    },
+    {
+      "id": "da-s1",
+      "title": "Defamation Act 2013, section 1: serious harm",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2013/26/section/1",
+      "checked": "2026-10-30"
+    },
+    {
+      "id": "poa18",
+      "title": "Public Order Act 1986, Part III: acts intended or likely to stir up racial hatred",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1986/64/part/III?view=plain",
+      "checked": "2026-12-06"
     }
   ]
 }

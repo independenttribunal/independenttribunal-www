@@ -1,0 +1,74 @@
+{
+  "id": "freedom-of-speech",
+  "path": "/freedom-of-speech/",
+  "title": "Freedom of speech",
+  "lede": "Who decides what may be said, when they decide it, and how it could work better.",
+  "intro": "This category is about the freedom. Its companion, Speech offences, is about the crimes. Start with the petition, then the people the law imagines, the certainty it does not give, and the reforms on the table. Each chapter links to a sourced page, and commentary is labelled as commentary. Nothing here supports any proscribed organisation.",
+  "checked": "2026-12-06",
+  "chapters": [
+    {
+      "title": "Ask before you speak",
+      "href": "/research/advance-speech-rulings/",
+      "summary": "The petition for binding advance rulings. Artists decide before publication, and courts decide with the benefit of hindsight.",
+      "links": [
+        {
+          "label": "Eight laws, eight tests",
+          "href": "/research/advance-speech-rulings/#eight-areas"
+        },
+        {
+          "label": "The interpretation paradox",
+          "href": "/research/advance-speech-rulings/#paradox"
+        }
+      ]
+    },
+    {
+      "title": "Speech offences",
+      "href": "/speech-offences/",
+      "summary": "The companion category: what turns words into a crime or a civil wrong, with the case register."
+    },
+    {
+      "title": "The hypothetical reader and the real judge",
+      "href": "/research/hypothetical-reader/",
+      "summary": "The law imagines a reasonable reader and a reasonably enlightened society. A real person does the imagining."
+    },
+    {
+      "title": "The acquittal–legal certainty paradox",
+      "href": "/research/acquittal-legal-certainty-paradox/",
+      "summary": "One person’s acquittal does not tell everyone else whether the same words would be lawful."
+    },
+    {
+      "title": "Calling fraud a fraud",
+      "href": "/research/calling-fraud-a-fraud/",
+      "summary": "Defamation law for people who mean what they say, and what it takes to defend it."
+    },
+    {
+      "title": "Not welcome to the UK",
+      "href": "/research/not-conducive-to-the-public-good/",
+      "summary": "Speakers kept out of the country as “not conducive to the public good”."
+    },
+    {
+      "title": "What we can say, and what we can’t",
+      "href": "/research/reporting-limits/",
+      "summary": "Contempt of court, reporting restrictions and explaining the law during a live trial."
+    },
+    {
+      "title": "Reform tracker",
+      "href": "/research/speech-law-reform/",
+      "summary": "Free speech laws in progress, separated into what is law and what is only proposed."
+    }
+  ],
+  "related": [
+    {
+      "label": "Petitions",
+      "href": "/petitions/"
+    },
+    {
+      "label": "Public order and protest",
+      "href": "/research/public-order/"
+    },
+    {
+      "label": "Speech offences",
+      "href": "/speech-offences/"
+    }
+  ]
+}

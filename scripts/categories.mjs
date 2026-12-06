@@ -9,6 +9,9 @@ export async function loadCategories(dataDir) {
   return Promise.all(files.map(async (file) => ({ file, ...JSON.parse(await readFile(join(dir, file), "utf8")) })));
 }
 
+const PETITION_URL = /^https:\/\/petition\.parliament\.uk\/petitions\/\d+$/;
+const ext = (href) => (PETITION_URL.test(href) ? ' target="_blank" rel="noopener noreferrer"' : "");
+
 // `targets` maps each internal page path to the set of anchor ids on that page.
 export function validateCategory(c, targets, fail) {
   const where = `categories/${c.file}`;
@@ -27,7 +30,8 @@ export function validateCategory(c, targets, fail) {
     check(ch.href ?? "");
     for (const link of ch.links ?? []) {
       if (!link.label?.trim()) fail(where, `link without label in ${ch.title}`);
-      check(link.href ?? "");
+      // The only external links allowed are published petitions on the official site.
+      if (!PETITION_URL.test(link.href ?? "")) check(link.href ?? "");
     }
   }
   for (const link of c.related ?? []) {
@@ -44,7 +48,7 @@ export function validateCategory(c, targets, fail) {
 export function categoryText(c, abs) {
   return [
     `## ${c.title} — ${c.lede}\nURL: ${abs(c.path)}\nReviewed: ${c.checked}\n${c.intro}`,
-    ...c.chapters.map((ch, i) => `${i + 1}. ${ch.title} <${abs(ch.href)}>\n${ch.summary}${(ch.links ?? []).map((l) => `\n   - ${l.label} <${abs(l.href)}>`).join("")}`),
+    ...c.chapters.map((ch, i) => `${i + 1}. ${ch.title} <${abs(ch.href)}>\n${ch.summary}${(ch.links ?? []).map((l) => `\n   - ${l.label} <${PETITION_URL.test(l.href) ? l.href : abs(l.href)}>`).join("")}`),
   ].join("\n\n");
 }
 
@@ -70,7 +74,7 @@ export async function publishCategory({ category: c, put, page, escapeHtml: e })
       @media(max-width:560px) { .chapter-list > li { padding-left:2.8rem; } }
     </style>
     <p class="kicker">Independent Tribunal · Research category</p><h1>${e(c.title)}</h1><p class="lede">${e(c.lede)}</p>${imageHtml}<p>${e(c.intro)}</p>
-    <ol class="chapter-list">${c.chapters.map((ch) => `<li><h2><a href="${e(ch.href)}">${e(ch.title)} →</a></h2><p>${e(ch.summary)}</p>${ch.links?.length ? `<ul class="chapter-links">${ch.links.map((l) => `<li><a href="${e(l.href)}">${e(l.label)}</a></li>`).join("")}</ul>` : ""}</li>`).join("")}</ol>
+    <ol class="chapter-list">${c.chapters.map((ch) => `<li><h2><a href="${e(ch.href)}">${e(ch.title)} →</a></h2><p>${e(ch.summary)}</p>${ch.links?.length ? `<ul class="chapter-links">${ch.links.map((l) => `<li><a href="${e(l.href)}"${ext(l.href)}>${e(l.label)}</a></li>`).join("")}</ul>` : ""}</li>`).join("")}</ol>
     ${c.related?.length ? `<h2>Related</h2><ul>${c.related.map((l) => `<li><a href="${e(l.href)}">${e(l.label)}</a></li>`).join("")}</ul>` : ""}
     <p><a href="/research/">All research</a></p>`,
   }));
