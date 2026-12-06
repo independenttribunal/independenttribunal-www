@@ -47,6 +47,23 @@ test("judicial integrity study: exact quotes, fair record, labelled proposal, cr
   assert.match(text("status"), /6 December 2026/);
   assert.match(text("primary-sources-list"), /Court of Appeal judgment, 15 June 2026/);
   assert.ok(p.sources.some((s) => s.id === "tna-photos" && s.url === "https://www.nationalarchives.gov.uk/education/resources/suffragettes-on-file/campaign-in-photographs/"));
+  assert.match(text("the-judgment"), /Lady Carr of Walton-on-the-Hill/);
+  assert.match(text("the-judgment"), /Sir Geoffrey Vos/);
+  assert.match(text("paras-149-150"), /characterises itself as a non-violent “direct action protest group” which follows in the footsteps of the suffragettes/);
+  assert.match(text("paras-149-150"), /that premise is seriously flawed/);
+  assert.match(text("paras-149-150"), /not a sustainable proposition to portray Palestine Action as a non-violent organisation/);
+  assert.match(text("para-205"), /It is a covert organisation that operates using secret cells to avoid the detection and prosecution of those using violence to destroy the property of third parties\./);
+  assert.match(text("courts-distinction"), /sledgehammers/);
+  assert.match(text("courts-distinction"), /do not vouch their sincerity by accepting the penalties/);
+  assert.match(text("wspu-organisation"), /Christabel felt the times demanded sterner measures/);
+  assert.match(text("historical-scale"), /337 incidents/);
+  assert.match(text("historical-scale"), /Arson of Tea Pavilion, Kew Gardens/);
+  assert.match(text("historical-scale"), /From pavement chalking to arson, window breaking, and bombing/);
+  assert.doesNotMatch(text("historical-scale"), /at least four people killed|four people were killed/);
+  assert.doesNotMatch(JSON.stringify(p), /beyond ultra wild|ultra wild/);
+  assert.match(text("why-this-page"), /neatly severable/);
+  assert.match(text("other-grounds"), /did not turn on the Suffragette comparison alone/);
+  assert.ok(p.sources.some((s) => s.id === "judiciary-pdf" && s.url === "https://www.judiciary.uk/wp-content/uploads/2026/06/Final-open-judgment-Ammori-v-SSHD.pdf"));
   for (const s of ["severability", "proposal", "three-categories"]) assert.match(JSON.stringify(p.sections.find((x) => x.id === s)), /PROPOSAL|proposal/);
 
   const html = await read(`public/research/${id}/index.html`);
