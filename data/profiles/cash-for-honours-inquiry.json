@@ -1,0 +1,1583 @@
+{
+  "id": "cash-for-honours-inquiry",
+  "category": "legal-study",
+  "title": "Cash for Honours, 2006–07: the inquiry, the law and why lying to police is not perjury",
+  "subtitle": "A Metropolitan Police inquiry into loans, peerages and Downing Street ended with no charges. This page sets out what happened, what the Honours Act requires, and asks whether a police interview could carry a truth duty.",
+  "disclaimer": "This page draws only on publicly available sources and media reporting.",
+  "og_image": {
+    "src": "/images/cash-for-honours-inquiry-preview.jpg",
+    "alt": "Independent Tribunal. Cash for Honours, 2006–07: the inquiry, the law and why lying to police is not perjury. No one was charged.",
+    "width": 1200,
+    "height": 630
+  },
+  "summary": "Between March 2006 and July 2007 the Metropolitan Police investigated whether peerages had been offered in return for loans to political parties. Four people were arrested, Lord Levy twice, and Tony Blair was interviewed as a witness. On 20 July 2007 the Crown Prosecution Service said there was insufficient evidence to prosecute anyone under the Honours (Prevention of Abuses) Act 1925, the Political Parties, Elections and Referendums Act 2000 or for perverting the course of justice. Everyone named denied wrongdoing. The page follows the timeline, explains the corrupt-bargain test, and has a dedicated section, Integrity of the system: legal nuances, on a question from Mars Robertson: why a police interview carries no perjury-style duty of truth. It sits alongside our work on frameworks of truth and the proposed Special Independent Attorney General.",
+  "summary_links": [
+    {
+      "text": "frameworks of truth",
+      "url": "/research/frameworks-of-truth/"
+    },
+    {
+      "text": "Special Independent Attorney General",
+      "url": "/research/special-independent-attorney-general/"
+    }
+  ],
+  "checked": "2026-12-06",
+  "jurisdiction": "United Kingdom · England and Wales · criminal law and party funding",
+  "tags": [
+    "uk",
+    "honours",
+    "house-of-lords",
+    "party-funding",
+    "perjury",
+    "police-interview",
+    "right-to-silence",
+    "accountability"
+  ],
+  "scope": "A sourced study of the 2006–07 Metropolitan Police inquiry into loans and peerages, the Honours (Prevention of Abuses) Act 1925, and the law on false statements to police in England and Wales, with attributed questions about reform. It is not a finding that any honour was sold or that any person lied, and it is not legal advice.",
+  "status_note": "Sources were read on 6 December 2026. The inquiry ended in 2007 with no charges against any person, and no later proceedings are recorded in the sources used. The legislation was read as in force on or before 5 December 2026. Questions about a perjury-style duty at police interview are the Independent Tribunal’s, put to prompt debate, and are attributed to Mars Robertson where they reflect his view.",
+  "related": [
+    {
+      "id": "frameworks-of-truth",
+      "title": "Frameworks of truth: what does the system reward?"
+    },
+    {
+      "id": "special-independent-attorney-general",
+      "title": "A Special Independent Attorney General: a petition on ministerial conflicts"
+    },
+    {
+      "id": "judicial-epistemic-integrity",
+      "title": "Judicial Integrity: When a Judgment Contradicts Reality"
+    },
+    {
+      "id": "house-of-lords-appointments-commission",
+      "title": "The House of Lords Appointments Commission"
+    },
+    {
+      "id": "peter-cruddas",
+      "title": "Peter Cruddas: the peerage HOLAC would not support"
+    }
+  ],
+  "featured_source": "cps-decision",
+  "highlights": [
+    {
+      "label": "Outcome",
+      "value": "No charges",
+      "detail": "CPS, 20 July 2007: insufficient evidence against any individual for any offence",
+      "target": "cps"
+    },
+    {
+      "label": "Arrests",
+      "value": "Four people, none charged",
+      "detail": "Des Smith, Lord Levy (twice), Sir Christopher Evans and Ruth Turner each denied wrongdoing",
+      "target": "arrests"
+    },
+    {
+      "label": "The legal test",
+      "value": "A proved agreement",
+      "detail": "Hope or expectation of an honour is not an offence by itself, said the CPS",
+      "target": "agreement"
+    },
+    {
+      "label": "Why not perjury?",
+      "value": "No oath, no court",
+      "detail": "The Perjury Act 1911 covers sworn evidence in a judicial proceeding, which a police interview is not",
+      "target": "perjury"
+    }
+  ],
+  "sections": [
+    {
+      "id": "timeline",
+      "title": "What happened, 2005–2007",
+      "intro": "A dated account built from the CPS’s own explanatory document, a parliamentary committee report and contemporaneous BBC and Guardian reporting. Everyone arrested was released without charge, and each person named below has denied wrongdoing.",
+      "entries": [
+        {
+          "id": "loans",
+          "title": "Loans before the 2005 election",
+          "kind": "Official record and parliamentary report",
+          "paragraphs": [
+            {
+              "text": "The Labour Party won the general election on 5 May 2005. The CPS records that the loans it later examined had been obtained to meet the high level of expenditure on the 2005 campaign, that Downing Street officials began work on a list of Labour working-peer candidates about a month after the election, and that the Prime Minister approved the final list on 3 October 2005, after which it went to the House of Lords Appointments Commission (HOLAC) for scrutiny.",
+              "sources": [
+                {
+                  "id": "cps-decision",
+                  "locator": "paras 6–10"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "Under the Political Parties, Elections and Referendums Act 2000 there was no legal requirement to declare loans taken out on commercial terms. The Commons Public Administration Select Committee wrote that retrospective reporting required by the Electoral Administration Act 2006 showed the Labour Party had borrowed £11,950,000 in undeclared loans from wealthy individuals between April and October 2005, and that other parties had also taken undeclared loans from individuals and banks.",
+              "sources": [
+                {
+                  "id": "pasc-events",
+                  "locator": "para 15"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "The BBC reported that Labour and the Conservatives had both been given legal advice that loans on commercial terms did not have to be made public. The CPS records that all the loans it examined were made after Labour received legal advice.",
+              "sources": [
+                {
+                  "id": "bbc-noon",
+                  "locator": "‘What had to be disclosed?’ and background"
+                },
+                {
+                  "id": "cps-decision",
+                  "locator": "para 30"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "holac",
+          "title": "HOLAC queries four nominees",
+          "kind": "Parliamentary report and news reporting",
+          "paragraphs": [
+            {
+              "text": "The Public Administration Select Committee records that the first newspaper reports of HOLAC querying nominees appeared in November 2005. In March 2006 the identities of four nominees became public, together with the fact that each had made an undeclared loan to Labour in 2005: the stockbroker Barry Townsley, the property developer Sir David Garrard, Dr Chai Patel of Priory Clinics and Sir Gulam Noon of Noon Foods. The CPS records that press reports on 9 March 2006 said the nominees had made loans not disclosed to HOLAC, and that Labour then published the names of its lenders.",
+              "sources": [
+                {
+                  "id": "pasc-events",
+                  "locator": "para 13"
+                },
+                {
+                  "id": "cps-decision",
+                  "locator": "para 8"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "On 11 April 2006 the Guardian reported that Tony Blair had bowed to the commission’s objections and dropped the four from his list of new working peers. HOLAC is an advisory body without a veto, so the outcome depended on the Prime Minister’s decision; our study of the commission sets out its remit.",
+              "sources": [
+                {
+                  "id": "guardian-blocked"
+                },
+                {
+                  "id": "lords-library-holac",
+                  "locator": "role and powers"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "noon-call",
+          "title": "A disputed account: Sir Gulam Noon’s nomination papers",
+          "kind": "News reporting (BBC)",
+          "paragraphs": [
+            {
+              "text": "On 11 July 2006 the BBC reported that Sir Gulam had listed his £250,000 loan on his nomination forms, that Lord Levy told him in a telephone call on 5 October 2005 that he need not have done so because it was a loan and not a donation, and that Sir Gulam then retrieved the papers and submitted a revised form without it. The BBC said there was a dispute about whether the loan structure was Lord Levy’s suggestion or Sir Gulam’s, that HOLAC’s members accepted the omission might have been a simple mistake, and that its political editor said there was no proof the law or the rules had been broken. Sir Gulam told the BBC: “I have done nothing wrong.”",
+              "sources": [
+                {
+                  "id": "bbc-noon"
+                }
+              ]
+            },
+            {
+              "text": "This is a media account of a conversation, reported while the police inquiry was under way. Lord Levy’s solicitor later strongly denied any “wrongdoing whatsoever”, and the CPS decided there was insufficient evidence to charge anyone.",
+              "sources": [
+                {
+                  "id": "bbc-qa"
+                },
+                {
+                  "id": "cps-statement"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "inquiry",
+          "title": "The complaint and the Metropolitan Police inquiry",
+          "kind": "Official record and news reporting",
+          "paragraphs": [
+            {
+              "text": "The Metropolitan Police inquiry, led by Assistant Commissioner John Yates, began in March 2006 after a complaint by a Scottish National Party MP, Angus MacNeil, that an attempt had been made to confer peerages in breach of section 1 of the Honours (Prevention of Abuses) Act 1925. The complaint alleged that individuals had agreed to lend substantial sums to the Labour Party on the understanding that they would be rewarded with peerages. Mr Yates told the Select Committee he had received more than 20 complaints on the same allegations. The inquiry was widened to the 2000 Act, to whether certain events amounted to acts tending and intended to pervert the course of justice, and to the Conservative Party.",
+              "sources": [
+                {
+                  "id": "cps-decision",
+                  "locator": "paras 2 and 5"
+                },
+                {
+                  "id": "pasc-events",
+                  "locator": "para 14"
+                },
+                {
+                  "id": "bbc-qa"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "The BBC reported that 136 people were interviewed. The police’s main file of April 2007 was 216 pages long with more than 6,300 supporting documents, and the CPS records a seventeenth and final submission of evidence on 2 July 2007. The Guardian put the cost at an estimated £800,000; Mr Yates told the Select Committee it was “around £1 million”.",
+              "sources": [
+                {
+                  "id": "bbc-qa"
+                },
+                {
+                  "id": "cps-decision",
+                  "locator": "para 3"
+                },
+                {
+                  "id": "pasc-events",
+                  "locator": "para 16"
+                },
+                {
+                  "id": "guardian-nocharges"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "arrests",
+          "title": "Four people arrested, none charged",
+          "kind": "Official record and news reporting",
+          "paragraphs": [
+            {
+              "text": "Four people were arrested in the course of the inquiry. The table gives what was reported at the time, including what each said. Des Smith was arrested first, in April 2006, after a January 2006 newspaper sting in which he was alleged to have told a reporter that a big donor might expect a knighthood; Lord Levy was arrested twice. The CPS announced in February 2007 that Mr Smith would not be charged.",
+              "sources": [
+                {
+                  "id": "bbc-levy-rearrest"
+                },
+                {
+                  "id": "guardian-timeline",
+                  "locator": "13 April, 12 July, 20 September 2006; 19 and 30 January 2007"
+                },
+                {
+                  "id": "pasc-events",
+                  "locator": "para 17"
+                },
+                {
+                  "id": "guardian-nocharges"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "The BBC reported that the cover-up strand began when it was told of a document in which Ruth Turner expressed concern that Lord Levy had put to her a version of events she believed to be untrue. Both have always denied wrongdoing. Ms Turner was arrested on suspicion of offences under the 1925 Act and of perverting the course of justice; Lord Levy’s second arrest was on suspicion of conspiracy to pervert the course of justice.",
+              "sources": [
+                {
+                  "id": "bbc-qa",
+                  "locator": "‘What sparked a cover-up probe?’"
+                },
+                {
+                  "id": "bbc-timeline",
+                  "locator": "19 and 30 January 2007"
+                }
+              ]
+            },
+            {
+              "text": "Others were interviewed without being arrested. They included the former Conservative leader Michael Howard, who the Guardian reported was neither arrested nor questioned under caution, and Tony Blair, below. The CPS announced on 9 October 2007 that there would be no charges in relation to the Conservative Party.",
+              "sources": [
+                {
+                  "id": "guardian-timeline",
+                  "locator": "23 October 2006"
+                },
+                {
+                  "id": "bbc-timeline",
+                  "locator": "9 October 2007"
+                }
+              ]
+            }
+          ],
+          "table": {
+            "caption": "Arrests in the 2006–07 inquiry, as reported",
+            "columns": [
+              "Person",
+              "Arrested",
+              "Role, as described at the time",
+              "Position stated; outcome"
+            ],
+            "rows": [
+              [
+                "Des Smith",
+                "13 April 2006",
+                "Head teacher; council member of the Specialist Schools and Academies Trust, which helped recruit sponsors for city academies",
+                "His lawyers said he “categorically denies” the allegations. The CPS announced in February 2007 that he would not be charged (insufficient evidence)."
+              ],
+              [
+                "Lord Levy",
+                "12 July 2006; again 30 January 2007 (suspicion of conspiracy to pervert the course of justice)",
+                "Labour’s chief fundraiser and the Prime Minister’s special envoy to the Middle East",
+                "Denied any wrongdoing, and said the arrest powers were used “totally unnecessarily”. Bailed and re-bailed; not charged."
+              ],
+              [
+                "Sir Christopher Evans",
+                "20 September 2006",
+                "Biotechnology entrepreneur who lent Labour £1 million",
+                "Said he was “shocked and dismayed”, described a commercial, interest-bearing loan to be repaid in full, and said he had done nothing wrong. Not charged."
+              ],
+              [
+                "Ruth Turner",
+                "19 January 2007 (suspicion of offences under the 1925 Act and of perverting the course of justice)",
+                "Downing Street director of government relations",
+                "Denied wrongdoing; Tony Blair gave her his full backing. Not charged."
+              ]
+            ]
+          }
+        },
+        {
+          "id": "blair",
+          "title": "Tony Blair as a witness",
+          "kind": "News reporting",
+          "paragraphs": [
+            {
+              "text": "The BBC reported that Tony Blair became the first Prime Minister to be questioned by police in the course of an investigation. He was interviewed three times, in December, January and June, but not under caution, so he was treated as a witness and not a suspect. The dates reported were 14 December 2006 and 26 January 2007; the Guardian reported on 28 June 2007, the day after he stepped down, that a third interview had taken place about three weeks earlier, again as a witness.",
+              "sources": [
+                {
+                  "id": "bbc-qa",
+                  "locator": "‘Did the probe focus on Tony Blair?’"
+                },
+                {
+                  "id": "bbc-timeline",
+                  "locator": "14 December 2006; 1 February 2007"
+                },
+                {
+                  "id": "guardian-timeline",
+                  "locator": "28 June 2007"
+                }
+              ]
+            },
+            {
+              "text": "After the CPS decision Mr Blair said the investigation had ended as he “always expected it would”, that much of what had been said about those involved had been “deeply unfair”, and: “I want to make it clear that I level no criticism at the police.”",
+              "sources": [
+                {
+                  "id": "bbc-qa",
+                  "locator": "‘What about Tony Blair?’"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cps",
+          "title": "The CPS decision, 20 July 2007",
+          "kind": "Official record",
+          "paragraphs": [
+            {
+              "text": "Carmen Dowd, head of the CPS Special Crime Division, announced the decision on 20 July 2007. She was advised by independent counsel led by David Perry QC and consulted the CPS’s principal legal adviser; the Director of Public Prosecutions took no part. The Guardian reported that Sir Ken Macdonald stood aside as a former colleague of the Prime Minister’s wife, Cherie Booth QC, at Matrix chambers.",
+              "sources": [
+                {
+                  "id": "cps-decision",
+                  "locator": "para 1"
+                },
+                {
+                  "id": "guardian-nocharges"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "Having considered all of the evidence in this case I have decided that there is insufficient evidence to provide a realistic prospect of conviction against any individual for any offence in relation to this matter.",
+              "sources": [
+                {
+                  "id": "cps-statement"
+                }
+              ],
+              "quote": true,
+              "evidence": "checked"
+            },
+            {
+              "text": "The CPS’s explanatory document says the decision covered the 1925 Act, the 2000 Act and any offence of perverting, attempting or conspiring to pervert the course of justice. It records that each lender or donor interviewed denied any improper agreement, as did everyone concerned in the Labour Party and Downing Street, and that there was “substantial and reliable evidence” that there were proper reasons for including everyone on the 2005 working-peers list or its drafts. On possible breaches of the 2000 Act it could not exclude that the loans were commercial. On perverting the course of justice it said “the weight of the evidence … does not support that suggestion”.",
+              "sources": [
+                {
+                  "id": "cps-decision",
+                  "locator": "paras 5, 29–31"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honours-act",
+      "title": "The Honours Act and the corrupt-bargain test",
+      "intro": "Why a pattern of money followed by peerages is not, by itself, a crime. This section reads the statute and the CPS’s published reasoning. It is not a finding that any honour was sold.",
+      "entries": [
+        {
+          "id": "origin",
+          "title": "A 1925 Act, born of a 1920s scandal",
+          "kind": "Statute and parliamentary history",
+          "paragraphs": [
+            {
+              "text": "The Public Administration Select Committee traces the Act to the sale of honours associated with David Lloyd George and his agent Maundy Gregory, and to a 1922 Royal Commission that recommended legislation penalising anyone who attempts to offer or accept an honour for payment or other valuable consideration. It records Gregory as the first and, as of 2006, only person convicted under the Act.",
+              "sources": [
+                {
+                  "id": "pasc-history",
+                  "locator": "paras 4–6"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        },
+        {
+          "id": "statute",
+          "title": "What section 1 says",
+          "kind": "Statute",
+          "paragraphs": [
+            {
+              "text": "If any person accepts or obtains or agrees to accept or attempts to obtain from any person, for himself or for any other person, or for any purpose, any gift, money or valuable consideration as an inducement or reward for procuring or assisting or endeavouring to procure the grant of a dignity or title of honour to any person, or otherwise in connection with such a grant, he shall be guilty of a misdemeanour.",
+              "sources": [
+                {
+                  "id": "honours-act",
+                  "locator": "s 1(1)"
+                }
+              ],
+              "quote": true,
+              "evidence": "checked"
+            },
+            {
+              "text": "Section 1(2) mirrors this for the person who gives, agrees or proposes to give, or offers such a gift, money or consideration. On conviction on indictment the maximum is two years’ imprisonment, an unlimited fine, or both. The CPS describes the two limbs as a seller’s offence and a buyer’s offence and says the conduct made criminal is the agreement, or the offer, to buy and sell honours.",
+              "sources": [
+                {
+                  "id": "honours-act",
+                  "locator": "s 1(2)–(3)"
+                },
+                {
+                  "id": "cps-decision",
+                  "locator": "paras 13–17"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        },
+        {
+          "id": "agreement",
+          "title": "The CPS’s reading: an unambiguous agreement",
+          "kind": "Official record",
+          "paragraphs": [
+            {
+              "text": "The CPS said an offence is committed if an unambiguous offer of a gift in exchange for an honour is made or solicited, even if refused, or if two people agree that a gift is to be given or accepted specifically in exchange for an honour. It found nothing to suggest the first route, and no complaint from anyone that they had been offered or asked for a gift in exchange for an honour, so the inquiry focused on whether two people had agreed.",
+              "sources": [
+                {
+                  "id": "cps-decision",
+                  "locator": "paras 23–24"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "If one person makes an offer, etc, in the hope or expectation of being granted an honour, or in the belief that it might put him/her in a more favourable position when nominations are subsequently being considered, that does not of itself constitute an offence. Conversely, if one person grants, etc, an honour to another in recognition of (in effect, as a reward for) the fact that that other has made a gift, etc, that does not of itself constitute an offence.",
+              "sources": [
+                {
+                  "id": "cps-decision",
+                  "locator": "para 25"
+                }
+              ],
+              "quote": true,
+              "evidence": "checked"
+            },
+            {
+              "text": "Such an agreement might be proved by direct evidence or by inference, but the CPS said the inferences must be so strong as to overwhelm any other, innocent, inferences that might be drawn from the same circumstances. It found no direct evidence of an agreement between any two people under investigation, and was “satisfied beyond doubt” that the available evidence was not sufficient to enable an overwhelming inference to be drawn.",
+              "sources": [
+                {
+                  "id": "cps-decision",
+                  "locator": "paras 26–29"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        },
+        {
+          "id": "correlation",
+          "title": "Money, then honours: what the reporting said",
+          "kind": "News analysis",
+          "paragraphs": [
+            {
+              "text": "The Guardian’s reporters wrote that a prosecution under the Act “was always going to be difficult” because it requires an explicit agreement to pay money or other valuable consideration, such as a loan, in return for an honour. They added that most donors would have been aware that a big enough donation or loan meant a good chance of being put forward for an honour, and that under Labour and the Conservatives there had been a strong correlation between party donations and appearances on honours lists. That is the newspaper’s assessment, not a finding of the CPS.",
+              "sources": [
+                {
+                  "id": "guardian-nocharges"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "act-analysis",
+          "title": "Our analysis: a narrow test for a broad worry",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "The question the CPS answered was narrow: whether the evidence gave a realistic prospect of proving a specific agreement. A decision not to prosecute is not a finding that the system is sound, and the Select Committee did not treat it as one. It said the Act “was severely tested” by the inquiry, that its scope “remains appropriate, even if the behaviour it criminalises is inherently difficult to prove”, and that it hoped the offences could eventually be folded into a more general modern law on public-sector corruption.",
+              "sources": [
+                {
+                  "id": "pasc-summary",
+                  "locator": "Summary"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legal-nuances",
+      "title": "Integrity of the system: legal nuances",
+      "intro": "A question from Mars Robertson, and the law of England and Wales around it. The analysis is labelled as ours, the proposals are questions for debate, and nothing here says that anyone in the inquiry lied.",
+      "entries": [
+        {
+          "id": "question",
+          "title": "The question: why can’t the police ask for the truth under a perjury-style duty?",
+          "kind": "Question (Independent Tribunal)",
+          "paragraphs": [
+            {
+              "text": "Mars Robertson, writing for the Independent Tribunal, asks why police cannot have a perjury-style power in an investigation. His starting point is that lying to the police is today treated only as perverting the course of justice, which he finds a tricky and indirect tool, and he thinks it would be good if police could ask a person for the equivalent of the perjury duty.",
+              "sources": [
+                {
+                  "id": "cps-public-justice",
+                  "locator": "Perverting the Course of Justice"
+                }
+              ]
+            },
+            {
+              "text": "The Independent Tribunal treats this as a design question and not a complaint about the inquiry. It is not whether lies to the police matter. It is whether a truth duty could be added without damaging the right of a suspect to say nothing, and whether it would work better for witnesses than for suspects. The rest of this section sets out the law as it stands and the arguments on each side.",
+              "sources": [
+                {
+                  "id": "perjury-1"
+                },
+                {
+                  "id": "cja87-2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "caution",
+          "title": "The PACE caution is not a US Fifth Amendment",
+          "kind": "Official guidance and statute",
+          "paragraphs": [
+            {
+              "text": "“You do not have to say anything. But, it may harm your defence if you do not mention when questioned something which you later rely on in court. Anything you do say may be given in evidence.”",
+              "sources": [
+                {
+                  "id": "gov-caution",
+                  "locator": "The police caution"
+                }
+              ],
+              "quote": true,
+              "evidence": "checked"
+            },
+            {
+              "text": "That is the wording GOV.UK gives for the caution that police must read to a person they question about a suspected crime; Code C of the Police and Criminal Evidence Act 1984 governs how it is used. It is a statutory-code warning. The Fifth Amendment is a clause of the US Constitution, and England and Wales has no entrenched clause of that kind. The right to say nothing is protected here by the Codes and by Article 6 of the European Convention as read by the Strasbourg court, but Parliament has qualified it.",
+              "sources": [
+                {
+                  "id": "code-c"
+                },
+                {
+                  "id": "gov-caution"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "Section 34 of the Criminal Justice and Public Order Act 1994 lets a court or jury draw “such inferences from the failure as appear proper” where a defendant, when questioned under caution, failed to mention a fact he later relies on in his defence and could reasonably have been expected to mention it. A witness who is not under suspicion, like Mr Blair in this inquiry, is not cautioned: the BBC reported that he was interviewed “not under caution”.",
+              "sources": [
+                {
+                  "id": "cjpoa-34",
+                  "locator": "s 34(1)–(2)"
+                },
+                {
+                  "id": "bbc-qa"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        },
+        {
+          "id": "perjury",
+          "title": "Why a police interview sits outside the Perjury Act",
+          "kind": "Statute",
+          "paragraphs": [
+            {
+              "text": "Section 1(1) of the Perjury Act 1911 applies to a person “lawfully sworn as a witness or as an interpreter in a judicial proceeding” who “wilfully makes a statement material in that proceeding, which he knows to be false or does not believe to be true”. Section 1(2) says a judicial proceeding “includes a proceeding before any court, tribunal, or person having by law power to hear, receive, and examine evidence on oath”.",
+              "sources": [
+                {
+                  "id": "perjury-1",
+                  "locator": "s 1(1)–(2)"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "A police interview has none of those ingredients: no oath, no court, and no judicial proceeding. The CPS’s own guidance lists the same elements for perjury. We have found no provision that empowers an officer to take a suspect’s or witness’s evidence on oath in an investigation, which is why the offence cannot be extended simply by changing the wording of the caution: it would need Parliament to give police a power to take evidence on oath, or to create a new offence.",
+              "sources": [
+                {
+                  "id": "cps-public-justice",
+                  "locator": "Perjury"
+                },
+                {
+                  "id": "perjury-1"
+                }
+              ]
+            },
+            {
+              "text": "The Act also builds in a safeguard for the accused: no one can be convicted of perjury “solely upon the evidence of one witness as to the falsity of any statement alleged to be false”.",
+              "sources": [
+                {
+                  "id": "perjury-13",
+                  "locator": "s 13"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "Parliament has made some false statements offences without a court. Section 2 covers false statements on oath that a person is required or authorised by law to make outside a judicial proceeding, such as an affidavit. Section 5 covers a statement made “otherwise than on oath” that is false in a material particular, in a statutory declaration; in a document the person is required to make by a public general Act; or in “any oral declaration or oral answer which he is required to make by, under, or in pursuance of any public general Act”. The maximum is two years’ imprisonment. A voluntary police interview is not an answer “required” by an Act, so on our reading section 5(c) does not reach it.",
+              "sources": [
+                {
+                  "id": "perjury-2",
+                  "locator": "s 2"
+                },
+                {
+                  "id": "perjury-5",
+                  "locator": "s 5"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        },
+        {
+          "id": "pcj",
+          "title": "What a lie to the police can be: perverting the course of justice",
+          "kind": "Common-law offence and official guidance",
+          "paragraphs": [
+            {
+              "text": "Perverting the course of justice is a common-law offence. The CPS says it is committed when a person does an act or series of acts which has a tendency to pervert, and is intended to pervert, the course of public justice. The course of justice begins when an event has occurred from which an investigation can reasonably be expected to follow. The CPS’s list of examples includes false alibis and “giving false information, or agreeing to give false information, to the police with a view to frustrating a police inquiry”.",
+              "sources": [
+                {
+                  "id": "cps-public-justice",
+                  "locator": "Perverting the Course of Justice"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "The CPS’s explanatory document in this case put it the same way: acts “tending and intended to pervert” the course of public justice, where “a positive act is required: inaction is insufficient”. Lord Levy and Ruth Turner were arrested on suspicion of this offence and the CPS concluded the weight of the evidence did not support it.",
+              "sources": [
+                {
+                  "id": "cps-decision",
+                  "locator": "paras 19–20 and 31"
+                },
+                {
+                  "id": "bbc-timeline",
+                  "locator": "19 and 30 January 2007"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "The CPS also signals restraint. In R v Sookoo (2002) a shoplifter gave false details on arrest; the Court of Appeal thought a perverting charge was unnecessary, and the CPS says that “The mere provision of false details should not be prosecuted as perverting the course of justice.” Where the lie is a false allegation, it says a significant diversion of police resources may be better met by a charge of wasting police time.",
+              "sources": [
+                {
+                  "id": "cps-public-justice",
+                  "locator": "Selection of charges"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        },
+        {
+          "id": "wpt",
+          "title": "Wasting police time: the lighter tool",
+          "kind": "Statute and official guidance",
+          "paragraphs": [
+            {
+              "text": "Section 5(2) of the Criminal Law Act 1967 makes it an offence to cause “any wasteful employment of the police by knowingly making to any person a false report tending to show that an offence has been committed, or to give rise to apprehension for the safety of any persons or property, or tending to show that he has information material to any police inquiry”. It is triable only summarily, with a maximum of six months’ imprisonment or a level 4 fine, and proceedings need the consent of the Director of Public Prosecutions.",
+              "sources": [
+                {
+                  "id": "cla-5",
+                  "locator": "s 5(2)–(3)"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "The CPS says that, because of the consent requirement, the CPS and not the police makes the charging decision, and gives as an example “the giving of false information to the police during the course of an existing investigation”.",
+              "sources": [
+                {
+                  "id": "cps-public-justice",
+                  "locator": "Wasting Police Time"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "So a deliberate lie to the police is not lawless. But there are two tools: a serious common-law offence that needs a tendency and an intention to pervert, and a minor summary offence with a six-month maximum. Neither is a general offence of knowingly making a material false statement in an interview. The gap lies between them, where a lie is not clearly aimed at perverting justice but still sends an inquiry the wrong way. That is our analysis of the structure of the offences, not a finding about any case.",
+              "sources": [
+                {
+                  "id": "cla-5"
+                },
+                {
+                  "id": "cps-public-justice"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "witness-statements",
+          "title": "Witnesses: a truth warning already exists on some police statements",
+          "kind": "Statute",
+          "paragraphs": [
+            {
+              "text": "Section 9 of the Criminal Justice Act 1967 makes a written statement admissible in criminal proceedings if, among other conditions, it contains a declaration that it is true to the best of the maker’s knowledge and belief and that he made it “knowing that, if it were tendered in evidence, he would be liable to prosecution if he wilfully stated in it anything which he knew to be false or did not believe to be true”.",
+              "sources": [
+                {
+                  "id": "cja67-9",
+                  "locator": "s 9(2)(b)"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "Section 89 of the same Act makes it an offence, punishable by up to two years’ imprisonment, or a fine or both, wilfully to make in such a statement, tendered in evidence in criminal proceedings, a statement material in those proceedings that the maker knows to be false or does not believe to be true; the Perjury Act applies as if the section were part of it. The CPS lists the section among offences “akin to perjury”.",
+              "sources": [
+                {
+                  "id": "cja67-89",
+                  "locator": "s 89"
+                },
+                {
+                  "id": "cps-public-justice",
+                  "locator": "Offences Akin to Perjury"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "This is already a form of the proposal Mr Robertson describes: a truth warning with a criminal consequence, attached to an account given to the police, without an oath. Its limits are that it attaches only to a statement that is signed in that form and then tendered in evidence, and that it is about witnesses, not suspects. We do not know whether any witness in this inquiry signed such a statement; the police file was not published.",
+              "sources": [
+                {
+                  "id": "cja67-9"
+                },
+                {
+                  "id": "cja67-89"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "compelled",
+          "title": "Compelled answers: where the law already pairs compulsion with a false-statement offence",
+          "kind": "Statute and Strasbourg case law",
+          "paragraphs": [
+            {
+              "text": "Section 2 of the Criminal Justice Act 1987 lets the Director of the Serious Fraud Office require, by written notice, the person under investigation or anyone else believed to have relevant information to “answer questions or otherwise furnish information”. Failing to comply without reasonable excuse is an offence (up to six months’ imprisonment on summary conviction). Under section 2(14) a person who, in purported compliance, makes a statement he knows to be false or misleading in a material particular, or recklessly makes one that is, commits a separate offence carrying up to two years on indictment.",
+              "sources": [
+                {
+                  "id": "cja87-2",
+                  "locator": "s 2(2), (13)–(15)"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "The trade-off is on the use of the answers. Under section 2(8), a statement made in response to a requirement under the section may be used in evidence against the person only on a prosecution for the false-statement offence, or for another offence where in giving evidence he makes a statement inconsistent with it. Section 2(8AA), inserted in 2000, adds that the inconsistency route opens only if evidence relating to the statement is adduced, or a question about it is asked, by or on behalf of the person in the proceedings.",
+              "sources": [
+                {
+                  "id": "cja87-2",
+                  "locator": "s 2(8)"
+                },
+                {
+                  "id": "yjcea-sch3",
+                  "locator": "Schedule 3, para 20"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "The change in 2000 came after Saunders v United Kingdom (17 December 1996), in which the European Court of Human Rights held, by sixteen votes to four, that there was a violation of Article 6(1) where answers compelled by Companies Act inspectors were used at the applicant’s criminal trial. It said the right to silence and the right not to incriminate oneself “lie at the heart of the notion of a fair procedure under Article 6”, with a rationale that includes protecting the accused against improper compulsion and so avoiding miscarriages of justice. Section 59 and Schedule 3 of the Youth Justice and Criminal Evidence Act 1999 amended a range of compulsion statutes to restrict the use of such answers against the person who gave them.",
+              "sources": [
+                {
+                  "id": "saunders",
+                  "locator": "paras 68–72 and operative provision 1"
+                },
+                {
+                  "id": "yjcea-sch3",
+                  "locator": "section 59 and Schedule 3"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "One more point in Saunders matters for the proposal. The Court said testimony obtained under compulsion that appears non-incriminating, “such as exculpatory remarks or mere information on questions of fact”, may later be used to contradict or cast doubt on the accused, or to undermine their credibility. A truth duty in an ordinary interview would create the same risk: an answer that is not a confession could still be used against the person.",
+              "sources": [
+                {
+                  "id": "saunders",
+                  "locator": "para 71"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        },
+        {
+          "id": "other-regimes",
+          "title": "Other places the law attaches a truth duty without a courtroom",
+          "kind": "Statute and comparative law",
+          "paragraphs": [
+            {
+              "text": "Statutory declarations and some other written statements carry a false-statement offence without an oath (Perjury Act 1911, section 5). An inquiry under the Inquiries Act 2005 may take evidence on oath (section 17(2)); on our reading a sworn inquiry witness falls within the Perjury Act’s definition of a person with power to receive evidence on oath. Section 35 of the Act separately makes it an offence to fail without reasonable excuse to comply with a notice, or intentionally to distort, suppress, conceal, alter or destroy evidence or a relevant document, punishable in England and Wales by up to 51 weeks’ imprisonment.",
+              "sources": [
+                {
+                  "id": "perjury-5"
+                },
+                {
+                  "id": "inq-17",
+                  "locator": "s 17(2)"
+                },
+                {
+                  "id": "inq-35",
+                  "locator": "s 35"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "For comparison only: 18 U.S. Code § 1001 makes it a federal offence to knowingly and wilfully make a materially false, fictitious or fraudulent statement in any matter within the jurisdiction of the executive, legislative or judicial branch, with a general maximum of five years. The text does not mention an oath. We cite it to show that another legal system has a general false-statement offence without a court. We have not assessed how it operates in practice or how its use sits with US constitutional protections.",
+              "sources": [
+                {
+                  "id": "us-1001"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        },
+        {
+          "id": "comparison",
+          "title": "Six settings compared",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "The table is a simplified summary for England and Wales as at 6 December 2026. Each row rests on the provisions cited above. It is a map of the law, not legal advice.",
+              "sources": [
+                {
+                  "id": "perjury-1"
+                },
+                {
+                  "id": "cja87-2"
+                },
+                {
+                  "id": "cja67-89"
+                },
+                {
+                  "id": "cjpoa-34"
+                }
+              ]
+            }
+          ],
+          "table": {
+            "caption": "How a knowingly false statement is treated, by setting (England and Wales, simplified)",
+            "columns": [
+              "Setting",
+              "Oath or truth warning",
+              "If the statement is knowingly false",
+              "Use against the speaker"
+            ],
+            "rows": [
+              [
+                "Suspect questioned by police",
+                "The caution only: you need not say anything. No oath.",
+                "No general false-statement offence. A lie can be perverting the course of justice if it tends and is intended to pervert, or wasting police time if it is a false report.",
+                "Answers can be given in evidence; silence about a fact later relied on can lead to adverse inferences (CJPOA 1994, s 34)."
+              ],
+              [
+                "Witness statement for criminal proceedings (CJA 1967, s 9)",
+                "A signed declaration of truth, with a warning of liability.",
+                "An offence under CJA 1967, s 89 if the statement is tendered in evidence (up to two years).",
+                "Evidence for the party that tenders it."
+              ],
+              [
+                "Evidence in court or a tribunal",
+                "Oath or affirmation.",
+                "Perjury under the Perjury Act 1911, s 1.",
+                "Evidence in that proceeding."
+              ],
+              [
+                "Statutory declaration",
+                "A declaration made under statute, without an oath.",
+                "An offence under the Perjury Act 1911, s 5 (up to two years).",
+                "Depends on the purpose for which it is made."
+              ],
+              [
+                "Serious Fraud Office compelled interview (CJA 1987, s 2)",
+                "Compulsion by written notice. No oath is required by the section.",
+                "An offence under s 2(14): a knowingly false or misleading statement, or a reckless one.",
+                "Restricted by s 2(8) and (8AA): mainly for the false-statement offence, or to rebut inconsistent evidence."
+              ],
+              [
+                "Public inquiry (Inquiries Act 2005)",
+                "The chair may take evidence on oath (s 17(2)).",
+                "Perjury if sworn (on our reading); separate offences for distorting, suppressing or destroying evidence (s 35).",
+                "Not examined on this page."
+              ]
+            ]
+          }
+        },
+        {
+          "id": "for",
+          "title": "Arguments for a truth duty in police interviews",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "Consistency. Parliament has already attached an offence to false statements without an oath in several places: signed witness statements, statutory declarations and compelled interviews with the Serious Fraud Office. The absence of a duty in ordinary police interviews is therefore a policy choice, and not a logical limit of English law.",
+              "sources": [
+                {
+                  "id": "cja87-2",
+                  "locator": "s 2(14)"
+                },
+                {
+                  "id": "cja67-89"
+                },
+                {
+                  "id": "perjury-5"
+                }
+              ]
+            },
+            {
+              "text": "The existing tools are blunt. Perverting the course of justice is serious and requires an intention to pervert; wasting police time has a six-month maximum. A modest offence between the two, for a knowingly false material statement in a recorded interview, would catch more of what interviews are for. Assistant Commissioner Yates said the inquiry would have ended sooner had it not been for allegations of a cover-up. That is his view of the inquiry and not a finding that any statement was false.",
+              "sources": [
+                {
+                  "id": "cps-public-justice"
+                },
+                {
+                  "id": "cla-5"
+                },
+                {
+                  "id": "bbc-qa",
+                  "locator": "‘What do the police say?’"
+                }
+              ]
+            },
+            {
+              "text": "A narrower version might apply to witnesses only. The privilege against self-incrimination protects the person who might be incriminated, and a witness such as Mr Blair, who was not cautioned, is not a suspect. Section 9 of the 1967 Act shows that a truth warning can already be attached to witness accounts.",
+              "sources": [
+                {
+                  "id": "cja67-9"
+                },
+                {
+                  "id": "bbc-qa"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "against",
+          "title": "Arguments against",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "Self-incrimination and Article 6. If a suspect’s answers were sworn or carried a truth duty and could be used at trial, every denial would become a gamble: tell the truth and risk incriminating yourself, lie and risk a further offence, or stay silent and face an adverse inference under section 34. Saunders describes the privilege as lying at the heart of a fair procedure, and says that even exculpatory remarks can be turned against the speaker.",
+              "sources": [
+                {
+                  "id": "saunders",
+                  "locator": "paras 68 and 71"
+                },
+                {
+                  "id": "cjpoa-34"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "Coercion and reliability. The Strasbourg court’s stated rationale includes protecting the accused against improper compulsion, which contributes to avoiding miscarriages of justice. A threat of prosecution for an untruth, delivered in a room controlled by the investigating police, raises the concern that pressure could produce unreliable accounts, including false admissions.",
+              "sources": [
+                {
+                  "id": "saunders",
+                  "locator": "para 68"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "Missing safeguards. Perjury is tried before a judge and jury, requires a lawfully sworn witness, and needs more than one witness’s evidence on falsity. Wasting police time needs the Director of Public Prosecutions’ consent so that the police are not both investigator and prosecutor of an untruth. A police-led truth duty would need equivalents for each.",
+              "sources": [
+                {
+                  "id": "perjury-1"
+                },
+                {
+                  "id": "perjury-13"
+                },
+                {
+                  "id": "cla-5",
+                  "locator": "s 5(3)"
+                }
+              ]
+            },
+            {
+              "text": "Breadth and chilling. Perjury requires that the maker knows the statement is false or does not believe it. The Serious Fraud Office offence also reaches recklessness. The wider the offence, the more honest but careless or mistaken answers could be caught, and the more reluctant witnesses might be to volunteer information.",
+              "sources": [
+                {
+                  "id": "perjury-1"
+                },
+                {
+                  "id": "cja87-2",
+                  "locator": "s 2(14)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "questions",
+          "title": "Questions the Independent Tribunal puts",
+          "kind": "Reform proposal — not current law",
+          "paragraphs": [
+            {
+              "text": "QUESTIONS, NOT FINDINGS. First, witnesses: should every signed police witness statement carry the section 9 declaration by default, and should a recorded witness interview (not a suspect interview) be capable of attracting a section 89-style offence? Second, suspects: if a truth duty were ever attached to a suspect’s answers, what would have to accompany it to meet Article 6, such as a statutory use restriction like section 2(8) of the 1987 Act, legal advice, and a decision-maker independent of the police? Third, the middle tier: should there be a modest statutory offence, with Director of Public Prosecutions’ consent, for a knowingly false material statement in a recorded interview? Fourth, the alternative: is the better answer to leave the offences as they are and use perverting the course of justice and wasting police time where they fit?",
+              "sources": [
+                {
+                  "id": "cja67-89"
+                },
+                {
+                  "id": "cja87-2"
+                },
+                {
+                  "id": "saunders"
+                },
+                {
+                  "id": "cla-5"
+                }
+              ]
+            },
+            {
+              "text": "In this inquiry the police treated a possible coordination of accounts as perverting the course of justice and arrested two people on that suspicion; the CPS concluded the weight of the evidence did not support it. Whether a lower-threshold offence would have changed anything is speculation, and we make no suggestion that any person lied. We found no official proposal for a perjury-style duty at a police interview, but we have not searched Hansard exhaustively.",
+              "sources": [
+                {
+                  "id": "cps-decision",
+                  "locator": "para 31"
+                },
+                {
+                  "id": "bbc-timeline"
+                }
+              ]
+            },
+            {
+              "text": "The same underlying question runs through other Independent Tribunal studies: what a legal system should do when a statement it relies on proves to be false, and who is accountable. See the related pages for frameworks of truth, judicial epistemic integrity and the proposed Special Independent Attorney General.",
+              "sources": [
+                {
+                  "id": "perjury-1"
+                },
+                {
+                  "id": "cps-public-justice"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aftermath",
+      "title": "Aftermath and reform",
+      "intro": "What changed in law after the inquiry, what a parliamentary committee recommended, and what has not changed.",
+      "entries": [
+        {
+          "id": "loan-reporting",
+          "title": "Loans now have to be reported",
+          "kind": "Statute and parliamentary report",
+          "paragraphs": [
+            {
+              "text": "The Electoral Administration Act 2006 inserted a regime for regulated transactions into the 2000 Act. A loan of money or credit facility to a registered party is a regulated transaction, and the party treasurer must report such transactions to the Electoral Commission each quarter, subject to reporting thresholds that began at £5,000 and, for later transactions, £1,000. The Select Committee described the previous gap, “which did not require parties to declare loans that were received on commercial terms, without adequately defining what those terms were”, as a loophole the 2006 Act had closed. It added that the spirit of the law on loan funding was very clear.",
+              "sources": [
+                {
+                  "id": "eaa-61",
+                  "locator": "ss 71F, 71M"
+                },
+                {
+                  "id": "pasc-summary",
+                  "locator": "Summary"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        },
+        {
+          "id": "pasc",
+          "title": "The Select Committee’s proposals, 2007–08",
+          "kind": "Parliamentary report",
+          "paragraphs": [
+            {
+              "text": "The Public Administration Select Committee’s report Propriety and Peerages said the public impression of covert patronage was at odds with a system that was, on its face, more transparent than before. Its main proposal was a House of Lords reform measure to put HOLAC on a statutory footing and empower it to decide the size, balance and composition of the House. It also proposed that new peers be chosen by the Commission from published long lists provided by the parties, and that honours be kept for past service and a seat in Parliament for potential future service.",
+              "sources": [
+                {
+                  "id": "pasc-summary",
+                  "locator": "Summary"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "HOLAC remains an advisory, non-statutory body, according to the House of Lords Library briefing updated on 15 September 2026. Our study of the commission and of the Peter Cruddas nomination in 2020 set out what that has meant in practice.",
+              "sources": [
+                {
+                  "id": "lords-library-holac",
+                  "locator": "role and powers"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hereditary",
+          "title": "A separate reform: hereditary peers",
+          "kind": "Statute",
+          "paragraphs": [
+            {
+              "text": "The House of Lords (Hereditary Peers) Act 2026 received Royal Assent on 18 March 2026 and took effect at the end of the 2024–26 session, on 29 April 2026, ending the right of the remaining excepted hereditary peers to sit and vote. It is a reform of the House’s membership. We do not treat it as a response to the 2006–07 inquiry.",
+              "sources": [
+                {
+                  "id": "hereditary-act",
+                  "locator": "ss 1 and 5"
+                },
+                {
+                  "id": "commons-library-peerages"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        },
+        {
+          "id": "views",
+          "title": "Views on how the inquiry was run",
+          "kind": "News reporting",
+          "paragraphs": [
+            {
+              "text": "Mr Yates said the allegations had been very serious and that it was “absolutely proper therefore that, when appropriate, police used the full range of powers at their disposal to gather the available evidence or potential evidence”. Lord Levy attacked what he described as a “regular stream of leaks to the media” that had created a climate that did not allow a fair assessment, and said the first arrest powers had been used “totally unnecessarily”. The Commissioner of the Metropolitan Police, Sir Ian Blair, backed Mr Yates and said he would produce a report on lessons to be learned; Mr Yates appeared before MPs on 23 October 2007 to answer questions on lessons learned.",
+              "sources": [
+                {
+                  "id": "bbc-qa",
+                  "locator": "‘What do the police say?’ and ‘What did Lord Levy say?’"
+                },
+                {
+                  "id": "bbc-blair-years",
+                  "locator": "12 July 2006"
+                },
+                {
+                  "id": "bbc-timeline",
+                  "locator": "23 October 2007"
+                }
+              ]
+            },
+            {
+              "text": "The Guardian reported that the outcome was privately greeted with dismay by sources close to the investigation, who said the CPS had been “pretty gung-ho” until about four weeks before the announcement. Those are anonymous sources reported by a newspaper; the CPS said its decision rested solely on an assessment of the evidence.",
+              "sources": [
+                {
+                  "id": "guardian-nocharges"
+                },
+                {
+                  "id": "cps-statement"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "conflicts",
+          "title": "Who decides when the law officers are close to the case?",
+          "kind": "News reporting and our analysis",
+          "paragraphs": [
+            {
+              "text": "The Guardian reported that the Director of Public Prosecutions stood aside, and that the then Attorney General, Lord Goldsmith, claimed a duty to be party to the decision, a position his successor Lady Scotland did not adopt. It also reported that in January 2007 MPs on the Constitutional Affairs Committee revealed evidence that Lord Goldsmith had overruled the Lord Chancellor, Lord Falconer, in refusing to stand aside from the inquiry.",
+              "sources": [
+                {
+                  "id": "guardian-nocharges"
+                },
+                {
+                  "id": "guardian-timeline",
+                  "locator": "19 January 2007"
+                }
+              ]
+            },
+            {
+              "text": "The structural question of who decides when the Attorney General and Solicitor General face a conflict is the subject of the Independent Tribunal’s page on the petition for a Special Independent Attorney General, started by Mars Robertson. We cite the 2006–07 reporting here as a historical example of the question, not as a finding about any decision.",
+              "sources": [
+                {
+                  "id": "guardian-timeline",
+                  "locator": "4 November 2006 and 19 January 2007"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "notes",
+      "title": "Method and limits",
+      "intro": "How this page was built, and what it does not claim.",
+      "entries": [
+        {
+          "id": "method",
+          "title": "Research method",
+          "kind": "Research method",
+          "paragraphs": [
+            {
+              "text": "The CPS’s explanatory document of 20 July 2007 was read in full from the copy hosted by BBC News, together with Carmen Dowd’s statement as published by the Guardian. The texts of the Honours (Prevention of Abuses) Act 1925, the Perjury Act 1911 (sections 1, 2, 5 and 13), the Criminal Law Act 1967 (section 5), the Criminal Justice Act 1967 (sections 9 and 89), the Criminal Justice Act 1987 (section 2), the Criminal Justice and Public Order Act 1994 (section 34), the Youth Justice and Criminal Evidence Act 1999 (Schedule 3), the Inquiries Act 2005 (sections 17 and 35), the Electoral Administration Act 2006 (section 61) and the House of Lords (Hereditary Peers) Act 2026 were read on legislation.gov.uk on 6 December 2026. The Saunders v United Kingdom judgment was read from the European Court of Human Rights’ database, the Select Committee reports from Parliament’s website, and the CPS’s public-justice guidance from the CPS website. Dates of arrests and interviews were cross-checked between BBC and Guardian timelines; where they differ (for example on when the police file reached the CPS) we use the CPS’s own account. A supplied AI-written dossier on the inquiry was treated as a list of leads only. We rely on a statement here only where we checked it against the sources cited.",
+              "sources": []
+            }
+          ]
+        },
+        {
+          "id": "limits",
+          "title": "Coverage limits",
+          "kind": "Coverage limitation",
+          "paragraphs": [
+            {
+              "text": "This page is about real people. We do not say that any honour was sold, that any loan was made in exchange for a peerage, that any person lied to the police, or that the CPS decision was wrong. Everyone arrested (Des Smith, Lord Levy twice, Sir Christopher Evans and Ruth Turner) was released without charge, and the CPS recorded that everyone interviewed who was named in its document denied any improper agreement. Accounts of conversations and documents reported by the media, such as the call between Lord Levy and Sir Gulam Noon and the document attributed to Ruth Turner, are reported claims that we have not seen. The CPS did not publish counsel’s advice, and we have not seen the police file. Cost figures differ between sources (about £800,000 and about £1 million) and we give both.",
+              "sources": []
+            },
+            {
+              "text": "The law described is that of England and Wales as at 6 December 2026. Scots law and the law of Northern Ireland differ on perjury and related offences. The discussion of a perjury-style duty for police interviews is an analysis of a possible reform and a set of questions. It is not a statement of Independent Tribunal policy, not a prediction, and not legal advice. We found no official proposal for such a duty but have not searched Hansard exhaustively. The US statute is cited for comparison only. People named are described by the roles they held at the time.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "cps-decision",
+      "title": "CPS decision: “Cash for Honours” case — explanatory document",
+      "publisher": "Crown Prosecution Service (copy published by BBC News)",
+      "type": "Official CPS explanatory document, 32 paragraphs",
+      "url": "https://news.bbc.co.uk/1/shared/bsp/hi/pdfs/20_07_2007_document.pdf",
+      "date": "2007-07-20",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "cps-statement",
+      "title": "CPS statement in full (Carmen Dowd, 20 July 2007)",
+      "publisher": "The Guardian",
+      "type": "Statement by the CPS Special Crime Division, as published",
+      "url": "https://www.theguardian.com/politics/2007/jul/20/cashforhonours.uk2",
+      "date": "2007-07-20",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "bbc-qa",
+      "title": "Q&A: Cash-for-honours",
+      "publisher": "BBC News",
+      "type": "News explainer",
+      "url": "https://news.bbc.co.uk/2/hi/uk_politics/4812822.stm",
+      "date": "2007-07-20",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "bbc-timeline",
+      "title": "Timeline: Cash-for-honours",
+      "publisher": "BBC News",
+      "type": "News timeline",
+      "url": "https://news.bbc.co.uk/2/hi/uk_news/politics/5174108.stm",
+      "date": "2007-10-23",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "guardian-timeline",
+      "title": "‘Cash-for-honours’ timeline",
+      "publisher": "The Guardian",
+      "type": "News timeline",
+      "url": "https://www.theguardian.com/politics/2007/oct/11/partyfunding.uk",
+      "date": "2007-10-11",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "guardian-nocharges",
+      "title": "10,000 pages, three arrests, no charges",
+      "publisher": "The Guardian",
+      "type": "News report and analysis",
+      "url": "https://www.theguardian.com/politics/2007/jul/21/uk.cashforhonours",
+      "date": "2007-07-21",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "guardian-blocked",
+      "title": "Blair loses battle over peerages for donors",
+      "publisher": "The Guardian",
+      "type": "News report",
+      "url": "https://www.theguardian.com/politics/2006/apr/11/uk.conservatives2",
+      "date": "2006-04-11",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "bbc-noon",
+      "title": "Levy’s advice to donor revealed",
+      "publisher": "BBC News",
+      "type": "News report",
+      "url": "https://news.bbc.co.uk/2/hi/uk_news/politics/5167140.stm",
+      "date": "2006-07-11",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "bbc-evans",
+      "title": "Biotech boss ‘shocked by arrest’",
+      "publisher": "BBC News",
+      "type": "News report",
+      "url": "https://news.bbc.co.uk/2/hi/uk_news/politics/5365394.stm",
+      "date": "2006-09-21",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "bbc-levy-rearrest",
+      "title": "Honours police arrest Lord Levy",
+      "publisher": "BBC News",
+      "type": "News report",
+      "url": "https://news.bbc.co.uk/2/hi/uk_news/politics/6314881.stm",
+      "date": "2007-01-31",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "bbc-blair-years",
+      "title": "Timeline: The Blair Years",
+      "publisher": "BBC News",
+      "type": "News timeline",
+      "url": "https://news.bbc.co.uk/2/hi/uk_politics/6625869.stm",
+      "date": "2007-05-10",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "pasc-events",
+      "title": "Propriety and Peerages, Second Report 2007–08 (HC 153): chapter 2, Summary of recent events",
+      "publisher": "House of Commons Public Administration Select Committee",
+      "type": "Select committee report",
+      "url": "https://publications.parliament.uk/pa/cm200708/cmselect/cmpubadm/153/15305.htm",
+      "date": "2008-01-01",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "pasc-summary",
+      "title": "Propriety and Peerages, Second Report 2007–08 (HC 153): Summary",
+      "publisher": "House of Commons Public Administration Select Committee",
+      "type": "Select committee report",
+      "url": "https://publications.parliament.uk/pa/cm200708/cmselect/cmpubadm/153/15303.htm",
+      "date": "2008-01-01",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "pasc-history",
+      "title": "Honours and Propriety, Fourth Report 2005–06: chapter 2, a short history",
+      "publisher": "House of Commons Public Administration Select Committee",
+      "type": "Select committee report",
+      "url": "https://publications.parliament.uk/pa/cm200506/cmselect/cmpubadm/1119/111904.htm",
+      "date": "2006-01-01",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "honours-act",
+      "title": "Honours (Prevention of Abuses) Act 1925, section 1",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/15-16/72/section/1",
+      "date": "1925-12-22",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "perjury-1",
+      "title": "Perjury Act 1911, section 1 (perjury)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/1-2/6/section/1",
+      "date": "1911-12-16",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "perjury-2",
+      "title": "Perjury Act 1911, section 2 (false statements on oath otherwise than in a judicial proceeding)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/1-2/6/section/2",
+      "date": "1911-12-16",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "perjury-5",
+      "title": "Perjury Act 1911, section 5 (false statutory declarations and other false statements without oath)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/1-2/6/section/5",
+      "date": "1911-12-16",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "perjury-13",
+      "title": "Perjury Act 1911, section 13 (corroboration)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/1-2/6/section/13",
+      "date": "1911-12-16",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "cla-5",
+      "title": "Criminal Law Act 1967, section 5 (penalties for concealing offences or giving false information)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1967/58/section/5",
+      "date": "1967-07-21",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "cja67-9",
+      "title": "Criminal Justice Act 1967, section 9 (proof by written statement)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1967/80/section/9",
+      "date": "1967-07-27",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "cja67-89",
+      "title": "Criminal Justice Act 1967, section 89 (false written statements tendered in evidence)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1967/80/section/89",
+      "date": "1967-07-27",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "cja87-2",
+      "title": "Criminal Justice Act 1987, section 2 (Director’s investigation powers)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1987/38/section/2",
+      "date": "1987-05-15",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "cjpoa-34",
+      "title": "Criminal Justice and Public Order Act 1994, section 34 (effect of accused’s failure to mention facts when questioned or charged)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1994/33/section/34",
+      "date": "1994-11-03",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "yjcea-sch3",
+      "title": "Youth Justice and Criminal Evidence Act 1999, section 59 and Schedule 3 (restriction on use of answers obtained under compulsion)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1999/23/schedule/3",
+      "date": "1999-07-27",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "inq-17",
+      "title": "Inquiries Act 2005, section 17 (procedure and conduct)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2005/12/section/17",
+      "date": "2005-04-07",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "inq-35",
+      "title": "Inquiries Act 2005, section 35 (offences)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2005/12/section/35",
+      "date": "2005-04-07",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "eaa-61",
+      "title": "Electoral Administration Act 2006, section 61 (regulation of loans, inserting Part 4A and sections 71F–71M into the 2000 Act)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/22/section/61",
+      "date": "2006-07-11",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "gov-caution",
+      "title": "Being arrested: your rights — your rights in custody",
+      "publisher": "GOV.UK",
+      "type": "Official guidance",
+      "url": "https://www.gov.uk/arrested-your-rights/your-rights-in-custody",
+      "date": "2026-12-06",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "code-c",
+      "title": "PACE Code C: requirements for the detention, treatment and questioning of suspects",
+      "publisher": "GOV.UK (Home Office)",
+      "type": "Statutory code of practice",
+      "url": "https://www.gov.uk/government/publications/pace-code-c-2019",
+      "date": "2019-08-20",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "cps-public-justice",
+      "title": "Public Justice Offences (perverting the course of justice, perjury, wasting police time)",
+      "publisher": "Crown Prosecution Service",
+      "type": "Prosecution guidance, revised 18 September 2024",
+      "url": "https://www.cps.gov.uk/prosecution-guidance/public-justice-offences",
+      "date": "2024-09-18",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "saunders",
+      "title": "Saunders v United Kingdom (application no. 19187/91), judgment of 17 December 1996",
+      "publisher": "European Court of Human Rights",
+      "type": "Judgment",
+      "url": "https://hudoc.echr.coe.int/eng?i=001-58009",
+      "date": "1996-12-17",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "us-1001",
+      "title": "18 U.S. Code § 1001 — statements or entries generally",
+      "publisher": "Legal Information Institute, Cornell Law School",
+      "type": "US federal statute (comparison only)",
+      "url": "https://www.law.cornell.edu/uscode/text/18/1001",
+      "date": "2006-12-22",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "lords-library-holac",
+      "title": "House of Lords Appointments Commission: role and powers",
+      "publisher": "House of Lords Library",
+      "type": "Parliamentary research briefing",
+      "url": "https://lordslibrary.parliament.uk/house-of-lords-appointments-commission-role-and-powers/",
+      "date": "2026-09-15",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "hereditary-act",
+      "title": "House of Lords (Hereditary Peers) Act 2026",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2026/12",
+      "date": "2026-03-18",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "commons-library-peerages",
+      "title": "Peerages and membership of the House of Lords",
+      "publisher": "House of Commons Library",
+      "type": "Parliamentary research briefing",
+      "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10635/",
+      "date": "2026-04-20",
+      "checked": "2026-12-06"
+    }
+  ]
+}
