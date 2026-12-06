@@ -460,6 +460,7 @@ ${s.entries.map((e) => `
 }
 
 // Policy pages.
+const ogImageType = (image) => image.type || ({ ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp" }[image.src.slice(image.src.lastIndexOf(".")).toLowerCase()]);
 const legalPage = ({ title, description, path, body, updated, meta, image }) => `<!doctype html>
 <html lang="en-GB">
 <head>
@@ -474,6 +475,7 @@ ${image?.src ? `<meta property="og:title" content="${escapeHtml(title)} — Inde
 <meta property="og:image:alt" content="${escapeHtml(image.alt ?? "")}">
 <meta property="og:image:width" content="${image.width}">
 <meta property="og:image:height" content="${image.height}">
+${ogImageType(image) ? `<meta property="og:image:type" content="${ogImageType(image)}">` : ""}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="${abs(image.src)}">
 <meta name="twitter:image:alt" content="${escapeHtml(image.alt ?? "")}">` : ""}
