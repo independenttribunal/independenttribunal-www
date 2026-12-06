@@ -55,6 +55,14 @@
     {
       "id": "peter-cruddas",
       "title": "Peter Cruddas: the peerage HOLAC would not support"
+    },
+    {
+      "id": "calling-fraud-a-fraud",
+      "title": "Calling fraud a fraud: defamation law for people who mean it"
+    },
+    {
+      "id": "defamation-game-theory",
+      "title": "The game theory of suing for defamation"
     }
   ],
   "featured_source": "cps-decision",
@@ -1171,6 +1179,72 @@
           ]
         },
         {
+          "id": "who-decided",
+          "title": "Who decided",
+          "kind": "Official record and news reporting",
+          "table": {
+            "caption": "The people named in the 20 July 2007 decision and the police inquiry, with roles only",
+            "columns": [
+              "Person",
+              "Role, as recorded",
+              "Reported by"
+            ],
+            "rows": [
+              [
+                "Carmen Dowd",
+                "Head of the CPS Special Crime Division. She announced the decision that there would be no criminal proceedings.",
+                "CPS explanatory document, paragraph 1; Guardian, 21 July 2007"
+              ],
+              [
+                "David Perry QC",
+                "Led the team of independent counsel that advised her.",
+                "CPS explanatory document, paragraph 1; Guardian, 21 July 2007"
+              ],
+              [
+                "Chris Newell",
+                "The Director’s Principal Legal Adviser. Carmen Dowd consulted him in the Director of Public Prosecutions’ stead.",
+                "CPS explanatory document, paragraph 1; the Guardian described him as the CPS’s chief legal adviser"
+              ],
+              [
+                "Sir Ken Macdonald",
+                "Director of Public Prosecutions. The CPS document records that he “played no part in the decision making process”. The BBC reported that he had stepped aside because he was a former colleague of Cherie Blair; the Guardian added that they had been colleagues at Matrix chambers, and named her as Cherie Booth QC.",
+                "CPS explanatory document, paragraph 1; BBC, 14 November 2006; Guardian, 21 July 2007"
+              ],
+              [
+                "Assistant Commissioner John Yates",
+                "Led the Metropolitan Police investigation that submitted the file. The CPS document names him as the officer who led the inquiry. The Guardian, reporting a Met submission, referred to the team as Operation Ribble. The CPS and the BBC, in the sources we read, do not use that name.",
+                "CPS explanatory document, paragraph 2; Guardian, 15 November 2007; BBC reporting of the inquiry"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "These are roles, not findings. Carmen Dowd took the charging decision. Mr Yates led the police inquiry that produced the file. The CPS recorded that everyone interviewed who was named in its document denied any improper agreement, and nobody was charged.",
+              "sources": [
+                {
+                  "id": "cps-decision",
+                  "locator": "paras 1, 2 and 29"
+                },
+                {
+                  "id": "guardian-nocharges"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "The CPS document itself does not name Sir Ken Macdonald or give a reason for the Director’s absence. The reason above is the one reported by the BBC and the Guardian.",
+              "sources": [
+                {
+                  "id": "bbc-macdonald-recusal"
+                },
+                {
+                  "id": "guardian-nocharges"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "id": "jury-test",
           "title": "Our analysis: should “cannot exclude” have gone to a jury?",
           "kind": "Our analysis — not a finding",
@@ -1220,6 +1294,27 @@
                 },
                 {
                   "id": "guardian-nocharges"
+                }
+              ]
+            },
+            {
+              "text": "A further Independent Tribunal argument, which is also Mars Robertson’s. The CPS weighed accounts given in police interviews. None of those accounts was given on oath, and a Metropolitan Police submission, as reported by the Guardian, listed among the causes of delay that some witnesses chose not to provide “full and open accounts”. At a trial the same people would give evidence on oath, under cross-examination, and a false answer would be an offence under section 1 of the Perjury Act 1911. The Independent Tribunal’s view is that “cannot exclude the possibility” is extremely weak wording to keep the question from a jury. This sits with the page’s section Integrity of the system: legal nuances, which explains why a police interview sits outside the Perjury Act.",
+              "sources": [
+                {
+                  "id": "cps-decision",
+                  "locator": "para 30"
+                },
+                {
+                  "id": "guardian-met-submission"
+                },
+                {
+                  "id": "perjury-1"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Integrity of the system: legal nuances",
+                  "url": "https://independenttribunal.org/research/cash-for-honours-inquiry/#legal-nuances"
                 }
               ]
             },
@@ -1283,6 +1378,18 @@
                   "locator": "Summary"
                 }
               ]
+            },
+            {
+              "text": "A fair counterpoint to the oath argument. A defendant need not give evidence. Section 35 of the Criminal Justice and Public Order Act 1994 preserves that right, though a court or jury may draw such inferences as appear proper from a failure to testify. The evidential test exists to filter weak cases: a case which does not pass it “must not proceed, no matter how serious or sensitive it may be”. Unsworn interview accounts can still be considered at the charging stage, and a prosecutor may conclude that even evidence given on oath would not make a conviction more likely than not. We have not seen the interviews or counsel’s advice.",
+              "sources": [
+                {
+                  "id": "cjpoa-35"
+                },
+                {
+                  "id": "cps-code"
+                }
+              ],
+              "evidence": "checked"
             },
             {
               "text": "We cannot see what the CPS saw. The Metropolitan Police said the most significant evidence had never been public. That cuts both ways: it may be stronger than the public items on this page, or it may be what persuaded the CPS that the case failed. The honest answer is that outsiders cannot tell from the published record.",
@@ -2756,6 +2863,33 @@
       "publisher": "legislation.gov.uk",
       "type": "Legislation",
       "url": "https://www.legislation.gov.uk/ukpga/2000/41/section/151",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "bbc-macdonald-recusal",
+      "title": "Goldsmith defends honours stance",
+      "publisher": "BBC News",
+      "type": "News report",
+      "url": "https://news.bbc.co.uk/2/hi/uk_news/politics/6146044.stm",
+      "date": "2006-11-14",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "guardian-ribble",
+      "title": "‘Most significant’ honours evidence yet to become public",
+      "publisher": "The Guardian",
+      "type": "News report on a Metropolitan Police submission",
+      "url": "https://www.theguardian.com/politics/2007/nov/15/cashforhonours.uk",
+      "date": "2007-11-15",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "cjpoa-35",
+      "title": "Criminal Justice and Public Order Act 1994, section 35 (effect of accused’s silence at trial)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1994/33/section/35",
+      "date": "1994-11-03",
       "checked": "2026-12-06"
     }
   ]

@@ -63,7 +63,7 @@ test("Cash for Honours page: framing, attribution, limits and legal-nuance secti
 
   // Cross-links, and listing once in the power section only, never pinned to the featured tiles.
   const related = p.related.map((r) => r.id);
-  for (const r of ["special-independent-attorney-general", "judicial-epistemic-integrity", "frameworks-of-truth"]) assert.ok(related.includes(r), r);
+  for (const r of ["special-independent-attorney-general", "judicial-epistemic-integrity", "frameworks-of-truth", "calling-fraud-a-fraud", "defamation-game-theory"]) assert.ok(related.includes(r), r);
 });
 
 test("Cash for Honours page: the paper-trail section is sourced, balanced and marks its advocacy", async () => {
@@ -72,7 +72,7 @@ test("Cash for Honours page: the paper-trail section is sourced, balanced and ma
   const section = p.sections.find((s) => s.id === "paper-trail");
   assert.equal(section.title, "The paper trail and the case for reopening");
   const entries = new Map(section.entries.map((e) => [e.id, e]));
-  for (const e of ["strongest", "noon-timeline", "noon-accounts", "dromey", "lenders", "loan-terms", "turner-document", "police-statements", "des-smith", "jury-test", "jury-counter", "reopen-routes", "call-reopen"]) {
+  for (const e of ["strongest", "noon-timeline", "noon-accounts", "dromey", "lenders", "loan-terms", "turner-document", "police-statements", "des-smith", "who-decided", "jury-test", "jury-counter", "reopen-routes", "call-reopen"]) {
     assert.ok(entries.has(e), e);
   }
   const text = (entryId) => entries.get(entryId).paragraphs.map((x) => x.text).join(" ");
@@ -105,14 +105,32 @@ test("Cash for Honours page: the paper-trail section is sourced, balanced and ma
   assert.match(text("des-smith"), /A certainty/);
   assert.match(text("loan-terms"), /below that charged by high street banks/);
 
+
+  // Who decided: roles only, no imputation, recusal attributed.
+  const who = cells("who-decided");
+  for (const name of ["Carmen Dowd", "David Perry QC", "Chris Newell", "Sir Ken Macdonald", "Assistant Commissioner John Yates"]) assert.ok(who.includes(name), name);
+  assert.match(who, /former colleague of Cherie Blair/);
+  assert.match(who, /Matrix chambers/);
+  assert.match(who, /Operation Ribble/);
+  assert.match(text("who-decided"), /These are roles, not findings/);
+  assert.doesNotMatch(who + " " + text("who-decided"), /complicit|guilty|wrongdoing by the CPS|improper decision/i);
+
+  // The jury argument now includes the unsworn-interview point, a link to the perjury section, and a fair counterpoint.
   // The jury argument is set against the CPS reasoning and its counter-arguments.
   assert.equal(entries.get("jury-test").kind, "Our analysis — not a finding");
   assert.equal(entries.get("jury-counter").kind, "Our analysis — not a finding");
   assert.match(text("jury-test"), /more likely than not/);
   assert.match(text("jury-test"), /cannot exclude the possibility/);
   assert.match(text("jury-test"), /overwhelm any other, innocent, inferences/);
+  assert.match(text("jury-test"), /extremely weak wording/);
+  assert.match(text("jury-test"), /Perjury Act 1911/);
+  assert.match(text("jury-test"), /full and open accounts/);
+  assert.match(text("jury-test"), /Integrity of the system: legal nuances/);
+  assert.ok((entries.get("jury-test").paragraphs.some((x) => (x.links ?? []).some((l) => l.url.endsWith("#legal-nuances")))), "links to the legal-nuances section");
   assert.match(text("jury-counter"), /no matter how serious or sensitive/);
   assert.match(text("jury-counter"), /burden is on the prosecution/);
+  assert.match(text("jury-counter"), /Section 35 of the Criminal Justice and Public Order Act 1994/);
+  assert.match(text("jury-counter"), /need not give evidence/);
 
   // Routes are options only. Advocacy is labelled as the Independent Tribunal's position and says everyone was cleared.
   assert.match(text("reopen-routes"), /nobody has been contacted/);
@@ -142,4 +160,20 @@ test("Cash for Honours page: listed once on the homepage, in the power section, 
   assert.equal(new Set(ids).size, ids.length, "unique HTML anchors");
   const { tiles } = await json("public/data/tiles.json");
   assert.equal(tiles.filter((t) => t.id === id).length, 1, "one tile");
+});
+
+test("Cash for Honours page: two-way related links to frameworks of truth, calling fraud a fraud, and defamation", async () => {
+  const honours = "cash-for-honours-inquiry";
+  const peers = ["frameworks-of-truth", "calling-fraud-a-fraud", "defamation-game-theory"];
+  const p = await json(`data/profiles/${honours}.json`);
+  const related = (p.related ?? []).map((r) => r.id);
+  for (const id of peers) assert.ok(related.includes(id), id);
+  for (const id of peers) {
+    const other = await json(`data/profiles/${id}.json`);
+    assert.ok((other.related ?? []).some((r) => r.id === honours), `${id} should link back`);
+    const html = await read(`public/research/${id}/index.html`);
+    assert.ok(html.includes(`href="/research/${honours}/"`), `${id} html should link back`);
+  }
+  const html = await read(`public/research/${honours}/index.html`);
+  for (const id of peers) assert.ok(html.includes(`href="/research/${id}/"`), honours + " html should link to " + id);
 });
