@@ -33,6 +33,7 @@ export function validateProfile(p, fail) {
       seen.add(link.text);
     }
   }
+  if (p.petition_id !== undefined && (typeof p.petition_id !== "string" || !safeId.test(p.petition_id))) fail("petition_id must be a safe id");
   if (p.category && p.category !== "legal-study") fail("unknown profile category");
   if (p.pinned !== undefined && p.pinned !== true) fail("pinned must be true when set");
   if (p.archived !== undefined && p.archived !== true) fail("archived must be true when set");
@@ -81,6 +82,7 @@ export function validateProfile(p, fail) {
         if (!caption?.trim() || !Array.isArray(columns) || columns.length < 2 || !columns.every((c) => typeof c === "string" && c.trim()) || !Array.isArray(rows) || !rows.length || !rows.every((r) => Array.isArray(r) && r.length === columns.length && r.every((c) => typeof c === "string" && c.trim()))) fail(`entry ${entry.id}: table requires a caption, columns and matching nonempty rows`);
       }
       if (entry.date && !date.test(entry.date)) fail(`entry ${entry.id}: invalid date`);
+      if (entry.petition_cta !== undefined && (entry.petition_cta !== true || !p.petition_id)) fail(`entry ${entry.id}: petition_cta must be true, and only on a page with a petition_id`);
       if (entry.video !== undefined) {
         const v = entry.video;
         if (v.provider !== "youtube") fail(`entry ${entry.id}: only YouTube embeds are supported`);
@@ -153,6 +155,7 @@ export function profileText(p) {
   return [
     ...(p.reader_notice ? [`Reader notice: ${p.reader_notice}`] : []),
     ...(p.disclaimer ? [`Disclaimer: ${p.disclaimer}`] : []),
+    ...(p.petition ? [`Petition: ${p.petition.title}\nWhat the petition asks the UK Government or Parliament to do: ${p.petition.action}\nMore information about the petition: ${p.petition.details}\nStatus: ${p.petition.status}\nSign the petition: ${p.petition.signUrl ?? "link pending (not yet added to this site)"}`] : []),
     `## ${p.title} — ${p.subtitle}\nURL: ${p.url}\nSource review: ${p.checked}${p.archived ? "\nArchived: not listed on the homepage. Listed at /research/archive/." : ""}\n${p.scope}\n${p.status_note}`,
     ...(p.evidence_image ? [`Image: ${p.evidence_image.src}\n${p.evidence_image.alt}\n${p.evidence_image.caption}`] : []),
     ...(p.artworks ?? []).map((image) => `Artwork after ${image.after_entry || image.after_section}: ${image.src}\n${image.alt}\n${image.caption}\n${image.content_warning ? `Content warning: ${image.content_warning}\n` : ""}Text equivalent: ${image.transcript}`),
@@ -168,8 +171,10 @@ export function profileText(p) {
   ].join("\n\n");
 }
 
-export async function publishProfiles({ profiles, put, page, escapeHtml: e, site }) {
-  const people = profiles.filter((p) => p.category !== "legal-study");
+const longDate = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+
+export async function publishProfiles({ profiles, petitions = [], put, page, escapeHtml: e, site }) {
+  const people = profiles.filter((p) => p.category !== "legal-study" && !p.petition_id);
   await put("people/index.html", page({
     title: "Biography profiles", path: "/people/",
     description: "Individual profiles grounded in documents: public work, legal proceedings, responses and unresolved questions.",
@@ -250,6 +255,12 @@ export async function publishProfiles({ profiles, put, page, escapeHtml: e, site
     }).join(" · ")}</span>` : "";
     const embargo = (inner) => `<div class="profile-embargo" role="note"><p class="profile-embargo-label">Not published until the case ends</p>${inner}<p class="profile-embargo-note">This box says what we are holding back. The material itself is not on this site, not linked from it, and not described in a way that would help anyone find it.</p></div>`;
     const withheld = (inner) => `<div class="profile-withheld"><div class="profile-withheld-bounce" aria-hidden="true"><span class="profile-bounce-x"><span class="profile-bounce-y">🦩</span></span><span class="profile-bounce-x"><span class="profile-bounce-y">💩</span></span></div><p class="profile-withheld-label">This part is not published*</p><div class="profile-withheld-text">${inner}</div><p class="profile-withheld-note">*It is. In law, words are published the moment a reader sees them, and a label saying otherwise changes nothing. Read it as published, and as our honest opinion on the facts above.</p></div>`;
+    const pet = p.petition_id ? petitions.find((x) => x.id === p.petition_id) : undefined;
+    // The sign button. signUrl in data/petitions.json is the only place the link is set; until then the button is a pending label.
+    const petitionSign = (x) => x.signUrl
+      ? `<a class="petition-sign" href="${e(x.signUrl)}" target="_blank" rel="noopener noreferrer">Sign the petition <span aria-hidden="true">↗</span><span class="petition-sign-note">(opens UK Parliament in a new tab)</span></a>`
+      : `<span class="petition-sign petition-sign--pending" role="note">Sign the petition: link coming</span><p class="petition-pending">The sign link is not on this page yet. It is the supporter link from Parliament’s confirmation email, and the button will carry it as soon as it is added.</p>`;
+    const petitionBox = pet ? `<aside class="petition-box" id="petition" aria-labelledby="petition-title"><p class="petition-kicker">UK Parliament petition · submitted ${e(longDate(pet.submitted))}</p><h2 id="petition-title">${e(pet.title)}</h2><dl><dt>What the petition asks the UK Government or Parliament to do</dt><dd>${e(pet.action)}</dd><dt>More information about the petition</dt><dd>${e(pet.details)}</dd><dt>Status</dt><dd>${e(pet.status)}</dd></dl><div class="petition-cta">${petitionSign(pet)}</div><p class="petition-stage">${e(pet.stage)}</p></aside>` : "";
     const navItems = [];
     const seenGroups = new Set();
     const mainSections = p.sections.filter((s) => !s.after_sources);
@@ -269,7 +280,7 @@ export async function publishProfiles({ profiles, put, page, escapeHtml: e, site
       const heading = s.group && s.title === s.group.title ? "" : (s.group ? `<h3>${e(s.title)}</h3>` : `<h2>${e(s.title)}</h2>`);
       const entryTag = s.group ? "h4" : "h3";
       const wrap = (inner) => s.collapsed && heading ? `<details class="profile-collapse"><summary>${heading}<span class="profile-collapse-hint">Show this section</span></summary>${inner}</details>` : `${heading}${inner}`;
-      return `${groupHeading}<section class="profile-section${s.group ? " profile-section-grouped" : ""}${s.collapsed ? " profile-section-collapsible" : ""}" id="${s.id}">${wrap(`<p class="attributed">${e(s.intro)}</p>${s.entries.map((entry) => `<article class="profile-entry" id="${entry.id}"><p class="meta">${e(entry.kind)}${entry.date ? ` · <time datetime="${entry.date}">${e(entry.date)}</time>` : ""}</p><${entryTag}>${e(entry.title)}</${entryTag}>${entry.citation ? `<p><strong>${e(entry.citation)}</strong></p>` : ""}${entry.table ? `<div class="profile-table-wrap" role="region" aria-label="${e(entry.table.caption)}" tabindex="0"><table class="profile-table" role="table"><caption>${e(entry.table.caption)}</caption><thead role="rowgroup"><tr role="row">${entry.table.columns.map((c) => `<th scope="col" role="columnheader">${e(c)}</th>`).join("")}</tr></thead><tbody role="rowgroup">${entry.table.rows.map((row) => `<tr role="row">${row.map((cell, i) => i === 0 ? `<th scope="row" role="rowheader">${e(cell)}</th>` : `<td role="cell" data-label="${e(entry.table.columns[i])}">${e(cell)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : ""}${entry.paragraphs.map((para) => para.embargo ? embargo(`<p>${paragraphHtml(para)}</p>${citations(para.sources, para.evidence)}`) : para.withheld ? withheld(`<p>${paragraphHtml(para)}</p>${citations(para.sources, para.evidence)}`) : `${para.quote ? `<blockquote class="profile-quotation" cite="${e(sources.get(para.sources[0].id).url)}"><p>${paragraphHtml(para)}</p></blockquote>` : `<p>${paragraphHtml(para)}</p>`}${citations(para.sources, para.evidence)}`).join("")}${entry.video ? videoMarkup(entry.video) : ""}</article>${(p.artworks ?? []).filter((image) => image.after_entry === entry.id).map(artworkMarkup).join("")}`).join("")}${p.evidence_image?.after_section === s.id ? evidenceImage : ""}${(p.artworks ?? []).filter((image) => image.after_section === s.id).map(artworkMarkup).join("")}${p.interactive?.after_section === s.id ? `<div class="profile-interactive" id="${p.interactive.id}"><p>${e(p.interactive.fallback)}</p></div><script src="${p.interactive.script}" defer></script>` : ""}`)}</section>`;
+      return `${groupHeading}<section class="profile-section${s.group ? " profile-section-grouped" : ""}${s.collapsed ? " profile-section-collapsible" : ""}" id="${s.id}">${wrap(`<p class="attributed">${e(s.intro)}</p>${s.entries.map((entry) => `<article class="profile-entry" id="${entry.id}"><p class="meta">${e(entry.kind)}${entry.date ? ` · <time datetime="${entry.date}">${e(entry.date)}</time>` : ""}</p><${entryTag}>${e(entry.title)}</${entryTag}>${entry.citation ? `<p><strong>${e(entry.citation)}</strong></p>` : ""}${entry.table ? `<div class="profile-table-wrap" role="region" aria-label="${e(entry.table.caption)}" tabindex="0"><table class="profile-table" role="table"><caption>${e(entry.table.caption)}</caption><thead role="rowgroup"><tr role="row">${entry.table.columns.map((c) => `<th scope="col" role="columnheader">${e(c)}</th>`).join("")}</tr></thead><tbody role="rowgroup">${entry.table.rows.map((row) => `<tr role="row">${row.map((cell, i) => i === 0 ? `<th scope="row" role="rowheader">${e(cell)}</th>` : `<td role="cell" data-label="${e(entry.table.columns[i])}">${e(cell)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : ""}${entry.paragraphs.map((para) => para.embargo ? embargo(`<p>${paragraphHtml(para)}</p>${citations(para.sources, para.evidence)}`) : para.withheld ? withheld(`<p>${paragraphHtml(para)}</p>${citations(para.sources, para.evidence)}`) : `${para.quote ? `<blockquote class="profile-quotation" cite="${e(sources.get(para.sources[0].id).url)}"><p>${paragraphHtml(para)}</p></blockquote>` : `<p>${paragraphHtml(para)}</p>`}${citations(para.sources, para.evidence)}`).join("")}${entry.video ? videoMarkup(entry.video) : ""}${entry.petition_cta ? `<div class="petition-cta">${petitionSign(pet)}</div>` : ""}</article>${(p.artworks ?? []).filter((image) => image.after_entry === entry.id).map(artworkMarkup).join("")}`).join("")}${p.evidence_image?.after_section === s.id ? evidenceImage : ""}${(p.artworks ?? []).filter((image) => image.after_section === s.id).map(artworkMarkup).join("")}${p.interactive?.after_section === s.id ? `<div class="profile-interactive" id="${p.interactive.id}"><p>${e(p.interactive.fallback)}</p></div><script src="${p.interactive.script}" defer></script>` : ""}`)}</section>`;
     };
     await put(`research/${p.id}/index.html`, page({
       title: p.title, description: p.summary, path: `/research/${p.id}/`,
@@ -315,6 +326,18 @@ export async function publishProfiles({ profiles, put, page, escapeHtml: e, site
         .profile-withheld-label { position:relative; margin:0 0 .6rem; font:700 12px/1.5 var(--it-sans); letter-spacing:.06em; text-transform:uppercase; }
         .profile-withheld-text { position:relative; opacity:.25; }
         .profile-withheld-note { position:relative; margin:.6rem 0 0; font:12px/1.5 var(--it-sans); color:var(--muted); }
+        .petition-box { margin:1.8rem 0; padding:1.3rem 1.4rem; border:2px solid var(--it-ink); background:white; }
+        .petition-box h2 { margin:.2rem 0 .8rem; border-top:0; padding-top:0; font-size:1.5rem; line-height:1.3; }
+        .petition-kicker { margin:0; font:700 12px/1.5 var(--it-sans); letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+        .petition-box dl { margin:0; }
+        .petition-box dt { margin:1rem 0 .2rem; font:700 12px/1.5 var(--it-sans); letter-spacing:.04em; text-transform:uppercase; color:var(--muted); }
+        .petition-box dd { margin:0; }
+        .petition-cta { margin:1.2rem 0 .4rem; }
+        .petition-sign { display:inline-block; padding:.8rem 1.3rem; border:2px solid var(--it-ink); background:var(--it-mark); color:var(--it-ink); font:700 16px/1.4 var(--it-sans); text-decoration:none; }
+        a.petition-sign:hover { background:var(--it-ink); color:white; }
+        .petition-sign-note { margin-left:.5rem; font-weight:400; font-size:12px; }
+        .petition-sign--pending { background:var(--it-paper-2); color:var(--muted); border-style:dashed; cursor:not-allowed; }
+        .petition-pending, .petition-stage { margin:.6rem 0 0; font:14px/1.65 var(--it-sans); color:var(--muted); }
         .profile-scope { border-left:3px solid var(--gold); padding:.8rem 1.2rem; background:var(--it-paper-2); font-size:.95rem; }
         .profile-status { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.75rem; margin:1.7rem 0; }
         .profile-status a { display:flex; flex-direction:column; gap:.7rem; padding:1rem; border:1px solid var(--it-ink); background:white; text-decoration:none; transition:background .15s; } .profile-status a:hover { background:var(--it-mark); color:var(--it-ink); }
@@ -375,7 +398,8 @@ export async function publishProfiles({ profiles, put, page, escapeHtml: e, site
       ${p.reader_notice ? `<aside class="profile-reader-notice" aria-label="Research reading notice"><p>${e(p.reader_notice)}</p></aside>` : ""}
       ${p.archived ? `<aside class="profile-archived" role="note"><p><strong>Archived study.</strong> This page stays at this address and is listed in the <a href="/research/archive/">research archive</a>. It is not shown on the homepage.</p></aside>` : ""}
       <div class="profile-hero"><a href="/research/" class="kicker">Independent Tribunal · Research</a><h1>${e(p.title)}</h1><p class="lede">${linkedText(p.subtitle, p.summary_links)}</p>${p.disclaimer ? `<aside class="profile-disclaimer" role="note"><p>${e(p.disclaimer)}</p></aside>` : ""}${p.evidence_image?.after_section ? "" : evidenceImage}<p>${linkedText(p.summary, p.summary_links)}</p><p class="meta">${e(p.jurisdiction)} · Sources reviewed <time datetime="${p.checked}">${e(p.checked)}</time></p></div>
-      ${p.category !== "legal-study" ? '<p><a href="/people/">People &amp; public records →</a></p>' : ""}
+      ${petitionBox}
+      ${p.category !== "legal-study" && !p.petition_id ? '<p><a href="/people/">People &amp; public records →</a></p>' : ""}
       <aside class="profile-scope">${e(p.scope)}</aside>
       <div class="profile-status">${p.highlights.map((h) => `<a href="#${h.target}"><small>${e(h.label)}</small><strong>${e(h.value)}</strong><small>${e(h.detail)}</small></a>`).join("")}</div>
       <p class="attributed">${e(p.status_note)}</p>

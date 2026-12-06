@@ -1,0 +1,1299 @@
+{
+  "id": "special-independent-attorney-general",
+  "title": "A Special Independent Attorney General: a petition on ministerial conflicts",
+  "subtitle": "A UK Parliament petition, started by Mars Robertson, asks for a statutory office to decide whether to bring contempt of court or other proceedings against ministers where the Law Officers face a conflict of interest. The exact text, the sources behind it and the Independent Tribunal’s proposal are here.",
+  "disclaimer": "This page draws only on publicly available sources and media reporting.",
+  "summary": "Petition 789822 asks for a statutory Special Independent Attorney General, accountable to Parliament, to decide contempt and other proceedings against ministers where the Attorney General and Solicitor General face a conflict. This page gives the exact petition text, a sign button, a note on why the sponsor stage depends on trust, what Parliament, the Lords, the Law Commission and a peer-reviewed article say about the Attorney General’s dual role, two case studies framed as concerns rather than findings, and a proposed model compared with the US special counsel.",
+  "checked": "2026-12-06",
+  "jurisdiction": "United Kingdom · England and Wales · contempt of court",
+  "tags": [
+    "uk",
+    "contempt-of-court",
+    "attorney-general",
+    "law-reform"
+  ],
+  "petition_id": "special-independent-attorney-general-petition",
+  "scope": "A sourced page on one petition: its exact text, the constitutional question behind it, two recent examples treated as concerns, and a proposal. It is not legal advice, and it does not say that any person committed contempt of court.",
+  "status_note": "Status as of 6 December 2026. Petition 789822 was submitted on 6 December 2026 and is at the sponsor stage: it needs five supporters before the Petitions Committee checks it against the petition standards, and it is not yet published. Sources were reviewed on 6 December 2026. The petition’s own text and its creator’s statements are attributed to Mars Robertson.",
+  "related": [
+    {
+      "id": "yvette-cooper",
+      "title": "Yvette Cooper"
+    },
+    {
+      "id": "who-is-watching-the-watchdogs",
+      "title": "Who is watching the watchdogs?"
+    },
+    {
+      "id": "judge-in-your-own-cause",
+      "title": "Judge in your own cause: recusal and the convention"
+    }
+  ],
+  "featured_source": "lc-report",
+  "highlights": [
+    {
+      "label": "Petition",
+      "value": "789822 · sponsor stage",
+      "detail": "Needs five supporters before it is checked",
+      "target": "trust"
+    },
+    {
+      "label": "The Law Commission’s answer",
+      "value": "Keep the role, add judicial review",
+      "detail": "Recommendations 39–42, November 2025",
+      "target": "law-commission"
+    },
+    {
+      "label": "Case studies",
+      "value": "Concerns, not findings",
+      "detail": "No court has found contempt",
+      "target": "case-studies"
+    }
+  ],
+  "artworks": [
+    {
+      "src": "/images/petitions-committee-reply-text-not-shown.webp",
+      "width": 1400,
+      "height": 1771,
+      "alt": "Screenshot of an email exchange titled “Flow of gathering initial signatures - no text of petition is included - feature or a bug?”, with a petition link, signature block and staff first name blacked out.",
+      "caption": "Mars Robertson’s emails to the Petitions Committee of 25 and 26 June 2026 and the Petitions Team’s reply of 26 June 2026. A link, a signature block, email addresses and a staff member’s first name are blacked out.",
+      "transcript": "25 June 2026, from Mars Robertson to the Petitions Committee: “Is it by design? Me sending link to petition: [link redacted]. The text is nowhere to be found. Makes me wonder if that is a bug or some clever design? If a bug = reporting it. If clever design = please let me know.” [signature redacted]\n\n26 June 2026, from the Petitions Team, Petitions Committee: “Dear Mars, Thank you for contacting us. The text of your petition is part of the automated email that you send to your sponsors along with the link to sign your petition, so they do have a chance to read it. If you just send the link, then the text will not be there. I hope this is helpful for you. Regards, [name redacted], The Petitions Team, Petitions Committee, House of Commons, Palace of Westminster, London SW1A 0AA.” The message ends with the standard UK Parliament email disclaimer.\n\n26 June 2026, from Mars Robertson: “I see, just sending a link is not enough. Need to copy paste the entire auto-generated snippet. It assumes trust. People I send the petition to in the initial stage must trust me that I did not replace the wording.”",
+      "after_entry": "trust-note"
+    }
+  ],
+  "sections": [
+    {
+      "id": "trust",
+      "title": "A process built on trust",
+      "intro": "In the words of the petition’s creator, Mars Robertson, with the correspondence behind it and the Petitions Team’s reply set beside it.",
+      "entries": [
+        {
+          "id": "trust-note",
+          "kind": "Statement by the petition’s creator",
+          "title": "Mars Robertson: the signing page shows none of the petition’s text",
+          "paragraphs": [
+            {
+              "text": "When you click the sign link directly, the page shows none of the petition’s text. It asks whether you are a British citizen or UK resident, and nothing more. The wording only travels in the automatic email that Parliament sends me as creator, which I am meant to forward. So the people I ask to sign must trust that I did not change the wording. I checked this on 6 December 2026 by opening the link for this petition.",
+              "sources": [
+                {
+                  "id": "pet-sign-page"
+                },
+                {
+                  "id": "pet-help"
+                },
+                {
+                  "id": "pc-correspondence"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "I raised this with the Petitions Committee on 25 June 2026 and asked whether it was a bug or a clever design. Some will call it a design flaw. Others will say it began as a bug and became a feature. I am on the side of it being a “design bug”.",
+              "sources": [
+                {
+                  "id": "pc-correspondence"
+                }
+              ]
+            },
+            {
+              "text": "On 26 June 2026 the Petitions Team replied. This is their answer in full on the point.",
+              "sources": [
+                {
+                  "id": "pc-correspondence"
+                }
+              ]
+            },
+            {
+              "text": "“The text of your petition is part of the automated email that you send to your sponsors along with the link to sign your petition, so they do have a chance to read it. If you just send the link, then the text will not be there.”",
+              "sources": [
+                {
+                  "id": "pc-correspondence"
+                }
+              ],
+              "quote": true,
+              "evidence": "checked"
+            },
+            {
+              "text": "That is a fair account of how the system works. It explains the design. It did not say the design would change, and Parliament’s own help page describes the same arrangement: the creator receives an email with the full petition text and a link for supporters.",
+              "sources": [
+                {
+                  "id": "pc-correspondence"
+                },
+                {
+                  "id": "pet-help"
+                }
+              ]
+            },
+            {
+              "text": "I replied the same day that this means the creator has to copy and paste the whole auto-generated snippet, that the design assumes trust, and that people I send it to at this first stage must trust me that I did not replace the wording. I strongly disagree with the design. I wish the text of the petition were displayed at the moment of signing, so that nobody has to take the creator’s word for it.",
+              "sources": [
+                {
+                  "id": "pc-correspondence"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "the-text",
+          "kind": "Petition text and request",
+          "title": "Here is the exact text. Please sign.",
+          "paragraphs": [
+            {
+              "text": "The exact text of the petition I submitted on 6 December 2026 is in the box at the top of this page, word for word, copied from Parliament’s submission check and confirmation email. Nothing on this page replaces or reshapes it.",
+              "sources": [
+                {
+                  "id": "pet-text"
+                }
+              ]
+            },
+            {
+              "text": "Please read it, and if you agree, please sign. Petition 789822 is at the sponsor stage: it needs five supporters before the Petitions Committee checks it, and only British citizens and UK residents can sign. Parliament’s email asks supporters to wait until the petition has been checked and published before sharing it more widely.",
+              "sources": [
+                {
+                  "id": "pet-help"
+                },
+                {
+                  "id": "pet-text"
+                }
+              ]
+            }
+          ],
+          "petition_cta": true
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "title": "Why: a minister who decides contempt proceedings",
+      "intro": "What Parliament, the Lords, the Law Commission and a peer-reviewed article have said about an Attorney General who is both a government minister and the person who decides whether to bring contempt proceedings. Each is reported as that body’s own view.",
+      "entries": [
+        {
+          "id": "ag-two-roles",
+          "kind": "Office and functions",
+          "title": "One office, two kinds of function",
+          "paragraphs": [
+            {
+              "text": "The Attorney General for England and Wales is a government minister and an MP or peer. GOV.UK describes the office as chief legal adviser to the Crown with ‘a number of independent public interest functions’, including ‘bringing proceedings for contempt of court’. Ellie Reeves KC MP was appointed Attorney General on 20 July 2026.",
+              "sources": [
+                {
+                  "id": "govuk-reeves"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "The Attorney General is appointed to the Government by the Prime Minister, as McGarry notes in the article discussed below.",
+              "sources": [
+                {
+                  "id": "mcgarry"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hc306-entry",
+          "kind": "Parliamentary committee report",
+          "title": "House of Commons Constitutional Affairs Committee, 2007 (HC 306)",
+          "paragraphs": [
+            {
+              "text": "The Committee’s Fifth Report of Session 2006–07 was ordered by the House of Commons to be printed on 17 July 2007. Its summary says the report ‘identifies inherent tensions in combining ministerial and political functions, on the one hand, and the provision of independent legal advice and superintendence of the prosecution services, on the other hand, within one office.’",
+              "sources": [
+                {
+                  "id": "hc306-summary"
+                },
+                {
+                  "id": "hc306"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "“We therefore recommend that the current duties of the Attorney General be split in two: the purely legal functions should be carried out by an official who is outside party political life; the ministerial duties should be carried out by a minister in the Ministry of Justice.”",
+              "sources": [
+                {
+                  "id": "hc306-summary"
+                }
+              ],
+              "quote": true,
+              "evidence": "checked"
+            },
+            {
+              "text": "The controversies the summary cites were the Iraq legal advice, ‘cash for honours’ and the BAE Systems investigation. The summary does not mention contempt of court. The recommended split was not made: the Attorney General remains a minister.",
+              "sources": [
+                {
+                  "id": "hc306-summary"
+                },
+                {
+                  "id": "govuk-reeves"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hl118-entry",
+          "kind": "Parliamentary committee report",
+          "title": "House of Lords Constitution Committee, 2023 (HL Paper 118)",
+          "paragraphs": [
+            {
+              "text": "The Lords Constitution Committee’s report on the Lord Chancellor and the Law Officers found that ‘opinion was largely in favour of the existing, political Law Officer model’, while recognising ‘the need carefully to balance the Law Officers’ political status with their rule of law functions’.",
+              "sources": [
+                {
+                  "id": "hl118",
+                  "locator": "para 227"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "It separated cases in which the Law Officers represent the Government from action taken to enforce the law on behalf of the public, a category it said includes ‘deciding whether to institute contempt proceedings’. Of those functions it said:",
+              "sources": [
+                {
+                  "id": "hl118",
+                  "locator": "para 226"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "“These functions should be carried out entirely independently of Government.”",
+              "sources": [
+                {
+                  "id": "hl118",
+                  "locator": "para 226"
+                }
+              ],
+              "quote": true,
+              "evidence": "checked"
+            },
+            {
+              "text": "The committee did not recommend removing the Law Officers from politics. It recommended that Prime Ministers appoint only Law Officers with ‘the independence of mind, autonomy and strength of character to deliver impartial legal advice to the Government, even where it is unwelcome’.",
+              "sources": [
+                {
+                  "id": "hl118",
+                  "locator": "para 238"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        },
+        {
+          "id": "mcgarry-entry",
+          "kind": "Peer-reviewed article",
+          "title": "John McGarry, Legal Studies (2023)",
+          "paragraphs": [
+            {
+              "text": "Dr John McGarry of Staffordshire University published ‘The Attorney General and contempt of court – some political and constitutional concerns’ online on 7 September 2023. Its abstract says that, in cases where politicians have been involved in potential contempts by publication, the Attorney General’s position ‘may amount to an actual or perceived conflict of interest and may breach the principle that justice should be seen to be done’.",
+              "sources": [
+                {
+                  "id": "mcgarry"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "He points out that the Framework Agreement between the Law Officers and the Director of Public Prosecutions says the Law Officers will not be consulted on any case that relates to an MP or minister, or raises a conflict of interest, unless the law requires a decision from the Attorney General (such as a consent case). He writes: ‘There does not appear to be any equivalent safeguard with regard to the Attorney General’s power over contempt proceedings.’",
+              "sources": [
+                {
+                  "id": "mcgarry"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "His proposed solution is that contempt by publication, and perhaps all contempt, be handled in all or most cases by ‘a non-political, arm’s length official’, perhaps the Director of Public Prosecutions or a new Director of Civil Proceedings, with a residual role for the Attorney General, as in Western Australia. He says this would need section 7 of the Contempt of Court Act 1981 to be amended.",
+              "sources": [
+                {
+                  "id": "mcgarry"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "“[I]f the Attorney General’s powers are truly exercised apolitically, they do not need to be exercised by a politician.”",
+              "sources": [
+                {
+                  "id": "mcgarry"
+                }
+              ],
+              "quote": true,
+              "evidence": "checked"
+            }
+          ]
+        },
+        {
+          "id": "section-7",
+          "kind": "Legislation",
+          "title": "Section 7: who can start strict liability proceedings",
+          "paragraphs": [
+            {
+              "text": "“Proceedings for a contempt of court under the strict liability rule (other than Scottish proceedings) shall not be instituted except by or with the consent of the Attorney General or on the motion of a court having jurisdiction to deal with it.”",
+              "sources": [
+                {
+                  "id": "cca7"
+                }
+              ],
+              "quote": true,
+              "evidence": "checked"
+            },
+            {
+              "text": "The strict liability rule applies only to a publication that ‘creates a substantial risk that the course of justice in the proceedings in question will be seriously impeded or prejudiced’, and only if the proceedings are active when it is published. Criminal proceedings become active at an initial step such as an arrest without warrant, an arrest warrant, a summons or a charge, and stay active until they conclude.",
+              "sources": [
+                {
+                  "id": "cca2",
+                  "locator": "s 2(2)–(3)"
+                },
+                {
+                  "id": "cca-sch1",
+                  "locator": "paras 3–5"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "Two points follow. A court can act on its own motion, so the Attorney General does not hold an absolute monopoly. McGarry adds that courts rarely do so, and that common law contempt by intentional publication can be started by others without the Attorney General’s consent. But for ordinary strict liability publication contempt, the consent gate means a complaint reaches court through the Attorney General unless a judge acts.",
+              "sources": [
+                {
+                  "id": "mcgarry"
+                },
+                {
+                  "id": "cca7"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ago-entry",
+          "kind": "Official guidance",
+          "title": "The Law Officers’ approach to contempt of court referrals (2021)",
+          "paragraphs": [
+            {
+              "text": "The Attorney General’s Office guidance, published on 15 September 2021 and last updated on 20 July 2022, says the power to institute contempt proceedings ‘is reserved for rare circumstances where the wider public interest requires it’ and is ‘a power to be exercised sparingly, with most proceedings being instituted by judges or other parties involved in the case’.",
+              "sources": [
+                {
+                  "id": "ago-2021"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "It says the Law Officers ‘would most usually expect a referral to come from a judge’, and that the police and the Crown Prosecution Service ‘have no power to institute proceedings for contempt’. The 2022 update linked the page to the Contempt Public Interest Framework.",
+              "sources": [
+                {
+                  "id": "ago-2021"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "The guidance does not mention conflicts of interest, or what happens when the person whose publication is in question is a minister.",
+              "sources": [
+                {
+                  "id": "ago-2021"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "law-commission",
+          "kind": "Law reform report",
+          "title": "Law Commission, November 2025 (HC 1433, Law Com No 423)",
+          "paragraphs": [
+            {
+              "text": "The Law Commission published Contempt of Court: Report (Part 1) on Liability on 18 November 2025 (HC 1433, Law Com No 423, ordered to be printed on 17 November 2025). It recommended that proceedings for contempt by publication while proceedings are active ‘may be brought only with the consent of the Attorney General’.",
+              "sources": [
+                {
+                  "id": "lc-report",
+                  "locator": "Recommendation 41"
+                },
+                {
+                  "id": "lc-news"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "On the question this petition raises, the Commission recommended the opposite of removing the function: ‘We recommend that the Attorney General should retain the contempt function.’ It said ‘There is no suitable alternative to the AG’, that establishing a new body ‘is neither viable nor appealing’, and that the Attorney General is ‘well-suited’ to the public interest function.",
+              "sources": [
+                {
+                  "id": "lc-report",
+                  "locator": "Recommendation 39; para 8.30"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "The Commission accepted the force of the conflict concern. It wrote that ‘if the AG is to retain the function as we recommend, these concerns will remain’ and that ‘some reform is needed to mitigate these risks’. Its answer was judicial review: decisions to grant or refuse consent under section 7, and decisions to bring or decline to bring contempt proceedings, ‘should be judicially reviewable’. It said this ‘sufficiently addresses the conflicts of interest concerns’.",
+              "sources": [
+                {
+                  "id": "lc-report",
+                  "locator": "Recommendation 42; para 8.32"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "It also accepted, after responses including Dr McGarry’s, that constitutional change ‘can, and should, take place if it is warranted’, and that the contempt function ‘is not beyond the scope of review and reform for constitutional reasons’.",
+              "sources": [
+                {
+                  "id": "lc-report",
+                  "locator": "para 8.31"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "These are recommendations to the Government. The Commission said part two of its report would follow in 2026. The sources reviewed do not show whether the Government has accepted or legislated any of Part 1, so this page treats the recommendations as proposals.",
+              "sources": [
+                {
+                  "id": "lc-news"
+                },
+                {
+                  "id": "holbrook"
+                }
+              ]
+            },
+            {
+              "text": "Separately, in R (Campbell) v Attorney General [2025] EWHC 1653 (Admin), a case about the Attorney General’s power over applications to reopen an inquest, the Divisional Court held, in the Supreme Court’s summary, that decisions of the Attorney General are immune from judicial review, and that even if reviewable the grounds would be limited to dishonesty, bad faith or exceptional circumstances. The Supreme Court heard the appeal on 14 and 15 October 2026. Its case page lists no judgment as at 6 December 2026. The case did not concern contempt.",
+              "sources": [
+                {
+                  "id": "uksc-campbell"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        },
+        {
+          "id": "elsewhere",
+          "kind": "Comparison",
+          "title": "Scotland, Northern Ireland and Western Australia",
+          "paragraphs": [
+            {
+              "text": "In Scotland, a practice note first published on 26 August 2026 describes a ‘long-standing convention that Law Officers will not be involved in decision-making where an accused is a politician’. In such cases an Advocate Depute takes the decisions, and the Law Officers ‘will not be advised of an investigation or prosecution until an Advocate Depute has been allocated’. This concerns prosecutions of politicians, not contempt consent.",
+              "sources": [
+                {
+                  "id": "copfs"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "In Northern Ireland the Attorney General is a separate office, appointed by the First Minister and deputy First Minister acting jointly, and its functions ‘shall be exercised by him independently of any other person’. McGarry notes that she is not a political appointee, cannot sit as an MP or MLA while in office, and is responsible for contempt proceedings there.",
+              "sources": [
+                {
+                  "id": "ni-act"
+                },
+                {
+                  "id": "mcgarry"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "McGarry reports that in Western Australia contempt proceedings are usually brought by the Director of Public Prosecutions, with a residual power for the Attorney General.",
+              "sources": [
+                {
+                  "id": "mcgarry"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "case-studies",
+      "title": "Concerns, not findings: two recent examples",
+      "intro": "Two recent examples and some earlier ones from an academic paper, set out as the kind of situation the petition is about. In none of them has a court found that a minister committed contempt of court.",
+      "entries": [
+        {
+          "id": "how-to-read",
+          "kind": "Reading note",
+          "title": "Five different things",
+          "paragraphs": [
+            {
+              "text": "Risk of prejudice, actual prejudice, abuse of process, contempt of court and political criticism are different things. A judge can find a risk of prejudice and still rule that a fair trial is possible. For strict liability publication contempt the test is a substantial risk of serious prejudice to active proceedings. Courts decide whether contempt is proved. The Attorney General decides only whether to bring, or consent to, proceedings.",
+              "sources": [
+                {
+                  "id": "cca2",
+                  "locator": "s 2"
+                },
+                {
+                  "id": "ago-2021"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cooper",
+          "kind": "Case study (concern)",
+          "title": "Yvette Cooper’s Observer article (August 2025)",
+          "paragraphs": [
+            {
+              "text": "On 17 August 2025 the then Home Secretary, Yvette Cooper, defended the proscription of Palestine Action in an Observer article. The Press Association quoted her: ‘Some may think it is a regular protest group known for occasional stunts. But that is not the extent of its past activities.’",
+              "sources": [
+                {
+                  "id": "express-star"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "The Guardian revealed in May 2026 that the Crown Prosecution Service had warned her the article might prejudice the trial of Palestine Action defendants over a raid on an Elbit Systems factory in Bristol. Jewish News quotes a pre-trial ruling made in November 2025, which could not be reported until May 2026, in which Mr Justice Johnson wrote: ‘It is to be taken that the (then) Home Secretary was specifically advised that going ahead with the article might prejudice these proceedings, and that she went ahead anyway’.",
+              "sources": [
+                {
+                  "id": "jn-cooper"
+                },
+                {
+                  "id": "novara"
+                }
+              ],
+              "evidence": "reported_judicial"
+            },
+            {
+              "text": "The judge also ruled that it had not been shown that the defendants would not receive a fair trial. As quoted by Jewish News, he said: ‘the home secretary ran a risk of causing some prejudice to these proceedings, but that is different from deliberately flouting a reporting restriction order.’ The Home Office said: ‘The judge concluded that the article did not prevent a fair trial taking place.’",
+              "sources": [
+                {
+                  "id": "jn-cooper"
+                },
+                {
+                  "id": "novara"
+                }
+              ],
+              "evidence": "reported_judicial"
+            },
+            {
+              "text": "So the sources reviewed describe a warning, a risk of some prejudice and a ruling that a fair trial remained possible. They do not describe a finding of contempt. The defence application was an abuse of process argument, and the reports do not say the judge decided whether the article was a contempt.",
+              "sources": [
+                {
+                  "id": "jn-cooper"
+                },
+                {
+                  "id": "novara"
+                }
+              ]
+            },
+            {
+              "text": "On the day the article appeared, 17 August 2025, the campaign group Defend Our Juries wrote to the then Attorney General alleging contempt. That is an allegation by a campaign group. The sources reviewed do not show whether the Attorney General considered it, or with what result. The Independent Tribunal’s Yvette Cooper page sets out what is known.",
+              "sources": [
+                {
+                  "id": "jvl-letter"
+                }
+              ],
+              "evidence": "signed"
+            }
+          ]
+        },
+        {
+          "id": "streeting",
+          "kind": "Case study (concern)",
+          "title": "Wes Streeting’s Defence Investment Summit remarks (1 December 2026)",
+          "paragraphs": [
+            {
+              "text": "On 1 December 2026 Wes Streeting, the Defence Secretary, spoke at the Defence Investment Summit in central London. GOV.UK lists the Ministry of Defence and Mr Streeting as the source of the summit’s press release, which refers to ‘The Defence Secretary’.",
+              "sources": [
+                {
+                  "id": "govuk-summit"
+                },
+                {
+                  "id": "jn-streeting"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "A published transcript of the speech contains the passage Jewish News quoted: a reference to ‘so-called activists who damage the RAF planes that drop aid into Gaza’, followed by strongly critical language that this page does not repeat. The passage names no individual, and does not name RAF Brize Norton.",
+              "sources": [
+                {
+                  "id": "pt-speech"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "Jewish News describes the remarks as aimed at Palestine Action protesters accused over the RAF Brize Norton break-in of 20 June 2025. The National says his reference ‘appeared to be to’ that incident. Neither reports that he said so himself.",
+              "sources": [
+                {
+                  "id": "jn-streeting"
+                },
+                {
+                  "id": "national"
+                }
+              ]
+            },
+            {
+              "text": "Five people charged over that incident deny the charges. The BBC reported in January 2026 that their trial had been set for 18 January 2027 at the Old Bailey and was expected to last up to eight weeks. A sixth person charged denied the charges in October 2026 and, according to News Shopper, has a trial date of 25 January 2027 at Woolwich Crown Court. On those reports the criminal proceedings appear to be active within the meaning of the Contempt of Court Act 1981. Trial dates change, and this page does not say the remarks concern any particular defendant.",
+              "sources": [
+                {
+                  "id": "bbc-brize"
+                },
+                {
+                  "id": "bbc-sixth"
+                },
+                {
+                  "id": "shopper"
+                },
+                {
+                  "id": "cca-sch1",
+                  "locator": "paras 3–5"
+                }
+              ]
+            },
+            {
+              "text": "Defend Our Juries, a campaign group, accused Mr Streeting of contempt of court, and said the aircraft sprayed at Brize Norton were RAF Voyagers, which do not drop aid. The National reported this and said the Ministry of Defence had been approached for comment. These are a campaign group’s allegations. This page does not decide whether the description of the aircraft was right or whether the remarks risk prejudicing any trial. No court has found contempt, and the sources reviewed show no referral to the Attorney General and no decision by them.",
+              "sources": [
+                {
+                  "id": "national"
+                }
+              ],
+              "evidence": "asserted"
+            },
+            {
+              "text": "Mr Streeting is a member of the Government, as the Attorney General is. The petition’s concern is not that either would act improperly. It is that a Law Officer deciding whether to start proceedings against a colleague is placed where the decision may be seen as political, which is what McGarry calls ‘an actual or perceived conflict of interest’.",
+              "sources": [
+                {
+                  "id": "mcgarry"
+                },
+                {
+                  "id": "govuk-reeves"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mcgarry-cases",
+          "kind": "Academic case studies",
+          "title": "Earlier examples in McGarry’s paper",
+          "paragraphs": [
+            {
+              "text": "McGarry gives five examples of ministerial statements made while criminal proceedings were active: Jeremy Hunt’s 2016 tweet during a manslaughter trial; two tweets by Priti Patel as Home Secretary (October 2020, during the trial over the deaths of 39 people in a lorry, and 2021, after a National Crime Agency arrest); and two statements by David Cameron as Prime Minister, in 2013 (during the fraud trial of Nigella Lawson’s former assistants) and 2014 (his apology over employing Andy Coulson, while the jury was still considering charges).",
+              "sources": [
+                {
+                  "id": "mcgarry"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "In his account the judges responded in different ways. Mr Justice Coulson ordered the Hunt tweet removed and said it ‘could be regarded as contempt of court’. The Patel trial judge told the jury to ignore social media comments by politicians. The Lawson trial judge called Cameron’s comments ‘regrettable’ and told the jury to ignore them. Mr Justice Saunders wrote to Mr Cameron to express concern.",
+              "sources": [
+                {
+                  "id": "mcgarry"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "A Law Commission lawyer summarises McGarry as drawing attention to circumstances in which the Attorney General did not bring contempt proceedings against senior government politicians over publications that could have amounted to contempt. McGarry himself says these publications ‘might amount to’ contempt. They are one academic’s examples, not findings of contempt.",
+              "sources": [
+                {
+                  "id": "holbrook"
+                },
+                {
+                  "id": "mcgarry"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-limits",
+          "kind": "Coverage limitation",
+          "title": "Limits of this section",
+          "paragraphs": [
+            {
+              "text": "The Cooper material comes from press reports of a pre-trial ruling. The Independent Tribunal has not seen the ruling or the Observer article in full. The Streeting material comes from a published transcript, press reports and court listings, and proceedings, trial dates and reporting restrictions change. This page is current to 6 December 2026. Nothing here says that any named person committed contempt of court: only a court can find that. Descriptions of what was said are quotations, not endorsements.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "model",
+      "title": "The proposed model and the US special counsel",
+      "intro": "The petition itself asks only for a statutory Special Independent Attorney General, accountable to Parliament, to decide whether to bring contempt of court or other proceedings against ministers where the Law Officers face a conflict of interest. The design below is the Independent Tribunal’s proposal, not petition text.",
+      "entries": [
+        {
+          "id": "design",
+          "kind": "Proposal (Independent Tribunal)",
+          "title": "How the office could work",
+          "paragraphs": [
+            {
+              "text": "PROPOSAL. The Special Independent Attorney General would be appointed on merit for a fixed term, from outside party politics, and would be a qualified lawyer. That follows the 2007 Committee’s call for ‘an official who is outside party political life’ and the US rule that a special counsel be ‘selected from outside the United States Government’.",
+              "sources": [
+                {
+                  "id": "hc306-summary"
+                },
+                {
+                  "id": "cfr600",
+                  "locator": "§ 600.3"
+                }
+              ]
+            },
+            {
+              "text": "PROPOSAL. The office would act only when a Law Officer is conflicted, so the Attorney General would keep the function in every other case. Triggers would be objective: the person whose conduct is in question is a minister or MP, the matter concerns a political party, a Law Officer has been involved before as adviser, or both Law Officers are conflicted. A dispute over whether a conflict exists would be decided independently, not by the Law Officer concerned. The triggers borrow from the DPP Framework Agreement categories McGarry quotes.",
+              "sources": [
+                {
+                  "id": "mcgarry"
+                }
+              ]
+            },
+            {
+              "text": "PROPOSAL. The statute would define the office’s jurisdiction and the evidential and public-interest tests, as the Law Officers’ Contempt Public Interest Framework does now. No minister could instruct it in an individual case. It would give reasons where the law allows and report in aggregate to Parliament.",
+              "sources": [
+                {
+                  "id": "ago-2021"
+                },
+                {
+                  "id": "hc306-summary"
+                }
+              ]
+            },
+            {
+              "text": "PROPOSAL. Its decisions would be judicially reviewable, as the Law Commission recommends for the Attorney General’s contempt decisions, and it could be removed only on defined grounds through an independent process. Confidentiality and fair-trial safeguards would be written into the statute.",
+              "sources": [
+                {
+                  "id": "lc-report",
+                  "locator": "Recommendation 42"
+                }
+              ]
+            },
+            {
+              "text": "PROPOSAL. The office would decide only whether to bring or consent to proceedings. A court would still decide whether contempt is proved.",
+              "sources": [
+                {
+                  "id": "ago-2021"
+                }
+              ]
+            },
+            {
+              "text": "PROPOSAL. This is narrower than McGarry’s suggestion that an arm’s-length official handle all or most contempt, and it goes further than the Law Commission’s answer of keeping the Attorney General and adding judicial review. It is closest to the Scottish convention of removing the Law Officers from decisions about politicians, extended to contempt and backed by statute.",
+              "sources": [
+                {
+                  "id": "mcgarry"
+                },
+                {
+                  "id": "lc-report"
+                },
+                {
+                  "id": "copfs"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "us-counsel",
+          "kind": "Comparison",
+          "title": "The US special counsel",
+          "paragraphs": [
+            {
+              "text": "Under 28 CFR § 600.1 the Attorney General, or the Acting Attorney General where the Attorney General is recused, appoints a special counsel when a criminal investigation is warranted, when handling it within the Department of Justice ‘would present a conflict of interest for the Department or other extraordinary circumstances’, and when appointing an outside special counsel is in the public interest. Under § 600.3 the counsel must be a lawyer with ‘a reputation for integrity and impartial decisionmaking’, selected from outside the US Government.",
+              "sources": [
+                {
+                  "id": "cfr600",
+                  "locator": "§§ 600.1, 600.3"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "The counsel is not under day-to-day supervision, but the Attorney General may ask for an explanation of any step and may conclude that it ‘should not be pursued’, giving ‘great weight’ to the counsel’s views and notifying Congress. The counsel can be removed only by the Attorney General personally, for misconduct, dereliction of duty, incapacity, conflict of interest or other good cause, with the reason given in writing. The Attorney General must notify the Judiciary Committees of both Houses on appointment, on removal and at the end of the investigation, with an explanation.",
+              "sources": [
+                {
+                  "id": "cfr600",
+                  "locator": "§§ 600.7, 600.9"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "The history, as Wikipedia summarises it (a tertiary overview, used for navigation, with the regulation above as the primary source): a special prosecutor was appointed in 1875 over the Whiskey Ring and later fired; in 1973 the Watergate special prosecutor Archibald Cox was fired after the Attorney General and his deputy resigned rather than do it; United States v Nixon followed in 1974; the Ethics in Government Act 1978 created a statutory independent counsel; Morrison v Olson (1988) upheld that scheme; the statute expired in 1999, and the Department of Justice then issued the Part 600 regulations.",
+              "sources": [
+                {
+                  "id": "us-wiki"
+                }
+              ]
+            },
+            {
+              "text": "Differences. The US special counsel sits inside the executive branch and ultimately answers to the Attorney General under Justice Department regulations. The proposed UK office would be created by statute, accountable to Parliament, with no ministerial instruction in individual cases. The US counsel investigates and prosecutes crimes. The UK office would decide on contempt and other proceedings, and courts would decide the outcome. The US trigger is judged by the Attorney General. The proposal uses objective triggers. The two are analogous, not identical.",
+              "sources": [
+                {
+                  "id": "cfr600",
+                  "locator": "§§ 600.1, 600.7"
+                },
+                {
+                  "id": "us-wiki"
+                }
+              ]
+            },
+            {
+              "text": "Criticisms. The regulations leave final control with the Attorney General. They are internal rules, not statute. The sources reviewed do not explain why Congress let the independent counsel statute expire in 1999, and this page does not. Wikipedia records that Attorneys General have twice appointed a special counsel outside the statute or regulations then in force (1979 and 2003). It also records that in July 2024 a federal judge ruled that special counsel Jack Smith’s appointment and funding were unconstitutional, adopting arguments from a Supreme Court concurrence, and that his appeal was dismissed after the 2024 election, so the ruling was not tested on appeal. The legality of particular appointments can be disputed.",
+              "sources": [
+                {
+                  "id": "us-wiki"
+                },
+                {
+                  "id": "cfr600"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "counterarguments",
+          "kind": "Counterarguments",
+          "title": "The case against, or for something narrower",
+          "paragraphs": [
+            {
+              "text": "The Law Commission found no suitable alternative body: a new office would lack the Attorney General’s expertise, would cost more than it gained, and the Attorney General’s consent gate protects free expression by limiting contempt applications against publishers. It judged judicial review a sufficient answer to the conflict concern.",
+              "sources": [
+                {
+                  "id": "lc-report",
+                  "locator": "paras 8.30, 8.32"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "The Lords Constitution Committee heard that being a politician helps a Law Officer give unwelcome advice: Sir Jonathan Jones said being part of the ‘inner political team’ helps, and consultees told the Law Commission that accountability to Parliament is itself a check.",
+              "sources": [
+                {
+                  "id": "hl118",
+                  "locator": "para 216"
+                },
+                {
+                  "id": "lc-report",
+                  "locator": "para 8.28"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "Existing safeguards may suffice in some cases. Courts already have contempt powers and can act on their own motion under section 7, judges can refer matters, and Law Officers’ professional duties require them to manage conflicts.",
+              "sources": [
+                {
+                  "id": "cca7"
+                },
+                {
+                  "id": "ago-2021"
+                }
+              ]
+            },
+            {
+              "text": "A new office could duplicate functions or face appointment conflicts of its own, since whoever appoints it may be seen as political. Parliament’s accountability does not remove that, because the Government usually commands a majority.",
+              "sources": [
+                {
+                  "id": "lc-report"
+                }
+              ]
+            },
+            {
+              "text": "Judicial review and independent first-instance decisions address different risks. The Law Commission noted that even a successful judicial review ‘does not allow a court to substitute its own decision for the AG’s’, and that courts would be likely to grant permission only infrequently.",
+              "sources": [
+                {
+                  "id": "lc-report",
+                  "locator": "para 8.121"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "volunteer",
+      "title": "Mars Robertson volunteers to serve",
+      "intro": "A plain statement, as it appears in the petition and attributed to its creator.",
+      "entries": [
+        {
+          "id": "volunteer-entry",
+          "kind": "Statement in the petition",
+          "title": "In the petition’s own words",
+          "paragraphs": [
+            {
+              "text": "“Petition founder Mars Robertson volunteers to serve, if necessary and desirable.” This is the last sentence of the petition’s ‘More information’, written by Mars Robertson.",
+              "sources": [
+                {
+                  "id": "pet-text"
+                }
+              ],
+              "quote": true,
+              "evidence": "checked"
+            },
+            {
+              "text": "It is an offer, stated as such. It is not an appointment, and the petition’s request to the UK Government or Parliament is for the office to be created, not for any person to be named to it. The petition standards list asking for someone to be given a job as a ground for rejection. Whether that applies to this sentence is for the Petitions Committee.",
+              "sources": [
+                {
+                  "id": "pet-text"
+                },
+                {
+                  "id": "pet-standards"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "standards",
+      "title": "Petition standards and what may happen next",
+      "intro": "The standards are Parliament’s rules for which petitions it will publish. They are set out here as they stand, without predicting the outcome.",
+      "entries": [
+        {
+          "id": "standards-entry",
+          "kind": "Official rules",
+          "title": "What the standards say",
+          "paragraphs": [
+            {
+              "text": "Parliament says it will reject a petition if, among other things, it ‘refers to a case where there are active legal proceedings’, ‘contains false or unproven statements’, ‘accuses an identifiable person or organisation of wrongdoing, such as committing a crime’, or ‘asks for someone to be given a job, or to lose their job’.",
+              "sources": [
+                {
+                  "id": "pet-standards"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "The petition’s ‘More information’ names Yvette Cooper and Wes Streeting, refers to an article published during a trial and to comments on ‘active legal proceedings that may constitute contempt of court’, and ends with the offer to serve. The Petitions Team will check it against the standards once five supporters have signed. Parliament’s email to Mars Robertson says that if it does not meet them, the team will say why. Parliament’s help page says a petition that does not meet the standards is rejected and cannot collect signatures, and that the creator can start again with a new petition.",
+              "sources": [
+                {
+                  "id": "pet-text"
+                },
+                {
+                  "id": "pet-help"
+                },
+                {
+                  "id": "pet-standards"
+                }
+              ]
+            },
+            {
+              "text": "This page does not know whether the Petitions Committee will ask for changes, publish the petition as it stands or reject it. This page also covers the same events as case studies, with attribution, Mr Justice Johnson’s ruling and no finding of contempt, because a research page and a parliamentary petition are held to different rules.",
+              "sources": [
+                {
+                  "id": "pet-standards"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Limits of this page",
+      "intro": "What this page does not claim.",
+      "entries": [
+        {
+          "id": "limits-note",
+          "kind": "Coverage limitation",
+          "title": "What has not been verified",
+          "paragraphs": [
+            {
+              "text": "This page does not say that any named person committed contempt of court; only a court can find that. The petition text is reproduced as submitted. The Independent Tribunal has not seen the full text of the Johnson J ruling, the Observer article, the Law Commission’s consultation responses, or any record of a referral to the Attorney General in either case study. Whether the Government has acted on the Law Commission’s Part 1 recommendations, the outcome of the Campbell appeal, the Government’s or Mr Streeting’s response to the allegations reported by The National, and the current trial dates are not established. The Wikipedia summary of the US history is background, not a primary source. This page draws on the House of Lords report’s chapter 5 only. Other jurisdictions, such as British Columbia and Canada, are not covered.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "pet-text",
+      "title": "Petition as submitted: “Establish a Special Independent Attorney General for ministerial conflicts”",
+      "publisher": "Mars Robertson (petition creator); UK Parliament Petitions",
+      "type": "Petition text (creator’s submission check and Petitions Team email, 6 December 2026)",
+      "url": "https://petition.parliament.uk/",
+      "checked": "2026-12-06",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "pet-sign-page",
+      "title": "Support Mars Robertson’s petition (sponsor page, petition 789822)",
+      "publisher": "UK Parliament Petitions",
+      "type": "Official sponsor page for the petition",
+      "url": "https://petition.parliament.uk/petitions/789822/sponsors/new?token=WycPbYSwcJFxUQLwXunt",
+      "checked": "2026-12-06",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "pet-help",
+      "title": "Start a petition: how petitions work",
+      "publisher": "UK Parliament Petitions",
+      "type": "Official guidance",
+      "url": "https://petition.parliament.uk/help",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "pet-standards",
+      "title": "Standards for petitions",
+      "publisher": "UK Parliament Petitions",
+      "type": "Official rules",
+      "url": "https://petition.parliament.uk/standards",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "pc-correspondence",
+      "title": "Correspondence with the Petitions Committee, 25–26 June 2026 (redacted screenshot)",
+      "publisher": "Mars Robertson and the Petitions Team, House of Commons",
+      "type": "Author’s correspondence (screenshot, redacted)",
+      "url": "https://independenttribunal.org/images/petitions-committee-reply-text-not-shown.webp",
+      "checked": "2026-12-06",
+      "date": "2026-06-26"
+    },
+    {
+      "id": "govuk-reeves",
+      "title": "The Rt Hon Ellie Reeves KC MP — Attorney General",
+      "publisher": "GOV.UK",
+      "type": "Government ministerial biography and role description",
+      "url": "https://www.gov.uk/government/people/ellie-reeves",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "hc306",
+      "title": "Constitutional Role of the Attorney General: contents (Fifth Report of Session 2006–07, HC 306)",
+      "publisher": "House of Commons Constitutional Affairs Committee",
+      "type": "Parliamentary committee report",
+      "url": "https://publications.parliament.uk/pa/cm200607/cmselect/cmconst/306/30602.htm",
+      "checked": "2026-12-06",
+      "date": "2007-07-17"
+    },
+    {
+      "id": "hc306-summary",
+      "title": "Constitutional Role of the Attorney General: Summary (HC 306)",
+      "publisher": "House of Commons Constitutional Affairs Committee",
+      "type": "Parliamentary committee report",
+      "url": "https://publications.parliament.uk/pa/cm200607/cmselect/cmconst/306/30603.htm",
+      "checked": "2026-12-06",
+      "date": "2007-07-17"
+    },
+    {
+      "id": "hl118",
+      "title": "The roles of the Lord Chancellor and the Law Officers, chapter 5: Reform of the role of the Law Officers (HL Paper 118, Session 2022–23)",
+      "publisher": "House of Lords Select Committee on the Constitution",
+      "type": "Parliamentary committee report",
+      "url": "https://publications.parliament.uk/pa/ld5803/ldselect/ldconst/118/11808.htm",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "mcgarry",
+      "title": "The Attorney General and contempt of court – some political and constitutional concerns (Legal Studies 44(2), 352–368; DOI 10.1017/lst.2023.26)",
+      "publisher": "John McGarry, Staffordshire University; Cambridge University Press",
+      "type": "Peer-reviewed article (open access)",
+      "url": "https://www.cambridge.org/core/journals/legal-studies/article/attorney-general-and-contempt-of-court-some-political-and-constitutional-concerns/C83F81592E85BBD0C881124B7141889D",
+      "checked": "2026-12-06",
+      "date": "2023-09-07"
+    },
+    {
+      "id": "cca7",
+      "title": "Contempt of Court Act 1981, section 7",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1981/49/section/7",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "cca2",
+      "title": "Contempt of Court Act 1981, section 2",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1981/49/section/2",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "cca-sch1",
+      "title": "Contempt of Court Act 1981, Schedule 1 (times when proceedings are active)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1981/49/schedule/1",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "ago-2021",
+      "title": "The Law Officers’ approach to contempt of court referrals",
+      "publisher": "Attorney General’s Office, GOV.UK",
+      "type": "Official guidance",
+      "url": "https://www.gov.uk/guidance/the-law-officers-approach-to-contempt-of-court-referrals",
+      "checked": "2026-12-06",
+      "date": "2021-09-15"
+    },
+    {
+      "id": "lc-report",
+      "title": "Contempt of Court: Report (Part 1) on Liability (HC 1433, Law Com No 423)",
+      "publisher": "Law Commission of England and Wales",
+      "type": "Law reform report",
+      "url": "https://lawcom.gov.uk/publication/contempt-of-court-report-part-1-on-liability-report/",
+      "checked": "2026-12-06",
+      "date": "2025-11-18"
+    },
+    {
+      "id": "lc-news",
+      "title": "New framework to modernise contempt of court laws",
+      "publisher": "Law Commission of England and Wales",
+      "type": "Official announcement",
+      "url": "https://lawcom.gov.uk/news/new-framework-to-modernise-contempt-of-court-laws/",
+      "checked": "2026-12-06",
+      "date": "2025-11-18"
+    },
+    {
+      "id": "holbrook",
+      "title": "Should Decisions of the Attorney General be Judicially Reviewable?",
+      "publisher": "UK Constitutional Law Association (Marianne Holbrook, Law Commission)",
+      "type": "Commentary by a Law Commission lawyer",
+      "url": "https://ukconstitutionallaw.org/2025/12/10/marianne-holbrook-should-decisions-of-the-attorney-general-be-judicially-reviewable/",
+      "checked": "2026-12-06",
+      "date": "2025-12-10"
+    },
+    {
+      "id": "uksc-campbell",
+      "title": "R (Campbell) v His Majesty’s Attorney General (UKSC/2025/0162)",
+      "publisher": "UK Supreme Court",
+      "type": "Court case page",
+      "url": "https://www.supremecourt.uk/cases/uksc-2025-0162",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "copfs",
+      "title": "Recusal of law officers in cases involving politicians",
+      "publisher": "Crown Office and Procurator Fiscal Service",
+      "type": "Official practice note",
+      "url": "https://www.copfs.gov.uk/publications/recusal-of-law-officers-in-cases-involving-politicians/html/",
+      "checked": "2026-12-06",
+      "date": "2026-08-26"
+    },
+    {
+      "id": "ni-act",
+      "title": "Justice (Northern Ireland) Act 2002, section 22",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/26/section/22",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "express-star",
+      "title": "Cooper says Palestine Action ‘more than a regular protest group’",
+      "publisher": "Express & Star (Press Association)",
+      "type": "News report",
+      "url": "https://www.expressandstar.com/uk-news/2025/08/17/cooper-says-palestine-action-more-than-a-regular-protest-group",
+      "checked": "2026-12-06",
+      "date": "2025-08-17"
+    },
+    {
+      "id": "novara",
+      "title": "Yvette Cooper’s Palestine Action Article Risked Prejudicing Activists’ Trial",
+      "publisher": "Novara Media (Joshua Carroll)",
+      "type": "News report",
+      "url": "https://novaramedia.com/2026/05/18/yvette-coopers-palestine-action-article-risked-prejudicing-activists-trial/",
+      "checked": "2026-12-06",
+      "date": "2026-05-18"
+    },
+    {
+      "id": "jn-cooper",
+      "title": "CPS warned Yvette Cooper that Palestine Action article might prejudice trial",
+      "publisher": "Jewish News",
+      "type": "News report",
+      "url": "https://www.jewishnews.co.uk/cps-warned-yvette-cooper-that-palestine-action-article-might-prejudice-trial/",
+      "checked": "2026-12-06",
+      "date": "2026-05-18"
+    },
+    {
+      "id": "jvl-letter",
+      "title": "Yvette Cooper is in contempt of court says Defend our Juries (letter of 17 August 2025 reproduced)",
+      "publisher": "Jewish Voice for Liberation",
+      "type": "Republished campaign letter",
+      "url": "https://jewishvoiceforliberation.org.uk/article/yvette-cooper-is-in-contempt-of-court-says-defend-our-juries/",
+      "checked": "2026-12-06",
+      "date": "2025-08-17"
+    },
+    {
+      "id": "govuk-summit",
+      "title": "Major defence investment summit brings total private investment into UK defence this year to £16 billion",
+      "publisher": "Ministry of Defence and the Rt Hon Wes Streeting MP, GOV.UK",
+      "type": "Government press release",
+      "url": "https://www.gov.uk/government/news/major-defence-investment-summit-brings-total-private-investment-into-uk-defence-this-year-to-16-billion",
+      "checked": "2026-12-06",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "jn-streeting",
+      "title": "Streeting labels Palestine Action protesters ‘Putin’s useful idiots’",
+      "publisher": "Jewish News (Lee Harpin)",
+      "type": "News report",
+      "url": "https://www.jewishnews.co.uk/streeting-labels-palestine-action-protesters-putins-useful-idiots/",
+      "checked": "2026-12-06",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "pt-speech",
+      "title": "Defence Secretary speech at the Defence Investment Summit",
+      "publisher": "ParliamentToday",
+      "type": "Published speech transcript",
+      "url": "https://www.parliamenttoday.com/free/viewnews.html?id=179964",
+      "checked": "2026-12-06",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "national",
+      "title": "Wes Streeting ‘lying about Palestine activists and RAF planes’",
+      "publisher": "The National",
+      "type": "News report",
+      "url": "https://www.thenational.scot/news/26782818.wes-streeting-lying-palestine-activists-raf-planes/",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "bbc-brize",
+      "title": "Five deny Palestine Action RAF airbase break-in",
+      "publisher": "BBC News",
+      "type": "News report",
+      "url": "https://www.bbc.co.uk/news/articles/c8e5134k3wyo",
+      "checked": "2026-12-06",
+      "date": "2026-01-16"
+    },
+    {
+      "id": "bbc-sixth",
+      "title": "Sixth person charged over RAF base break-in",
+      "publisher": "BBC News",
+      "type": "News report",
+      "url": "https://www.bbc.co.uk/news/articles/cx21r010kdno",
+      "checked": "2026-12-06",
+      "date": "2026-05-15"
+    },
+    {
+      "id": "shopper",
+      "title": "Crystal Palace woman denied RAF Brize Norton criminal damage",
+      "publisher": "News Shopper",
+      "type": "News report",
+      "url": "https://www.newsshopper.co.uk/news/26669214.crystal-palace-woman-denied-raf-brize-norton-criminal-damage/",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "cfr600",
+      "title": "28 CFR Part 600 — General Powers of Special Counsel",
+      "publisher": "Legal Information Institute, Cornell Law School (e-CFR text)",
+      "type": "Primary regulation (United States)",
+      "url": "https://www.law.cornell.edu/cfr/text/28/part-600",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "us-wiki",
+      "title": "Special counsel",
+      "publisher": "Wikipedia",
+      "type": "Tertiary overview (background only)",
+      "url": "https://en.wikipedia.org/wiki/Special_counsel",
+      "checked": "2026-12-06"
+    }
+  ]
+}
