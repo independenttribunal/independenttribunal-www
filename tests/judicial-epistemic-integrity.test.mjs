@@ -31,11 +31,33 @@ test("judicial integrity study: exact quotes, fair record, labelled proposal, cr
   assert.match(text("unhinged"), /In the Independent Tribunal’s view/);
   assert.match(text("fair-reading"), /does not allege dishonesty/);
   assert.match(text("independence-and-reality"), /It cannot mean independence from factual reality\./);
+  assert.match(text("independence-and-reality"), /In the Independent Tribunal’s view/);
+  assert.match(text("accuracy-not-equivalence"), /does not argue that the comparison with the suffragettes settles whether the decision to proscribe/);
+  assert.match(text("accuracy-not-equivalence"), /legal treatment must be the same/);
+  assert.match(text("proposed-triggers"), /factual premise in the reasoning/);
+  assert.match(text("proposed-triggers"), /settled, publicly verifiable record/);
+  assert.match(text("proposed-triggers"), /the first factor to be considered in favour of proscription/);
+  assert.match(text("proposed-triggers"), /In the Independent Tribunal’s assessment, paragraphs 161 and 205/);
+  assert.match(text("asymmetry"), /asymmetry of verification/);
+  assert.match(text("over-correction"), /hunt for imperfect analogies/);
+  assert.match(text("evaluative-not-findings"), /evaluative comparisons rather than as adjudicated findings of fact/);
+  assert.match(text("multi-factor"), /rarely rest on a single factual sentence/);
+  assert.match(text("relitigation-costs"), /closed or national-security material/);
+  assert.match(text("four-steps"), /original judgment should remain publicly accessible/);
+  assert.match(text("status"), /6 December 2026/);
+  assert.match(text("primary-sources-list"), /Court of Appeal judgment, 15 June 2026/);
+  assert.ok(p.sources.some((s) => s.id === "tna-photos" && s.url === "https://www.nationalarchives.gov.uk/education/resources/suffragettes-on-file/campaign-in-photographs/"));
   for (const s of ["severability", "proposal", "three-categories"]) assert.match(JSON.stringify(p.sections.find((x) => x.id === s)), /PROPOSAL|proposal/);
 
   const html = await read(`public/research/${id}/index.html`);
   assert.match(html, /<div class="profile-interactive" id="severability-diagram">/);
   assert.match(html, /id="satire-clause"/);
+  assert.match(html, /id="accuracy-not-equivalence"/);
+  assert.match(html, /id="proposed-triggers"/);
+  assert.match(html, /id="asymmetry"/);
+  assert.match(html, /id="objections"/);
+  assert.ok(html.includes("https://www.nationalarchives.gov.uk/education/resources/suffragettes-on-file/campaign-in-photographs/"));
+
   assert.ok(html.includes("https://independenttribunal.org/judicial-system/"));
   const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]);
   assert.equal(new Set(ids).size, ids.length);

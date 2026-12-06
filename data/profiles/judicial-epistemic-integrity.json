@@ -3,8 +3,8 @@
   "category": "legal-study",
   "title": "Judicial Integrity: When a Judgment Contradicts Reality",
   "subtitle": "The Court of Appeal said the suffragettes operated “transparently in the open”. The record says otherwise. What should a proven error do to confidence in the rest of a judgment?",
-  "summary": "In its June 2026 Palestine Action judgment, the Court of Appeal said the group had “little or nothing in common with the suffragettes”, and described a protest group “like the suffragettes operating transparently in the open”. The suffragettes’ own leader called their 1913 campaign “guerilla warfare”, and the people who bombed the house being built for Lloyd George were never caught. This study quotes the judgment exactly, sets out the historical record on both sides, explains what English law already does about material errors of fact, and puts forward a proposal, by the Independent Tribunal, for a Principle of Judicial Epistemic Integrity. The comparison is now argued before the Supreme Court, which has reserved judgment.",
-  "checked": "2026-12-05",
+  "summary": "In its June 2026 Palestine Action judgment, the Court of Appeal said the group had “little or nothing in common with the suffragettes”, and described a protest group “like the suffragettes operating transparently in the open”. The suffragettes’ own leader called their 1913 campaign “guerilla warfare”, and the people who bombed the house being built for Lloyd George were never caught. This study quotes the judgment exactly, sets out the historical record on both sides, explains what English law already does about material errors of fact, and puts forward a proposal, by the Independent Tribunal, for a Principle of Judicial Epistemic Integrity. Similar methods do not mean identical legal treatment, and this page does not argue that the historical comparison settles the law of proscription. The comparison is now argued before the Supreme Court, which has reserved judgment.",
+  "checked": "2026-12-06",
   "jurisdiction": "England and Wales (with the UK Supreme Court)",
   "tags": [
     "uk",
@@ -17,7 +17,7 @@
     "legal-reform"
   ],
   "scope": "A legal study of how English law treats factual errors in judgments, using the Court of Appeal’s comparison with the suffragettes in SSHD v Ammori [2026] EWCA Civ 721 as the case study. It quotes judgments, procedure rules, published Supreme Court submissions, archive records and historical sources, and labels the Independent Tribunal’s own analysis and proposals as such. It is not legal advice, does not predict the Supreme Court’s decision, and does not invite support for any proscribed organisation.",
-  "status_note": "Checked 5 December 2026. The Supreme Court heard the appeal on 4–5 November 2026 and has reserved judgment. Lord Hoffmann’s speech in Jones and Leggatt LJ’s judgment in Cuadrilla are quoted as the Court of Appeal quoted them.",
+  "status_note": "Checked 6 December 2026. As at that date the Supreme Court’s case page for UKSC/2026/0099 still said “Awaiting judgment”; the appeal was heard on 4–5 November 2026 and judgment has not been handed down. Lord Hoffmann’s speech in Jones and Leggatt LJ’s judgment in Cuadrilla are quoted as the Court of Appeal quoted them.",
   "disclaimer": "This page draws only on publicly available sources and media reporting. It is not legal advice.",
   "featured_source": "ammori-ca",
   "related": [
@@ -54,6 +54,12 @@
       "target": "para-205"
     },
     {
+      "label": "The distinction",
+      "value": "Accuracy is not equivalence",
+      "detail": "Similar tactics do not mean identical legal treatment, and do not settle the law of proscription",
+      "target": "accuracy-not-equivalence"
+    },
+    {
       "label": "The record",
       "value": "“guerilla warfare”",
       "detail": "Emmeline Pankhurst’s own description of the 1913 campaign; the Walton bombers were never caught",
@@ -68,7 +74,7 @@
     {
       "label": "Supreme Court",
       "value": "Awaiting judgment",
-      "detail": "UKSC/2026/0099, heard 4–5 November 2026; the comparison is argued in the written cases",
+      "detail": "UKSC/2026/0099, heard 4–5 November 2026; as at 6 December 2026, awaiting judgment",
       "target": "supreme-court"
     }
   ],
@@ -102,7 +108,7 @@
     {
       "id": "the-question",
       "title": "The question",
-      "intro": "When a judgment contains a demonstrably false factual assertion, at what point does it stop being a slip and start undermining confidence in the judgment as a whole? English law has answers for incidental mistakes and for material errors. This study asks whether those answers are enough, using one sentence from the Court of Appeal’s Palestine Action judgment as the case study.",
+      "intro": "When a judgment contains a demonstrably false factual assertion, at what point does it stop being a slip and start undermining confidence in the judgment as a whole? English law has answers for incidental mistakes and for material errors. This study asks whether those answers are enough, using one sentence from the Court of Appeal’s Palestine Action judgment as the case study. Similar tactics do not mean the two organisations must be treated the same in law. This page does not argue that the historical comparison settles whether proscription was lawful.",
       "entries": [
         {
           "id": "why-this-page",
@@ -116,6 +122,30 @@
             {
               "text": "There is no automatic rule in English law that one false statement invalidates a whole judgment. There are established routes for challenging decisions based on material factual errors, irrational reasoning and procedural unfairness. The open question is whether those routes adequately protect what this study calls judicial epistemic integrity: the obligation of judicial reasoning to stay grounded in verifiable reality.",
               "sources": []
+            }
+          ]
+        },
+        {
+          "id": "accuracy-not-equivalence",
+          "title": "Historical accuracy is not legal equivalence",
+          "kind": "Analysis (Independent Tribunal)",
+          "paragraphs": [
+            {
+              "text": "The historical record shows meaningful similarities in methods between the militant Suffragette campaign of 1912–14 and the tactics Palestine Action claimed as its inheritance: organised property damage, clandestine preparation, and public claims of responsibility. That is a point about historical accuracy. It does not establish that the two organisations were identical, or that their legal treatment must be the same. The Terrorism Act 2000 did not exist in 1913. This page does not argue that the comparison with the suffragettes settles whether the decision to proscribe Palestine Action was lawful. The Independent Tribunal’s question is narrower: when a court makes a historically inaccurate statement inside its reasoning, what should that do to confidence in the rest of the judgment?",
+              "sources": [
+                {
+                  "id": "ammori-ca"
+                },
+                {
+                  "id": "gov-blog"
+                },
+                {
+                  "id": "pankhurst"
+                },
+                {
+                  "id": "lm"
+                }
+              ]
             }
           ]
         }
@@ -631,13 +661,42 @@
               ]
             },
             {
-              "text": "That leads to a harder question. The public cannot see the closed evidence the court relied on. If the part of the reasoning that anyone can check against a library fails that check, why should the public assume the part it cannot check is sound?",
+              "text": "That difficulty is sharper because part of the court’s reasoning cannot be checked at all. The next paragraph sets out what the Independent Tribunal calls the asymmetry of verification.",
               "sources": [
                 {
                   "id": "ammori-ca",
                   "locator": "[16], [175], [205]"
                 }
               ]
+            }
+          ]
+        },
+        {
+          "id": "asymmetry",
+          "title": "The asymmetry of verification",
+          "kind": "Analysis (Independent Tribunal)",
+          "paragraphs": [
+            {
+              "text": "When a court makes a statement about public history, a reader can check the record. When it relies on closed or otherwise unpublished material, the reader cannot. In the Independent Tribunal’s view, that is an asymmetry of verification: a visible error in the part that can be checked lowers confidence in how carefully the part that cannot be checked was handled.",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[16], [175], [205]"
+                },
+                {
+                  "id": "gov-blog"
+                }
+              ]
+            },
+            {
+              "text": "The Court of Appeal produced “a closed judgment dealing with the closed materials that were relied upon by the Home Secretary”, and said it had “looked afresh at all the materials available to the Home Secretary (both closed and open)”. The public can test paragraph 205 against a library. It cannot test the closed judgment.",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[16], [175]"
+                }
+              ],
+              "evidence": "checked"
             }
           ]
         },
@@ -809,7 +868,7 @@
     {
       "id": "three-categories",
       "title": "Three categories of error",
-      "intro": "A way of sorting errors in a judgment. The first two categories match existing law. The third is a proposal by the Independent Tribunal and is not current doctrine.",
+      "intro": "A way of sorting errors in a judgment. The first two categories match existing law. The third is a proposal by the Independent Tribunal and is not current doctrine. The proposed triggers for that third category are set out below.",
       "entries": [
         {
           "id": "categories-table",
@@ -859,6 +918,53 @@
               ]
             }
           ]
+        },
+        {
+          "id": "proposed-triggers",
+          "title": "Proposed triggers for a systemic integrity failure",
+          "kind": "Proposal (Independent Tribunal)",
+          "paragraphs": [
+            {
+              "text": "PROPOSAL. “Egregious” and “exceptionally serious” need a sharper test if the third category is not to become a slogan. The Independent Tribunal proposes three triggers, all of which would have to be met before a rebuttable presumption of compromised reliability would arise: (a) the statement is offered as a factual premise in the reasoning, rather than as passing rhetoric; (b) it contradicts a settled, publicly verifiable record; and (c) it bears on a core step in the decision, such as a proportionality or public-interest weighing.",
+              "sources": [
+                {
+                  "id": "e-sshd",
+                  "locator": "[66]"
+                },
+                {
+                  "id": "ammori-ca",
+                  "locator": "[160]"
+                }
+              ]
+            },
+            {
+              "text": "In the Independent Tribunal’s assessment, paragraphs 161 and 205 of the Court of Appeal’s open judgment meet all three triggers. First, they are offered as premises, not asides. Paragraph 160 identifies “the nature of Palestine Action” as “the first factor to be considered in favour of proscription.” Paragraph 161 then gives three reasons, the third of which is that “on a fair analysis, Palestine Action has little or nothing in common with the suffragettes.” Paragraph 205, in the court’s conclusions, presents a protest group “like the suffragettes operating transparently in the open” as the contrast with Palestine Action.",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[160], [161], [205]"
+                }
+              ]
+            },
+            {
+              "text": "Second, the description of the suffragettes as operating transparently in the open contradicts a settled public record: Emmeline Pankhurst’s own account of “guerilla warfare”, the bombing of the house being built for Lloyd George, whose perpetrators were never caught, and official and museum accounts of a concerted arson and bombing campaign. Third, the comparison sits inside the first factor of the court’s fresh proportionality balance. That is the Independent Tribunal’s assessment of the open judgment. It does not claim that the comparison was decisive of the result, and it does not decide the appeal.",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[159], [160], [205]"
+                },
+                {
+                  "id": "pankhurst"
+                },
+                {
+                  "id": "gov-blog"
+                },
+                {
+                  "id": "lm"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -893,7 +999,7 @@
           "kind": "Proposal (Independent Tribunal)",
           "paragraphs": [
             {
-              "text": "PROPOSAL. Where an objectively verifiable and exceptionally serious factual error is shown in material judicial reasoning, the Independent Tribunal proposes a rebuttable presumption that the reliability of the reasoning is compromised. This would not automatically invalidate everything. It would require an independent reviewing court to establish whether the remaining conclusions can safely stand, rather than presuming that they can.",
+              "text": "PROPOSAL. Where an objectively verifiable and exceptionally serious factual error is shown in material judicial reasoning, and the three triggers set out above are met, the Independent Tribunal proposes a rebuttable presumption that the reliability of the reasoning is compromised. This would not automatically invalidate everything. It would require an independent reviewing court to establish whether the remaining conclusions can safely stand, rather than presuming that they can.",
               "sources": [
                 {
                   "id": "e-sshd",
@@ -957,6 +1063,119 @@
               "sources": [
                 {
                   "id": "ammori-ca"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "objections",
+      "title": "Objections to the proposal",
+      "intro": "These are real objections, not straw men. The Independent Tribunal sets them out so that the proposal can be tested against them.",
+      "entries": [
+        {
+          "id": "over-correction",
+          "title": "The risk of over-correction",
+          "kind": "Counter-argument",
+          "paragraphs": [
+            {
+              "text": "If a single historical or rhetorical overstatement triggered a broad presumption that every other finding is suspect, litigants could hunt for imperfect analogies or historical shorthand in every judgment in order to destabilise rulings they dislike. That is a genuine risk. It is why the Independent Tribunal’s proposed triggers are cumulative and narrow. Passing rhetoric, a contested evaluation, or a remark that does not bear on a core step in the reasoning would not be enough.",
+              "sources": [
+                {
+                  "id": "e-sshd",
+                  "locator": "[66]"
+                },
+                {
+                  "id": "ammori-ca",
+                  "locator": "[161], [205]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "evaluative-not-findings",
+          "title": "Historical analogies are usually evaluations, not findings of fact",
+          "kind": "Counter-argument",
+          "paragraphs": [
+            {
+              "text": "Courts usually treat historical analogies as evaluative comparisons rather than as adjudicated findings of fact, even when the wording is loose. The Home Secretary’s open written case in the Supreme Court takes a related line: the comparison is “irrelevant”; the suffragettes were “not, of course, subject to the TA 2000”; and neither the Terrorism Act 2000 nor the proportionality test “required PA’s conduct to be set against historical comparators.”",
+              "sources": [
+                {
+                  "id": "sshd-wc",
+                  "locator": "§59"
+                }
+              ],
+              "evidence": "signed"
+            },
+            {
+              "text": "If the Court of Appeal was only offering an evaluation, the Independent Tribunal’s first trigger — a factual premise, not passing rhetoric — would not be met. The Independent Tribunal’s own reading, set out above, is that paragraphs 161 and 205 go further than a loose aside. That reading is contestable, and it is labelled as the Independent Tribunal’s.",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[161], [205]"
+                },
+                {
+                  "id": "sshd-wc",
+                  "locator": "§59"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "multi-factor",
+          "title": "Multi-factor decisions rarely rest on one sentence",
+          "kind": "Counter-argument",
+          "paragraphs": [
+            {
+              "text": "Multi-factor public-law or proportionality decisions rarely rest on a single factual sentence. The Court of Appeal weighed seven headings in favour of proscription and also relied on closed material. If independent pillars remain, automatically setting aside the whole judgment can be a costly detour to the same result. Existing law already reflects this: a mistake must play a material (not necessarily decisive) part in the reasoning, and an appeal court will not disturb findings that can reasonably be explained or justified.",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[13], [159], [175]"
+                },
+                {
+                  "id": "e-sshd",
+                  "locator": "[66]"
+                },
+                {
+                  "id": "henderson",
+                  "locator": "[67]"
+                }
+              ]
+            },
+            {
+              "text": "The proposed principle does not say the whole judgment falls automatically. It says the remainder should be independently examined, and should be set aside only where the reasoning cannot safely be separated from the error. The open judgment does not show that the outcome depended on the comparison with the suffragettes, and this page does not claim that it did.",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[13], [159]"
+                },
+                {
+                  "id": "cpr52",
+                  "locator": "r 52.20(2)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "relitigation-costs",
+          "title": "The cost of re-litigation, especially with closed material",
+          "kind": "Counter-argument",
+          "paragraphs": [
+            {
+              "text": "Re-examining a whole judgment has costs, especially where closed or national-security material is involved. Special advocates, closed hearings and delay are not abstract risks in this case. The Court of Appeal produced a closed judgment. The Supreme Court announced that the afternoon session on 5 November 2026 would be closed to the public. Any doctrine of systemic integrity failure would have to work inside that framework, not pretend it away.",
+              "sources": [
+                {
+                  "id": "ammori-ca",
+                  "locator": "[16], [175]"
+                },
+                {
+                  "id": "uksc-case"
                 }
               ]
             }
@@ -1064,7 +1283,7 @@
           "kind": "Official court information",
           "paragraphs": [
             {
-              "text": "As at 5 December 2026 the Supreme Court’s case page says “Awaiting judgment”. Palestine Action remains proscribed, and the Court of Appeal’s judgment stands unless and until the Supreme Court decides otherwise. Nothing on this page predicts the outcome.",
+              "text": "As at 6 December 2026 the Supreme Court’s official case page for UKSC/2026/0099 still said “Awaiting judgment”. The appeal was heard on 4 and 5 November 2026 and judgment has not been handed down. Palestine Action remains proscribed, and the Court of Appeal’s judgment stands unless and until the Supreme Court decides otherwise. Nothing on this page predicts the outcome.",
               "sources": [
                 {
                   "id": "uksc-case"
@@ -1118,7 +1337,7 @@
           "kind": "Conclusion (Independent Tribunal)",
           "paragraphs": [
             {
-              "text": "Judicial independence must include independence from political pressure. It cannot mean independence from factual reality.",
+              "text": "In the Independent Tribunal’s view, judicial independence must include independence from political pressure. It cannot mean independence from factual reality. Respect for judicial authority must be accompanied by an equally fundamental respect for truth.",
               "sources": [
                 {
                   "id": "ammori-ca",
@@ -1186,6 +1405,93 @@
       ]
     },
     {
+      "id": "primary-sources",
+      "title": "Primary sources",
+      "intro": "The official texts and archival sources used for the main claims on this page. Each link is to the source itself, without tracking parameters.",
+      "entries": [
+        {
+          "id": "primary-sources-list",
+          "title": "Judgments, legislation, archives and the Supreme Court case page",
+          "kind": "Research method",
+          "paragraphs": [
+            {
+              "text": "Court of Appeal judgment, 15 June 2026. National Archives — Suffragette campaign in photographs (this address now redirects to Suffragettes on file, 1840–1912, which ends before the 1913 arson campaign and is cited only for what it contains). UK Government History of government blog — Lloyd George and suffragette militancy (Elizabeth Crawford, 2013). Emmeline Pankhurst, My Own Story (Project Gutenberg). London Museum — Why were some Suffragettes under surveillance? E v Secretary of State for the Home Department. Henderson v Foxworth Investments Ltd. Civil Procedure Rules, Part 52. UK Supreme Court case page, UKSC/2026/0099.",
+              "sources": [
+                {
+                  "id": "ammori-ca"
+                },
+                {
+                  "id": "tna-photos"
+                },
+                {
+                  "id": "tna-onfile"
+                },
+                {
+                  "id": "gov-blog"
+                },
+                {
+                  "id": "pankhurst"
+                },
+                {
+                  "id": "lm"
+                },
+                {
+                  "id": "e-sshd"
+                },
+                {
+                  "id": "henderson"
+                },
+                {
+                  "id": "cpr52"
+                },
+                {
+                  "id": "uksc-case"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Court of Appeal judgment, 15 June 2026",
+                  "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/721"
+                },
+                {
+                  "text": "National Archives — Suffragette campaign in photographs",
+                  "url": "https://www.nationalarchives.gov.uk/education/resources/suffragettes-on-file/campaign-in-photographs/"
+                },
+                {
+                  "text": "UK Government History of government blog — Lloyd George and suffragette militancy",
+                  "url": "https://history.blog.gov.uk/2013/07/04/mrs-pankhurst-lloyd-george-suffragette-militancy/"
+                },
+                {
+                  "text": "Emmeline Pankhurst, My Own Story (Project Gutenberg)",
+                  "url": "https://www.gutenberg.org/files/34856/34856-h/34856-h.htm"
+                },
+                {
+                  "text": "London Museum — Why were some Suffragettes under surveillance?",
+                  "url": "https://www.londonmuseum.org.uk/collections/london-stories/why-some-suffragettes-under-surveillance/"
+                },
+                {
+                  "text": "E v Secretary of State for the Home Department",
+                  "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2004/49"
+                },
+                {
+                  "text": "Henderson v Foxworth Investments Ltd",
+                  "url": "https://caselaw.nationalarchives.gov.uk/uksc/2014/41"
+                },
+                {
+                  "text": "Civil Procedure Rules, Part 52",
+                  "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part52"
+                },
+                {
+                  "text": "UK Supreme Court case page, UKSC/2026/0099",
+                  "url": "https://www.supremecourt.uk/cases/uksc-2026-0099"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "limits",
       "title": "Limits of this study",
       "intro": "What was checked, and what was not.",
@@ -1196,7 +1502,7 @@
           "kind": "Coverage limitation",
           "paragraphs": [
             {
-              "text": "Checked against primary text on 5 December 2026: the open Court of Appeal judgment ([2026] EWCA Civ 721), E v SSHD, Henderson v Foxworth, CPR Part 52, the Supreme Court case page, and both parties’ main written cases. Lord Hoffmann’s speech in Jones and Leggatt LJ’s judgment in Cuadrilla are quoted as the Court of Appeal quoted them. The original reports were not read for this page.",
+              "text": "Checked against primary text on 6 December 2026: the open Court of Appeal judgment ([2026] EWCA Civ 721), E v SSHD, Henderson v Foxworth, CPR Part 52, the Supreme Court case page (still marked “Awaiting judgment”), and both parties’ main written cases. The Guardian report of the 4 November 2026 hearing was re-read on the same date. Lord Hoffmann’s speech in Jones and Leggatt LJ’s judgment in Cuadrilla are quoted as the Court of Appeal quoted them. The original reports were not read for this page.",
               "sources": []
             },
             {
@@ -1220,7 +1526,7 @@
       "type": "Judgment (Court of Appeal)",
       "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/721",
       "date": "2026-06-15",
-      "checked": "2026-12-05"
+      "checked": "2026-12-06"
     },
     {
       "id": "ammori-rr",
@@ -1229,7 +1535,7 @@
       "type": "Judgment (Court of Appeal)",
       "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/659",
       "date": "2026-05-22",
-      "checked": "2026-12-05"
+      "checked": "2026-12-06"
     },
     {
       "id": "uksc-case",
@@ -1237,7 +1543,7 @@
       "publisher": "The Supreme Court of the United Kingdom",
       "type": "Official court information",
       "url": "https://www.supremecourt.uk/cases/uksc-2026-0099",
-      "checked": "2026-12-05"
+      "checked": "2026-12-06"
     },
     {
       "id": "awc",
@@ -1245,7 +1551,7 @@
       "publisher": "The Supreme Court of the United Kingdom (published written arguments)",
       "type": "Party submission (appellant)",
       "url": "https://supremecourt.uk/uploads/Ammori_v_SSHD_Appellant_s_written_case_3d0a287c45.pdf",
-      "checked": "2026-12-05"
+      "checked": "2026-12-06"
     },
     {
       "id": "sshd-wc",
@@ -1253,7 +1559,7 @@
       "publisher": "The Supreme Court of the United Kingdom (published written arguments)",
       "type": "Party submission (respondent)",
       "url": "https://supremecourt.uk/uploads/Ammori_v_SSHD_Respondent_s_written_case_69caff573f.pdf",
-      "checked": "2026-12-05"
+      "checked": "2026-12-06"
     },
     {
       "id": "guardian-uksc",
@@ -1262,7 +1568,7 @@
       "type": "News report",
       "url": "https://www.theguardian.com/uk-news/2026/nov/04/palestine-action-tactics-suffragettes-uk-supreme-court",
       "date": "2026-11-04",
-      "checked": "2026-12-05"
+      "checked": "2026-12-06"
     },
     {
       "id": "jc-uksc",
@@ -1271,7 +1577,7 @@
       "type": "News report",
       "url": "https://www.thejc.com/news/uk/supreme-court-defers-verdict-on-palestine-action-ban-appeal-bgkk0epo",
       "date": "2026-11-05",
-      "checked": "2026-12-05"
+      "checked": "2026-12-06"
     },
     {
       "id": "gov-blog",
@@ -1280,7 +1586,7 @@
       "type": "Historical article (guest historian)",
       "url": "https://history.blog.gov.uk/2013/07/04/mrs-pankhurst-lloyd-george-suffragette-militancy/",
       "date": "2013-07-04",
-      "checked": "2026-12-05"
+      "checked": "2026-12-06"
     },
     {
       "id": "lm",
@@ -1288,7 +1594,7 @@
       "publisher": "London Museum",
       "type": "Museum historical account",
       "url": "https://www.londonmuseum.org.uk/collections/london-stories/why-some-suffragettes-under-surveillance/",
-      "checked": "2026-12-05"
+      "checked": "2026-12-06"
     },
     {
       "id": "pankhurst",
@@ -1296,7 +1602,7 @@
       "publisher": "Project Gutenberg (eBook 34856)",
       "type": "Primary historical source (autobiography)",
       "url": "https://www.gutenberg.org/files/34856/34856-h/34856-h.htm",
-      "checked": "2026-12-05"
+      "checked": "2026-12-06"
     },
     {
       "id": "tna-onfile",
@@ -1304,7 +1610,15 @@
       "publisher": "The National Archives",
       "type": "Archive records (official)",
       "url": "https://www.nationalarchives.gov.uk/education/teaching-resources/suffragettes-on-file-1840-1912/",
-      "checked": "2026-12-05"
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "tna-photos",
+      "title": "Suffragettes on file, campaign in photographs (former National Archives address; now redirects to Suffragettes on file, 1840–1912)",
+      "publisher": "The National Archives",
+      "type": "Archive records (official)",
+      "url": "https://www.nationalarchives.gov.uk/education/resources/suffragettes-on-file/campaign-in-photographs/",
+      "checked": "2026-12-06"
     },
     {
       "id": "e-sshd",
@@ -1313,7 +1627,7 @@
       "type": "Judgment (Court of Appeal)",
       "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2004/49",
       "date": "2004-02-02",
-      "checked": "2026-12-05"
+      "checked": "2026-12-06"
     },
     {
       "id": "henderson",
@@ -1322,7 +1636,7 @@
       "type": "Judgment (Supreme Court)",
       "url": "https://caselaw.nationalarchives.gov.uk/uksc/2014/41",
       "date": "2014-07-02",
-      "checked": "2026-12-05"
+      "checked": "2026-12-06"
     },
     {
       "id": "cpr52",
@@ -1330,7 +1644,7 @@
       "publisher": "Ministry of Justice (justice.gov.uk)",
       "type": "Legislation (procedure rules, secondary legislation)",
       "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part52",
-      "checked": "2026-12-05"
+      "checked": "2026-12-06"
     },
     {
       "id": "commons-surveillance",
