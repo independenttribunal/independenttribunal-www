@@ -32,8 +32,8 @@ body { margin:0; }
 .global-seal { display:grid; place-items:center; width:40px; height:40px; background:var(--it-accent); color:#fff; border-radius:0; font:800 15px/1 var(--it-sans); letter-spacing:-.02em; flex-shrink:0; }
 .global-brand > span:last-child { font:800 19px/1 var(--it-sans); letter-spacing:-.025em; white-space:nowrap; }
 .global-brand small { display:block; margin-top:6px; color:var(--it-muted); font:400 11px/1 var(--it-mono); letter-spacing:.02em; }
-.global-header nav { grid-area:nav; min-width:0; display:flex; gap:4px 26px; margin-top:16px; overflow-x:auto; scrollbar-width:none; color:var(--it-ink-2); font-size:14.5px; font-weight:550; white-space:nowrap; }
-@media(max-width:1180px) { .global-header nav { mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent); padding-right:28px; } }
+.global-header nav { grid-area:nav; min-width:0; display:flex; gap:4px 20px; margin-top:16px; overflow-x:auto; scrollbar-width:none; color:var(--it-ink-2); font-size:14.5px; font-weight:550; white-space:nowrap; }
+@media(max-width:1327px) { .global-header nav { mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent); padding-right:28px; } }
 .global-header nav::-webkit-scrollbar { display:none; }
 .global-header nav a { padding:9px 0 11px; border-bottom:3px solid transparent; }
 .global-header nav a:hover { color:var(--it-ink); border-bottom-color:var(--it-line); }
