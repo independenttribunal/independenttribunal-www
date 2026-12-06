@@ -15,6 +15,12 @@ test("Special Independent Attorney General page: petition box, trust section, so
   assert.equal(p.pinned, undefined);
   assert.equal(p.petition_id, petitionId);
   assert.equal(p.disclaimer, "This page draws only on publicly available sources and media reporting.");
+  assert.equal(p.og_image.src, "/images/special-independent-attorney-general-preview.webp");
+  assert.equal(p.og_image.width, 1200);
+  assert.equal(p.og_image.height, 630);
+  assert.match(p.og_image.alt, /Please sign the petition/);
+  assert.match(p.og_image.alt, /789822/);
+
   const all = JSON.stringify(p);
   assert.doesNotMatch(all.replace(/Independent Tribunal/g, ""), /\bTribunal\b/);
   assert.doesNotMatch(all, /version history|amendment log|correction log|corrections section|utm_source/i);
@@ -78,9 +84,26 @@ test("petitions.json: signUrl is the one place the sign link lives, and the page
   const html = await read(`public/research/${id}/index.html`);
   assert.ok(html.includes(`<a class="petition-sign" href="${SIGN}"`), "live sign button");
   assert.ok(!html.includes('class="petition-sign petition-sign--pending"'), "no pending button once the link is set");
-  assert.ok(html.indexOf('id="petition"') < html.indexOf('id="trust"'), "petition box comes first");
+  assert.ok(html.includes('id="sign"'), "above-the-fold sign lead");
+  assert.match(html, /The purpose of this page is to give the necessary background for the latest petition/);
+  assert.ok(html.includes("Please sign the petition"), "top button wording");
+  assert.ok(html.indexOf('id="sign"') < html.indexOf("<h1>"), "lead is above the heading, so above the Listen player");
+  assert.ok(html.indexOf('id="sign"') < html.indexOf('id="petition"'), "lead is above the petition box");
+  assert.ok(html.indexOf('id="petition"') < html.indexOf('id="trust"'), "petition box stays below the hero, before the trust section");
   assert.match(html, /Petition 789822 is at the sponsor stage/);
-  assert.equal([...html.matchAll(/class="petition-sign"/g)].length, 2, "button in the box and in the trust section");
+  assert.equal([...html.matchAll(/class="petition-sign"/g)].length, 3, "buttons in the lead, the box and the trust section");
+  assert.equal([...html.matchAll(/<a class="petition-sign" href="/g)].filter((m, _, arr) => html.slice(m.index, m.index + 400).includes(SIGN)).length, 3, "all three buttons use signUrl");
+
+  const og = "https://independenttribunal.org/images/special-independent-attorney-general-preview.webp";
+  assert.ok(html.includes(`property="og:image" content="${og}"`));
+  assert.ok(html.includes('property="og:image:width" content="1200"'));
+  assert.ok(html.includes('property="og:image:height" content="630"'));
+  assert.match(html, /property="og:title" content="[^"]+Independent Tribunal"/);
+  assert.ok(html.includes('property="og:description"'));
+  assert.ok(html.includes('name="twitter:card" content="summary_large_image"'));
+  assert.ok(html.includes(`name="twitter:image" content="${og}"`));
+  const preview = await readFile(new URL("../public/images/special-independent-attorney-general-preview.webp", import.meta.url));
+  assert.ok(preview.length > 1000, "preview image is present");
   const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]);
   assert.equal(new Set(ids).size, ids.length, "unique HTML anchors");
   assert.ok(html.includes("This page draws only on publicly available sources and media reporting."));

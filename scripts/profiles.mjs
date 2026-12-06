@@ -43,6 +43,11 @@ export function validateProfile(p, fail) {
     if (!/^\/images\/[a-z0-9-]+\.(png|jpg|webp)$/.test(image.src) || !image.alt?.trim() || !image.caption?.trim()) fail("evidence image requires a local image path, alt text and caption");
     if (![image.width, image.height].every((n) => Number.isInteger(n) && n > 0)) fail("evidence image requires positive integer dimensions");
   }
+  if (p.og_image !== undefined) {
+    const image = p.og_image;
+    if (!/^\/images\/[a-z0-9-]+\.(png|jpg|webp)$/.test(image.src) || !image.alt?.trim()) fail("og_image requires a local image path and alt text");
+    if (![image.width, image.height].every((n) => Number.isInteger(n) && n > 0)) fail("og_image requires positive integer dimensions");
+  }
   for (const related of [...(p.related ?? []), ...(p.research_links ?? [])]) {
     if (!safeId.test(related.id) || !related.title) fail("related pages require a safe id and title");
   }
@@ -257,10 +262,11 @@ export async function publishProfiles({ profiles, petitions = [], put, page, esc
     const withheld = (inner) => `<div class="profile-withheld"><div class="profile-withheld-bounce" aria-hidden="true"><span class="profile-bounce-x"><span class="profile-bounce-y">🦩</span></span><span class="profile-bounce-x"><span class="profile-bounce-y">💩</span></span></div><p class="profile-withheld-label">This part is not published*</p><div class="profile-withheld-text">${inner}</div><p class="profile-withheld-note">*It is. In law, words are published the moment a reader sees them, and a label saying otherwise changes nothing. Read it as published, and as our honest opinion on the facts above.</p></div>`;
     const pet = p.petition_id ? petitions.find((x) => x.id === p.petition_id) : undefined;
     // The sign button. signUrl in data/petitions.json is the only place the link is set; until then the button is a pending label.
-    const petitionSign = (x) => x.signUrl
-      ? `<a class="petition-sign" href="${e(x.signUrl)}" target="_blank" rel="noopener noreferrer">Sign the petition <span aria-hidden="true">↗</span><span class="petition-sign-note">(opens UK Parliament in a new tab)</span></a>`
-      : `<span class="petition-sign petition-sign--pending" role="note">Sign the petition: link coming</span><p class="petition-pending">The sign link is not on this page yet. It is the supporter link from Parliament’s confirmation email, and the button will carry it as soon as it is added.</p>`;
+    const petitionSign = (x, label = "Sign the petition") => x.signUrl
+      ? `<a class="petition-sign" href="${e(x.signUrl)}" target="_blank" rel="noopener noreferrer">${e(label)} <span aria-hidden="true">↗</span><span class="petition-sign-note">(opens UK Parliament in a new tab)</span></a>`
+      : `<span class="petition-sign petition-sign--pending" role="note">${e(label)}: link coming</span><p class="petition-pending">The sign link is not on this page yet. It is the supporter link from Parliament’s confirmation email, and the button will carry it as soon as it is added.</p>`;
     const petitionBox = pet ? `<aside class="petition-box" id="petition" aria-labelledby="petition-title"><p class="petition-kicker">UK Parliament petition · submitted ${e(longDate(pet.submitted))}</p><h2 id="petition-title">${e(pet.title)}</h2><dl><dt>What the petition asks the UK Government or Parliament to do</dt><dd>${e(pet.action)}</dd><dt>More information about the petition</dt><dd>${e(pet.details)}</dd><dt>Status</dt><dd>${e(pet.status)}</dd></dl><div class="petition-cta">${petitionSign(pet)}</div><p class="petition-stage">${e(pet.stage)}</p></aside>` : "";
+    const petitionLead = pet ? `<aside class="petition-lead" id="sign"><p>The purpose of this page is to give the necessary background for the latest petition, “${e(pet.title)}”.</p><div class="petition-cta">${petitionSign(pet, "Please sign the petition")}</div></aside>` : "";
     const navItems = [];
     const seenGroups = new Set();
     const mainSections = p.sections.filter((s) => !s.after_sources);
@@ -284,7 +290,7 @@ export async function publishProfiles({ profiles, petitions = [], put, page, esc
     };
     await put(`research/${p.id}/index.html`, page({
       title: p.title, description: p.summary, path: `/research/${p.id}/`,
-      image: p.evidence_image && !p.evidence_image.after_section ? p.evidence_image : (p.evidence_image || (p.artworks ?? []).find((image) => image.og) || undefined),
+      image: p.og_image || (p.evidence_image && !p.evidence_image.after_section ? p.evidence_image : (p.evidence_image || (p.artworks ?? []).find((image) => image.og) || undefined)),
       meta: `<p class="meta">Sources reviewed ${e(p.checked)} · <a href="/data/profiles/${p.id}.json">Download JSON</a> · <a href="${site.source_repo}/commits/main/data/profiles/${p.id}.json">Edit history</a></p>`,
       body: `<style>
         .profile-reader-notice { margin:0 0 1.5rem; padding:1rem 1.2rem; border:1px solid var(--gold); background:var(--it-paper-2); font:14px/1.7 var(--it-sans); }
@@ -326,6 +332,18 @@ export async function publishProfiles({ profiles, petitions = [], put, page, esc
         .profile-withheld-label { position:relative; margin:0 0 .6rem; font:700 12px/1.5 var(--it-sans); letter-spacing:.06em; text-transform:uppercase; }
         .profile-withheld-text { position:relative; opacity:.25; }
         .profile-withheld-note { position:relative; margin:.6rem 0 0; font:12px/1.5 var(--it-sans); color:var(--muted); }
+        ${pet ? "main { padding-top:1.25rem; }" : ""}
+        .petition-lead { margin:0 0 1.25rem; padding:1rem 1.15rem; border:2px solid var(--it-ink); background:white; }
+        .petition-lead p { margin:0 0 .85rem; color:var(--it-ink); font:500 1.05rem/1.45 var(--it-sans); }
+        .petition-lead .petition-cta { margin:0; }
+        .petition-lead .petition-sign { font-size:1.05rem; }
+        @media (max-width:480px) {
+          ${pet ? "main { padding-top:1rem; }" : ""}
+          .petition-lead { padding:.85rem .9rem; margin-bottom:1rem; }
+          .petition-lead p { font-size:15.5px; line-height:1.4; }
+          .petition-lead .petition-sign { display:block; text-align:center; }
+          .petition-lead .petition-sign-note { display:block; margin:.25rem 0 0; }
+        }
         .petition-box { margin:1.8rem 0; padding:1.3rem 1.4rem; border:2px solid var(--it-ink); background:white; }
         .petition-box h2 { margin:.2rem 0 .8rem; border-top:0; padding-top:0; font-size:1.5rem; line-height:1.3; }
         .petition-kicker { margin:0; font:700 12px/1.5 var(--it-sans); letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
@@ -395,6 +413,7 @@ export async function publishProfiles({ profiles, petitions = [], put, page, esc
         .profile-satire p:last-child { margin-bottom:0; color:var(--muted); font:14px/1.65 var(--it-sans); }
         @media print { .profile-nav,.contact { display:none; } }
       </style>
+      ${petitionLead}
       ${p.reader_notice ? `<aside class="profile-reader-notice" aria-label="Research reading notice"><p>${e(p.reader_notice)}</p></aside>` : ""}
       ${p.archived ? `<aside class="profile-archived" role="note"><p><strong>Archived study.</strong> This page stays at this address and is listed in the <a href="/research/archive/">research archive</a>. It is not shown on the homepage.</p></aside>` : ""}
       <div class="profile-hero"><a href="/research/" class="kicker">Independent Tribunal · Research</a><h1>${e(p.title)}</h1><p class="lede">${linkedText(p.subtitle, p.summary_links)}</p>${p.disclaimer ? `<aside class="profile-disclaimer" role="note"><p>${e(p.disclaimer)}</p></aside>` : ""}${p.evidence_image?.after_section ? "" : evidenceImage}<p>${linkedText(p.summary, p.summary_links)}</p><p class="meta">${e(p.jurisdiction)} · Sources reviewed <time datetime="${p.checked}">${e(p.checked)}</time></p></div>
