@@ -1,0 +1,684 @@
+{
+  "id": "advance-speech-rulings",
+  "title": "Ask before you speak: a petition for advance rulings on speech",
+  "subtitle": "Artists must decide before they publish. Courts decide what it meant afterwards. A draft UK Parliament petition by Mars Robertson asks for a voluntary service that answers the legal question first.",
+  "disclaimer": "This page draws only on publicly available sources and media reporting.",
+  "og_image": {
+    "src": "/images/advance-speech-rulings-preview.jpg",
+    "alt": "Independent Tribunal. “Reasonably enlightened, but not perfectionist.” Would you know if your words were a crime? A petition for advance rulings on speech.",
+    "width": 1200,
+    "height": 630
+  },
+  "summary": "Whether a message is criminally “grossly offensive” is judged by “reasonably enlightened, but not perfectionist, contemporary standards”. Terrorism law and defamation use different imagined readers. This page sets out the three tests, explains why they are hard for satirists and performance artists to apply in advance, and presents a draft petition for voluntary, confidential and binding advance rulings, with the strongest objections.",
+  "checked": "2026-12-06",
+  "jurisdiction": "United Kingdom · cases mainly from England and Wales",
+  "tags": [
+    "uk",
+    "speech-offences",
+    "freedom-of-expression",
+    "law-reform"
+  ],
+  "petition_id": "advance-speech-rulings-petition",
+  "scope": "A sourced page on one draft petition: its text, the legal tests behind it, a proposed design and the objections. It is not legal advice.",
+  "status_note": "Status as of 6 December 2026. The petition is a draft and has not been submitted to Parliament. Opinions about the wording of the law are attributed to Mars Robertson or labelled as our commentary.",
+  "related": [
+    {
+      "id": "grossly-offensive",
+      "title": "Grossly offensive: when a message becomes a crime"
+    },
+    {
+      "id": "hypothetical-reader",
+      "title": "The hypothetical reader, the hypothetical society and the real judge"
+    },
+    {
+      "id": "acquittal-legal-certainty-paradox",
+      "title": "The acquittal–legal certainty paradox"
+    },
+    {
+      "id": "special-independent-attorney-general",
+      "title": "A Special Independent Attorney General: a petition on ministerial conflicts"
+    }
+  ],
+  "featured_source": "collins",
+  "highlights": [
+    {
+      "label": "The criminal yardstick",
+      "value": "“Reasonably enlightened, but not perfectionist”",
+      "detail": "House of Lords, 2006",
+      "target": "the-wording"
+    },
+    {
+      "label": "In defamation, the artist’s intention",
+      "value": "Irrelevant to meaning",
+      "detail": "The court chooses one meaning",
+      "target": "defamation-reader"
+    },
+    {
+      "label": "Asking first",
+      "value": "The Guardian tried, and lost",
+      "detail": "House of Lords, 2003",
+      "target": "guardian"
+    }
+  ],
+  "sections": [
+    {
+      "id": "the-wording",
+      "title": "The wording that decides what is a crime",
+      "intro": "One sentence from the House of Lords, quoted exactly, and what it asks of a person about to press send.",
+      "entries": [
+        {
+          "id": "yardstick",
+          "kind": "House of Lords judgment",
+          "title": "“Reasonably enlightened, but not perfectionist”",
+          "paragraphs": [
+            {
+              "text": "“There can be no yardstick of gross offensiveness otherwise than by the application of reasonably enlightened, but not perfectionist, contemporary standards to the particular message sent in its particular context.”",
+              "sources": [
+                {
+                  "id": "collins",
+                  "locator": "Lord Bingham, para 9"
+                }
+              ],
+              "quote": true,
+              "evidence": "checked"
+            },
+            {
+              "text": "This is the test for a criminal offence: sending a grossly offensive message over a public electronic communications network, under section 127 of the Communications Act 2003. It is not the defamation test. Defamation has its own imagined person, described below.",
+              "sources": [
+                {
+                  "id": "collins",
+                  "locator": "paras 6–9"
+                },
+                {
+                  "id": "stocker",
+                  "locator": "paras 35–43"
+                }
+              ]
+            }
+          ],
+          "date": "2006-07-19",
+          "citation": "DPP v Collins [2006] UKHL 40"
+        },
+        {
+          "id": "shocking",
+          "kind": "Our commentary",
+          "title": "Read it as an instruction",
+          "paragraphs": [
+            {
+              "text": "Mars Robertson, who wrote the petition, calls this wording shocking and horrifying. Try to follow it as an instruction. How enlightened is reasonably enlightened? How far short of perfect is not perfectionist? Contemporary as of which day: the day of writing, the day of posting, or the day of trial?",
+              "sources": [
+                {
+                  "id": "collins",
+                  "locator": "para 9"
+                }
+              ]
+            },
+            {
+              "text": "There is a fair reading. “Enlightened” tells the court to reject prejudice, and “not perfectionist” tells it not to punish every lapse of taste. The second half protects speakers. But it guides a judge looking back at a message. It gives no answer to a person deciding whether to send one.",
+              "sources": [
+                {
+                  "id": "collins",
+                  "locator": "para 9"
+                }
+              ]
+            },
+            {
+              "text": "The originating case shows the difficulty. The magistrates heard the facts and found the calls offensive but not grossly offensive. The Divisional Court left that decision standing. The House of Lords disagreed. If courts can differ with the words in front of them, the speaker had no way to be certain beforehand.",
+              "sources": [
+                {
+                  "id": "collins",
+                  "locator": "paras 4–5, 9–15"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "subjectivity",
+          "kind": "Law reform report",
+          "title": "The Law Commission saw the problem too",
+          "paragraphs": [
+            {
+              "text": "The Law Commission’s 2021 final report on communications offences said the existing offences criminalise both too much and too little. It explained that disputes about offensiveness risk being resolved through the fact-finder’s own experience or opinion. It recommended different offences. It did not recommend an advance ruling service.",
+              "sources": [
+                {
+                  "id": "law-commission-report",
+                  "locator": "paras 1.5–1.7"
+                }
+              ]
+            }
+          ],
+          "date": "2021-07-21"
+        }
+      ]
+    },
+    {
+      "id": "three-tests",
+      "title": "Three laws, three imagined judges of your words",
+      "intro": "There is no single “reasonable person” across speech law. The same performance can be measured in three different ways.",
+      "entries": [
+        {
+          "id": "tests-table",
+          "kind": "Comparison of legal tests",
+          "title": "Whose reading counts, and does the artist’s intention matter?",
+          "paragraphs": [
+            {
+              "text": "The table simplifies. Each offence or claim has further elements and defences, and meaning alone never completes a defamation claim: serious harm to reputation is also required.",
+              "sources": [
+                {
+                  "id": "collins",
+                  "locator": "paras 9–11"
+                },
+                {
+                  "id": "ta06-s1",
+                  "locator": "subsections (1), (2), (4), (6)"
+                },
+                {
+                  "id": "koutsogiannis",
+                  "locator": "para 7"
+                },
+                {
+                  "id": "lachaux",
+                  "locator": "paras 12–17"
+                }
+              ]
+            }
+          ],
+          "table": {
+            "caption": "How three areas of law read the same words",
+            "columns": [
+              "Law",
+              "Whose reading counts",
+              "Does the speaker’s intention matter?"
+            ],
+            "rows": [
+              [
+                "Grossly offensive message (Communications Act 2003, section 127)",
+                "A court applying “reasonably enlightened, but not perfectionist, contemporary standards”",
+                "Yes. The sender must intend gross offence or be aware the message may be taken that way"
+              ],
+              [
+                "Encouragement of terrorism (Terrorism Act 2006, section 1)",
+                "A reasonable person, reading the statement as a whole and in its circumstances",
+                "Yes, but recklessness is enough"
+              ],
+              [
+                "Defamation (civil)",
+                "A hypothetical ordinary reasonable reader, who is given one single meaning",
+                "Not when deciding what the words mean"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "defamation-reader",
+          "kind": "High Court judgment, restating settled principles",
+          "title": "Defamation: “The intention of the publisher is irrelevant”",
+          "paragraphs": [
+            {
+              "text": "In February 2026 the High Court again set out the settled principles from Koutsogiannis v Random House. The first is that the governing principle is reasonableness. The second is that the publisher’s intention is irrelevant. The imagined reader is not naïve, but not unduly suspicious either, and can read between the lines.",
+              "sources": [
+                {
+                  "id": "koutsogiannis",
+                  "locator": "para 7"
+                }
+              ]
+            },
+            {
+              "text": "For satire this is the sharpest version of the problem. An artist may mean the opposite of the literal words. The court asks what the reader would have understood, chooses one meaning, and the artist’s own explanation does not decide it.",
+              "sources": [
+                {
+                  "id": "koutsogiannis",
+                  "locator": "para 7"
+                },
+                {
+                  "id": "stocker",
+                  "locator": "paras 32–43"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "persona",
+          "kind": "Legislation",
+          "title": "Terrorism law: the persona has to be obvious",
+          "paragraphs": [
+            {
+              "text": "Section 1 of the Terrorism Act 2006 has a defence that matters to anyone who performs in character. Where intention is not proved, it helps a defendant to show that the statement neither expressed their views nor had their endorsement, and that this was clear in all the circumstances of publication.",
+              "sources": [
+                {
+                  "id": "ta06-s1",
+                  "locator": "subsection (6)"
+                }
+              ]
+            },
+            {
+              "text": "So a fictional persona can be protected, but only if it was clear. Whether it was clear is decided afterwards. Separately, section 12 of the Terrorism Act 2000 covers expressing an opinion or belief supportive of a proscribed organisation while reckless as to whether others will be encouraged to support it.",
+              "sources": [
+                {
+                  "id": "ta06-s1",
+                  "locator": "subsection (6)"
+                },
+                {
+                  "id": "tact-s12",
+                  "locator": "subsection (1A)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jokes",
+          "kind": "High Court judgment",
+          "title": "Jokes: protected in principle, after two years in court",
+          "paragraphs": [
+            {
+              "text": "Paul Chambers joked on Twitter in January 2010 about blowing up an airport. He was convicted. In July 2012 the High Court quashed the conviction, saying that satirical, iconoclastic or rude comment should continue undiminished by the legislation.",
+              "sources": [
+                {
+                  "id": "chambers",
+                  "locator": "paras 1, 12–13, 28, 34"
+                }
+              ]
+            },
+            {
+              "text": "The law reached the right answer. It reached it more than two years after the joke.",
+              "sources": [
+                {
+                  "id": "chambers",
+                  "locator": "paras 12–13, 34"
+                }
+              ]
+            }
+          ],
+          "date": "2012-07-27",
+          "citation": "Chambers v DPP [2012] EWHC 2157 (Admin)"
+        }
+      ]
+    },
+    {
+      "id": "paradox",
+      "title": "The interpretation paradox",
+      "intro": "The artist decides first. The law interprets later.",
+      "entries": [
+        {
+          "id": "in-my-words",
+          "kind": "Statement by the petition’s creator",
+          "title": "Mars Robertson: why I need this",
+          "paragraphs": [
+            {
+              "text": "“Artistic freedom shouldn’t depend on my ability to guess a future court’s interpretation in advance—especially when I use satire, irony, or a persona—which is why I need an optional, binding pre-publication ruling service.”",
+              "sources": [
+                {
+                  "id": "creator-statement"
+                }
+              ],
+              "quote": true
+            }
+          ]
+        },
+        {
+          "id": "three-meanings",
+          "kind": "Our commentary",
+          "title": "Intended, literal and attributed meaning",
+          "paragraphs": [
+            {
+              "text": "A performance carries three meanings: what the artist intends, what the words literally say, and what a court later decides they conveyed. Irony, exaggeration, provocation and fictional personas work by pulling the first two apart. An artist can sincerely intend the performance without endorsing a word of it.",
+              "sources": [
+                {
+                  "id": "pet-text"
+                }
+              ]
+            },
+            {
+              "text": "Before publication, the artist must predict how an imagined person will read the work. After publication, a court says how that person did read it.",
+              "sources": [
+                {
+                  "id": "pet-text"
+                },
+                {
+                  "id": "collins",
+                  "locator": "para 9"
+                },
+                {
+                  "id": "koutsogiannis",
+                  "locator": "para 7"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "guardian",
+          "kind": "House of Lords judgment",
+          "title": "The Guardian tried asking first",
+          "paragraphs": [
+            {
+              "text": "In 2000 the Guardian planned articles arguing for a republic. An 1848 Act still appeared to make that a serious crime. Its editor, Alan Rusbridger, asked the Attorney General for an assurance about prosecution. The Attorney General declined to give one.",
+              "sources": [
+                {
+                  "id": "rusbridger",
+                  "locator": "Lord Steyn, para 9"
+                }
+              ]
+            },
+            {
+              "text": "The newspaper went to court for a declaration and lost in the House of Lords in 2003. Lord Steyn restated the general rule: except in exceptional circumstances, a member of the public should not bring proceedings against the Crown for a ruling on whether planned conduct would be criminal. He also called the old provision “a relic of a bygone age”.",
+              "sources": [
+                {
+                  "id": "rusbridger",
+                  "locator": "Lord Steyn, paras 16, 19, 28–29"
+                }
+              ]
+            },
+            {
+              "text": "That is why the petition asks for a statute. The ordinary route to an answer in advance is close to shut.",
+              "sources": [
+                {
+                  "id": "rusbridger",
+                  "locator": "paras 16–19"
+                }
+              ]
+            }
+          ],
+          "date": "2003-06-26",
+          "citation": "R (Rusbridger) v Attorney General [2003] UKHL 38"
+        }
+      ]
+    },
+    {
+      "id": "proposal",
+      "title": "What a ruling service could look like",
+      "intro": "The petition asks for the service. These design points are the Independent Tribunal’s proposals and are not part of the petition text.",
+      "entries": [
+        {
+          "id": "tax",
+          "kind": "Official guidance",
+          "title": "It already exists for tax",
+          "paragraphs": [
+            {
+              "text": "HM Revenue and Customs gives written advice where a person is genuinely uncertain how tax law applies to their circumstances. The person can rely on it if the information was accurate and complete and the transaction is carried out exactly as described. It applies only to the customer it was issued to.",
+              "sources": [
+                {
+                  "id": "tax-clearance"
+                }
+              ]
+            },
+            {
+              "text": "The comparison has limits. Tax clearance concerns one person and one authority, and it is refused where there is no genuine uncertainty. Speech affects third parties. But it shows that the state can answer a legal question before the event.",
+              "sources": [
+                {
+                  "id": "tax-clearance"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "design",
+          "kind": "Proposal (Independent Tribunal)",
+          "title": "Six design points",
+          "paragraphs": [
+            {
+              "text": "PROPOSAL. 1. Voluntary: nobody needs permission to speak, and not applying can never be used as evidence against anyone.",
+              "sources": [
+                {
+                  "id": "pet-text"
+                }
+              ]
+            },
+            {
+              "text": "PROPOSAL. 2. Confidential: submitting a draft is not publishing it, and a draft cannot be used to investigate or prosecute the applicant. Threats to life would need a narrow, published exception.",
+              "sources": [
+                {
+                  "id": "pet-text"
+                }
+              ]
+            },
+            {
+              "text": "PROPOSAL. 3. Binding one way: clearance protects the applicant. A refusal is not a finding of guilt and bans nothing.",
+              "sources": [
+                {
+                  "id": "pet-text"
+                }
+              ]
+            },
+            {
+              "text": "PROPOSAL. 4. Tied to context: a ruling covers the described words, audience, place and medium. Somebody else’s later edit or repost does not cancel the artist’s protection.",
+              "sources": [
+                {
+                  "id": "collins",
+                  "locator": "para 9"
+                }
+              ]
+            },
+            {
+              "text": "PROPOSAL. 5. Independent of the police, prosecutors and ministers, with a right of appeal to a court.",
+              "sources": [
+                {
+                  "id": "pet-text"
+                }
+              ]
+            },
+            {
+              "text": "PROPOSAL. 6. Published reasons, with applicants anonymised, so that each ruling makes the boundary clearer for everyone else.",
+              "sources": [
+                {
+                  "id": "pet-text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "objections",
+      "title": "The strongest objections",
+      "intro": "Stated as a critic would state them.",
+      "entries": [
+        {
+          "id": "objections-table",
+          "kind": "Our commentary",
+          "title": "Four objections and our answers",
+          "paragraphs": [
+            {
+              "text": "These are arguments about policy. None is a ruling on whether the proposal would be lawful.",
+              "sources": [
+                {
+                  "id": "pet-text"
+                },
+                {
+                  "id": "rusbridger",
+                  "locator": "paras 16–19"
+                }
+              ]
+            }
+          ],
+          "table": {
+            "caption": "Objections and answers",
+            "columns": [
+              "Objection",
+              "Our answer"
+            ],
+            "rows": [
+              [
+                "This is a state censor. Voluntary clearance becomes expected, and publishers start to demand it.",
+                "This is the most serious objection. The statute must say that not applying never counts against anyone. If that cannot be guaranteed, the service should not exist."
+              ],
+              [
+                "Defamation involves somebody else. Clearance would remove their right to sue without hearing them.",
+                "A real problem, and the petition leaves it for Parliament. One answer is to protect against damages but keep correction and removal. Another is to begin with criminal offences only."
+              ],
+              [
+                "Context cannot be judged in advance. Improvisation and audience reaction are part of performance.",
+                "The ruling covers what was described. An artist who departs from it loses protection for the departure, not for the rest."
+              ],
+              [
+                "Fix the vague laws instead.",
+                "Yes, do that too. The petition on the word “reasonable” asks for exactly that review. This one helps people who must decide before the review is finished."
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "petition-text",
+      "title": "The petition",
+      "intro": "Status on 6 December 2026: drafted, not yet submitted to Parliament.",
+      "entries": [
+        {
+          "id": "the-text",
+          "kind": "Petition text",
+          "title": "Read the draft",
+          "paragraphs": [
+            {
+              "text": "The full draft is in the box at the top of this page. It has not been submitted, so it has no number and cannot be signed yet. The wording may change before submission, and this page will then carry the exact submitted text.",
+              "sources": [
+                {
+                  "id": "pet-text"
+                }
+              ]
+            },
+            {
+              "text": "After submission a petition needs five supporters before it is checked against Parliament’s standards. At 10,000 signatures the Government responds. At 100,000 it is considered for debate.",
+              "sources": [
+                {
+                  "id": "pet-help"
+                }
+              ]
+            }
+          ],
+          "petition_cta": true
+        },
+        {
+          "id": "limits",
+          "kind": "Coverage limitation",
+          "title": "What this page does not do",
+          "paragraphs": [
+            {
+              "text": "This is legal research and advocacy, not legal advice. It covers three areas of speech law in outline and leaves out others, including threats, harassment, public order and contempt of court. The Rusbridger judgment was read in a reproduction, because the official copies could not be opened during this review. Collins, Cobban, Stocker, Lachaux, Chambers and the Law Commission report rely on earlier checks recorded on this site in November 2026.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "collins",
+      "title": "DPP v Collins [2006] UKHL 40",
+      "publisher": "House of Lords",
+      "type": "Judgment",
+      "url": "https://publications.parliament.uk/pa/ld200506/ldjudgmt/jd060719/collin-1.htm",
+      "checked": "2026-11-16",
+      "date": "2006-07-19"
+    },
+    {
+      "id": "stocker",
+      "title": "Stocker v Stocker [2019] UKSC 17",
+      "publisher": "UK Supreme Court / The National Archives",
+      "type": "Judgment",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2019/17",
+      "checked": "2026-11-16",
+      "date": "2019-04-03"
+    },
+    {
+      "id": "lachaux",
+      "title": "Lachaux v Independent Print Ltd [2019] UKSC 27",
+      "publisher": "UK Supreme Court / The National Archives",
+      "type": "Judgment",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2019/27",
+      "checked": "2026-11-16",
+      "date": "2019-06-12"
+    },
+    {
+      "id": "law-commission-report",
+      "title": "Modernising Communications Offences — Law Com No 399, final report",
+      "publisher": "Law Commission",
+      "type": "Official final report (PDF)",
+      "date": "2021-07-21",
+      "checked": "2026-11-16",
+      "url": "https://assets.publishing.service.gov.uk/media/61ba022ad3bf7f05539de6f5/Modernising-Communications-Offences-2021-Law-Com-No-399.pdf"
+    },
+    {
+      "id": "chambers",
+      "title": "Chambers v DPP [2012] EWHC 2157 (Admin)",
+      "publisher": "High Court, Divisional Court (Lord Judge CJ, Owen J and Griffith Williams J)",
+      "type": "Judgment (High Court)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2012/2157",
+      "date": "2012-07-27",
+      "checked": "2026-11-11"
+    },
+    {
+      "id": "ta06-s1",
+      "title": "Terrorism Act 2006, section 1: encouragement of terrorism",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/11/section/1",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "tact-s12",
+      "title": "Terrorism Act 2000, section 12: support",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/11/section/12",
+      "checked": "2026-11-11"
+    },
+    {
+      "id": "koutsogiannis",
+      "title": "Belafonte v News Group Newspapers Ltd [2026] EWHC 273 (KB), applying Koutsogiannis v Random House [2019] EWHC 48 (QB)",
+      "publisher": "High Court / The National Archives",
+      "type": "Judgment",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/kb/2026/273",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "rusbridger",
+      "title": "R (Rusbridger) v Attorney General [2003] UKHL 38",
+      "publisher": "House of Lords, text reproduced by LawCare Nigeria",
+      "type": "Judgment (reproduction)",
+      "url": "https://lawcarenigeria.com/rusbridger-anor-r-on-the-application-of-v-her-majestys-attorney-general-2003-ukhl-38-26-june-2003/",
+      "checked": "2026-12-06",
+      "date": "2003-06-26"
+    },
+    {
+      "id": "tax-clearance",
+      "title": "Find out about the Non-Statutory Clearance Service",
+      "publisher": "HM Revenue and Customs / GOV.UK",
+      "type": "Official guidance",
+      "url": "https://www.gov.uk/guidance/non-statutory-clearance-service-guidance",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "pet-text",
+      "title": "Draft petition: “Create a statutory service giving binding advance rulings on planned speech”",
+      "publisher": "Mars Robertson (petition creator)",
+      "type": "Draft petition text, not yet submitted",
+      "url": "https://independenttribunal.org/research/advance-speech-rulings/",
+      "checked": "2026-12-06",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "pet-help",
+      "title": "Start a petition: how petitions work",
+      "publisher": "UK Parliament Petitions",
+      "type": "Official guidance",
+      "url": "https://petition.parliament.uk/help",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "creator-statement",
+      "title": "Statement for this page, 6 December 2026",
+      "publisher": "Mars Robertson (petition creator)",
+      "type": "Creator’s statement",
+      "url": "https://independenttribunal.org/research/advance-speech-rulings/",
+      "checked": "2026-12-06",
+      "date": "2026-12-06"
+    }
+  ]
+}

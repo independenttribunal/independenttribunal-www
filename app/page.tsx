@@ -145,7 +145,7 @@ export default function Home() {
         <div className="home-index">
           {sections.map((s) => (
             <section key={s.id} className="home-index-section">
-              <h3><a href={s.href}>{s.title}</a> <span>{s.list.length}</span></h3>
+              <h3>{s.href ? <a href={s.href}>{s.title}</a> : s.title} <span>{s.list.length}</span></h3>
               <p>{s.blurb}</p>
               {"disclaimer" in s && s.disclaimer && <p className="home-disclaimer">{s.disclaimer}</p>}
               <ul>

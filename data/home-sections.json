@@ -1,7 +1,14 @@
 {
   "_note": "Homepage index. Featured tiles are listed once under Start here and are not repeated in the sections below. Every other tile in public/data/tiles.json is listed once in a section; tiles not named here appear under 'More from the record', so new pages are never hidden.",
-  "featured": ["absurdity-paradox", "acquittal-legal-certainty-paradox", "aggressive-begging", "anarchist-cookbook-section-58", "calling-fraud-a-fraud", "not-conducive-to-the-public-good", "thames-water-legal-strategy", "sovereign-ai", "palestine-action", "mental-health-uk", "reasonable-laws-petition"],
+  "featured": ["absurdity-paradox", "acquittal-legal-certainty-paradox", "aggressive-begging", "anarchist-cookbook-section-58", "calling-fraud-a-fraud", "not-conducive-to-the-public-good", "thames-water-legal-strategy", "sovereign-ai", "palestine-action", "mental-health-uk"],
   "sections": [
+    {
+      "id": "petitions",
+      "title": "Petitions",
+      "blurb": "Three changes we are asking Parliament to make.",
+      "href": "",
+      "tiles": ["reasonable-laws-petition", "special-independent-attorney-general-petition", "advance-speech-rulings-petition"]
+    },
     {
       "id": "uk-complicity",
       "title": "UK complicity",
@@ -29,7 +36,7 @@
       "title": "Power, accountability and frameworks of truth",
       "blurb": "What the system rewards, and who checks it.",
       "href": "/research/frameworks-of-truth/",
-      "tiles": ["frameworks-of-truth", "hansard-record", "who-is-watching-the-watchdogs", "house-of-lords-appointments-commission", "peter-cruddas", "cash-for-honours-inquiry", "evgeny-lebedev-peerage-and-media-ownership", "thames-water-legal-strategy", "thames-water", "sovereign-ai", "mental-health-uk", "reasonable-laws-petition", "special-independent-attorney-general-petition"]
+      "tiles": ["frameworks-of-truth", "hansard-record", "who-is-watching-the-watchdogs", "house-of-lords-appointments-commission", "peter-cruddas", "cash-for-honours-inquiry", "evgeny-lebedev-peerage-and-media-ownership", "thames-water-legal-strategy", "thames-water", "sovereign-ai", "mental-health-uk"]
     },
     {
       "id": "biographies",

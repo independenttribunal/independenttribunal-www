@@ -229,7 +229,9 @@ for (const p of petitions) {
     else if (page.petition_id !== p.id) fail(where, `profile ${p.page} must set petition_id to ${p.id}`);
     if (p.href !== `/research/${p.page}/`) fail(where, "href must be the page address");
     for (const key of ["action", "details", "status", "stage"]) if (!p[key]?.trim()) fail(where, `missing ${key}`);
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(p.submitted)) fail(where, "submitted date required");
+    // submitted is null while the petition is a draft. A draft cannot have a sign link or a number.
+    if (p.submitted !== null && !/^\d{4}-\d{2}-\d{2}$/.test(p.submitted)) fail(where, "submitted must be a date, or null for a draft");
+    if (p.submitted === null && (p.signUrl || p.petitionNumber)) fail(where, "a draft petition cannot have a signUrl or petitionNumber");
     if (p.signUrl === undefined || (p.signUrl !== null && !SIGN_URL.test(p.signUrl))) fail(where, "signUrl must be null or a petition.parliament.uk sponsors/new?token= link");
   }
   if (!/^\d{4}-\d{2}-\d{2}$/.test(p.checked) || !Array.isArray(p.tags) || !p.tags.length) fail(where, "checked date and tags required");

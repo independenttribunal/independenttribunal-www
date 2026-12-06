@@ -71,11 +71,11 @@ test("homepage lists every tile once, with safe external links", async () => {
     const href = tile.href.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
     assert.match(listings, new RegExp(`href="${href}"`), tile.id);
   }
-  const link = start.match(/<a href="https:\/\/petition\.parliament\.uk\/petitions\/778631"[^>]*>/)?.[0];
-  assert.ok(link, "petition is linked in Start here");
+  const link = index.match(/<a href="https:\/\/petition\.parliament\.uk\/petitions\/778631"[^>]*>/)?.[0];
+  assert.ok(link, "petition is linked in the Petitions section");
   assert.match(link, /target="_blank"/);
   assert.match(link, /rel="noopener noreferrer"/);
-  assert.match(start, /Create a taskforce to review laws containing the term “reasonable”/);
+  assert.match(index, /Create a taskforce to review laws containing the term “reasonable”/);
   const petition = tiles.find((tile) => tile.id === "reasonable-laws-petition");
   assert.equal(petition.kind, "petition");
   assert.ok(petition.tags.includes("uk"));
