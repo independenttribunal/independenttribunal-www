@@ -72,3 +72,5 @@ Read [the editorial standards](policies/editorial-standards.md) and [the terrori
 ### Petitions with their own page
 
 A petition entry in `petitions.json` may carry `page` (the id of a profile in `data/profiles/`), `signUrl` and `petitionNumber`. The profile carries `petition_id` pointing back. The petition's homepage tile then links to the profile, and the profile gets no tile of its own, so it is listed once. `signUrl` is the single place the live sponsor link lives (`https://petition.parliament.uk/petitions/<number>/sponsors/new?token=...`). Both Sign buttons on the page read it. If it is left out, the page shows a "link coming" placeholder instead of a button.
+
+A profile may also set `og_image` (`src`, `alt`, `width`, `height`) for the page’s Open Graph and Twitter card. The image is not shown on the page itself. If it is omitted, the page falls back to `evidence_image` or an artwork marked `og: true`.
