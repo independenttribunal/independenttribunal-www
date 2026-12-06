@@ -1329,6 +1329,127 @@
           ]
         },
         {
+          "id": "decision-wording",
+          "title": "The wording of the decision",
+          "kind": "Our analysis — not a finding",
+          "paragraphs": [
+            {
+              "text": "The Independent Tribunal’s reading of the language, which is also Mars Robertson’s, starts from the CPS’s own words in paragraph 29 of the explanatory document:",
+              "sources": [
+                {
+                  "id": "cps-decision",
+                  "locator": "para 29"
+                },
+                {
+                  "id": "cps-decision-archive"
+                }
+              ]
+            },
+            {
+              "text": "Against that backdrop, the CPS is satisfied beyond doubt that the available evidence is not sufficient to enable an overwhelming inference to be drawn, such as to afford a realistic prospect of convicting any person for any offence contrary to Section 1 of the 1925 Act.",
+              "sources": [
+                {
+                  "id": "cps-decision",
+                  "locator": "para 29"
+                },
+                {
+                  "id": "cps-decision-archive"
+                }
+              ],
+              "quote": true,
+              "evidence": "checked"
+            },
+            {
+              "text": "We checked that sentence against an archived copy of the document, kept on this site as the CPS explanatory document as published by the BBC (Crown copyright). The original BBC URL is credited in the sources. The file’s SHA-256 is c128647a3ea541e9e8db38db596c6e495b4e732b80d73a1118b5b5068816b05e. Quotes and paragraph numbers in this entry were read from that copy.",
+              "sources": [
+                {
+                  "id": "cps-decision-archive"
+                },
+                {
+                  "id": "cps-decision"
+                }
+              ],
+              "evidence": "checked",
+              "links": [
+                {
+                  "text": "archived copy of the document",
+                  "url": "https://independenttribunal.org/documents/cps-cash-for-honours-decision-2007-07-20.pdf"
+                },
+                {
+                  "text": "original BBC URL",
+                  "url": "https://news.bbc.co.uk/1/shared/bsp/hi/pdfs/20_07_2007_document.pdf"
+                }
+              ]
+            },
+            {
+              "text": "First, the label “realistic prospect of conviction”. In ordinary English that phrase can suggest any serious chance, including one below half, for example 30 to 49 per cent. The Code in force in July 2007 was the fifth edition, published in November 2004. Paragraph 5.3 said: “A realistic prospect of conviction is an objective test. It means that a jury or bench of magistrates or judge hearing a case alone, properly directed in accordance with the law, is more likely than not to convict the defendant of the charge alleged.” The eighth edition, published on 26 October 2018, keeps the same definition at paragraph 4.7: “an objective, impartial and reasonable jury or bench of magistrates or judge hearing a case alone, properly directed and acting in accordance with the law, is more likely than not to convict the defendant of the charge alleged.” The 2007 CPS document itself quotes that 2004 definition. Mars Robertson calls the label “realistic prospect” misleading and counterproductive for public understanding, because the ordinary sense of the words is weaker than the test the Code actually applies. That is his view of the wording, not a finding that the CPS misapplied the Code.",
+              "sources": [
+                {
+                  "id": "cps-code-2004",
+                  "locator": "para 5.3"
+                },
+                {
+                  "id": "cps-code",
+                  "locator": "para 4.7"
+                },
+                {
+                  "id": "cps-decision",
+                  "locator": "para 22"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "Second, “satisfied beyond doubt”. The criminal standard is usually stated as proof “beyond reasonable doubt”, and is now commonly put to juries as being “sure”. The 2004 Code itself said a court “should only convict if satisfied so that it is sure of a defendant’s guilt.” “Beyond doubt”, without “reasonable”, is the absolute form. The CPS used it to describe its own confidence that the evidence fell short, not to describe anyone’s guilt. The Independent Tribunal’s concern is that the charging document reached for a standard of certainty about a shortfall that is stricter, on its face, than the criminal standard itself.",
+              "sources": [
+                {
+                  "id": "cps-decision",
+                  "locator": "para 29"
+                },
+                {
+                  "id": "cps-code-2004",
+                  "locator": "para 5.3"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "Third, “overwhelming inference”. Paragraph 26 of the CPS document says inferences “must be so strong as to overwhelm any other, innocent, inferences that might be drawn from the same circumstances.” Paragraph 29 then says the evidence was “not sufficient to enable an overwhelming inference to be drawn”. Those phrases set a bar that reads as higher than the Code’s “more likely than not”.",
+              "sources": [
+                {
+                  "id": "cps-decision",
+                  "locator": "paras 26 and 29"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "A fair counterpoint. In a circumstantial case a jury must still be sure of guilt. The Crown Court Bench Book Companion tells judges to direct the jury to decide whether the evidence they accept “leads them to the sure conclusion that the defendant is guilty or whether there is another possible conclusion to be drawn.” The CPS was entitled to ask whether a properly directed jury could be sure, and “overwhelm any other, innocent, inferences” can be read as an attempt to describe that trial standard in advance. The Independent Tribunal accepts that reading as a possible one, and still asks why the charging document used “beyond doubt” and “overwhelming” rather than the Code’s own words, “more likely than not”.",
+              "sources": [
+                {
+                  "id": "bench-book-companion"
+                },
+                {
+                  "id": "cps-code-2004",
+                  "locator": "para 5.3"
+                }
+              ]
+            },
+            {
+              "text": "This is a reading of the language. It is not an allegation that the CPS decision was wrong, that any honour was sold, or that any person committed an offence. Everyone named on this page was cleared, and the CPS recorded that everyone interviewed denied any improper agreement.",
+              "sources": [
+                {
+                  "id": "cps-decision",
+                  "locator": "para 29"
+                },
+                {
+                  "id": "cps-statement"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "id": "jury-counter",
           "title": "The other side: why the decision may have been right",
           "kind": "Our analysis — not a finding",
@@ -2245,8 +2366,12 @@
           "kind": "Research method",
           "paragraphs": [
             {
-              "text": "The CPS’s explanatory document of 20 July 2007 was read in full from the copy hosted by BBC News, together with Carmen Dowd’s statement as published by the Guardian. The texts of the Honours (Prevention of Abuses) Act 1925, the Perjury Act 1911 (sections 1, 2, 5 and 13), the Criminal Law Act 1967 (section 5), the Criminal Justice Act 1967 (sections 9 and 89), the Criminal Justice Act 1987 (section 2), the Criminal Justice and Public Order Act 1994 (section 34), the Youth Justice and Criminal Evidence Act 1999 (Schedule 3), the Inquiries Act 2005 (sections 17 and 35), the Electoral Administration Act 2006 (section 61) and the House of Lords (Hereditary Peers) Act 2026 were read on legislation.gov.uk on 6 December 2026. The Saunders v United Kingdom judgment was read from the European Court of Human Rights’ database, the Select Committee reports from Parliament’s website, and the CPS’s public-justice guidance from the CPS website. Dates of arrests and interviews were cross-checked between BBC and Guardian timelines; where they differ (for example on when the police file reached the CPS) we use the CPS’s own account. A supplied AI-written dossier on the inquiry was treated as a list of leads only. We rely on a statement here only where we checked it against the sources cited.",
-              "sources": []
+              "text": "The CPS’s explanatory document of 20 July 2007 was read in full from the copy hosted by BBC News, together with Carmen Dowd’s statement as published by the Guardian. The texts of the Honours (Prevention of Abuses) Act 1925, the Perjury Act 1911 (sections 1, 2, 5 and 13), the Criminal Law Act 1967 (section 5), the Criminal Justice Act 1967 (sections 9 and 89), the Criminal Justice Act 1987 (section 2), the Criminal Justice and Public Order Act 1994 (section 34), the Youth Justice and Criminal Evidence Act 1999 (Schedule 3), the Inquiries Act 2005 (sections 17 and 35), the Electoral Administration Act 2006 (section 61) and the House of Lords (Hereditary Peers) Act 2026 were read on legislation.gov.uk on 6 December 2026. The Saunders v United Kingdom judgment was read from the European Court of Human Rights’ database, the Select Committee reports from Parliament’s website, and the CPS’s public-justice guidance from the CPS website. Dates of arrests and interviews were cross-checked between BBC and Guardian timelines; where they differ (for example on when the police file reached the CPS) we use the CPS’s own account. A supplied AI-written dossier on the inquiry was treated as a list of leads only. We rely on a statement here only where we checked it against the sources cited. An archived copy of the CPS explanatory document, as published by BBC News, is kept on this site.",
+              "sources": [
+                {
+                  "id": "cps-decision-archive"
+                }
+              ]
             }
           ]
         },
@@ -2890,6 +3015,24 @@
       "type": "Legislation",
       "url": "https://www.legislation.gov.uk/ukpga/1994/33/section/35",
       "date": "1994-11-03",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "cps-decision-archive",
+      "title": "CPS decision: “Cash for Honours” case — archived copy of the explanatory document (as published by BBC News, 20 July 2007)",
+      "publisher": "Independent Tribunal (archived copy); original published by BBC News",
+      "type": "Official CPS explanatory document, 32 paragraphs (archived copy)",
+      "url": "https://independenttribunal.org/documents/cps-cash-for-honours-decision-2007-07-20.pdf",
+      "date": "2007-07-20",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "cps-code-2004",
+      "title": "Code for Crown Prosecutors (fifth edition, November 2004)",
+      "publisher": "Crown Prosecution Service (copy archived by the Internet Archive)",
+      "type": "Statutory code (2004 edition)",
+      "url": "https://web.archive.org/web/20060508223224/http://www.cps.gov.uk/publications/docs/code2004english.pdf",
+      "date": "2004-11-01",
       "checked": "2026-12-06"
     }
   ]

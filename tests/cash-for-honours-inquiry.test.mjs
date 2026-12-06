@@ -72,7 +72,7 @@ test("Cash for Honours page: the paper-trail section is sourced, balanced and ma
   const section = p.sections.find((s) => s.id === "paper-trail");
   assert.equal(section.title, "The paper trail and the case for reopening");
   const entries = new Map(section.entries.map((e) => [e.id, e]));
-  for (const e of ["strongest", "noon-timeline", "noon-accounts", "dromey", "lenders", "loan-terms", "turner-document", "police-statements", "des-smith", "who-decided", "jury-test", "jury-counter", "reopen-routes", "call-reopen"]) {
+  for (const e of ["strongest", "noon-timeline", "noon-accounts", "dromey", "lenders", "loan-terms", "turner-document", "police-statements", "des-smith", "who-decided", "jury-test", "decision-wording", "jury-counter", "reopen-routes", "call-reopen"]) {
     assert.ok(entries.has(e), e);
   }
   const text = (entryId) => entries.get(entryId).paragraphs.map((x) => x.text).join(" ");
@@ -176,4 +176,41 @@ test("Cash for Honours page: two-way related links to frameworks of truth, calli
   }
   const html = await read(`public/research/${honours}/index.html`);
   for (const id of peers) assert.ok(html.includes(`href="/research/${id}/"`), honours + " html should link to " + id);
+});
+
+test("Cash for Honours page: archived CPS document and the wording-of-the-decision critique", async () => {
+  const { createHash } = await import("node:crypto");
+  const { readFile } = await import("node:fs/promises");
+  const pdfPath = new URL("../public/documents/cps-cash-for-honours-decision-2007-07-20.pdf", import.meta.url);
+  const bytes = await readFile(pdfPath);
+  assert.equal(createHash("sha256").update(bytes).digest("hex"), "c128647a3ea541e9e8db38db596c6e495b4e732b80d73a1118b5b5068816b05e");
+  assert.match(bytes.subarray(0, 5).toString("latin1"), /%PDF-/);
+
+  const p = await json(`data/profiles/${id}.json`);
+  const section = p.sections.find((s) => s.id === "paper-trail");
+  const entries = new Map(section.entries.map((e) => [e.id, e]));
+  const text = (entryId) => entries.get(entryId).paragraphs.map((x) => x.text).join(" ");
+  const e = entries.get("decision-wording");
+  assert.equal(e.kind, "Our analysis — not a finding");
+  assert.equal(e.title, "The wording of the decision");
+  assert.match(text("decision-wording"), /satisfied beyond doubt that the available evidence is not sufficient to enable an overwhelming inference to be drawn/);
+  assert.match(text("decision-wording"), /Section 1 of the 1925 Act/);
+  assert.match(text("decision-wording"), /paragraph 29/);
+  assert.match(text("decision-wording"), /overwhelm any other, innocent, inferences/);
+  assert.match(text("decision-wording"), /more likely than not to convict the defendant of the charge alleged/);
+  assert.match(text("decision-wording"), /Paragraph 5.3/);
+  assert.match(text("decision-wording"), /paragraph 4.7/);
+  assert.match(text("decision-wording"), /misleading and counterproductive/);
+  assert.match(text("decision-wording"), /beyond reasonable doubt/);
+  assert.match(text("decision-wording"), /sure conclusion that the defendant is guilty/);
+  assert.match(text("decision-wording"), /not an allegation that the CPS decision was wrong/);
+  assert.match(text("decision-wording"), /Everyone named on this page was cleared/);
+  assert.match(text("decision-wording"), /c128647a3ea541e9e8db38db596c6e495b4e732b80d73a1118b5b5068816b05e/);
+  assert.match(text("decision-wording"), /Crown copyright/);
+  const links = e.paragraphs.flatMap((x) => x.links ?? []);
+  assert.ok(links.some((l) => l.url.endsWith("/documents/cps-cash-for-honours-decision-2007-07-20.pdf")));
+  assert.ok(links.some((l) => l.url === "https://news.bbc.co.uk/1/shared/bsp/hi/pdfs/20_07_2007_document.pdf"));
+  const html = await read(`public/research/${id}/index.html`);
+  assert.match(html, /documents\/cps-cash-for-honours-decision-2007-07-20\.pdf/);
+  assert.match(html, /id="decision-wording"/);
 });
