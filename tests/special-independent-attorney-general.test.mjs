@@ -15,7 +15,7 @@ test("Special Independent Attorney General page: petition box, trust section, so
   assert.equal(p.pinned, undefined);
   assert.equal(p.petition_id, petitionId);
   assert.equal(p.disclaimer, "This page draws only on publicly available sources and media reporting.");
-  assert.equal(p.og_image.src, "/images/special-independent-attorney-general-preview.webp");
+  assert.equal(p.og_image.src, "/images/special-independent-attorney-general-preview.jpg");
   assert.equal(p.og_image.width, 1200);
   assert.equal(p.og_image.height, 630);
   assert.match(p.og_image.alt, /Please sign the petition/);
@@ -94,15 +94,18 @@ test("petitions.json: signUrl is the one place the sign link lives, and the page
   assert.equal([...html.matchAll(/class="petition-sign"/g)].length, 3, "buttons in the lead, the box and the trust section");
   assert.equal([...html.matchAll(/<a class="petition-sign" href="/g)].filter((m, _, arr) => html.slice(m.index, m.index + 400).includes(SIGN)).length, 3, "all three buttons use signUrl");
 
-  const og = "https://independenttribunal.org/images/special-independent-attorney-general-preview.webp";
+  const og = "https://independenttribunal.org/images/special-independent-attorney-general-preview.jpg";
   assert.ok(html.includes(`property="og:image" content="${og}"`));
   assert.ok(html.includes('property="og:image:width" content="1200"'));
   assert.ok(html.includes('property="og:image:height" content="630"'));
+  assert.ok(html.includes('property="og:image:type" content="image/jpeg"'));
   assert.match(html, /property="og:title" content="[^"]+Independent Tribunal"/);
   assert.ok(html.includes('property="og:description"'));
   assert.ok(html.includes('name="twitter:card" content="summary_large_image"'));
   assert.ok(html.includes(`name="twitter:image" content="${og}"`));
-  const preview = await readFile(new URL("../public/images/special-independent-attorney-general-preview.webp", import.meta.url));
+  const preview = await readFile(new URL("../public/images/special-independent-attorney-general-preview.jpg", import.meta.url));
+  assert.equal(preview[0], 0xff, "JPEG magic");
+  await readFile(new URL("../public/images/special-independent-attorney-general-preview.webp", import.meta.url));
   assert.ok(preview.length > 1000, "preview image is present");
   const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]);
   assert.equal(new Set(ids).size, ids.length, "unique HTML anchors");
