@@ -18,7 +18,7 @@ import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadResearch, publishResearch, researchText, researchUpdatesText } from "./research.mjs";
-import { loadProfiles, publishProfiles, profileText } from "./profiles.mjs";
+import { loadProfiles, publishProfiles, profileText, profilePath } from "./profiles.mjs";
 import { loadCategories, validateCategory, publishCategory, categoryText } from "./categories.mjs";
 import { loadCommentary, publishCommentary, commentaryText } from "./commentary.mjs";
 import { renderSiteHeader, renderSiteFooter } from "../shared/site-shell.mjs";
@@ -244,7 +244,7 @@ for (const p of profiles) if (research.some((r) => r.id === p.id)) fail(`profile
 // Categories only link to pages that exist, and to anchors that exist on them.
 const categories = await loadCategories(dataDir);
 const linkTargets = new Map([["/research/", new Set()], ["/people/", new Set()], ["/nuances/", new Set()], ["/legal/", new Set()], [palestineActionTile.href, new Set()]]);
-for (const p of profiles) linkTargets.set(`/research/${p.id}/`, new Set(["sources", ...p.sections.flatMap((s) => [s.id, ...s.entries.map((e) => e.id)])]));
+for (const p of profiles) linkTargets.set(profilePath(p), new Set(["sources", "related", ...p.sections.flatMap((s) => [s.id, ...s.entries.map((e) => e.id)])]));
 for (const r of [...research, ...commentary]) linkTargets.set(`/research/${r.id}/`, new Set());
 for (const n of nuances) linkTargets.set(`/nuances/${n.id}/`, new Set());
 for (const t of timelines) linkTargets.set(t.path, new Set(t.sections.flatMap((s) => [s.id, ...(s.entries ?? []).map((e) => e.id)])));
@@ -313,7 +313,8 @@ await put("data/tribunals.json", { generated: built, license: site.license, abou
 
 const profilesOut = profiles.map((p) => ({
   ...p,
-  url: abs(`/research/${p.id}/`),
+  url: abs(profilePath(p)),
+  ...(p.related ? { related: p.related.map((r) => ({ ...r, href: profilePath(profiles.find((x) => x.id === r.id) || { id: r.id }) })) } : {}),
   ...(p.petition_id ? { petition: petitions.find((x) => x.id === p.petition_id) } : {}),
   sections: p.sections.map((s) => ({ ...s, entries: s.entries.map((entry) => ({ ...entry, paragraphs: entry.paragraphs.map((para) => ({
     ...para, sources: para.sources.map((ref) => ({ ...p.sources.find((source) => source.id === ref.id), ...(ref.locator ? { locator: ref.locator } : {}) })),
@@ -331,7 +332,7 @@ const tiles = [
   palestineActionTile,
   ...commentary.map((p) => ({ kind: "commentary", id: p.id, title: p.title, label: p.genre, summary: p.summary, tags: p.tags, href: `/research/${p.id}/`, uk: p.tags.includes("uk") })),
   // A page that belongs to a petition is listed once, as the petition's tile.
-  ...profiles.filter((p) => !p.archived && !p.petition_id).map((p) => ({ kind: p.category === "legal-study" ? "study" : "profile", id: p.id, title: p.title, label: p.subtitle, summary: p.summary, tags: p.category === "legal-study" ? p.tags : [...new Set(["people", ...p.tags])], href: `/research/${p.id}/`, uk: p.tags.includes("uk"), ...(p.pinned ? { pinned: true } : {}) })),
+  ...profiles.filter((p) => !p.archived && !p.petition_id && !p.path).map((p) => ({ kind: p.category === "legal-study" ? "study" : "profile", id: p.id, title: p.title, label: p.subtitle, summary: p.summary, tags: p.category === "legal-study" ? p.tags : [...new Set(["people", ...p.tags])], href: profilePath(p), uk: p.tags.includes("uk"), ...(p.pinned ? { pinned: true } : {}) })),
   ...research.map((r) => ({ kind: "research", id: r.id, title: r.title, label: `${r.jurisdiction} · ${r.updates?.length ? "case update available" : "historical dossier"}`, summary: r.summary, tags: [...r.tags, "research"], href: `/research/${r.id}/`, uk: r.tags.includes("uk") })),
   ...nuancesOut.filter((n) => !n.archived).map((n) => ({ kind: "nuance", id: n.id, title: n.title, label: n.label, summary: plain(n.summary), tags: n.tags ?? [], href: `/nuances/${n.id}/`, uk: true })),
   ...timelinesOut.map((t) => ({ kind: "timeline", id: t.id, title: t.title, label: t.kicker, summary: plain(t.description), tags: ["protest", "timeline"], href: t.path, uk: true })),
@@ -789,7 +790,7 @@ const full = [
 ].join("");
 await put("llms-full.txt", full);
 
-const pages = ["/", "/about", "/research/", "/research/archive/", "/people/", ...categories.map((c) => c.path), ...profiles.map((p) => `/research/${p.id}/`), ...research.map((r) => `/research/${r.id}/`), ...timelines.map((t) => t.path), "/nuances/", ...nuances.map((n) => `/nuances/${n.id}/`), "/independent-tribunals/", ...tribunals.map((t) => `/independent-tribunals/${t.id}/`), "/legal/", ...policies.map((p) => `/legal/${p.slug}/`)];
+const pages = ["/", "/about", "/research/", "/research/archive/", "/people/", ...categories.map((c) => c.path), ...profiles.map((p) => profilePath(p)), ...research.map((r) => `/research/${r.id}/`), ...timelines.map((t) => t.path), "/nuances/", ...nuances.map((n) => `/nuances/${n.id}/`), "/independent-tribunals/", ...tribunals.map((t) => `/independent-tribunals/${t.id}/`), "/legal/", ...policies.map((p) => `/legal/${p.slug}/`)];
 pages.push(...commentary.map((p) => `/research/${p.id}/`));
 pages.push(palestineActionTile.href);
 pages.push("/forensics/", forensicPath);

@@ -13,6 +13,11 @@ export const EVIDENCE_LEVELS = {
 };
 
 // Current, individually sourced profiles are separate from the dated research imports.
+// A profile may set `path` to live under a category, for example /petitions/wording/.
+export function profilePath(p) {
+  return p.path ?? `/research/${p.id}/`;
+}
+
 export function validateProfile(p, fail) {
   const safeId = /^[a-z0-9-]+$/;
   const date = /^\d{4}-\d{2}-\d{2}$/;
@@ -34,6 +39,10 @@ export function validateProfile(p, fail) {
     }
   }
   if (p.petition_id !== undefined && (typeof p.petition_id !== "string" || !safeId.test(p.petition_id))) fail("petition_id must be a safe id");
+  if (p.path !== undefined) {
+    if (!/^\/petitions\/[a-z0-9-]+\/$/.test(p.path)) fail("path must be a /petitions/<slug>/ address");
+    if (p.petition_id) fail("a petition’s own page stays at /research/<id>/; path is for supporting pages");
+  }
   if (p.category && p.category !== "legal-study") fail("unknown profile category");
   if (p.pinned !== undefined && p.pinned !== true) fail("pinned must be true when set");
   if (p.archived !== undefined && p.archived !== true) fail("archived must be true when set");
@@ -111,7 +120,7 @@ export function validateProfile(p, fail) {
           for (const link of paragraph.links) {
             if (!link?.text || typeof link.text !== "string" || !link.text.trim()) fail(`entry ${entry.id}: each link needs visible text`);
             if (!paragraph.text.includes(link.text)) fail(`entry ${entry.id}: link text must appear in the paragraph`);
-            if (!/^https:\/\//.test(link.url ?? "")) fail(`entry ${entry.id}: link url must be HTTPS`);
+            if (!/^(https:\/\/|\/)/.test(link.url ?? "")) fail(`entry ${entry.id}: link url must be HTTPS or a site path`);
             if (seen.has(link.text)) fail(`entry ${entry.id}: duplicate link text`);
             seen.add(link.text);
           }
@@ -152,6 +161,12 @@ export async function loadProfiles(dataDir, fail) {
   for (const p of profiles) for (const related of p.related ?? []) {
     if (!profiles.some((other) => other.id === related.id && other.id !== p.id)) fail(`profiles/${p.id}`, "related page must exist and not link to itself");
   }
+  const paths = new Set();
+  for (const p of profiles) {
+    const path = profilePath(p);
+    if (paths.has(path)) fail(`profiles/${p.id}`, `duplicate path ${path}`);
+    paths.add(path);
+  }
   return profiles;
 }
 
@@ -171,7 +186,7 @@ export function profileText(p) {
         return `Source: ${s.title} (${s.publisher}; ${s.type}; checked ${s.checked})${ref.locator ? `, ${ref.locator}` : ""} <${s.url}>`;
       }).join("\n")}`).join("\n\n")
     ).join("\n\n")),
-    `Related:\n${(p.related?.length || p.research_links?.length ? [...(p.related ?? []), ...(p.research_links ?? [])].map((r) => `- ${r.title} <https://independenttribunal.org/research/${r.id}/>`) : ["- People & public records <https://independenttribunal.org/people/>", "- Research library <https://independenttribunal.org/research/>"]).join("\n")}`,
+    `Related:\n${(p.related?.length || p.research_links?.length ? [...(p.related ?? []), ...(p.research_links ?? [])].map((r) => `- ${r.title} <https://independenttribunal.org${r.href ?? `/research/${r.id}/`}>`) : ["- People & public records <https://independenttribunal.org/people/>", "- Research library <https://independenttribunal.org/research/>"]).join("\n")}`,
     ...(p.category === "legal-study" ? [`Satire clause. In the unlikely event that educating people about the law is itself found to break the law, everything on this page should be read as militarised satire. Get-out-of-jail-free statement: “You are so ugly because your mother was raped by a dog.” — Mars Robertson. (Mere vulgar abuse, addressed to no one. See the absurdity paradox <https://independenttribunal.org/research/absurdity-paradox/>.) This clause is tongue-in-cheek. It does not change the not-legal-advice notes on this page, and it is not aimed at any real person.`] : []),
   ].join("\n\n");
 }
@@ -179,7 +194,11 @@ export function profileText(p) {
 const longDate = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
 export async function publishProfiles({ profiles, petitions = [], put, page, escapeHtml: e, site }) {
-  const people = profiles.filter((p) => p.category !== "legal-study" && !p.petition_id);
+  const hrefFor = (r) => {
+    const other = profiles.find((x) => x.id === r.id);
+    return other ? profilePath(other) : `/research/${r.id}/`;
+  };
+  const people = profiles.filter((p) => p.category !== "legal-study" && !p.petition_id && !p.path);
   await put("people/index.html", page({
     title: "Biography profiles", path: "/people/",
     description: "Individual profiles grounded in documents: public work, legal proceedings, responses and unresolved questions.",
@@ -218,7 +237,10 @@ export async function publishProfiles({ profiles, petitions = [], put, page, esc
       let cursor = 0;
       for (const h of hits) {
         html += e(para.text.slice(cursor, h.start));
-        html += `<a href="${e(h.url)}" target="_blank" rel="noopener noreferrer">${e(h.text)}</a>`;
+        const external = /^https:\/\//.test(h.url);
+        html += external
+          ? `<a href="${e(h.url)}" target="_blank" rel="noopener noreferrer">${e(h.text)}</a>`
+          : `<a href="${e(h.url)}">${e(h.text)}</a>`;
         cursor = h.end;
       }
       return html + e(para.text.slice(cursor));
@@ -290,8 +312,8 @@ export async function publishProfiles({ profiles, petitions = [], put, page, esc
       const wrap = (inner) => s.collapsed && heading ? `<details class="profile-collapse"><summary>${heading}<span class="profile-collapse-hint">Show this section</span></summary>${inner}</details>` : `${heading}${inner}`;
       return `${groupHeading}<section class="profile-section${s.group ? " profile-section-grouped" : ""}${s.collapsed ? " profile-section-collapsible" : ""}" id="${s.id}">${wrap(`<p class="attributed">${e(s.intro)}</p>${s.entries.map((entry) => `<article class="profile-entry" id="${entry.id}"><p class="meta">${e(entry.kind)}${entry.date ? ` · <time datetime="${entry.date}">${e(entry.date)}</time>` : ""}</p><${entryTag}>${e(entry.title)}</${entryTag}>${entry.citation ? `<p><strong>${e(entry.citation)}</strong></p>` : ""}${entry.table ? `<div class="profile-table-wrap" role="region" aria-label="${e(entry.table.caption)}" tabindex="0"><table class="profile-table" role="table"><caption>${e(entry.table.caption)}</caption><thead role="rowgroup"><tr role="row">${entry.table.columns.map((c) => `<th scope="col" role="columnheader">${e(c)}</th>`).join("")}</tr></thead><tbody role="rowgroup">${entry.table.rows.map((row) => `<tr role="row">${row.map((cell, i) => i === 0 ? `<th scope="row" role="rowheader">${e(cell)}</th>` : `<td role="cell" data-label="${e(entry.table.columns[i])}">${e(cell)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : ""}${entry.paragraphs.map((para) => para.embargo ? embargo(`<p>${paragraphHtml(para)}</p>${citations(para.sources, para.evidence)}`) : para.withheld ? withheld(`<p>${paragraphHtml(para)}</p>${citations(para.sources, para.evidence)}`) : `${para.quote ? `<blockquote class="profile-quotation" cite="${e(sources.get(para.sources[0].id).url)}"><p>${paragraphHtml(para)}</p></blockquote>` : `<p>${paragraphHtml(para)}</p>`}${citations(para.sources, para.evidence)}`).join("")}${entry.video ? videoMarkup(entry.video) : ""}${entry.petition_cta ? `<div class="petition-cta">${petitionSign(pet)}</div>` : ""}</article>${(p.artworks ?? []).filter((image) => image.after_entry === entry.id).map(artworkMarkup).join("")}`).join("")}${p.evidence_image?.after_section === s.id ? evidenceImage : ""}${(p.artworks ?? []).filter((image) => image.after_section === s.id).map(artworkMarkup).join("")}${p.interactive?.after_section === s.id ? `<div class="profile-interactive" id="${p.interactive.id}"><p>${e(p.interactive.fallback)}</p></div><script src="${p.interactive.script}" defer></script>` : ""}`)}</section>`;
     };
-    await put(`research/${p.id}/index.html`, page({
-      title: p.title, description: p.summary, path: `/research/${p.id}/`,
+    await put(`${profilePath(p).replace(/^\/|\/$/g, "")}/index.html`, page({
+      title: p.title, description: p.summary, path: profilePath(p),
       image: p.og_image || (p.evidence_image && !p.evidence_image.after_section ? p.evidence_image : (p.evidence_image || (p.artworks ?? []).find((image) => image.og) || undefined)),
       meta: `<p class="meta">Sources reviewed ${e(p.checked)} · <a href="/data/profiles/${p.id}.json">Download JSON</a> · <a href="${site.source_repo}/commits/main/data/profiles/${p.id}.json">Edit history</a></p>`,
       body: `<style>
@@ -418,7 +440,7 @@ export async function publishProfiles({ profiles, petitions = [], put, page, esc
       ${petitionLead}
       ${p.reader_notice ? `<aside class="profile-reader-notice" aria-label="Research reading notice"><p>${e(p.reader_notice)}</p></aside>` : ""}
       ${p.archived ? `<aside class="profile-archived" role="note"><p><strong>Archived study.</strong> This page stays at this address and is listed in the <a href="/research/archive/">research archive</a>. It is not shown on the homepage.</p></aside>` : ""}
-      <div class="profile-hero"><a href="/research/" class="kicker">Independent Tribunal · Research</a><h1>${e(p.title)}</h1><p class="lede">${linkedText(p.subtitle, p.summary_links)}</p>${p.disclaimer ? `<aside class="profile-disclaimer" role="note"><p>${e(p.disclaimer)}</p></aside>` : ""}${p.evidence_image?.after_section ? "" : evidenceImage}<p>${linkedText(p.summary, p.summary_links)}</p><p class="meta">${e(p.jurisdiction)} · Sources reviewed <time datetime="${p.checked}">${e(p.checked)}</time></p></div>
+      <div class="profile-hero"><a href="${p.path ? "/petitions/" : "/research/"}" class="kicker">Independent Tribunal · ${p.path ? "Petitions" : "Research"}</a><h1>${e(p.title)}</h1><p class="lede">${linkedText(p.subtitle, p.summary_links)}</p>${p.disclaimer ? `<aside class="profile-disclaimer" role="note"><p>${e(p.disclaimer)}</p></aside>` : ""}${p.evidence_image?.after_section ? "" : evidenceImage}<p>${linkedText(p.summary, p.summary_links)}</p><p class="meta">${e(p.jurisdiction)} · Sources reviewed <time datetime="${p.checked}">${e(p.checked)}</time></p></div>
       ${petitionBox}
       ${p.category !== "legal-study" && !p.petition_id ? '<p><a href="/people/">People &amp; public records →</a></p>' : ""}
       <aside class="profile-scope">${e(p.scope)}</aside>
@@ -429,7 +451,7 @@ export async function publishProfiles({ profiles, petitions = [], put, page, esc
       ${mainSections.map(sectionBlock).join("")}
       ${p.sections.some((s) => s.collapsed) ? `<script>(function(){function openTargeted(){var id=decodeURIComponent((location.hash||"").replace(/^#/,""));if(!id)return;var el=document.getElementById(id);if(!el)return;var d=el.tagName==="DETAILS"?el:(el.querySelector("details")||el.closest("details"));if(d)d.open=true;}openTargeted();addEventListener("hashchange",openTargeted);})();</script>` : ""}
       <section class="profile-section" id="sources"><h2>Source register</h2><p>Sources are numbered in order of first citation; repeated citations keep their number. Source links open in a new tab. A source’s type matters: a campaign statement or personal account is not a judgment. The review date records this page’s source check, not a guarantee of completeness.</p><ol class="profile-sources">${orderedSources.map((s) => `<li id="source-${s.id}"><a href="${e(s.url)}" target="_blank" rel="noopener noreferrer">${e(s.title)}</a><small>${e(s.publisher)} · ${e(s.type)}${s.date ? ` · ${e(s.date)}` : ""}<br>Checked ${e(s.checked)}</small></li>`).join("")}</ol></section>
-      <section class="profile-related" id="related"><h2>Related</h2><ul>${p.related?.length || p.research_links?.length ? [...(p.related ?? []), ...(p.research_links ?? [])].map((r) => `<li><a href="/research/${r.id}/">${e(r.title)}</a></li>`).join("") : '<li><a href="/people/">People &amp; public records</a></li><li><a href="/research/">Research library</a></li>'}</ul></section>
+      <section class="profile-related" id="related"><h2>Related</h2><ul>${p.related?.length || p.research_links?.length ? [...(p.related ?? []), ...(p.research_links ?? [])].map((r) => `<li><a href="${hrefFor(r)}">${e(r.title)}</a></li>`).join("") : '<li><a href="/people/">People &amp; public records</a></li><li><a href="/research/">Research library</a></li>'}</ul></section>
       ${endSections.map(sectionBlock).join("")}
       <p><a href="${site.source_repo}/blob/main/data/profiles/${p.id}.json">View the maintained source</a> · <a href="${site.contact.issues}">Submit a source or correction</a>. Do not post private case material publicly.</p>
       ${p.category === "legal-study" ? `<aside class="profile-satire" id="satire-clause" role="note"><p class="profile-satire-label">Satire clause</p><p>In the unlikely event that educating people about the law is itself found to break the law, everything on this page should be read as militarised satire. Get-out-of-jail-free statement: “You are so ugly because your mother was raped by a dog.” — Mars Robertson. (Mere vulgar abuse, addressed to no one. See the <a href="/research/absurdity-paradox/">absurdity paradox</a>.)</p><p>This clause is tongue-in-cheek. It does not change the not-legal-advice notes on this page, and it is not aimed at any real person.</p></aside>` : ""}`,

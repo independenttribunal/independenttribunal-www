@@ -4,8 +4,27 @@
   "title": "Petitions",
   "lede": "Changes we are asking Parliament to make.",
   "intro": "UK Parliament petitions started by Mars Robertson, newest first. Each page gives the exact text and the evidence behind it. Only British citizens and UK residents can sign.",
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "chapters": [
+    {
+      "title": "The wording of the petitions",
+      "href": "/petitions/wording/",
+      "summary": "At the sponsor stage the signing page shows none of the petition text. This page sets out that design, the Petitions Team’s reply, and the standards the Committee will apply, including how they may bear on petition 789822.",
+      "links": [
+        {
+          "label": "A process built on trust",
+          "href": "/petitions/wording/#trust"
+        },
+        {
+          "label": "The official wording",
+          "href": "/petitions/wording/#the-wording"
+        },
+        {
+          "label": "Petition standards",
+          "href": "/petitions/wording/#standards"
+        }
+      ]
+    },
     {
       "title": "Advance rulings on planned expression",
       "href": "/research/advance-speech-rulings/",
@@ -33,6 +52,10 @@
         {
           "label": "Read the text and sign",
           "href": "/research/special-independent-attorney-general/#the-text"
+        },
+        {
+          "label": "Wording, trust and the standards",
+          "href": "/petitions/wording/"
         }
       ]
     },

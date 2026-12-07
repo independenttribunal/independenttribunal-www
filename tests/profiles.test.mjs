@@ -38,7 +38,13 @@ test("people category contains people, not legal studies, and is discoverable", 
   const content = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1];
   assert.ok(content);
   for (const p of profiles) {
-    assert.equal(content.includes(`href="/research/${p.id}/"`), p.category !== "legal-study" && !p.petition_id, p.id);
+    const onPeople = p.category !== "legal-study" && !p.petition_id && !p.path;
+    assert.equal(content.includes(`href="/research/${p.id}/"`), onPeople, p.id);
+    if (p.path) {
+      assert.equal(p.url, `https://independenttribunal.org${p.path}`);
+      assert.equal(tiles.find((t) => t.id === p.id), undefined, `${p.id} has no homepage tile`);
+      continue;
+    }
     if (p.petition_id) {
       // A petition's page is listed once, as the petition's own tile.
       assert.equal(tiles.find((t) => t.id === p.id), undefined, `${p.id} has no separate tile`);

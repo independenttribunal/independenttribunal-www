@@ -34,12 +34,10 @@ test("Special Independent Attorney General page: petition box, trust section, so
 
   assert.match(text("trust-note"), /none of the petition’s text/);
   assert.match(text("trust-note"), /design bug/);
-  assert.match(text("trust-note"), /bug and became a feature/);
-  assert.match(text("trust-note"), /If you just send the link, then the text will not be there/);
-  assert.match(text("trust-note"), /did not say the design would change/);
+  assert.match(text("trust-note"), /wording of the petitions page/);
   assert.equal(entries.get("the-text").petition_cta, true);
-  assert.ok(p.artworks.some((a) => a.after_entry === "trust-note" && a.src.endsWith(".webp") && a.alt && a.transcript));
-  assert.match(p.artworks[0].transcript, /\[link redacted\]/);
+  assert.ok(!p.artworks?.length, "the correspondence screenshot moved with the wording page");
+  assert.ok(p.related.some((r) => r.id === "petition-wording"));
 
   assert.match(text("hc306-entry"), /inherent tensions/);
   assert.match(text("hl118-entry"), /entirely independently of Government/);
@@ -66,7 +64,7 @@ test("Special Independent Attorney General page: petition box, trust section, so
   assert.match(text("us-counsel"), /§ 600\.1/);
   assert.match(text("us-counsel"), /Criticisms/);
   assert.match(text("volunteer-entry"), /Mars Robertson volunteers to serve, if necessary and desirable/);
-  assert.match(text("standards-entry"), /active legal proceedings/);
+  assert.match(text("standards-entry"), /wording of the petitions page/);
   for (const sid of ["pet-standards", "hc306", "mcgarry", "lc-report", "cfr600", "us-wiki"]) assert.ok(p.sources.some((s) => s.id === sid), sid);
 });
 
@@ -89,7 +87,10 @@ test("petitions.json: signUrl is the one place the sign link lives, and the page
   assert.ok(html.includes("Please sign the petition"), "top button wording");
   assert.ok(html.indexOf('id="sign"') < html.indexOf("<h1>"), "lead is above the heading, so above the Listen player");
   assert.ok(html.indexOf('id="sign"') < html.indexOf('id="petition"'), "lead is above the petition box");
-  assert.ok(html.indexOf('id="petition"') < html.indexOf('id="trust"'), "petition box stays below the hero, before the trust section");
+  assert.ok(html.indexOf('id="petition"') < html.indexOf('id="trust"'), "petition box stays below the hero, before the wording note");
+  assert.ok(html.includes('href="/petitions/wording/#trust"'));
+  assert.ok(html.includes('href="/petitions/wording/#standards"'));
+
   assert.match(html, /Petition 789822 is at the sponsor stage/);
   assert.equal([...html.matchAll(/class="petition-sign"/g)].length, 3, "buttons in the lead, the box and the trust section");
   assert.equal([...html.matchAll(/<a class="petition-sign" href="/g)].filter((m, _, arr) => html.slice(m.index, m.index + 400).includes(SIGN)).length, 3, "all three buttons use signUrl");

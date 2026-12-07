@@ -1,0 +1,350 @@
+{
+  "id": "petition-wording",
+  "path": "/petitions/wording/",
+  "title": "The wording of the petitions",
+  "subtitle": "At the sponsor stage, the signing page shows none of the petition’s text. This page sets out that design, the Petitions Team’s reply, and the standards the Petitions Committee will apply.",
+  "disclaimer": "This page draws only on publicly available sources and media reporting.",
+  "summary": "UK Parliament petitions at the sponsor stage ask supporters to sign before the wording appears on the official signing page. The wording travels in an email the creator is meant to forward. This page sets out that design, the Petitions Team’s reply of 26 June 2026, Mars Robertson’s view that it is a “design bug”, and the standards the Committee will apply once five supporters have signed — including how those rules may bear on petition 789822. The official petition texts stay on their own pages.",
+  "checked": "2026-12-07",
+  "jurisdiction": "United Kingdom · UK Parliament petitions",
+  "tags": [
+    "uk",
+    "petitions",
+    "law-reform"
+  ],
+  "scope": "A sourced page on how petition wording is shown at the sponsor stage, and on Parliament’s standards for publication. It is not legal advice, and it does not predict whether any petition will be published, rejected or asked to change.",
+  "status_note": "Status as of 7 December 2026. Petitions 789822 and 789876 were at the sponsor stage and had not yet been checked against the standards. The June 2026 correspondence and the 6 December 2026 check of the 789822 sign link are the sources for the signing-page design. Creator statements are attributed to Mars Robertson.",
+  "related": [
+    {
+      "id": "special-independent-attorney-general",
+      "title": "A Special Independent Attorney General: a petition on ministerial conflicts"
+    },
+    {
+      "id": "advance-speech-rulings",
+      "title": "Advance rulings on planned expression"
+    }
+  ],
+  "featured_source": "pc-correspondence",
+  "highlights": [
+    {
+      "label": "Signing page",
+      "value": "None of the petition’s text",
+      "detail": "Signers must trust that the wording was not changed",
+      "target": "trust"
+    },
+    {
+      "label": "Petitions Team",
+      "value": "If you just send the link, then the text will not be there",
+      "detail": "Reply of 26 June 2026, set out in full",
+      "target": "trust-note"
+    },
+    {
+      "label": "Standards",
+      "value": "Checked after five supporters sign",
+      "detail": "Active proceedings, unproven statements, asking for a job",
+      "target": "standards"
+    }
+  ],
+  "artworks": [
+    {
+      "src": "/images/petitions-committee-reply-text-not-shown.webp",
+      "width": 1400,
+      "height": 1771,
+      "alt": "Screenshot of an email exchange titled “Flow of gathering initial signatures - no text of petition is included - feature or a bug?”, with a petition link, signature block and staff first name blacked out.",
+      "caption": "Mars Robertson’s emails to the Petitions Committee of 25 and 26 June 2026 and the Petitions Team’s reply of 26 June 2026. A link, a signature block, email addresses and a staff member’s first name are blacked out.",
+      "transcript": "25 June 2026, from Mars Robertson to the Petitions Committee: “Is it by design? Me sending link to petition: [link redacted]. The text is nowhere to be found. Makes me wonder if that is a bug or some clever design? If a bug = reporting it. If clever design = please let me know.” [signature redacted]\n\n26 June 2026, from the Petitions Team, Petitions Committee: “Dear Mars, Thank you for contacting us. The text of your petition is part of the automated email that you send to your sponsors along with the link to sign your petition, so they do have a chance to read it. If you just send the link, then the text will not be there. I hope this is helpful for you. Regards, [name redacted], The Petitions Team, Petitions Committee, House of Commons, Palace of Westminster, London SW1A 0AA.” The message ends with the standard UK Parliament email disclaimer.\n\n26 June 2026, from Mars Robertson: “I see, just sending a link is not enough. Need to copy paste the entire auto-generated snippet. It assumes trust. People I send the petition to in the initial stage must trust me that I did not replace the wording.”",
+      "after_entry": "trust-note"
+    }
+  ],
+  "sections": [
+    {
+      "id": "trust",
+      "title": "A process built on trust",
+      "intro": "In the words of the petition’s creator, Mars Robertson, with the correspondence behind it and the Petitions Team’s reply set beside it.",
+      "entries": [
+        {
+          "id": "trust-note",
+          "kind": "Statement by the petition’s creator",
+          "title": "Mars Robertson: the signing page shows none of the petition’s text",
+          "paragraphs": [
+            {
+              "text": "When you click the sign link directly, the page shows none of the petition’s text. It asks whether you are a British citizen or UK resident, and nothing more. The wording only travels in the automatic email that Parliament sends me as creator, which I am meant to forward. So the people I ask to sign must trust that I did not change the wording. I checked this on 6 December 2026 by opening the link for this petition.",
+              "sources": [
+                {
+                  "id": "pet-sign-page"
+                },
+                {
+                  "id": "pet-help"
+                },
+                {
+                  "id": "pc-correspondence"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "I raised this with the Petitions Committee on 25 June 2026 and asked whether it was a bug or a clever design. Some will call it a design flaw. Others will say it began as a bug and became a feature. I am on the side of it being a “design bug”.",
+              "sources": [
+                {
+                  "id": "pc-correspondence"
+                }
+              ]
+            },
+            {
+              "text": "On 26 June 2026 the Petitions Team replied. This is their answer in full on the point.",
+              "sources": [
+                {
+                  "id": "pc-correspondence"
+                }
+              ]
+            },
+            {
+              "text": "“The text of your petition is part of the automated email that you send to your sponsors along with the link to sign your petition, so they do have a chance to read it. If you just send the link, then the text will not be there.”",
+              "sources": [
+                {
+                  "id": "pc-correspondence"
+                }
+              ],
+              "quote": true,
+              "evidence": "checked"
+            },
+            {
+              "text": "That is a fair account of how the system works. It explains the design. It did not say the design would change, and Parliament’s own help page describes the same arrangement: the creator receives an email with the full petition text and a link for supporters.",
+              "sources": [
+                {
+                  "id": "pc-correspondence"
+                },
+                {
+                  "id": "pet-help"
+                }
+              ]
+            },
+            {
+              "text": "I replied the same day that this means the creator has to copy and paste the whole auto-generated snippet, that the design assumes trust, and that people I send it to at this first stage must trust me that I did not replace the wording. I strongly disagree with the design. I wish the text of the petition were displayed at the moment of signing, so that nobody has to take the creator’s word for it.",
+              "sources": [
+                {
+                  "id": "pc-correspondence"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-wording",
+      "title": "The official wording",
+      "intro": "The petitions themselves, word for word, are on their own pages. This page is about the design and the standards that sit around that wording, not a second official text.",
+      "entries": [
+        {
+          "id": "where-to-read",
+          "title": "Where to read and sign",
+          "kind": "Petition text",
+          "paragraphs": [
+            {
+              "text": "The exact text of petition 789822, “Establish a Special Independent Attorney General for ministerial conflicts”, is on the Special Independent Attorney General page, word for word, copied from Parliament’s submission check and confirmation email. Nothing on this page replaces or reshapes it.",
+              "sources": [
+                {
+                  "id": "pet-text"
+                }
+              ],
+              "links": [
+                {
+                  "text": "the Special Independent Attorney General page",
+                  "url": "/research/special-independent-attorney-general/#petition"
+                }
+              ]
+            },
+            {
+              "text": "The exact text of petition 789876, “Create a statutory body to give binding advance rulings on planned expression”, is on the advance rulings page, set out the same way. The same signing-page design applies there.",
+              "sources": [
+                {
+                  "id": "asr-text"
+                }
+              ],
+              "links": [
+                {
+                  "text": "the advance rulings page",
+                  "url": "/research/advance-speech-rulings/#petition"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "standards",
+      "title": "Petition standards and what may happen next",
+      "intro": "The standards are Parliament’s rules for which petitions it will publish. They are set out here as they stand, without predicting the outcome.",
+      "entries": [
+        {
+          "id": "standards-entry",
+          "kind": "Official rules",
+          "title": "What the standards say",
+          "paragraphs": [
+            {
+              "text": "Parliament says it will reject a petition if, among other things, it ‘refers to a case where there are active legal proceedings’, ‘contains false or unproven statements’, ‘accuses an identifiable person or organisation of wrongdoing, such as committing a crime’, or ‘asks for someone to be given a job, or to lose their job’.",
+              "sources": [
+                {
+                  "id": "pet-standards"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "The petition’s ‘More information’ names Yvette Cooper and Wes Streeting, refers to an article published during a trial and to comments on ‘active legal proceedings that may constitute contempt of court’, and ends with the offer to serve. The Petitions Team will check it against the standards once five supporters have signed. Parliament’s email to Mars Robertson says that if it does not meet them, the team will say why. Parliament’s help page says a petition that does not meet the standards is rejected and cannot collect signatures, and that the creator can start again with a new petition.",
+              "sources": [
+                {
+                  "id": "pet-text"
+                },
+                {
+                  "id": "pet-help"
+                },
+                {
+                  "id": "pet-standards"
+                }
+              ]
+            },
+            {
+              "text": "This page does not know whether the Petitions Committee will ask for changes, publish the petition as it stands or reject it. The Special Independent Attorney General page also covers the same events as case studies, with attribution, Mr Justice Johnson’s ruling and no finding of contempt, because a research page and a parliamentary petition are held to different rules.",
+              "sources": [
+                {
+                  "id": "pet-standards"
+                }
+              ],
+              "links": [
+                {
+                  "text": "The Special Independent Attorney General page",
+                  "url": "/research/special-independent-attorney-general/#case-studies"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "offer-to-serve",
+          "title": "The offer to serve",
+          "kind": "Official rules, applied to the petition text",
+          "paragraphs": [
+            {
+              "text": "Petition 789822 ends with this sentence, written by Mars Robertson: “Petition founder Mars Robertson volunteers to serve, if necessary and desirable.” It is an offer, stated as such. It is not an appointment, and the petition’s request to the UK Government or Parliament is for the office to be created, not for any person to be named to it.",
+              "sources": [
+                {
+                  "id": "pet-text"
+                }
+              ]
+            },
+            {
+              "text": "The petition standards list asking for someone to be given a job as a ground for rejection. Whether that applies to this sentence is for the Petitions Committee.",
+              "sources": [
+                {
+                  "id": "pet-text"
+                },
+                {
+                  "id": "pet-standards"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Limits of this page",
+      "intro": "What has been checked, and what has not.",
+      "entries": [
+        {
+          "id": "limits-note",
+          "title": "What has not been verified",
+          "kind": "Coverage limitation",
+          "paragraphs": [
+            {
+              "text": "Neither petition 789822 nor petition 789876 had been checked against the standards when this page was reviewed. This page does not report a rejection, a request to reword, or a decision to publish. Parliament’s help page says a petition that does not meet the standards is rejected and cannot collect signatures, and that the creator can start again with a new petition. That is the official process, not a prediction.",
+              "sources": [
+                {
+                  "id": "pet-help"
+                },
+                {
+                  "id": "pet-standards"
+                }
+              ]
+            },
+            {
+              "text": "The June 2026 correspondence is about the signing-page design in general. The earlier sponsor link in that exchange is redacted. Mars Robertson checked the same design on the sign link for petition 789822 on 6 December 2026. This page does not discuss character limits; they were not part of the sources reviewed here.",
+              "sources": [
+                {
+                  "id": "pc-correspondence"
+                },
+                {
+                  "id": "pet-sign-page"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "pet-text",
+      "title": "Petition as submitted: “Establish a Special Independent Attorney General for ministerial conflicts”",
+      "publisher": "Mars Robertson (petition creator); UK Parliament Petitions",
+      "type": "Petition text (creator’s submission check and Petitions Team email, 6 December 2026)",
+      "url": "https://petition.parliament.uk/",
+      "checked": "2026-12-06",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "pet-sign-page",
+      "title": "Support Mars Robertson’s petition (sponsor page, petition 789822)",
+      "publisher": "UK Parliament Petitions",
+      "type": "Official sponsor page for the petition",
+      "url": "https://petition.parliament.uk/petitions/789822/sponsors/new?token=WycPbYSwcJFxUQLwXunt",
+      "checked": "2026-12-06",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "pet-help",
+      "title": "Start a petition: how petitions work",
+      "publisher": "UK Parliament Petitions",
+      "type": "Official guidance",
+      "url": "https://petition.parliament.uk/help",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "pet-standards",
+      "title": "Standards for petitions",
+      "publisher": "UK Parliament Petitions",
+      "type": "Official rules",
+      "url": "https://petition.parliament.uk/standards",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "pc-correspondence",
+      "title": "Correspondence with the Petitions Committee, 25–26 June 2026 (redacted screenshot)",
+      "publisher": "Mars Robertson and the Petitions Team, House of Commons",
+      "type": "Author’s correspondence (screenshot, redacted)",
+      "url": "https://independenttribunal.org/images/petitions-committee-reply-text-not-shown.webp",
+      "checked": "2026-12-06",
+      "date": "2026-06-26"
+    },
+    {
+      "id": "asr-text",
+      "title": "Petition 789876 as submitted: “Create a statutory body to give binding advance rulings on planned expression”",
+      "publisher": "Mars Robertson (petition creator); UK Parliament Petitions",
+      "type": "Petition text (Petitions Team confirmation email, 6 December 2026)",
+      "url": "https://petition.parliament.uk/",
+      "checked": "2026-12-06",
+      "date": "2026-12-06"
+    }
+  ],
+  "summary_links": [
+    {
+      "text": "their own pages",
+      "url": "/petitions/"
+    }
+  ]
+}
