@@ -3,7 +3,13 @@
   "category": "legal-study",
   "title": "“*Innocent face*”: McAlpine v Bercow, in praise of a judgment",
   "subtitle": "Seven words on Twitter, a false allegation that a man was a child abuser, and a High Court judgment that explains, better than any textbook, how English law reads between the lines. We praise it, we argue with it, and we remember the man who brought it.",
-  "summary": "On 4 November 2012 Sally Bercow tweeted “Why is Lord McAlpine trending? *Innocent face*” to more than 56,000 followers, two days after BBC Newsnight aired an abuse allegation against an unnamed senior Conservative from the Thatcher years. The allegation was false: the accuser had identified the wrong man. On 24 May 2013 Mr Justice Tugendhat held that the tweet meant McAlpine “was a paedophile who was guilty of sexually abusing boys living in care”. The judgment sets out who the law’s “reasonable reader” is, why a question and a stage direction can carry an accusation, and why the writer’s intention is irrelevant. Bercow settled and apologised in the High Court in October 2013. McAlpine died in January 2014. His name now stands for the rule that a wink is a statement.",
+  "summary": "She wrote: “Why is Lord McAlpine trending? *Innocent face*”. The judge ruled: “It follows that, for these reasons, I find that the Tweet meant, in its natural and ordinary defamatory meaning, that the Claimant was a paedophile who was guilty of sexually abusing boys living in care.” The allegation was false. The fascination is that a question and a stage direction were held to mean that. We start the same conversation on an invented sentence, aimed at no one, on “Your mother was raped by a dog”: the absurdity paradox. That is the manners: rapport, and a shared sense of the framework, before this judgment shows what the same reader did with seven real words. On 4 November 2012 the tweet went to more than 56,000 followers, two days after BBC Newsnight aired an abuse allegation against an unnamed senior Conservative from the Thatcher years. The accuser had identified the wrong man. The judgment sets out who the law’s “reasonable reader” is, and why the writer’s intention is irrelevant. Bercow settled and apologised in the High Court in October 2013. McAlpine died in January 2014. His name now stands for the rule that a wink is a statement.",
+  "summary_links": [
+    {
+      "text": "“Your mother was raped by a dog”: the absurdity paradox",
+      "url": "/research/absurdity-paradox/"
+    }
+  ],
   "scope": "England and Wales · The High Court’s ruling on meaning in McAlpine v Bercow [2013] EWHC 1342 (QB), the events around it, the meaning rules it applies, and what they mean for anyone posting about a real person. The tweet was published before the Defamation Act 2013 came into force, so the serious-harm test did not apply to it. Scotland and Northern Ireland have different law.",
   "status_note": "The judgment was read from the official text on the National Archives on 5 November 2026, and quotations are taken from it, including its spelling. The settlement, the BBC and ITV payments and the £25 scheme come from press reports and encyclopaedia summaries, which are labelled as such. The praise, the criticism, the plain-English answers and the memorial are our views. The 2012 allegation against Lord McAlpine was false; the accuser withdrew it and apologised, and every party accepted he was innocent. Nothing on this page repeats it as true. This is legal research and public education, not legal advice.",
   "jurisdiction": "England and Wales",
@@ -17,6 +23,10 @@
     "meaning"
   ],
   "related": [
+    {
+      "id": "absurdity-paradox",
+      "title": "“Your mother was raped by a dog”: the absurdity paradox"
+    },
     {
       "id": "calling-fraud-a-fraud",
       "title": "Calling fraud a fraud: defamation law for people who mean it"
@@ -54,7 +64,7 @@
     {
       "id": "short-answer",
       "title": "The short answer",
-      "intro": "What was said, what the court decided, and why it still matters.",
+      "intro": "What she wrote, and what the judge ruled. The record follows.",
       "entries": [
         {
           "id": "what-happened",
@@ -62,16 +72,36 @@
           "kind": "High Court judgment",
           "paragraphs": [
             {
-              "text": "The tweet, exactly as the judgment sets it out: “Why is Lord McAlpine trending? *Innocent face*”. Its author, Sally Bercow, was then the wife of the Speaker of the House of Commons and had “over 56,000 followers”. It was published on Sunday 4 November 2012, probably early in the day, as the third of 14 tweets she sent that day.",
+              "text": "“Why is Lord McAlpine trending? *Innocent face*”",
+              "quote": true,
               "sources": [
                 {
                   "id": "mcalpine",
-                  "locator": "paras 3, 10, 19"
+                  "locator": "para 3"
                 }
               ]
             },
             {
-              "text": "Tugendhat J found that “the Tweet meant, in its natural and ordinary defamatory meaning, that the Claimant was a paedophile who was guilty of sexually abusing boys living in care.” That allegation was false. The judge recorded that it “is accepted by the Defendant, and by the complainant, and by the public at large that the Claimant was entirely innocent”, and that Bercow had accepted this “very soon after 4 November”.",
+              "text": "“It follows that, for these reasons, I find that the Tweet meant, in its natural and ordinary defamatory meaning, that the Claimant was a paedophile who was guilty of sexually abusing boys living in care.”",
+              "quote": true,
+              "sources": [
+                {
+                  "id": "mcalpine",
+                  "locator": "para 90"
+                }
+              ]
+            },
+            {
+              "text": "The tweet is set out in those words at paragraph 3. Its author, Sally Bercow, was then the wife of the Speaker of the House of Commons and had “over 56,000 followers”. It was published on Sunday 4 November 2012, probably early in the day, as the third of 14 tweets she sent that day. The ruling is paragraph 90.",
+              "sources": [
+                {
+                  "id": "mcalpine",
+                  "locator": "paras 3, 10, 19, 90"
+                }
+              ]
+            },
+            {
+              "text": "That allegation was false. The judge recorded that it “is accepted by the Defendant, and by the complainant, and by the public at large that the Claimant was entirely innocent”, and that Bercow had accepted this “very soon after 4 November”.",
               "sources": [
                 {
                   "id": "mcalpine",
@@ -99,6 +129,25 @@
           "title": "Why it is worth a page of its own",
           "kind": "Our analysis",
           "paragraphs": [
+            {
+              "text": "We keep a second page so the first conversation does not have to be about a real man. The specimen is “You are so ugly because your mother was raped by a dog”. It is invented, aimed at no one, and absurd on purpose. Starting there is the manners: rapport, and a shared sense of how the law reads words, before this judgment shows what that reader did with seven real words. The page is “Your mother was raped by a dog”: the absurdity paradox.",
+              "sources": [
+                {
+                  "id": "absurdity-paradox",
+                  "locator": "the specimen sentence"
+                },
+                {
+                  "id": "mcalpine",
+                  "locator": "paras 84, 90"
+                }
+              ],
+              "links": [
+                {
+                  "text": "“Your mother was raped by a dog”: the absurdity paradox",
+                  "url": "/research/absurdity-paradox/"
+                }
+              ]
+            },
             {
               "text": "Because it answers, in plain sentences, the question every person with a phone now faces: who decides what my post means? Not you, and not your most hostile reader, but a “hypothetical reasonable reader” who is “not naïve but … not unduly suspicious”. The judgment shows that reader at work on seven words, and shows why a question mark, a stage direction and a show of innocence did not change the answer.",
               "sources": [
@@ -704,6 +753,14 @@
     }
   ],
   "sources": [
+    {
+      "id": "absurdity-paradox",
+      "title": "“Your mother was raped by a dog”: the absurdity paradox",
+      "publisher": "Independent Tribunal",
+      "type": "Legal study on this site",
+      "url": "https://independenttribunal.org/research/absurdity-paradox/",
+      "checked": "2026-12-07"
+    },
     {
       "id": "mcalpine",
       "title": "McAlpine v Bercow [2013] EWHC 1342 (QB)",
