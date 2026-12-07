@@ -26,6 +26,7 @@ test("someone will sue: the headline swap is not a finding, and the dog is not t
   const html = await read(`public/research/${id}/index.html`);
   assert.match(html, /<h1>Someone will sue<\/h1>/);
   assert.match(html, /id="the-swap"/);
+  assert.match(html, /src="https:\/\/platform\.twitter\.com\/embed\/Tweet\.html\?dnt=true&amp;id=2098161212257116204"/);
   assert.match(html, /id="not-an-answer"/);
   assert.match(html, /id="not-the-specimen"/);
   assert.match(html, /profile-reader-notice/);

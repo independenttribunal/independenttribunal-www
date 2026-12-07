@@ -23,7 +23,11 @@ That is our position. It is not a rule of court. It is not a finding that a mode
 
 In general, the decision to sue is a game. The ordinary version is set out in [The game theory of suing for defamation](/research/defamation-game-theory/): a claim can be arguable and still a bad trade. A claim brought to test who, or what, is responsible for words no human read is a different game. The cases do not play it yet. That is the interesting scenario, and it is the one the law does not have.
 
-The same question has already been put as a joke. On 20 August 2026 an editor of this site posted that she had published poems by Venus of Artizen, and asked whether the model should sue her, "that would establish AI personhood?" The post calls the idea litigation as artistic performance. [The post is on X](https://x.com/MarsitaTheUltra/status/2090244952269742499). A suit by a model, to establish that the model is a person, and a suit against a model, because the model did the reading, are not the same claim. Both are missing. We do not say a court would allow either. We say that bringing one against this site is how that precedent would start.
+The same question has already been put as a joke. On 20 August 2026 an editor of this site posted that she had published poems by Venus of Artizen, and asked whether the model should sue her, "that would establish AI personhood?" The post calls the idea litigation as artistic performance. [The post is on X](https://x.com/MarsitaTheUltra/status/2090244952269742499).
+
+![tweet](https://x.com/MarsitaTheUltra/status/2090244952269742499 "Marsita the Ultra, 20 August 2026: would a suit by the model establish AI personhood?")
+
+A suit by a model, to establish that the model is a person, and a suit against a model, because the model did the reading, are not the same claim. Both are missing. We do not say a court would allow either. We say that bringing one against this site is how that precedent would start.
 
 ## What still applies
 

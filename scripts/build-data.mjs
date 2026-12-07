@@ -22,6 +22,7 @@ import { loadProfiles, publishProfiles, profileText, profilePath } from "./profi
 import { loadCategories, validateCategory, publishCategory, categoryText } from "./categories.mjs";
 import { loadCommentary, publishCommentary, commentaryText } from "./commentary.mjs";
 import { renderSiteHeader, renderSiteFooter } from "../shared/site-shell.mjs";
+import { tweetEmbedHtml, tweetStatusId } from "../shared/tweet-embed.mjs";
 import { loadPalestineAction, publishPalestineAction, palestineActionTile } from "./palestine-action.mjs";
 import { loadNewSystem, newSystemPage, newSystemPath } from "./new-system.mjs";
 import { loadForensics, publishForensics, forensicTile, forensicText, forensicPath } from "./forensics.mjs";
@@ -68,6 +69,12 @@ function markdown(md) {
     const line = raw.trimEnd();
     let m;
     if (!line.trim()) { flushPara(); flushList(); continue; }
+    if ((m = line.match(/^!\[tweet\]\((https:\/\/x\.com\/[A-Za-z0-9_]+\/status\/\d+) "([^"]+)"\)$/))) {
+      flushPara(); flushList();
+      if (!tweetStatusId(m[1])) fail("policies", `tweet embed URL is not a status URL: ${m[1]}`);
+      out.push(tweetEmbedHtml({ url: m[1], title: m[2] }, escapeHtml));
+      continue;
+    }
     if ((m = line.match(/^(#{2,4})\s+(.*)$/))) {
       flushPara(); flushList();
       const level = m[1].length;
@@ -532,6 +539,9 @@ ${ogImageType(image) ? `<meta property="og:image:type" content="${ogImageType(im
   .source-quote { margin: 1.4rem 0; padding: .1rem 0 .1rem 1.2rem; border-left: 3px solid var(--it-accent); }
   .source-quote p { margin: 0 0 .45rem; font-size: 1.1rem; line-height: 1.55; color: var(--it-ink); }
   .source-quote cite { display: block; font: 400 12px/1.5 var(--it-mono); font-style: normal; color: var(--it-muted); }
+  .tweet-embed { margin: 1.25rem 0; max-width: min(550px, 100%); }
+  .tweet-embed iframe { display: block; width: 100%; height: 32rem; border: 1px solid var(--it-line); background: var(--it-paper); }
+  .tweet-embed figcaption { margin: .65rem 0 0; color: var(--it-muted); font: 12px/1.6 var(--it-sans); }
   .table-wrap { overflow-x: auto; margin: 1rem 0 1.6rem; border-top: 2px solid var(--it-ink); }
   .nuance-table { width: 100%; border-collapse: collapse; font-size: .92rem; line-height: 1.5; }
   .nuance-table th, .nuance-table td { border-bottom: 1px solid var(--it-line); padding: .6rem .7rem .6rem 0; text-align: left; vertical-align: top; }

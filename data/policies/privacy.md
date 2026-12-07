@@ -1,7 +1,7 @@
 ---
 title: Privacy policy
 summary: What happens to your data when you visit, and how we handle personal data about people in our records.
-updated: 2026-11-05
+updated: 2026-12-07
 order: 4
 ---
 
@@ -19,6 +19,8 @@ Some services we rely on necessarily process technical data when you visit:
 - **Cloudflare** provides our DNS (the system that turns our domain name into a server address). See [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/).
 
 We do not receive or store these logs ourselves.
+
+A page that embeds a post from X loads that post from `platform.twitter.com` inside a frame, with the do-not-track flag set. X may process your IP address and set its own cookies inside that frame. We do not receive that data, and we do not add X's script to the page.
 
 ## The bark gate
 

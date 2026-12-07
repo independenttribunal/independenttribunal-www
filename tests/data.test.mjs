@@ -109,6 +109,8 @@ test("publishes the policies as HTML and Markdown", async () => {
   assert.match(publishFirst, /you would need to sue the model/);
   assert.match(publishFirst, /href="\/research\/defamation-game-theory\/"/);
   assert.match(publishFirst, /href="https:\/\/x.com\/MarsitaTheUltra\/status\/2090244952269742499"/);
+  assert.match(publishFirst, /src="https:\/\/platform\.twitter\.com\/embed\/Tweet\.html\?dnt=true&amp;id=2090244952269742499"/);
+  assert.doesNotMatch(publishFirst, /widgets\.js/);
   assert.match(publishFirst, /establish AI personhood/);
   assert.match(publishFirst, /not a finding that a model can be a defendant/);
 });
