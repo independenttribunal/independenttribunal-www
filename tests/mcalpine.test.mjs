@@ -14,6 +14,10 @@ test("McAlpine v Bercow: quotes the judgment exactly and keeps findings, reports
   assert.ok(text("what-happened").includes("“Why is Lord McAlpine trending? *Innocent face*”"));
   assert.ok(text("what-happened").includes("It follows that, for these reasons, I find that the Tweet meant, in its natural and ordinary defamatory meaning, that the Claimant was a paedophile who was guilty of sexually abusing boys living in care."));
   assert.ok(p.summary.startsWith("She wrote: “Why is Lord McAlpine trending? *Innocent face*”"));
+  assert.doesNotMatch(p.subtitle, /We praise it/);
+  assert.match(text("mars-robertson"), /most shocking court judgment I've ever seen/);
+  assert.doesNotMatch(text("mars-robertson"), /enlightment|englingtened|englightment|I've ever saw/);
+  assert.match(text("not-this-judgment"), /not written by Mr Justice Tugendhat/);
   assert.match(text("why-it-matters"), /invented, aimed at no one/);
   assert.match(text("what-happened"), /entirely innocent/);
   assert.match(text("the-reader"), /The intention of the publisher is irrelevant/);

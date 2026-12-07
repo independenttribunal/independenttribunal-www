@@ -2,7 +2,7 @@
   "id": "mcalpine-v-bercow",
   "category": "legal-study",
   "title": "“*Innocent face*”: McAlpine v Bercow, in praise of a judgment",
-  "subtitle": "Seven words on Twitter, a false allegation that a man was a child abuser, and a High Court judgment that explains, better than any textbook, how English law reads between the lines. We praise it, we argue with it, and we remember the man who brought it.",
+  "subtitle": "Seven words on Twitter, a false allegation that a man was a child abuser, and a High Court judgment that explains, better than any textbook, how English law reads between the lines.",
   "summary": "She wrote: “Why is Lord McAlpine trending? *Innocent face*”. The judge ruled: “It follows that, for these reasons, I find that the Tweet meant, in its natural and ordinary defamatory meaning, that the Claimant was a paedophile who was guilty of sexually abusing boys living in care.” The allegation was false. The fascination is that a question and a stage direction were held to mean that. We start the same conversation on an invented sentence, aimed at no one, on “Your mother was raped by a dog”: the absurdity paradox. That is the manners: rapport, and a shared sense of the framework, before this judgment shows what the same reader did with seven real words. On 4 November 2012 the tweet went to more than 56,000 followers, two days after BBC Newsnight aired an abuse allegation against an unnamed senior Conservative from the Thatcher years. The accuser had identified the wrong man. The judgment sets out who the law’s “reasonable reader” is, and why the writer’s intention is irrelevant. Bercow settled and apologised in the High Court in October 2013. McAlpine died in January 2014. His name now stands for the rule that a wink is a statement.",
   "summary_links": [
     {
@@ -119,6 +119,45 @@
                 {
                   "id": "pg-settlement",
                   "locator": "report"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mars-robertson",
+          "title": "Mars Robertson, in his own words",
+          "kind": "The author's own words",
+          "paragraphs": [
+            {
+              "text": "It's the most shocking court judgment I've ever seen. The “reasonably enlightened, but not perfectionist” description made me reflect on levels of enlightenment, including reasonably enlightened, and on how perfectionism is related to enlightenment, and how perfectionism is detached from perfection.",
+              "quote": true,
+              "sources": [
+                {
+                  "id": "author",
+                  "locator": "7 December 2026"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "not-this-judgment",
+          "title": "That description is not in this judgment",
+          "kind": "House of Lords judgment",
+          "paragraphs": [
+            {
+              "text": "The words he is reacting to were not written by Mr Justice Tugendhat. Lord Bingham used them in DPP v Collins for a different question, whether a message is grossly offensive: “reasonably enlightened, but not perfectionist, contemporary standards.”",
+              "sources": [
+                {
+                  "id": "collins",
+                  "locator": "para 9"
+                }
+              ],
+              "links": [
+                {
+                  "text": "DPP v Collins",
+                  "url": "https://publications.parliament.uk/pa/ld200506/ldjudgmt/jd060719/collin-1.htm"
                 }
               ]
             }
@@ -753,6 +792,24 @@
     }
   ],
   "sources": [
+    {
+      "id": "author",
+      "title": "Mars Robertson, in his own words (7 December 2026)",
+      "publisher": "Independent Tribunal",
+      "type": "Author’s own words, first published here",
+      "url": "https://independenttribunal.org/research/mcalpine-v-bercow/",
+      "date": "2026-12-07",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "collins",
+      "title": "DPP v Collins [2006] UKHL 40",
+      "publisher": "House of Lords",
+      "type": "Judgment (House of Lords)",
+      "url": "https://publications.parliament.uk/pa/ld200506/ldjudgmt/jd060719/collin-1.htm",
+      "date": "2006-07-19",
+      "checked": "2026-11-11"
+    },
     {
       "id": "absurdity-paradox",
       "title": "“Your mother was raped by a dog”: the absurdity paradox",
