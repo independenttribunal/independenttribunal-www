@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readdir, readFile } from "node:fs/promises";
 import test from "node:test";
-import { validateProfile } from "../scripts/profiles.mjs";
+import { profilePath, validateProfile } from "../scripts/profiles.mjs";
 
 const read = (path) => readFile(new URL(`../${path}`, import.meta.url), "utf8");
 const json = async (path) => JSON.parse(await read(path));
@@ -49,7 +49,7 @@ test("every legal study has the shared satire footer; people profiles do not", a
   let people = 0;
   for (const file of files) {
     const p = await json(`data/profiles/${file}`);
-    const html = await read(`public/research/${p.id}/index.html`);
+    const html = await read(`public${profilePath(p)}index.html`);
     const hasFooter = html.includes('id="satire-clause"') && html.includes("Satire clause");
     if (p.category === "legal-study") {
       studies += 1;

@@ -37,6 +37,10 @@
     {
       "id": "special-independent-attorney-general",
       "title": "A Special Independent Attorney General: a petition on ministerial conflicts"
+    },
+    {
+      "id": "petition-wording",
+      "title": "The wording of the petitions"
     }
   ],
   "featured_source": "collins",
@@ -627,10 +631,16 @@
           "title": "Here is the exact text. Please sign.",
           "paragraphs": [
             {
-              "text": "The exact text of the petition is in the box at the top of this page, word for word, copied from Parliament’s confirmation email. The signing page itself does not show it, so please read it here first.",
+              "text": "The exact text of the petition is in the box at the top of this page, word for word, copied from Parliament’s confirmation email. The signing page itself does not show it, so please read it here first. The wording of the petitions page explains that design and the petition standards.",
               "sources": [
                 {
                   "id": "pet-text"
+                }
+              ],
+              "links": [
+                {
+                  "text": "The wording of the petitions page",
+                  "url": "/petitions/wording/"
                 }
               ]
             },

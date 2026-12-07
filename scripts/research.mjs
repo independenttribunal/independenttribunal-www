@@ -1,3 +1,4 @@
+import { profilePath } from "./profiles.mjs";
 import { readFile, readdir } from "node:fs/promises";
 import { join } from "node:path";
 
@@ -58,12 +59,12 @@ export const researchText = (html) => html
   .replace(/[ \t]+/g, " ").trim();
 
 export async function publishResearch({ records, profiles = [], commentary = [], categories = [], put, page, escapeHtml: e, site }) {
-  const studies = profiles.filter((p) => p.category === "legal-study");
+  const studies = profiles.filter((p) => p.category === "legal-study" && !p.path);
   const archivedStudies = studies.filter((p) => p.archived);
   const liveStudies = studies.filter((p) => !p.archived);
   const openJustice = liveStudies.filter((p) => p.tags.includes("open-justice"));
   const otherStudies = liveStudies.filter((p) => !p.tags.includes("open-justice"));
-  profiles = profiles.filter((p) => p.category !== "legal-study");
+  profiles = profiles.filter((p) => p.category !== "legal-study" && !p.path);
   const studyList = (items) => items.map((p) => `<li><span class="kicker">Legal study · ${e(p.jurisdiction)}</span><h3><a href="/research/${p.id}/">${e(p.title)} →</a></h3><p>${e(p.summary)}</p><span class="meta">Sources reviewed ${e(p.checked)}</span></li>`).join("");
   const updatesHtml = (r) => (r.updates ?? []).map((u) => `<section class="research-update" id="${u.id}" aria-labelledby="${u.id}-title"><p class="kicker">Case update · <time datetime="${u.date}">${e(u.date_label)}</time></p><h2 id="${u.id}-title">${e(u.title)}</h2><p><strong>${e(u.summary)}</strong></p>${u.paragraphs.map((p) => `<p>${e(p)}</p>`).join("")}<ul>${u.sources.map((s) => `<li><a href="${e(s.url)}">${e(s.title)}</a><br><span class="attributed">${e(s.publisher)}</span></li>`).join("")}</ul><p class="meta">Ruling checked ${e(u.checked)} · original dossier retained below</p></section>`).join("");
   const relatedUpdatesHtml = (r) => (r.related_updates ?? []).map((id) => {
