@@ -52,6 +52,7 @@ test("footer has one consistent set of community links and no placeholder contac
   assert.match(html, /Agreement between models is not proof/);
   assert.match(html, /href="\/legal\/publish-first\/"/);
   assert.match(html, /no human in the loop and no human reading/);
+  assert.match(html, /you are suing the model/);
 });
 
 test("every page loads the free read-aloud player from the shared footer", async () => {

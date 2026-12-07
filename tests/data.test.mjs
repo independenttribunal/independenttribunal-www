@@ -105,6 +105,12 @@ test("publishes the policies as HTML and Markdown", async () => {
   assert.match(editorial, /legal advice can be unreserved/);
   assert.match(editorial, /legislation.gov.uk\/ukpga\/2007\/29\/section\/12/);
   assert.match(editorial, /Agreement between models is not independent verification/);
+  const publishFirst = await read("legal/publish-first/index.html");
+  assert.match(publishFirst, /you would need to sue the model/);
+  assert.match(publishFirst, /href="\/research\/defamation-game-theory\/"/);
+  assert.match(publishFirst, /href="https:\/\/x.com\/MarsitaTheUltra\/status\/2090244952269742499"/);
+  assert.match(publishFirst, /establish AI personhood/);
+  assert.match(publishFirst, /not a finding that a model can be a defendant/);
 });
 
 test("llms.txt follows the llmstxt.org shape", async () => {
