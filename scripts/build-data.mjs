@@ -559,7 +559,7 @@ for (const p of policies) {
   }));
 }
 await put("legal/index.html", legalPage({
-  title: "Legal", description: "Independent Tribunal's editorial, moderation, terrorism and privacy policies.", path: "/legal/",
+  title: "Legal", description: "Independent Tribunal's editorial, publish-first, moderation, terrorism and privacy policies.", path: "/legal/",
   body: `<div class="kicker">Independent Tribunal</div>
 <h1>Legal</h1>
 <p class="lede">How we analyse evidence from first principles, reference our claims, and make our reasoning open to scrutiny.</p>

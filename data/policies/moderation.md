@@ -1,15 +1,15 @@
 ---
 title: Moderation policy
-summary: How content gets onto this site, what we remove, and how to report a problem.
-updated: 2026-10-14
+summary: How content gets onto this site, what we remove, and how to report a problem. Publication is often publish-first, with no human reading.
+updated: 2026-12-07
 order: 3
 ---
 
 ## How content gets here
 
-The site does not currently accept user posts or comments. Everything published here is written or reviewed by the editors before it goes live, and every change is recorded in our public source repository.
+The site does not currently accept user posts or comments. We build in public, and the method is publish first, as set out in the [publish-first disclaimer](publish-first.md). Often a page goes live with no human in the loop and no human reading. Most of the time the default constraints of the frontier AI models are what is in play, and we treat that as a sufficient level of legal protection for putting the page up. Every change is recorded in the public source repository.
 
-Suggestions, sources and corrections reach us through GitHub issues and Telegram. We review them before anything is added. Suggesting something does not mean we will publish it.
+Suggestions, sources and corrections reach us through GitHub issues and Telegram. Suggesting something does not mean we will publish it.
 
 When Independent Tribunal launches features that accept submissions from the public, this policy will be expanded before they open.
 

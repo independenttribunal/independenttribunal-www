@@ -92,7 +92,7 @@ test("editorial titles use consistent sentence case across tiles, pages and expo
 });
 
 test("publishes the policies as HTML and Markdown", async () => {
-  for (const slug of ["editorial-standards", "terrorism-and-proscribed-organisations", "moderation", "privacy"]) {
+  for (const slug of ["editorial-standards", "terrorism-and-proscribed-organisations", "moderation", "privacy", "publish-first"]) {
     const html = await read(`legal/${slug}/index.html`);
     assert.match(html, /analyses evidence, law and public records from first principles/);
     assert.doesNotMatch(html, /Independent Tribunal is not a court|A private contact address is being set up/);

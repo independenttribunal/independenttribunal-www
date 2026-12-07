@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { readFile } from "node:fs/promises";
+import { readFile, readdir } from "node:fs/promises";
 import test from "node:test";
 import { validateCommentary } from "../scripts/commentary.mjs";
 
@@ -67,7 +67,7 @@ test("commentary is discoverable without becoming a profile or historical dossie
   assert.equal((await json("public/data/index.json")).datasets.find((d) => d.id === "commentary").count, 1);
   assert.equal((await json("public/data/research.json")).research.length, 6);
   const profiles = (await json("public/data/profiles.json")).profiles;
-  assert.equal(profiles.length, 64);
+  assert.equal(profiles.length, (await readdir(new URL("../data/profiles/", import.meta.url))).filter((file) => file.endsWith(".json")).length);
   assert.ok(!profiles.some((profile) => profile.id === p.id));
 });
 

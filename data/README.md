@@ -43,6 +43,10 @@ Kinds: `statute`, `sentence`, `event`, `pushback`, `ruling`.
 
 ## House rules
 
+### Publish first
+
+The site builds in public. `policies/publish-first.md` is the disclaimer, and the shared footer carries the short form. Often there is no human in the loop and no human reading before a page goes live. Most of the time the default constraints of the frontier AI models are what is in play, and the project treats that as a sufficient level of legal protection for publication. Do not rewrite the moderation policy or the editorial standards so that they claim a person reviews every page before it is published. A model’s constraints are not a court, and a disclaimer does not change what a page means. An allegation is still not a finding.
+
 ### Commentary and research questions
 
 `commentary/mental-health-uk.json` adapts the author's September 2026 first-principles note, with its evidence frame, ten dated scale figures, alternative explanations and explicit unknowns preserved. The cited releases were checked on 17 October 2026; this is not a latest-release dashboard. `scripts/commentary.mjs` validates citations and renders the article separately from profiles and historical dossiers. Exports retain the source-number map and null values (unknown, not zero).
@@ -54,6 +58,14 @@ The supplied artwork in `public/images/mental-health-uk/` is reproduced unchange
 The same sourced-page format supports `category: "legal-study"` for super-injunctions, anonymity orders (PPT) and jigsaw identification (Craig Murray). These have distinct legal-study tiles and a research-library section, but remain in the profiles JSON dataset. `related` connects maintained pages; `featured_source` highlights the Guardian report. Citations are numbered by first use and external source links open in new tabs. Keep PPT anonymous; do not reproduce identifying clues from the Murray publications. The 2022 appeal expressly rejects a strict-liability description. Analysis is labelled separately from court findings; the PPT merits are not decided in the cited October anonymity judgment.
 
 Profiles are separate from the six historical imports and from any judges database. `scripts/profiles.mjs` validates their source ids, dates and anchors, then renders escaped plain text with citations. Only research-method and coverage-limit paragraphs may omit sources. Each factual paragraph references the source register, optionally with a paragraph/page locator. Public JSON resolves sources inline and the full-text export preserves attribution and limitations. Do not describe a profile as a full criminal record, conflate a party with a contextual mention, or infer present custody from sentence length. Distinguish judgments, sentencing remarks, reporting, campaign accounts and self-description. The Roger Hallam profile also records corrections to the supplied notes rather than copying co-defendants’ records onto his.
+
+### Someone will sue
+
+`profiles/someone-will-sue.json` records a headline that stated an allegation and a later headline, on the same address, that stated a threat to sue. Keep the factual denial (the call did or did not happen) separate from the announcement of proceedings. Do not treat “someone will sue” as proof the report is false, or as the crime of complicity in genocide. The dog in the absurdity specimen is not an account in the Kristof column. Do not add the unread part of that column as if it had been read.
+
+### Press and complicity in genocide
+
+`profiles/press-and-genocide.json` is the register at `/research/press-and-genocide/`. An entry is a charge, a plea or a judgment that has been read. Hatred, a false report, or a moral accusation of “complicity” is not an entry. Keep acquittals in the table. Do not add a living journalist’s name until there is a primary court record. England and Wales reaches this ground through the International Criminal Court Act 2001 and the Serious Crime Act 2007, not through a section titled “direct and public incitement”.
 
 ### Speech offences
 

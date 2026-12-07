@@ -1,0 +1,481 @@
+{
+  "id": "press-and-genocide",
+  "category": "legal-study",
+  "title": "Press and complicity in genocide",
+  "subtitle": "A register of when press speech is a crime, and when being wrong is not",
+  "summary": "Freedom of expression protects press that is wrong, partisan or offensive. It does not protect direct and public incitement to genocide, or encouraging or assisting genocide. This page sets out that line in the Genocide Convention, the Rome Statute and the International Criminal Court Act 2001, and keeps a register of the press cases in which a court has applied it. Convictions and acquittals are both recorded. No living journalist is entered unless a court has charged or decided the case.",
+  "reader_notice": "This is a register of court decisions and of the statutory tests. It is not a finding that any living journalist, editor or outlet has committed genocide or complicity in genocide. A moral or political accusation is not an entry.",
+  "scope": "The international crime of direct and public incitement to commit genocide, complicity in genocide, and the England and Wales offences in the International Criminal Court Act 2001 as read with the Serious Crime Act 2007. The register is limited to decided press and broadcast cases checked for this page: the International Military Tribunal and the International Criminal Tribunal for Rwanda. Scotland has its own statute and is not covered. This is legal research, not legal advice, and not a charge.",
+  "status_note": "Statutes were read on legislation.gov.uk on 6 December 2026. The Streicher and Fritzsche passages are from the Avalon Project transcripts of the International Military Tribunal judgment of 1 October 1946. The Media Case appeal outcomes are taken from the United Nations press release of 28 November 2007 and from the Appeals Chamber judgment, ICTR-99-52-A. The Ruggiu outcome is taken from the United Nations press release of 1 June 2000. Handyside and Jersild are the European Court of Human Rights judgments on HUDOC. Commentary is labelled as commentary.",
+  "jurisdiction": "International criminal law, with the England and Wales offences stated separately",
+  "checked": "2026-12-06",
+  "tags": [
+    "genocide",
+    "press",
+    "freedom-of-expression",
+    "incitement",
+    "international-criminal-law",
+    "uk"
+  ],
+  "featured_source": "genocide-convention",
+  "related": [
+    {
+      "id": "someone-will-sue",
+      "title": "Someone will sue"
+    },
+    {
+      "id": "speech-offences",
+      "title": "Speech offences"
+    },
+    {
+      "id": "reporting-limits",
+      "title": "What we can say, and what we can’t"
+    },
+    {
+      "id": "grossly-offensive",
+      "title": "Grossly offensive"
+    },
+    {
+      "id": "calling-fraud-a-fraud",
+      "title": "Calling fraud a fraud"
+    },
+    {
+      "id": "who-is-watching-the-watchdogs",
+      "title": "Who is watching the watchdogs?"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "The line",
+      "value": "A direct appeal",
+      "detail": "Hate, or a false story, is not the crime. A direct public appeal to commit a genocidal act can be.",
+      "target": "the-line"
+    },
+    {
+      "label": "In England and Wales",
+      "value": "Encourage or assist",
+      "detail": "The 2001 Act, read with the Serious Crime Act 2007. The genocide need not have followed.",
+      "target": "england-and-wales"
+    },
+    {
+      "label": "The register",
+      "value": "Convictions and acquittals",
+      "detail": "Streicher convicted. Fritzsche acquitted. RTLM and Kangura decided on the broadcasts, not the brand.",
+      "target": "the-register"
+    }
+  ],
+  "sections": [
+    {
+      "id": "the-line",
+      "title": "Where freedom of speech stops",
+      "intro": "The freedom and the crime are both real. Collapsing them is the mistake this register exists to avoid.",
+      "entries": [
+        {
+          "id": "protected-press",
+          "title": "Wrong, shocking and still protected",
+          "kind": "Judgment · European Court of Human Rights",
+          "paragraphs": [
+            {
+              "text": "Article 10 of the European Convention on Human Rights protects expression that offends, shocks or disturbs the state or any sector of the population. That is the starting point in Handyside v United Kingdom. A newspaper can be false, cruel or partisan and still be inside the freedom. Defamation in England and Wales is a civil claim, not this crime.",
+              "quote": false,
+              "evidence": "found",
+              "sources": [
+                {
+                  "id": "handyside",
+                  "locator": "para 49"
+                }
+              ]
+            },
+            {
+              "text": "Reporting someone else’s criminal speech is not, by itself, joining in it. In Jersild v Denmark the Grand Chamber held that a journalist’s conviction for aiding and abetting the dissemination of racist remarks, made by the people he had interviewed for a news programme, violated Article 10. The remarks were theirs. The programme examined them.",
+              "evidence": "found",
+              "sources": [
+                {
+                  "id": "jersild",
+                  "locator": "Grand Chamber, 23 September 1994"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "the-crime",
+          "title": "What the Genocide Convention actually punishes",
+          "kind": "Treaty",
+          "paragraphs": [
+            {
+              "text": "Article II of the Genocide Convention defines genocide as one of five acts, committed with intent to destroy, in whole or in part, a national, ethnical, racial or religious group, as such. The acts are killing members of the group, causing serious bodily or mental harm, deliberately inflicting conditions of life calculated to bring about the group’s physical destruction, imposing measures intended to prevent births, and forcibly transferring children.",
+              "evidence": "checked",
+              "sources": [
+                {
+                  "id": "genocide-convention",
+                  "locator": "Article II"
+                }
+              ]
+            },
+            {
+              "text": "Article III then lists five punishable acts: genocide itself, conspiracy to commit genocide, direct and public incitement to commit genocide, attempt, and complicity in genocide. Direct and public incitement is its own punishable act. Complicity is a different one. Neither word means “published something false about an atrocity”.",
+              "evidence": "checked",
+              "sources": [
+                {
+                  "id": "genocide-convention",
+                  "locator": "Article III"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "direct-not-hatred",
+          "title": "Hatred is not the crime. A direct appeal is.",
+          "kind": "Judgment · ICTR Appeals Chamber",
+          "date": "2007-11-28",
+          "paragraphs": [
+            {
+              "text": "The Appeals Chamber considers that there is a difference between hate speech in general (or inciting discrimination or violence) and direct and public incitement to commit genocide. Direct incitement to commit genocide assumes that the speech is a direct appeal to commit an act referred to in Article 2(2) of the Statute; it has to be more than a mere vague or indirect suggestion. In most cases, direct and public incitement to commit genocide can be preceded or accompanied by hate speech, but only direct and public incitement to commit genocide is prohibited under Article 2(3)(c) of the Statute.",
+              "quote": true,
+              "evidence": "found",
+              "sources": [
+                {
+                  "id": "nahimana-appeal",
+                  "locator": "para 692"
+                }
+              ]
+            },
+            {
+              "text": "The same judgment records that Article 25(3)(e) of the Rome Statute makes a person responsible for direct and public incitement to commit genocide, and that this provision does not require the genocide to have been committed or attempted. Incitement of this kind is complete when the direct public appeal is made. Complicity, and aiding and abetting, are different: they are ways of joining a genocide that is committed or attempted.",
+              "evidence": "found",
+              "sources": [
+                {
+                  "id": "nahimana-appeal",
+                  "locator": "footnote 1615, discussing Article 25(3)(e)"
+                },
+                {
+                  "id": "rome-statute",
+                  "locator": "Article 25(3)(c) and (e)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "england-and-wales",
+      "title": "England and Wales",
+      "intro": "Domestic law does not use the Convention’s heading “direct and public incitement” as the name of a section. It reaches the same ground by a different route, and the route has conditions.",
+      "entries": [
+        {
+          "id": "icc-act",
+          "title": "Genocide, and conduct ancillary to it",
+          "kind": "Legislation · England and Wales",
+          "paragraphs": [
+            {
+              "text": "Section 50 of the International Criminal Court Act 2001 defines genocide as an act of genocide as defined in Article 6 of the Rome Statute. Article 6 repeats Article II of the Genocide Convention. Section 51 makes it an offence against the law of England and Wales to commit genocide, a crime against humanity or a war crime. The section applies to acts in England or Wales, and to acts outside the United Kingdom by a United Kingdom national, a United Kingdom resident or a person subject to UK service jurisdiction.",
+              "evidence": "checked",
+              "sources": [
+                {
+                  "id": "icc-act-2001",
+                  "locator": "sections 50 and 51"
+                }
+              ]
+            },
+            {
+              "text": "Section 52 makes it an offence to engage, in England or Wales, in conduct ancillary to genocide that is committed or intended to be committed outside England and Wales. The government’s explanatory notes give the example: it is an offence to incite, in England and Wales, the commission of genocide overseas, even if the perpetrators have no connection with the United Kingdom. The same section also covers ancillary conduct abroad by a United Kingdom national, a United Kingdom resident or a person subject to UK service jurisdiction.",
+              "evidence": "checked",
+              "sources": [
+                {
+                  "id": "icc-act-2001",
+                  "locator": "section 52"
+                },
+                {
+                  "id": "icc-act-notes",
+                  "locator": "note 93"
+                }
+              ]
+            },
+            {
+              "text": "Section 55 lists the ancillary offences. They include aiding, abetting, counselling or procuring, which for this purpose is conduct punishable under section 8 of the Accessories and Abettors Act 1861, and they include inciting a person to commit an offence. On 1 October 2008 the Serious Crime Act 2007 abolished the common-law offence of incitement. Section 63 of that Act says that a reference in the provisions listed in Schedule 6, which include section 55(1)(b), to the abolished offence has effect as a reference to an offence under Part 2 of the 2007 Act. Part 2 is encouraging or assisting crime.",
+              "evidence": "checked",
+              "sources": [
+                {
+                  "id": "icc-act-2001",
+                  "locator": "section 55"
+                },
+                {
+                  "id": "serious-crime-act",
+                  "locator": "sections 59 and 63; Schedule 6, paragraph 42"
+                }
+              ]
+            },
+            {
+              "text": "Under section 44 of the Serious Crime Act 2007, a person commits an offence if he does an act capable of encouraging or assisting the commission of an offence, and he intends to encourage or assist its commission. Section 49 provides that a person may commit an offence under that Part whether or not any offence capable of being encouraged or assisted by his act is committed. Speech in England and Wales can therefore be criminal as encouragement of genocide even if the genocide does not follow. The prosecution still has to prove the act and the intention in those sections. Calling the coverage wicked is not that proof.",
+              "evidence": "checked",
+              "sources": [
+                {
+                  "id": "serious-crime-act",
+                  "locator": "sections 44 and 49"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "not-yet-entered",
+          "title": "No England and Wales press conviction is on this register",
+          "kind": "Coverage limitation",
+          "paragraphs": [
+            {
+              "text": "This review has not identified a conviction, in England and Wales, of a journalist or editor for genocide, for complicity in genocide, or for encouraging or assisting genocide. Until there is a charge or a judgment, a named living journalist is not an entry. The international cases below are entries because courts decided them.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-register",
+      "title": "The register",
+      "intro": "Press and broadcast defendants only. Each row is a decision, not a reputation. Acquittals stay in the table.",
+      "entries": [
+        {
+          "id": "register-table",
+          "title": "Decided press cases",
+          "kind": "Register · court outcomes",
+          "table": {
+            "caption": "Press and broadcast cases decided by the International Military Tribunal and the International Criminal Tribunal for Rwanda",
+            "columns": [
+              "Person",
+              "Medium",
+              "What the court decided"
+            ],
+            "rows": [
+              [
+                "Julius Streicher",
+                "Der Stürmer",
+                "Guilty, on 1 October 1946, of persecution as a crime against humanity, for incitement to murder and extermination. Not guilty of conspiracy. Genocide was not the count."
+              ],
+              [
+                "Hans Fritzsche",
+                "German radio",
+                "Not guilty, on 1 October 1946. The Tribunal was not prepared to hold that his broadcasts were intended to incite atrocities. His aim, it held, was to arouse support for Hitler and the war."
+              ],
+              [
+                "Georges Ruggiu",
+                "RTLM radio",
+                "Guilty, on his plea, on 1 June 2000, of direct and public incitement to commit genocide and of persecution as a crime against humanity. Twelve years on each count, concurrent."
+              ],
+              [
+                "Ferdinand Nahimana",
+                "RTLM radio",
+                "Appeal, 28 November 2007: liable for direct and public incitement and persecution, as a superior, for failing to prevent and punish broadcasts after 6 April 1994 that directly incited genocide. Other convictions quashed. Life reduced to 30 years."
+              ],
+              [
+                "Hassan Ngeze",
+                "Kangura newspaper",
+                "Appeal, 28 November 2007: convictions affirmed for direct and public incitement through Kangura publications in 1994, and for aiding and encouraging genocide in Gisenyi. Other convictions reversed. Sentenced to 35 years."
+              ],
+              [
+                "Jean-Bosco Barayagwiza",
+                "RTLM radio",
+                "Appeal, 28 November 2007: convictions upheld in part for his role at RTLM, and the sentence reduced to 32 years. Separate findings about the CDR party, roadblocks and weapons are not press findings."
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "Streicher published Der Stürmer from 1923 to 1945 and was its editor until 1933. The International Military Tribunal quoted a leading article of May 1939 calling for the Jews in Russia to be killed and “exterminated root and branch”, and found twenty-six further articles, between August 1941 and September 1944, twelve by Streicher’s own hand, demanding annihilation. It held that his incitement to murder and extermination, at the time Jews in the East were being killed, was persecution on political and racial grounds in connection with war crimes, and a crime against humanity. He was not guilty on the conspiracy count.",
+              "evidence": "found",
+              "sources": [
+                {
+                  "id": "streicher",
+                  "locator": "judgment, 1 October 1946"
+                }
+              ]
+            },
+            {
+              "text": "Fritzsche was the contrast. The prosecution said he had falsified news to arouse the passions that led to atrocities. The Tribunal held that his speeches did not urge persecution or extermination of Jews, that there was no evidence he knew of the extermination in the East, and that he had twice tried, without success, to have Der Stürmer suppressed. It was not prepared to hold that the broadcasts were intended to incite atrocities on conquered peoples. He was discharged.",
+              "evidence": "found",
+              "sources": [
+                {
+                  "id": "fritzsche",
+                  "locator": "judgment, 1 October 1946"
+                }
+              ]
+            },
+            {
+              "text": "Georges Ruggiu, a journalist and broadcaster on Radio Télévision Libre des Mille Collines, changed his plea to guilty on 15 May 2000. On 1 June 2000 Trial Chamber I found him guilty of direct and public incitement to commit genocide and of persecution as a crime against humanity. The Chamber said that through his broadcasts he encouraged the setting up of roadblocks and congratulated the perpetrators of massacres of Tutsi people at those roadblocks. The two sentences of twelve years were concurrent.",
+              "evidence": "found",
+              "sources": [
+                {
+                  "id": "ruggiu",
+                  "locator": "press release, 1 June 2000"
+                }
+              ]
+            },
+            {
+              "text": "On 28 November 2007 the Appeals Chamber upheld in part the convictions of Ferdinand Nahimana and Jean-Bosco Barayagwiza for their roles at RTLM, and of Hassan Ngeze for Kangura. It confirmed that some RTLM broadcasts after 6 April 1994 directly incited genocide against the Tutsi and substantially contributed to the killing of a great number of Tutsi people, and it held Nahimana liable, as a superior, for failing to prevent and punish the broadcasting of that criminal speech. Some of his convictions were quashed, and the life sentence was reduced to 30 years. Ngeze’s convictions for aiding and encouraging genocide in Gisenyi, for direct and public incitement through the 1994 Kangura publications, and for aiding and abetting extermination, were affirmed. Barayagwiza’s sentence was reduced to 32 years. The same communiqué records findings against Barayagwiza and Ngeze that are about killings, roadblocks and weapons, not about a page or a broadcast. Those findings are not press entries.",
+              "evidence": "found",
+              "sources": [
+                {
+                  "id": "nahimana-release",
+                  "locator": "28 November 2007"
+                },
+                {
+                  "id": "nahimana-appeal",
+                  "locator": "ICTR-99-52-A"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "what-the-register-refuses",
+          "title": "What this register will not list",
+          "kind": "Our commentary",
+          "paragraphs": [
+            {
+              "text": "Three things are often called complicity in genocide and are not, on these authorities, the crime. The first is press that is wrong: a false report, a suppressed report, or a report written to favour one side. Handyside protects speech that offends. Fritzsche was acquitted although the prosecution said he had falsified news. The second is hatred that does not directly appeal to a genocidal act. The Appeals Chamber in the Media Case drew that line in paragraph 692 and kept it. The third is a moral judgment that an outlet “enabled” an atrocity by its tone. Enabling can become aiding or encouraging, but only if the statutory or conventional elements are proved against a person. The word in a headline is not the proof.",
+              "evidence": "checked",
+              "sources": [
+                {
+                  "id": "handyside",
+                  "locator": "para 49"
+                },
+                {
+                  "id": "fritzsche",
+                  "locator": "judgment"
+                },
+                {
+                  "id": "nahimana-appeal",
+                  "locator": "para 692"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "how-an-entry-is-added",
+          "title": "How a further entry is added",
+          "kind": "Coverage limitation",
+          "paragraphs": [
+            {
+              "text": "A further entry will be added when there is a charge, a plea or a judgment, and the primary record has been read. Send the record. Do not send a list of names.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "genocide-convention",
+      "title": "Convention on the Prevention and Punishment of the Crime of Genocide",
+      "publisher": "United Nations, OHCHR",
+      "type": "Treaty",
+      "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-prevention-and-punishment-crime-genocide",
+      "date": "1948-12-09",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "rome-statute",
+      "title": "Rome Statute of the International Criminal Court, Article 25",
+      "publisher": "International Committee of the Red Cross, treaty database",
+      "type": "Treaty",
+      "url": "https://ihl-databases.icrc.org/en/ihl-treaties/icc-statute-1998/article-25",
+      "date": "1998-07-17",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "icc-act-2001",
+      "title": "International Criminal Court Act 2001, sections 50 to 55",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2001/17/part/5",
+      "date": "2001-05-11",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "icc-act-notes",
+      "title": "International Criminal Court Act 2001, explanatory notes, section 52",
+      "publisher": "legislation.gov.uk",
+      "type": "Official explanatory note",
+      "url": "https://www.legislation.gov.uk/ukpga/2001/17/notes/division/4/5/3",
+      "date": "2001-05-11",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "serious-crime-act",
+      "title": "Serious Crime Act 2007, Part 2 and Schedule 6",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2007/27/part/2",
+      "date": "2007-10-30",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "handyside",
+      "title": "Handyside v United Kingdom, application no 5493/72",
+      "publisher": "European Court of Human Rights, HUDOC",
+      "type": "Judgment",
+      "url": "https://hudoc.echr.coe.int/eng?i=001-57547",
+      "date": "1976-12-07",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "jersild",
+      "title": "Jersild v Denmark, application no 15890/89",
+      "publisher": "European Court of Human Rights, HUDOC",
+      "type": "Judgment (Grand Chamber)",
+      "url": "https://hudoc.echr.coe.int/eng?i=001-57891",
+      "date": "1994-09-23",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "streicher",
+      "title": "International Military Tribunal, judgment: Streicher",
+      "publisher": "Avalon Project, Yale Law School (transcript of the judgment)",
+      "type": "Judgment",
+      "url": "https://avalon.law.yale.edu/imt/judstrei.asp",
+      "date": "1946-10-01",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "fritzsche",
+      "title": "International Military Tribunal, judgment: Fritzsche",
+      "publisher": "Avalon Project, Yale Law School (transcript of the judgment)",
+      "type": "Judgment",
+      "url": "https://avalon.law.yale.edu/imt/judfritz.asp",
+      "date": "1946-10-01",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "ruggiu",
+      "title": "Former journalist Ruggiu sentenced to twelve years in prison",
+      "publisher": "United Nations International Residual Mechanism for Criminal Tribunals",
+      "type": "Official press release",
+      "url": "https://unictr.irmct.org/en/news/former-journalist-ruggiu-sentenced-twelve-years-prison",
+      "date": "2000-06-01",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "nahimana-appeal",
+      "title": "Ferdinand Nahimana, Jean-Bosco Barayagwiza and Hassan Ngeze v The Prosecutor, ICTR-99-52-A",
+      "publisher": "United Nations International Residual Mechanism for Criminal Tribunals",
+      "type": "Judgment",
+      "url": "https://unictr.irmct.org/files/case-documents/ictr-99-52/appeals-chamber-judgements/en/071128.pdf",
+      "date": "2007-11-28",
+      "checked": "2026-12-06"
+    },
+    {
+      "id": "nahimana-release",
+      "title": "The Appeals Chamber reduces the sentences of Ferdinand Nahimana, Jean-Bosco Barayagwiza and Hassan Ngeze",
+      "publisher": "United Nations International Residual Mechanism for Criminal Tribunals",
+      "type": "Official press release",
+      "url": "https://unictr.irmct.org/en/news/appeals-chamber-reduces-sentences-ferdinand-nahimana-jean-bosco-barayagwiza-and-hassan-ngeze",
+      "date": "2007-11-28",
+      "checked": "2026-12-06"
+    }
+  ]
+}

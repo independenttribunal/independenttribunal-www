@@ -11,11 +11,12 @@ test("the UK complicity category links only to pages and anchors that exist", as
   assert.equal(c.id, "uk-complicity");
   assert.equal(c.path, "/uk-complicity/");
   assert.equal(c.title, "UK complicity");
-  assert.equal(c.checked, "2026-11-12");
+  assert.equal(c.checked, "2026-12-06");
   assert.deepEqual(c.chapters.map((ch) => ch.title), [
     "Palantir, a former Met commissioner and Lord Mandelson",
     "Thames Water: how a stable monopoly reached about 86% gearing",
     "Gaza: official findings and people’s tribunals",
+    "Press and complicity in genocide",
     "Who gets to speak at the World Court?",
   ]);
   const hrefs = [c.chapters, c.chapters.flatMap((ch) => ch.links ?? []), c.related].flat().map((x) => x.href);
@@ -46,7 +47,7 @@ test("the UK complicity category links only to pages and anchors that exist", as
   assert.ok((await read("public/sitemap.xml")).includes("https://independenttribunal.org/uk-complicity/"));
   assert.ok((await read("public/llms.txt")).includes("[UK complicity](https://independenttribunal.org/uk-complicity/)"));
   assert.ok((await read("public/llms-full.txt")).includes("Who gets to speak at the World Court?"));
-  assert.equal((await json("public/data/categories/uk-complicity.json")).chapters.length, 4);
+  assert.equal((await json("public/data/categories/uk-complicity.json")).chapters.length, 5);
   assert.ok((await json("data/navigation.json")).links.some((l) => l.href === "/uk-complicity/" && l.label === "UK complicity"));
   const research = await read("public/research/index.html");
   assert.ok(research.includes("Research categories"));

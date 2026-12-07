@@ -1,0 +1,434 @@
+{
+  "id": "someone-will-sue",
+  "category": "legal-study",
+  "title": "Someone will sue",
+  "subtitle": "The reply that can be made in every case, and that does not answer the allegation",
+  "summary": "On 8 September 2026 The Times published, and posted, a headline that stated the allegation: Netanyahu was warned about 7 October by the president of the UAE. The same post’s card now leads with a different sentence: Netanyahu will sue over the claim. A threat to sue can be made whether the report is true or false. It does not decide the report. The same reply was made in May 2026 to a New York Times column about sexual violence against Palestinian detainees. This page separates that reply from a denial of the facts, and from the crime of complicity in genocide.",
+  "reader_notice": "This page does not find that the warning call happened, that it did not happen, or that any account of sexual violence is true or false. It does not find that The Times, or anyone else, has committed complicity in genocide. A lawsuit, or a threat of one, is not a judgment.",
+  "scope": "Two headline changes and the replies they record. The first is The Times, on 8 and 9 September 2026, reporting a Haaretz account that Sheikh Mohammed bin Zayed warned Binyamin Netanyahu before 7 October 2023. The second is the May 2026 response to Nicholas Kristof’s New York Times column. England and Wales defamation law is mentioned only to say what a threat to sue is not. This is legal research, not legal advice.",
+  "status_note": "The original Times headline and standfirst were read from the Wayback Machine capture of 8 September 2026. The revised headline was read from the card now shown on The Times’s post of that morning. The underlying claim and Netanyahu’s denial were read from the BBC’s report of 10 September 2026. The Kristof opening was read from the Wayback Machine capture of 11 May 2026. The lawsuit threat and Netanyahu’s words about that column were read from Reuters. The dog account is reported by other outlets as part of the column; that paragraph was behind the New York Times access wall and has not been read here. Commentary is labelled as commentary. Reviewed 7 December 2026.",
+  "jurisdiction": "The reports are from Israel, the UAE, London and New York. The point about what a threat to sue decides is general.",
+  "checked": "2026-12-07",
+  "tags": [
+    "press",
+    "defamation",
+    "israel",
+    "freedom-of-expression",
+    "allegations"
+  ],
+  "featured_source": "times-wayback",
+  "related": [
+    {
+      "id": "absurdity-paradox",
+      "title": "“Your mother was raped by a dog”: the absurdity paradox"
+    },
+    {
+      "id": "press-and-genocide",
+      "title": "Press and complicity in genocide"
+    },
+    {
+      "id": "calling-fraud-a-fraud",
+      "title": "Calling fraud a fraud"
+    },
+    {
+      "id": "defamation-game-theory",
+      "title": "The game theory of suing for defamation"
+    },
+    {
+      "id": "reporting-limits",
+      "title": "What we can say, and what we can’t"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "What changed",
+      "value": "The headline",
+      "detail": "From the warning to the lawsuit, on the same Times URL",
+      "target": "the-swap"
+    },
+    {
+      "label": "What it decides",
+      "value": "Nothing about the claim",
+      "detail": "A threat to sue can be made if the report is true and if it is false",
+      "target": "not-an-answer"
+    },
+    {
+      "label": "The earlier reply",
+      "value": "The same move in May",
+      "detail": "A column about sexual violence was met with a threatened suit, not a finding",
+      "target": "kristof"
+    }
+  ],
+  "sections": [
+    {
+      "id": "the-swap",
+      "title": "The headline was replaced",
+      "intro": "The address of the article did not change. The sentence at the top did.",
+      "entries": [
+        {
+          "id": "original-headline",
+          "title": "8 September: the allegation was the headline",
+          "kind": "Archived page and the post that linked to it",
+          "date": "2026-09-08",
+          "paragraphs": [
+            {
+              "text": "A capture of the Times article at 15:42 UTC on 8 September 2026 carries the headline “Netanyahu was ‘warned about October 7 by UAE president’” and the standfirst “A book claims Mohamed bin Zayed, ruler of the United Arab Emirates, told the Israeli prime minister that Hamas was planning a ‘major operation’”. The same morning, at 11:41, The Times posted that headline and the article’s address.",
+              "evidence": "checked",
+              "sources": [
+                {
+                  "id": "times-wayback",
+                  "locator": "capture of 8 September 2026, 15:42 UTC"
+                },
+                {
+                  "id": "times-post",
+                  "locator": "8 September 2026, 11:41"
+                }
+              ]
+            },
+            {
+              "text": "The address still describes the warning. Its path ends in binyamin-netanyahu-october-7-warned-mohammad-bin-zayed-book. The slug was not rewritten when the headline was.",
+              "evidence": "checked",
+              "sources": [
+                {
+                  "id": "times-article",
+                  "locator": "URL path"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "revised-headline",
+          "title": "The card now leads with the lawsuit",
+          "kind": "The same post, read later",
+          "date": "2026-12-07",
+          "paragraphs": [
+            {
+              "text": "The post’s own words are unchanged. The card attached to it is not. Read on 7 December 2026, that card says “Netanyahu to sue over claim UAE leader warned of him of October 7”. The grammar is the card’s. The sentence is no longer the warning. It is the prime minister’s next step.",
+              "evidence": "checked",
+              "sources": [
+                {
+                  "id": "times-post",
+                  "locator": "card, read 7 December 2026"
+                }
+              ]
+            },
+            {
+              "text": "On 10 September an Independent Tribunal editor asked, under that post, whether the header had been replaced with one that was less critical, and attached a screenshot. The comparison above is the check. The header that stated the warning is the archived page and the post. The header that states the lawsuit is the card.",
+              "evidence": "checked",
+              "sources": [
+                {
+                  "id": "editor-post",
+                  "locator": "10 September 2026"
+                },
+                {
+                  "id": "times-wayback"
+                },
+                {
+                  "id": "times-post"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-claim",
+      "title": "The allegation, and the denial that does meet it",
+      "intro": "Netanyahu did more than threaten to sue. He denied the call. That denial is a different sentence from the headline that replaced the warning, and it is not a sentence that is true in every case.",
+      "entries": [
+        {
+          "id": "what-was-reported",
+          "title": "What Haaretz reported, as the BBC recorded it",
+          "kind": "Reported account · not found by this page",
+          "date": "2026-09-10",
+          "paragraphs": [
+            {
+              "text": "The BBC reported that book extracts published by Haaretz said Sheikh Mohammed bin Zayed Al Nahyan telephoned Netanyahu in September 2023 and warned him that Yahya Sinwar was planning a major operation, described as an “earthquake”. The call was said to have been placed through a UAE representative who brought a special phone to the prime minister’s office. Haaretz was reported as saying Netanyahu reacted calmly, assessed that Hamas intended to act in the West Bank, and did not brief the heads of Shin Bet, Mossad or the army. The BBC attributes the research to the book Hostages: 843 Days of Abandonment, by Shlomi Eldar and Ruth Yuval, and says the account rested on three foreign senior sources and a Palestinian adviser to Sheikh Mohammed.",
+              "evidence": "reported_documentary",
+              "sources": [
+                {
+                  "id": "bbc",
+                  "locator": "10 September 2026"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "the-factual-denial",
+          "title": "“No warning was given”",
+          "kind": "The subject’s denial",
+          "paragraphs": [
+            {
+              "text": "Netanyahu’s office told the BBC that “no warning was given to the prime minister from the United Arab Emirates before 7 October”, and called the report part of a “sinister plot”. Haaretz stood by the reporting. Its lawyers called the threatened proceedings an attempt to silence journalistic criticism, and described the report as the product of an in-depth investigation on a matter of public importance. The UAE’s statement, as the BBC quotes it, did not confirm the call and did not deny it. It said government entities had maintained direct lines of communication, and that relevant intelligence had been passed between them.",
+              "evidence": "checked",
+              "sources": [
+                {
+                  "id": "bbc",
+                  "locator": "10 September 2026"
+                }
+              ]
+            },
+            {
+              "text": "“No such call took place” is a denial of the allegation. It is either true or false. This page does not decide which. A later suit, a later source, or a later official denial would be a further entry, added when the record is read. It would still be a denial of the facts. It would not be the sentence “someone will sue”.",
+              "sources": [
+                {
+                  "id": "bbc",
+                  "locator": "the denial of the call"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "not-an-answer",
+      "title": "Why “someone will sue” does not answer the claim",
+      "intro": "Our commentary. The label matters, because the point is about what the sentence does, not about who is right.",
+      "entries": [
+        {
+          "id": "always-available",
+          "title": "The reply that is always available",
+          "kind": "Our commentary",
+          "paragraphs": [
+            {
+              "text": "A person who is the subject of a hostile report can always announce a lawsuit. The announcement does not depend on the report being false. If the report is true, the subject can still say “we will sue”. If the report is false, the subject can say the same words. The sentence can therefore sit on top of either answer. Putting it in the headline does not tell the reader which answer they are being given.",
+              "evidence": "checked",
+              "sources": [
+                {
+                  "id": "times-wayback"
+                },
+                {
+                  "id": "times-post"
+                },
+                {
+                  "id": "bbc"
+                }
+              ]
+            },
+            {
+              "text": "It is not a sentence that is true every time it is said. The lawsuit may never be issued, and a letter before action is not a claim form. What is true every time is that saying it does not decide the allegation. The denial that meets the allegation is the one about the call. The headline that replaced the warning is not that denial. It is the announcement of a procedure.",
+              "evidence": "checked",
+              "sources": [
+                {
+                  "id": "bbc"
+                },
+                {
+                  "id": "times-post"
+                }
+              ]
+            },
+            {
+              "text": "In England and Wales, truth, honest opinion, and publication on a matter of public interest are defences to a defamation claim. They are sections 2, 3 and 4 of the Defamation Act 2013, and a court decides them if a claim is brought. Until then a threat to sue is evidence of what the subject says he will do. It is not a finding that the words are false, and it is not evidence of what happened in September 2023.",
+              "evidence": "checked",
+              "sources": [
+                {
+                  "id": "defamation-act",
+                  "locator": "sections 2, 3 and 4"
+                }
+              ]
+            },
+            {
+              "text": "Calling the move complicity is a description of a refusal to lead with the allegation. It is not, here, a charge of the crime of complicity in genocide. That crime has its own elements, and they are set out on the register.",
+              "sources": [
+                {
+                  "id": "press-and-genocide",
+                  "locator": "the domestic route and the register"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kristof",
+      "title": "The same reply, to a column about rape",
+      "intro": "Four months earlier the allegation was sexual violence, including accounts that other papers describe as involving a dog. The reply that led was again a lawsuit.",
+      "entries": [
+        {
+          "id": "the-column",
+          "title": "What this page has read of the column",
+          "kind": "Opinion column · opening only",
+          "date": "2026-05-11",
+          "paragraphs": [
+            {
+              "text": "Nicholas Kristof’s column “The Silence That Meets the Rape of Palestinians” was published on 11 May 2026. The opening, read from the capture of that morning, says that people should be able to unite in condemning rape, recalls the condemnation of sexual violence on 7 October 2023, and then says that Palestinians recounted to him “a pattern of widespread Israeli sexual violence against men, women and even children — by soldiers, settlers, interrogators in the Shin Bet internal security agency and, above all, prison guards.” He writes that there is no evidence Israeli leaders order rapes. The capture stops at the start of a named account. This page has not read the rest of the column.",
+              "evidence": "checked",
+              "sources": [
+                {
+                  "id": "kristof-wayback",
+                  "locator": "11 May 2026"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "the-reply",
+          "title": "“A blood libel about rape”",
+          "kind": "The subject’s reply",
+          "date": "2026-05-14",
+          "paragraphs": [
+            {
+              "text": "Reuters reported on 14 May 2026 that Netanyahu had instructed his legal advisers “to consider the harshest legal action” against The New York Times and Nicholas Kristof. He said they “defamed the soldiers of Israel and perpetuated a blood libel about rape, trying to create a false symmetry between the genocidal terrorists of Hamas and Israel’s valiant soldiers,” and that “we will fight these lies in the court of public opinion and in the court of law.” Reuters also reported a Times statement that the accounts of 14 people Kristof interviewed were corroborated where possible and extensively fact-checked.",
+              "evidence": "checked",
+              "sources": [
+                {
+                  "id": "reuters",
+                  "locator": "14 May 2026"
+                }
+              ]
+            },
+            {
+              "text": "The Times of Israel reported a New York Times spokesperson calling the threatened suit “without merit” and “part of a well-worn political playbook” aimed at journalism that does not fit a specific narrative. The same report gives the column’s allegation as a pattern of sexual abuse and rape of Palestinian prisoners by soldiers, settlers, interrogators and prison guards. Neither the threat nor the description “blood libel” is a finding about those accounts.",
+              "evidence": "checked",
+              "sources": [
+                {
+                  "id": "times-of-israel",
+                  "locator": "14 May 2026"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "not-the-specimen",
+          "title": "Not the dog in the absurdity paradox",
+          "kind": "Our commentary",
+          "paragraphs": [
+            {
+              "text": "The argument about the column fastened on accounts, reported by other papers, in which a dog was said to have been used in a sexual assault. This page has not read that paragraph in the New York Times. It does not find the account true, and it does not find it impossible. The sentence on our absurdity page, “You are so ugly because your mother was raped by a dog”, is a different sentence. We invented it. It claims that a dog fathered a child, which a reasonable reader is taken not to believe, and that failure of belief matters for libel and does not, by itself, answer a criminal charge. An allegation that guards used a dog in an assault does not become that specimen by sharing the word “dog”. Treating the column as if it were the specimen would be a way of not reading it.",
+              "evidence": "checked",
+              "sources": [
+                {
+                  "id": "absurdity-paradox",
+                  "locator": "the specimen sentence"
+                },
+                {
+                  "id": "kristof-wayback"
+                }
+              ]
+            },
+            {
+              "text": "What the two stories share is the reply. In September the warning was still in the address, and the card led with the suit. In May the column led with rape, and the statement led with the suit. In both, “someone will sue” could have been said if every account were true and if every account were false. That is the sense in which the denial does not deny. The sentence that would deny the September report is a sentence about the call. The sentence that would deny the May column is a sentence about the accounts. Neither sentence is “we will sue”.",
+              "evidence": "checked",
+              "sources": [
+                {
+                  "id": "times-post"
+                },
+                {
+                  "id": "reuters"
+                },
+                {
+                  "id": "bbc"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "times-wayback",
+      "title": "The Times, “Netanyahu was ‘warned about October 7 by UAE president’”, capture of 8 September 2026",
+      "publisher": "Internet Archive, Wayback Machine",
+      "type": "Archived news page",
+      "url": "https://web.archive.org/web/20260908154214/https://www.thetimes.com/world/middle-east/israel-hamas-war/article/binyamin-netanyahu-october-7-warned-mohammad-bin-zayed-book-9znnwpznl",
+      "date": "2026-09-08",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "times-article",
+      "title": "The Times, live address of the same article",
+      "publisher": "The Times",
+      "type": "News article",
+      "url": "https://www.thetimes.com/world/middle-east/israel-hamas-war/article/binyamin-netanyahu-october-7-warned-mohammad-bin-zayed-book-9znnwpznl",
+      "date": "2026-09-08",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "times-post",
+      "title": "The Times on X: “Netanyahu was ‘warned about October 7 by UAE president’”",
+      "publisher": "X",
+      "type": "Social media post",
+      "url": "https://x.com/thetimes/status/2097289156875411729",
+      "date": "2026-09-08",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "editor-post",
+      "title": "Independent Tribunal editor on X, asking whether the header had been replaced",
+      "publisher": "X",
+      "type": "Social media post",
+      "url": "https://x.com/MarsitaTheUltra/status/2098161212257116204",
+      "date": "2026-09-10",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "bbc",
+      "title": "Israel’s Netanyahu to sue Haaretz over claim UAE warned him of 7 October attack",
+      "publisher": "BBC News",
+      "type": "News report",
+      "url": "https://www.bbc.co.uk/news/articles/c1kxwm870g1o",
+      "date": "2026-09-10",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "kristof-wayback",
+      "title": "Nicholas Kristof, “The Silence That Meets the Rape of Palestinians”, capture of 11 May 2026",
+      "publisher": "Internet Archive, Wayback Machine, from The New York Times",
+      "type": "Archived opinion column",
+      "url": "https://web.archive.org/web/20260511103311/https://www.nytimes.com/2026/05/11/opinion/israel-palestinians-sexual-violence.html",
+      "date": "2026-05-11",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "reuters",
+      "title": "Israel to sue New York Times over article on rape of Palestinian detainees, Netanyahu says",
+      "publisher": "Reuters",
+      "type": "News report",
+      "url": "https://www.reuters.com/business/media-telecom/israel-sue-new-york-times-over-article-rape-palestinian-detainees-netanyahu-says-2026-05-14/",
+      "date": "2026-05-14",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "times-of-israel",
+      "title": "Israel to sue NY Times over op-ed alleging widespread rape of Palestinian prisoners",
+      "publisher": "The Times of Israel",
+      "type": "News report",
+      "url": "https://www.timesofisrael.com/israel-to-sue-ny-times-over-opinion-alleging-widespread-rape-of-palestinian-prisoners/",
+      "date": "2026-05-14",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "defamation-act",
+      "title": "Defamation Act 2013",
+      "publisher": "legislation.gov.uk",
+      "type": "Statute",
+      "url": "https://www.legislation.gov.uk/ukpga/2013/26/contents",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "absurdity-paradox",
+      "title": "“Your mother was raped by a dog”: the absurdity paradox",
+      "publisher": "Independent Tribunal",
+      "type": "Legal study on this site",
+      "url": "https://independenttribunal.org/research/absurdity-paradox/",
+      "checked": "2026-12-07"
+    },
+    {
+      "id": "press-and-genocide",
+      "title": "Press and complicity in genocide",
+      "publisher": "Independent Tribunal",
+      "type": "Legal study on this site",
+      "url": "https://independenttribunal.org/research/press-and-genocide/",
+      "checked": "2026-12-07"
+    }
+  ]
+}

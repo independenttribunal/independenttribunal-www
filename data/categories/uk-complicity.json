@@ -4,7 +4,7 @@
   "title": "UK complicity",
   "lede": "Public contracts, a privatised monopoly, arms licensing and who gets to speak when the law is tested.",
   "intro": "A category that gathers existing, sourced pages on one theme: when official oversight is late, narrow or left to other jurisdictions, who is watching? Each chapter points to a page that carries the evidence and the caveats. This hub does not allege that any named person has broken the law. Questions stay questions.",
-  "checked": "2026-11-12",
+  "checked": "2026-12-06",
   "image": {
     "src": "/images/independent-tribunal-campaign-poster.webp",
     "width": 1200,
@@ -71,6 +71,25 @@
       ]
     },
     {
+      "title": "Press and complicity in genocide",
+      "href": "/research/press-and-genocide/",
+      "summary": "The legal test for when press speech is itself a genocide offence, and a register of the cases courts have decided. Streicher was convicted. Fritzsche was acquitted. The Rwanda media appeal punished direct appeals, not hatred as such. This chapter does not allege that any living journalist has committed that crime.",
+      "links": [
+        {
+          "label": "Where freedom of speech stops",
+          "href": "/research/press-and-genocide/#the-line"
+        },
+        {
+          "label": "The England and Wales offences",
+          "href": "/research/press-and-genocide/#icc-act"
+        },
+        {
+          "label": "The register of decided cases",
+          "href": "/research/press-and-genocide/#register-table"
+        }
+      ]
+    },
+    {
       "title": "Who gets to speak at the World Court?",
       "href": "/research/who-speaks-at-the-world-court/",
       "summary": "Before the International Court of Justice, only states may be parties in contentious cases. The Statute requires each party to be represented by an agent and allows counsel or advocates, but neither the Statute nor the Rules of Court say who a state may appoint or how the appointment is made: that is left to each state’s domestic arrangements. The Court regulates the agent’s role, not the choice of person. It also has no compulsory ethics code for those who appear.",
@@ -91,6 +110,10 @@
     }
   ],
   "related": [
+    {
+      "label": "Press and complicity in genocide",
+      "href": "/research/press-and-genocide/"
+    },
     {
       "label": "A citizen’s statement of concern",
       "href": "/research/citizens-statement-of-concern/"

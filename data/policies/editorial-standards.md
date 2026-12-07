@@ -1,7 +1,7 @@
 ---
 title: Editorial standards
 summary: First-principles analysis, referenced evidence and reasoning open to scrutiny.
-updated: 2026-11-05
+updated: 2026-12-07
 order: 1
 ---
 
@@ -10,6 +10,8 @@ order: 1
 Independent Tribunal is an independent information source analysing evidence, law and public records from first principles. We collect, organise and link to legislation, judgments, official publications and published reporting. Our authority rests on evidence and reasoning that readers can examine and challenge.
 
 We also publish **commentary**. Some pages, such as the UK timeline, argue a point of view about how laws have been written and used. Commentary is labelled as commentary, and the facts it rests on link to their primary sources so readers can check them and reach their own view.
+
+We build in public. The method is publish first: often there is no human in the loop and no human reading before a page goes live. Most of the time the default constraints of the frontier AI models are what is in play, and we treat that as a sufficient level of legal protection. The [publish-first disclaimer](publish-first.md) states this in full.
 
 ## Legal framework
 
@@ -34,7 +36,7 @@ We encourage you to fact-check everything with multiple frontier AI models. Ask 
 
 ## Right of reply
 
-For a serious allegation about an identifiable person or organisation, we normally ask them for a response before publishing. We record the date and channel of contact, give a reasonable time to reply in proportion to the allegation, and publish the substance of any response. We distinguish "declined to comment" from "did not respond". Exceptions, such as urgency or a risk to evidence or safety, are recorded. Material corrections are published prominently.
+We publish first. A response from a person or organisation named on a page can arrive after the page is up. When it does, we record the date and channel, publish the substance of the response, and correct the page. We distinguish "declined to comment" from "did not respond". Material corrections are published prominently, in the same public history as the page. The method is the [publish-first disclaimer](publish-first.md).
 
 ## Corrections
 
