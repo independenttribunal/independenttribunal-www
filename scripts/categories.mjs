@@ -10,7 +10,9 @@ export async function loadCategories(dataDir) {
 }
 
 const PETITION_URL = /^https:\/\/petition\.parliament\.uk\/petitions\/\d+$/;
-const ext = (href) => (PETITION_URL.test(href) ? ' target="_blank" rel="noopener noreferrer"' : "");
+const INSTAGRAM_POST = /^https:\/\/www\.instagram\.com\/p\/[A-Za-z0-9_-]+\/?$/;
+const ext = (href) => (PETITION_URL.test(href) || INSTAGRAM_POST.test(href) ? ' target="_blank" rel="noopener noreferrer"' : "");
+const imageOk = (image) => /^\/images\/[a-z0-9-]+\.(png|jpg|webp)$/.test(image?.src ?? "") && image.alt?.trim() && [image.width, image.height].every((n) => Number.isInteger(n) && n > 0);
 
 // `targets` maps each internal page path to the set of anchor ids on that page.
 export function validateCategory(c, targets, fail) {
@@ -40,21 +42,51 @@ export function validateCategory(c, targets, fail) {
   }
   if (c.image) {
     const image = c.image;
-    if (!/^\/images\/[a-z0-9-]+\.(png|jpg|webp)$/.test(image.src) || !image.alt?.trim() || !image.caption?.trim()) fail(where, "category image requires a local image path, alt text and caption");
-    if (![image.width, image.height].every((n) => Number.isInteger(n) && n > 0)) fail(where, "category image requires positive integer dimensions");
+    if (!imageOk(image) || !image.caption?.trim()) fail(where, "category image requires a local image path, alt text, caption and positive integer dimensions");
+  }
+  if (c.lead) {
+    const lead = c.lead;
+    if (!lead.kicker?.trim() || !lead.title?.trim() || !lead.text?.trim()) fail(where, "lead requires a kicker, title and text");
+    check(lead.href ?? "");
+    if (!PETITION_URL.test(lead.petition ?? "")) fail(where, "lead petition must be an official petition URL");
+    if (!INSTAGRAM_POST.test(lead.instagram ?? "")) fail(where, "lead instagram must be a post URL");
+    if (!Array.isArray(lead.figures) || lead.figures.length < 1) fail(where, "lead requires figures");
+    for (const image of lead.figures) if (!imageOk(image) || !image.caption?.trim()) fail(where, "lead figure requires a local image path, alt text, caption and positive integer dimensions");
+  }
+  if (c.position) {
+    if (!c.position.kicker?.trim() || !c.position.text?.trim()) fail(where, "position requires a kicker and text");
+  }
+  if (c.parts) {
+    if (!Array.isArray(c.parts) || !c.parts.length) fail(where, "parts must be a nonempty array");
+    const ids = new Set();
+    for (const part of c.parts) {
+      if (!/^[a-z0-9-]+$/.test(part.id ?? "") || !part.title?.trim() || !part.text?.trim()) fail(where, "part requires an id, title and text");
+      if (ids.has(part.id)) fail(where, `duplicate part ${part.id}`);
+      ids.add(part.id);
+    }
+    for (const ch of c.chapters) if (!ids.has(ch.part)) fail(where, `chapter ${ch.title} is not in a part`);
   }
 }
 
 export function categoryText(c, abs) {
   return [
-    `## ${c.title} — ${c.lede}\nURL: ${abs(c.path)}\nReviewed: ${c.checked}\n${c.intro}`,
+    `## ${c.title} — ${c.lede}\nURL: ${abs(c.path)}\nReviewed: ${c.checked}\n${c.intro}${c.position ? `\n\nPosition: ${c.position.text}` : ""}${c.lead ? `\n\nLead: ${c.lead.title} <${abs(c.lead.href)}>\n${c.lead.text}\nInstagram: ${c.lead.instagram}\nPetition: ${c.lead.petition}` : ""}`,
+    ...(c.parts ?? []).map((part) => `Part: ${part.title}\n${part.text}`),
     ...c.chapters.map((ch, i) => `${i + 1}. ${ch.title} <${abs(ch.href)}>\n${ch.summary}${(ch.links ?? []).map((l) => `\n   - ${l.label} <${PETITION_URL.test(l.href) ? l.href : abs(l.href)}>`).join("")}`),
   ].join("\n\n");
 }
 
 export async function publishCategory({ category: c, put, page, escapeHtml: e }) {
   const image = c.image;
-  const imageHtml = image ? `<figure class="category-evidence"><a href="${e(image.src)}" target="_blank" rel="noopener noreferrer" aria-label="Open image at full size (opens in a new tab)"><img src="${e(image.src)}" alt="${e(image.alt)}" width="${image.width}" height="${image.height}"></a><figcaption>${e(image.caption)}</figcaption></figure>` : "";
+  const figure = (image) => `<figure class="category-evidence"><a href="${e(image.src)}" target="_blank" rel="noopener noreferrer" aria-label="Open image at full size (opens in a new tab)"><img src="${e(image.src)}" alt="${e(image.alt)}" width="${image.width}" height="${image.height}"></a><figcaption>${e(image.caption)}</figcaption></figure>`;
+  const imageHtml = image ? figure(image) : "";
+  const lead = c.lead;
+  const positionHtml = c.position ? `<aside class="category-position" id="position"><p class="kicker">${e(c.position.kicker)}</p><p>${e(c.position.text)}</p></aside>` : "";
+  const leadHtml = lead ? `<section class="category-letter" id="letter"><p class="kicker">${e(lead.kicker)}</p><h2><a href="${e(lead.href)}">${e(lead.title)} →</a></h2><div class="category-letter-pages">${lead.figures.map(figure).join("")}</div><p>${e(lead.text)}</p><ul class="chapter-links"><li><a href="${e(lead.instagram)}"${ext(lead.instagram)}>Instagram post</a></li><li><a href="${e(lead.petition)}"${ext(lead.petition)}>Parliament petition</a></li><li><a href="${e(lead.href)}">The letter, transcribed, with the Government reply</a></li></ul></section>` : "";
+  const chapterHtml = (ch) => `<li><h3><a href="${e(ch.href)}">${e(ch.title)} →</a></h3><p>${e(ch.summary)}</p>${ch.links?.length ? `<ul class="chapter-links">${ch.links.map((l) => `<li><a href="${e(l.href)}"${ext(l.href)}>${e(l.label)}</a></li>`).join("")}</ul>` : ""}</li>`;
+  const chaptersHtml = c.parts?.length
+    ? c.parts.map((part) => `<section class="category-part" id="${e(part.id)}"><h2>${e(part.title)}</h2><p>${e(part.text)}</p><ol class="chapter-list">${c.chapters.filter((ch) => ch.part === part.id).map(chapterHtml).join("")}</ol></section>`).join("")
+    : `<ol class="chapter-list">${c.chapters.map((ch) => chapterHtml(ch).replaceAll("<h3>", "<h2>").replaceAll("</h3>", "</h2>")).join("")}</ol>`;
   await put(`${c.id}/index.html`, page({
     title: c.title,
     path: c.path,
@@ -65,16 +97,26 @@ export async function publishCategory({ category: c, put, page, escapeHtml: e })
       .chapter-list { list-style:none; padding:0; margin:2rem 0; counter-reset:chapter; }
       .chapter-list > li { counter-increment:chapter; border-top:1px solid var(--line); padding:1.2rem 0 1.2rem 3.2rem; position:relative; }
       .chapter-list > li::before { content:counter(chapter); position:absolute; left:0; top:1.1rem; width:2.2rem; height:2.2rem; display:grid; place-items:center; border:1px solid var(--gold); color:var(--navy); font:600 14px/1 var(--it-sans); }
-      .chapter-list h2 { margin:0 0 .4rem; font-size:1.3rem; }
+      .chapter-list h2, .chapter-list h3 { margin:0 0 .4rem; font-size:1.3rem; letter-spacing:-.02em; }
       .chapter-list p { margin:.3rem 0; }
       .chapter-links { display:flex; flex-wrap:wrap; gap:.3rem 1rem; padding:0; margin:.5rem 0 0; list-style:none; font:600 13px/1.6 var(--it-sans); }
       .category-evidence { margin:1.5rem 0; }
       .category-evidence img { display:block; width:100%; height:auto; border:1px solid var(--line); }
       .category-evidence figcaption { margin-top:.65rem; color:var(--muted); font:12px/1.6 var(--it-sans); }
-      @media(max-width:560px) { .chapter-list > li { padding-left:2.8rem; } }
+      .category-position { margin:0 0 1.4rem; padding:1rem 1.1rem; background:var(--it-paper-2); border-left:3px solid var(--it-accent); }
+      .category-position p:last-child { margin:.35rem 0 0; color:var(--it-ink); font-size:1.25rem; line-height:1.35; font-weight:700; letter-spacing:-.02em; }
+      .category-letter { margin:0 0 1.6rem; }
+      .category-letter h2 { margin:0 0 .6rem; font-size:1.7rem; letter-spacing:-.02em; }
+      .category-letter-pages { display:grid; grid-template-columns:1fr 1fr; gap:.8rem; margin:.2rem 0 1rem; }
+      .category-letter-pages .category-evidence { margin:0; }
+      .category-letter-pages img { width:100%; height:auto; background:var(--it-paper-2); }
+      .category-part { margin-top:2.2rem; }
+      .category-part > h2 { margin:0 0 .35rem; font-size:1.7rem; letter-spacing:-.02em; }
+      @media(max-width:700px) { .category-letter-pages { grid-template-columns:1fr; } .chapter-list > li { padding-left:2.8rem; } }
     </style>
+    ${positionHtml}${leadHtml}
     <p class="kicker">Independent Tribunal · Research category</p><h1>${e(c.title)}</h1><p class="lede">${e(c.lede)}</p>${imageHtml}<p>${e(c.intro)}</p>
-    <ol class="chapter-list">${c.chapters.map((ch) => `<li><h2><a href="${e(ch.href)}">${e(ch.title)} →</a></h2><p>${e(ch.summary)}</p>${ch.links?.length ? `<ul class="chapter-links">${ch.links.map((l) => `<li><a href="${e(l.href)}"${ext(l.href)}>${e(l.label)}</a></li>`).join("")}</ul>` : ""}</li>`).join("")}</ol>
+    ${chaptersHtml}
     ${c.related?.length ? `<h2>Related</h2><ul>${c.related.map((l) => `<li><a href="${e(l.href)}">${e(l.label)}</a></li>`).join("")}</ul>` : ""}
     <p><a href="/research/">All research</a></p>`,
   }));

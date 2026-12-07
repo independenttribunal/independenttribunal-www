@@ -34,6 +34,7 @@ test("server-renders the information hub homepage", async () => {
   assert.match(html, /href="\/research\/hamas-deproscription\/"/);
   assert.match(html, /Hamas deproscription/);
   assert.match(html, /Fight the old system/);
+  assert.ok(html.indexOf('id="focus-heading"') < html.indexOf('id="new-system"'));
   assert.match(html, /id="new-system"/);
   assert.match(html, /href="\/people\/"/);
   assert.match(html, /href="\/forensics\/sovereign-ai\/"/);
@@ -181,6 +182,11 @@ test("homepage focus cards do not share a target or petition", async () => {
   assert.ok(inquiry[0].petitions.includes("783252"), "petition 783252 is inside the merged card");
   assert.ok(inquiry[0].hrefs.includes("https://petition.parliament.uk/petitions/783252"));
   assert.match(inquiry[0].html, /petition 783252/);
+  assert.match(html, /We are against complicity in general/);
+  assert.match(inquiry[0].html, /corbyn-gaza-inquiry-letter-2026-12-07-p1\.png/);
+  assert.match(inquiry[0].html, /Jeremy Corbyn MP wrote to the Foreign Secretary on 7 December 2026/);
+  assert.match(inquiry[0].html, /116,987/);
+  assert.ok(inquiry[0].hrefs.includes("/uk-complicity/#letter"));
   assert.ok(inquiry[0].hrefs.includes("/research/dispatches-britains-gaza-secrets-exposed/"));
   assert.match(inquiry[0].html, /Channel 4 Dispatches/);
   assert.match(inquiry[0].html, /Britain(?:&apos;|&#x27;|&#39;|'|’)s Gaza Secrets Exposed/);

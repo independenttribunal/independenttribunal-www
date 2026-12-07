@@ -72,6 +72,34 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="shell home-block" aria-labelledby="focus-heading">
+        <h2 id="focus-heading" className="home-label">Current focus</h2>
+        <p className="home-position">We are against complicity in general. Our work towards dismantling the old system is not hypocrisy. It is the purposeful strategy that adds value in the long run.</p>
+        <div className="home-focus">
+          <div className="home-card home-card--green">
+            <small>UK complicity · Gaza</small>
+            <a className="home-letter" href="/uk-complicity/#letter">
+              <img src="/images/corbyn-gaza-inquiry-letter-2026-12-07-p1.png" alt="First page of Jeremy Corbyn’s letter of 7 December 2026 to the Foreign Secretary." width={1080} height={1440} />
+              <img src="/images/corbyn-gaza-inquiry-letter-2026-12-07-p2.jpg" alt="Second page of the same letter, signed Jeremy Corbyn, MP for Islington North." width={1343} height={1791} />
+            </a>
+            <strong><a href="/uk-complicity/">The United Kingdom&apos;s role in Israeli operations in Gaza</a></strong>
+            <span>Jeremy Corbyn MP wrote to the Foreign Secretary on 7 December 2026. His letter says <a href="https://petition.parliament.uk/petitions/783252" {...ext}>petition 783252</a> has surpassed 117,000 signatures. Checked the same day, Parliament showed 116,987. The Government replied on 2 December that an inquiry is not necessary. Both pages are above, and at the top of <a href="/uk-complicity/#letter">UK complicity</a>.</span>
+            <span>Channel 4 Dispatches&apos; <a href="/research/dispatches-britains-gaza-secrets-exposed/">Britain&apos;s Gaza Secrets Exposed</a> (24 September 2026) reports that Foreign Office assessments found “insufficient information” in most cases.</span>
+          </div>
+          <div className="home-weasel">
+            <small>Weasel words watch</small>
+            <p>December 2023: Israel is “committed to complying” with international humanitarian law. <a href="https://www.inkl.com/news/foreign-office-lawyers-unable-to-conclude-if-israeli-bombing-was-lawful" {...ext}>Source ↗</a></p>
+            <p>September 2024: Israel is “not committed to complying”. <a href="https://bylinetimes.com/2024/11/20/uk-government-says-israel-is-not-committed-to-following-international-human-rights-law/" {...ext}>Source ↗</a></p>
+            <p><strong>The F-35 parts kept flowing either way.</strong></p>
+          </div>
+          <a className="home-card" href="/research/hamas-deproscription/">
+            <small>Case watch · Proscribed Organisations Appeal Commission</small>
+            <strong>Hamas deproscription: the legal challenge</strong>
+            <span>Application to the Home Secretary in April 2025, refused in July 2025, now on appeal. The case, the law and the arguments on both sides.</span>
+          </a>
+        </div>
+      </section>
+
       <section id="new-system" className="home-new">
         <div className="shell">
           <p className="home-label home-label--light">The new system</p>
@@ -92,29 +120,6 @@ export default function Home() {
             <a className="home-btn home-btn--ghost" href="https://app.independenttribunal.org/" {...ext}>Try the demo app ↗</a>
             <a className="home-btn home-btn--ghost" href="https://kleros.io/" {...ext}>About Kleros ↗</a>
           </div>
-        </div>
-      </section>
-
-      <section className="shell home-block" aria-labelledby="focus-heading">
-        <h2 id="focus-heading" className="home-label">Current focus</h2>
-        <div className="home-focus">
-          <div className="home-card home-card--green">
-            <small>UK complicity · Gaza</small>
-            <strong><a href="/uk-complicity/">The United Kingdom&apos;s role in Israeli operations in Gaza</a></strong>
-            <span>Over 113,000 people petitioned Parliament for a public inquiry (<a href="https://petition.parliament.uk/petitions/783252" {...ext}>petition 783252</a>). On 2 December 2026 the Government replied that one is not necessary. The record continues <a href="/uk-complicity/">here</a>.</span>
-            <span>Channel 4 Dispatches&apos; <a href="/research/dispatches-britains-gaza-secrets-exposed/">Britain&apos;s Gaza Secrets Exposed</a> (24 September 2026) reports that Foreign Office assessments found “insufficient information” in most cases.</span>
-          </div>
-          <div className="home-weasel">
-            <small>Weasel words watch</small>
-            <p>December 2023: Israel is “committed to complying” with international humanitarian law. <a href="https://www.inkl.com/news/foreign-office-lawyers-unable-to-conclude-if-israeli-bombing-was-lawful" {...ext}>Source ↗</a></p>
-            <p>September 2024: Israel is “not committed to complying”. <a href="https://bylinetimes.com/2024/11/20/uk-government-says-israel-is-not-committed-to-following-international-human-rights-law/" {...ext}>Source ↗</a></p>
-            <p><strong>The F-35 parts kept flowing either way.</strong></p>
-          </div>
-          <a className="home-card" href="/research/hamas-deproscription/">
-            <small>Case watch · Proscribed Organisations Appeal Commission</small>
-            <strong>Hamas deproscription: the legal challenge</strong>
-            <span>Application to the Home Secretary in April 2025, refused in July 2025, now on appeal. The case, the law and the arguments on both sides.</span>
-          </a>
         </div>
       </section>
 

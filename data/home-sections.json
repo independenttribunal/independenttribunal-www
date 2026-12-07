@@ -3,18 +3,18 @@
   "featured": ["absurdity-paradox", "acquittal-legal-certainty-paradox", "aggressive-begging", "anarchist-cookbook-section-58", "calling-fraud-a-fraud", "not-conducive-to-the-public-good", "thames-water-legal-strategy", "sovereign-ai", "palestine-action", "mental-health-uk"],
   "sections": [
     {
+      "id": "uk-complicity",
+      "title": "UK complicity",
+      "blurb": "Gaza, Palestine and the British state.",
+      "href": "/uk-complicity/",
+      "tiles": ["jeremy-corbyn-gaza-inquiry-letter", "uk-ratchet", "citizens-statement-of-concern", "palestine-action", "hamas-deproscription", "proscription-litigation", "barclays5", "filton6", "hunger-strikes", "czech-elbit-10"]
+    },
+    {
       "id": "petitions",
       "title": "Petitions",
       "blurb": "Changes we are asking Parliament to make.",
       "href": "/petitions/",
       "tiles": ["reasonable-laws-petition", "special-independent-attorney-general-petition", "advance-speech-rulings-petition"]
-    },
-    {
-      "id": "uk-complicity",
-      "title": "UK complicity",
-      "blurb": "Gaza, Palestine and the British state.",
-      "href": "/uk-complicity/",
-      "tiles": ["uk-ratchet", "citizens-statement-of-concern", "palestine-action", "hamas-deproscription", "proscription-litigation", "barclays5", "filton6", "hunger-strikes", "czech-elbit-10"]
     },
     {
       "id": "speech",
