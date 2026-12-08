@@ -1,0 +1,979 @@
+{
+  "id": "hypothetical-offended-person",
+  "category": "legal-study",
+  "title": "The hypothetical offended person",
+  "subtitle": "Offending someone without offending anyone. Under section 127 of the Communications Act 2003, nobody has to be offended, and nobody even has to receive the message, for a message to be grossly offensive.",
+  "disclaimer": "This page draws only on publicly available sources and media reporting.",
+  "evidence_image": {
+    "src": "/images/hypothetical-offended-person.webp",
+    "width": 1132,
+    "height": 908,
+    "alt": "Dark editorial graphic in white line art. On the left, a dashed outline of a person inside a dashed frame, labelled “Hypothetical offended person”. An arrow points right to a person behind solid prison bars, labelled “Actual defendant”. Below: “No offence taken. Offence committed.” and “Section 127 · Communications Act 2003”.",
+    "caption": "Satirical graphic supplied by Mars Robertson. The dashed figure is a personification of an objective legal standard, not a party to any case. The sections below set out what the statute and the courts actually say."
+  },
+  "og_image": {
+    "src": "/images/hypothetical-offended-person-preview.jpg",
+    "width": 1200,
+    "height": 630,
+    "alt": "A dashed outline of a “Hypothetical offended person”, an arrow, and an “Actual defendant” behind bars. No offence taken. Offence committed. Section 127, Communications Act 2003."
+  },
+  "summary": "Can someone commit a grossly offensive communications offence without anyone actually being offended? Under section 127(1)(a) of the Communications Act 2003, yes. The House of Lords held in DPP v Collins (2006) that it makes no difference whether a message is ever received, or whether the people who receive it are offended: what matters is whether reasonable persons in our society would find it grossly offensive. In 2024 the High Court upheld the convictions of two police officers over private WhatsApp messages that the people in the group found amusing. This page sets out the law, puts the idea to a thought experiment, shows where other speech offences also work without an actually offended person, and asks how predictable the line is before anyone speaks. It is legal research, not legal advice, and it does not encourage abusive communications.",
+  "checked": "2026-12-08",
+  "jurisdiction": "England and Wales · section 127 also applies in Scotland and Northern Ireland",
+  "tags": [
+    "uk",
+    "speech-offences",
+    "communications",
+    "freedom-of-expression",
+    "legal-certainty"
+  ],
+  "scope": "A sourced study of one feature of the communications offences: that liability does not depend on anyone actually being offended. It compares that feature with other speech offences. It is analysis, not legal advice, and it takes no view on whether any particular message is grossly offensive.",
+  "status_note": "Statutes read from legislation.gov.uk in their current revised form, and Cobban and Borders from the National Archives, on 8 December 2026. The House of Lords text of Collins is quoted as the High Court reproduces it in Cobban and Borders and as the existing grossly offensive chapter records it. Commentary and satire are labelled.",
+  "related": [
+    {
+      "id": "grossly-offensive",
+      "title": "Grossly offensive: when a message becomes a crime"
+    },
+    {
+      "id": "hypothetical-reader",
+      "title": "The hypothetical reader, the hypothetical society and the real judge"
+    },
+    {
+      "id": "absurdity-paradox",
+      "title": "“Your mother was raped by a dog”: the absurdity paradox"
+    },
+    {
+      "id": "advance-speech-rulings",
+      "title": "Ask before you speak: a petition for advance rulings on speech"
+    },
+    {
+      "id": "message-ultra",
+      "title": "Message ultra: one message, six offences"
+    },
+    {
+      "id": "speech-law-reform",
+      "title": "Reform tracker: free speech laws in progress"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "Who has to be offended?",
+      "value": "Nobody",
+      "detail": "Collins: receipt and the recipient’s reaction make no difference",
+      "target": "legal-basis"
+    },
+    {
+      "label": "A real case",
+      "value": "Recipients amused, convictions upheld",
+      "detail": "Cobban and Borders, High Court 2024; Supreme Court permission refused 2025",
+      "target": "cobban"
+    },
+    {
+      "label": "Maximum sentence",
+      "value": "Six months",
+      "detail": "Section 127(3), summary conviction; the two officers got 12 weeks",
+      "target": "consequences"
+    },
+    {
+      "label": "Beyond section 127",
+      "value": "Several speech offences",
+      "detail": "Purpose, likelihood or intent tests that need no actual offence",
+      "target": "other-offences"
+    }
+  ],
+  "sections": [
+    {
+      "id": "legal-basis",
+      "title": "The legal basis: nobody has to be offended",
+      "intro": "Section 127(1)(a) punishes the sending of a grossly offensive message over a public network. The courts have said, more than once, that the person on the receiving end does not decide the case.",
+      "entries": [
+        {
+          "id": "statute",
+          "title": "What the section says",
+          "kind": "Legislation",
+          "paragraphs": [
+            {
+              "text": "Section 127(1) of the Communications Act 2003 makes a person guilty of an offence if he “sends by means of a public electronic communications network a message or other matter that is grossly offensive or of an indecent, obscene or menacing character”, or causes such a message to be sent. The section says nothing about anyone being offended, and nothing about anyone receiving the message.",
+              "sources": [
+                {
+                  "id": "ca-s127",
+                  "locator": "s 127(1)"
+                }
+              ]
+            },
+            {
+              "text": "The penalty is set by subsection (3): on summary conviction, “imprisonment for a term not exceeding six months or to a fine not exceeding level 5 on the standard scale, or to both.”",
+              "sources": [
+                {
+                  "id": "ca-s127",
+                  "locator": "s 127(3)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "collins",
+          "title": "Collins: “an unforeseeable contingency”",
+          "kind": "House of Lords judgment",
+          "citation": "DPP v Collins [2006] UKHL 40",
+          "paragraphs": [
+            {
+              "text": "The House of Lords heard Collins on a certified question that asked, among other things, what the relevance is of “the reaction of the recipient”. Lord Bingham’s answer was that the purpose of the legislation “was to prohibit the use of a service provided and funded by the public for the benefit of the public for the transmission of communications which contravene the basic standards of our society”, and that it was not “to protect people against receipt of unsolicited messages which they may find seriously objectionable”.",
+              "sources": [
+                {
+                  "id": "cobban",
+                  "locator": "Para 28, quoting Collins para 7; para 49 (the certified question)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "collins-quote",
+          "title": "The offence is complete when the message is sent",
+          "kind": "House of Lords judgment",
+          "paragraphs": [
+            {
+              "text": "“The offence is complete when the message is sent. Thus it can make no difference that the message is never received, for example because a recorded message is erased before anyone listens to it. Nor, with respect, can the criminality of a defendant’s conduct depend on whether a message is received by A, who for any reason is deeply offended, or B, who is not. On such an approach criminal liability would turn on an unforeseeable contingency.”",
+              "sources": [
+                {
+                  "id": "cobban",
+                  "locator": "Para 28, quoting Collins para 8"
+                }
+              ],
+              "quote": true
+            },
+            {
+              "text": "Lord Carswell agreed: “it can make no difference to criminal liability whether a message is ever actually received or whether the persons who do receive it are offended by it. What matters is whether reasonable persons in our society would find it grossly offensive.” He thought the magistrates may have “placed some weight on the reaction of the actual listeners to messages, rather than considering the reactions of reasonable members of society in general”.",
+              "sources": [
+                {
+                  "id": "cobban",
+                  "locator": "Para 30, quoting Collins paras 21–22"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "standard",
+          "title": "The standard that stands in for the offended person",
+          "kind": "House of Lords judgment",
+          "paragraphs": [
+            {
+              "text": "“There can be no yardstick of gross offensiveness otherwise than by the application of reasonably enlightened, but not perfectionist, contemporary standards to the particular message sent in its particular context. The test is whether a message is couched in terms liable to cause gross offence to those to whom it relates.”",
+              "sources": [
+                {
+                  "id": "cobban",
+                  "locator": "Para 28, quoting Collins para 9"
+                }
+              ],
+              "quote": true
+            },
+            {
+              "text": "Context counts. Sedley LJ in the court below, quoted by the House of Lords, said the same content “may be menacing or grossly offensive in one message and innocuous in another”, and that “context is everything”. The sender’s state of mind counts too: the sender must intend the words to be grossly offensive to those to whom they relate, or be aware that they may be taken that way.",
+              "sources": [
+                {
+                  "id": "collins",
+                  "locator": "Paras 9–10"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "minister",
+      "title": "The hypothetical minister experiment",
+      "intro": "Imagine an artist sends a deliberately provocative and insulting email to a government minister as a form of political performance. What difference does the minister’s reaction make?",
+      "entries": [
+        {
+          "id": "minister-table",
+          "title": "Six outcomes for the minister, one answer in law",
+          "kind": "Thought experiment, based on the House of Lords judgment",
+          "table": {
+            "caption": "The artist’s email to the minister: does the minister’s reaction decide whether the offence is committed?",
+            "columns": [
+              "Outcome",
+              "Does it decide whether the offence is committed?"
+            ],
+            "rows": [
+              [
+                "The minister is offended",
+                "No"
+              ],
+              [
+                "The minister is amused",
+                "No"
+              ],
+              [
+                "The minister appreciates the satire",
+                "No"
+              ],
+              [
+                "The minister is indifferent",
+                "No"
+              ],
+              [
+                "The minister never reads the email",
+                "No"
+              ],
+              [
+                "Nobody experiences offence",
+                "No"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "Email travels over the internet, and the CPS treats internet and mobile networks, and services such as WhatsApp, as public electronic communications networks for this offence. On Collins, the offence is complete when the message is sent, and it makes no difference whether it is received or whether the recipient is offended. So none of the six outcomes decides the case.",
+              "sources": [
+                {
+                  "id": "cps-comms"
+                },
+                {
+                  "id": "cobban",
+                  "locator": "Para 28, quoting Collins para 8"
+                }
+              ]
+            },
+            {
+              "text": "That is not the same as saying the artist is guilty. The message must still be grossly offensive by the objective standard, judged in its context; the sender must have intended it to be grossly offensive to those it relates to, or been aware it might be taken that way; and the conviction must be a proportionate interference with any Convention rights that apply. A political email to a minister is a context a court would weigh, and Collins itself concerned calls to an MP’s office. The point of the table is narrower: whatever the minister felt, it is not the test.",
+              "sources": [
+                {
+                  "id": "cobban",
+                  "locator": "Paras 28 and 111"
+                },
+                {
+                  "id": "collins",
+                  "locator": "Para 12"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cobban",
+      "title": "This is not merely hypothetical: the police WhatsApp group",
+      "intro": "In 2024 the High Court applied Collins to private messages in a closed group, where the people who received them found them funny.",
+      "entries": [
+        {
+          "id": "cobban-facts",
+          "title": "Recipients who “welcomed” the messages",
+          "kind": "High Court judgment",
+          "citation": "Cobban and Borders v DPP [2024] EWHC 1908 (Admin)",
+          "date": "2024-07-26",
+          "paragraphs": [
+            {
+              "text": "Two serving Metropolitan Police officers, Joel Borders and Jonathan Cobban, were members of a WhatsApp group of seven officers that included Wayne Couzens. Between April and August 2019 they sent messages that, the court recorded, were “racist, misogynistic, sexist, homophobic, and disablist”. The court described the central features of the messaging: “the messages were sent within a closed group; they had a content which the recipients welcomed and did not find offensive but amusing”.",
+              "sources": [
+                {
+                  "id": "cobban",
+                  "locator": "Paras 1–2"
+                }
+              ]
+            },
+            {
+              "text": "On 21 September 2022 District Judge Turnock convicted Borders of five offences and Cobban of three under section 127. On 26 July 2024 the Divisional Court, the Lady Chief Justice and Saini J, dismissed their appeals.",
+              "sources": [
+                {
+                  "id": "cobban",
+                  "locator": "Paras 6 and 129"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cobban-q3",
+          "title": "The judge was right to disregard the recipients",
+          "kind": "High Court judgment",
+          "paragraphs": [
+            {
+              "text": "One of the questions for the court was whether the District Judge was “correct to disregard the fact that other members of the group were not offended by their contents”. The answer: “YES.”",
+              "sources": [
+                {
+                  "id": "cobban",
+                  "locator": "Para 112, Q3"
+                }
+              ]
+            },
+            {
+              "text": "The court explained that because the recipients “were found by the judge to have shared the Appellants’ sense of humour, no assistance could be gained from their reaction to determine whether the messages were ‘grossly offensive’ in the eyes of a reasonable member of the public, judged by the standards of today’s society.” It summarised the law: whether a message is grossly offensive “is a question of fact to be answered objectively by reference to its contents and context, and not its actual effect.”",
+              "sources": [
+                {
+                  "id": "cobban",
+                  "locator": "Paras 59 and 111"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "supreme-court",
+          "title": "The Supreme Court refused permission",
+          "kind": "Supreme Court case record",
+          "date": "2025-01-27",
+          "paragraphs": [
+            {
+              "text": "The officers applied to appeal to the Supreme Court (UKSC/2024/1002). The Divisional Court had certified the issues as points of law of general public importance. On 27 January 2025 the Supreme Court refused permission, on the ground that “The application does not raise an arguable point of law”. The case summary records: “No member of the WhatsApp group challenged the appellants nor did they express concern about the content of the messages they received.”",
+              "sources": [
+                {
+                  "id": "uksc-1002"
+                }
+              ]
+            },
+            {
+              "text": "A refusal of permission means the Supreme Court will not hear the appeal. It is not a fresh judgment on the merits. The High Court’s decision stands as the last word in the case.",
+              "sources": [
+                {
+                  "id": "uksc-1002"
+                }
+              ]
+            },
+            {
+              "text": "Silence in a group is ambiguous: people may laugh along, stay quiet out of hierarchy or habit, or feel uncomfortable without saying so. The courts did not need to resolve that. Their point was that the recipients’ reaction, whatever it was, was not the test.",
+              "sources": [
+                {
+                  "id": "cobban",
+                  "locator": "Paras 59 and 112"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hypothetical-person",
+      "title": "The hypothetical offended person",
+      "intro": "If nobody is offended, who decides offensiveness? The courts answer with a standard, not a person. The graphic at the top of this page draws that standard as a person.",
+      "entries": [
+        {
+          "id": "personification",
+          "title": "A standard, drawn as a person",
+          "kind": "Our commentary",
+          "paragraphs": [
+            {
+              "text": "The “hypothetical offended person” is our name for the objective standard in Collins: “reasonably enlightened, but not perfectionist, contemporary standards”, applied to the message in its context, asking whether reasonable persons in our society would find it grossly offensive. It is a satirical personification. It is not a separate legal test, and no court asks what a hypothetical victim would have felt.",
+              "sources": [
+                {
+                  "id": "cobban",
+                  "locator": "Paras 28 and 30, quoting Collins paras 9 and 21"
+                }
+              ]
+            },
+            {
+              "text": "As a figure of speech it has a point. This person need not exist, need not receive the message and need not give evidence. Yet the assessment made in their name can lead to a conviction. Lord Brown saw the logic early: section 127(1)(a) is committed by “the very act of sending the message over the public communications network … even if it was being communicated to someone who the sender knew would not be in any way offended or distressed by it”, and he gave the example of “one racist talking on the telephone to another”.",
+              "sources": [
+                {
+                  "id": "cobban",
+                  "locator": "Para 31, quoting Collins para 26"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "family",
+          "title": "One of a family of imagined people",
+          "kind": "Our commentary",
+          "paragraphs": [
+            {
+              "text": "The site has met this figure before. The absurdity paradox compares the “hypothetical reasonable reader” of defamation, who decides what words mean, with the section 127 standard, which decides whether a message is grossly offensive. The companion study asks how far the real judge who applies these standards can stand in for the hypothetical society. This page adds the next question: whether anyone at all has to feel offended.",
+              "sources": [
+                {
+                  "id": "collins",
+                  "locator": "Para 9"
+                }
+              ],
+              "links": [
+                {
+                  "text": "absurdity paradox",
+                  "url": "/research/absurdity-paradox/#two-people"
+                },
+                {
+                  "text": "companion study",
+                  "url": "/research/hypothetical-reader/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "consequences",
+      "title": "Hypothetical offence. Actual consequences.",
+      "intro": "The assessment is objective. What follows from a conviction is not.",
+      "entries": [
+        {
+          "id": "consequences-table",
+          "title": "What is required, and what can follow",
+          "kind": "Legislation and judgments, summarised by us",
+          "table": {
+            "caption": "Section 127(1)(a): what the prosecution must prove, and what a conviction can bring",
+            "columns": [
+              "Question",
+              "Position"
+            ],
+            "rows": [
+              [
+                "Must someone actually be offended?",
+                "No. The recipient’s reaction is not the test (Collins; Cobban and Borders)"
+              ],
+              [
+                "Must the message be received?",
+                "No. The offence is complete when it is sent (Collins)"
+              ],
+              [
+                "Must the message be grossly offensive?",
+                "Yes, judged objectively by contemporary standards in context"
+              ],
+              [
+                "Must the sender have a guilty state of mind?",
+                "Yes: intent to be grossly offensive to those the message relates to, or awareness it may be taken that way"
+              ],
+              [
+                "Can a conviction follow?",
+                "Yes"
+              ],
+              [
+                "Can it mean prison?",
+                "Yes. Up to six months on summary conviction; the two officers in Cobban and Borders were sentenced to 12 weeks’ immediate custody"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "Section 127(3) sets the maximum at six months’ imprisonment, a fine not exceeding level 5 on the standard scale, or both. In the WhatsApp case, each officer was sentenced on 2 November 2022 to concurrent terms of 12 weeks’ immediate custody, and the High Court declined to interfere with those sentences.",
+              "sources": [
+                {
+                  "id": "ca-s127",
+                  "locator": "s 127(3)"
+                },
+                {
+                  "id": "cobban",
+                  "locator": "Paras 8 and 123"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "distinction",
+      "title": "Three different things",
+      "intro": "Much of the confusion comes from one word, “offensive”, doing three jobs.",
+      "entries": [
+        {
+          "id": "three-phenomena",
+          "title": "Offending, being capable of offending, and being grossly offensive in law",
+          "kind": "Our commentary",
+          "paragraphs": [
+            {
+              "text": "There are at least three different phenomena: offending someone; sending something capable of offending someone; and sending something that the law classifies as grossly offensive. Section 127 does not require the first to establish the third.",
+              "sources": [
+                {
+                  "id": "cobban",
+                  "locator": "Paras 28 and 111"
+                }
+              ]
+            },
+            {
+              "text": "Perhaps “offensive” here describes a property the court attributes to the communication, rather than an event that has to happen to anyone. That raises a question of fair warning: how predictable is that classification before the message is sent? The Law Commission made a related criticism in 2021, saying terms such as “grossly offensive” are “susceptible to subjective definition”, because it is difficult to apply them “without resorting to what they themselves consider to be offensive”.",
+              "sources": [
+                {
+                  "id": "law-commission-399",
+                  "locator": "Paras 1.7 and 2.3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other-offences",
+      "title": "Not only section 127: other speech offences without an offended person",
+      "intro": "Section 127 is the clearest case, but it is not alone. Several speech offences turn on the sender’s purpose, on what is likely, or on what the sender intended, rather than on anyone actually being offended or harmed.",
+      "entries": [
+        {
+          "id": "other-table",
+          "title": "Does the offence need someone actually offended or harmed?",
+          "kind": "Legislation, summarised by us",
+          "table": {
+            "caption": "Speech offences in England and Wales: what each one requires about the effect on a person",
+            "columns": [
+              "Offence",
+              "What it requires about effect",
+              "Actual offence or harm needed?"
+            ],
+            "rows": [
+              [
+                "Communications Act 2003, s 127(1)(a)",
+                "Message grossly offensive, judged objectively in context",
+                "No"
+              ],
+              [
+                "Communications Act 2003, s 127(2)",
+                "Persistent misuse of a public network “for the purpose of causing annoyance, inconvenience or needless anxiety to another”",
+                "No: a purpose is required, not a result"
+              ],
+              [
+                "Malicious Communications Act 1988, s 1",
+                "Message sent to another person, with a purpose of causing “distress or anxiety to the recipient”",
+                "No: a purpose is required, but the message must be sent to someone"
+              ],
+              [
+                "Public Order Act 1986, s 5",
+                "Threatening or abusive words “within the hearing or sight of a person likely to be caused harassment, alarm or distress”",
+                "No actual distress, but a person must be within hearing or sight"
+              ],
+              [
+                "Public Order Act 1986, s 4A",
+                "Intent to cause harassment, alarm or distress, “thereby causing” it",
+                "Yes: someone must actually be harassed, alarmed or distressed"
+              ],
+              [
+                "Public Order Act 1986, ss 18 and 19 (racial hatred)",
+                "Intent to stir up racial hatred, or that “racial hatred is likely to be stirred up”",
+                "No: likelihood is enough"
+              ],
+              [
+                "Public Order Act 1986, s 29B (religious hatred, sexual orientation)",
+                "Threatening words, with intent to stir up hatred",
+                "No: intent is required, not a result"
+              ],
+              [
+                "Online Safety Act 2023, s 179 (false communications)",
+                "Known false message, intending to cause “non-trivial psychological or physical harm to a likely audience”",
+                "No: the CPS says harm need not in fact be caused"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "The Malicious Communications Act is the closest relative. It needs a message sent “to another person” and a purpose of causing distress or anxiety, so it protects the recipient in a way section 127 does not. But it does not say the recipient must actually be distressed. Lord Brown drew the contrast in Collins: under the 1988 Act the sender must intend distress, while under section 127 “the very act of sending the message” can be the offence.",
+              "sources": [
+                {
+                  "id": "mca-s1",
+                  "locator": "s 1(1)"
+                },
+                {
+                  "id": "cobban",
+                  "locator": "Para 31, quoting Collins para 26"
+                }
+              ]
+            },
+            {
+              "text": "Section 127(2) still covers persistently making use of a public network for the purpose of causing annoyance, inconvenience or needless anxiety to another. The Online Safety Act 2023 repealed the parts of section 127(2) about sending false messages in England, Wales and Northern Ireland from 31 January 2024, and replaced them with a new false communications offence.",
+              "sources": [
+                {
+                  "id": "ca-s127",
+                  "locator": "s 127(2) and annotations"
+                },
+                {
+                  "id": "cps-comms"
+                }
+              ]
+            },
+            {
+              "text": "The public order offences split. Section 5 uses likelihood: the words must be within the hearing or sight of someone “likely to be caused” harassment, alarm or distress. Section 4A is different: it requires that the conduct actually causes someone harassment, alarm or distress. So not every speech offence has a hypothetical offended person.",
+              "sources": [
+                {
+                  "id": "poa-s5",
+                  "locator": "s 5(1)"
+                },
+                {
+                  "id": "poa-s4a",
+                  "locator": "s 4A(1)"
+                }
+              ]
+            },
+            {
+              "text": "The hatred offences look to intention or likelihood, not to a result. Racial hatred can be stirred up intentionally, or the offence is committed if “having regard to all the circumstances racial hatred is likely to be stirred up”. The religious hatred and sexual orientation offences require intent to stir up hatred, and the words must be threatening. Section 29J protects discussion, criticism and expressions of antipathy, dislike, ridicule, insult or abuse of religions and belief systems.",
+              "sources": [
+                {
+                  "id": "poa-s18",
+                  "locator": "s 18(1)"
+                },
+                {
+                  "id": "poa-s19",
+                  "locator": "s 19(1)"
+                },
+                {
+                  "id": "poa-s29b",
+                  "locator": "s 29B(1)"
+                },
+                {
+                  "id": "poa-s29j"
+                }
+              ]
+            },
+            {
+              "text": "The false communications offence of 2023 is built around a “likely audience”: anyone who, when the message is sent, is reasonably foreseeable as someone who would encounter it. The CPS guidance says “there is no requirement that such harm should in fact be caused, only that it be intended.”",
+              "sources": [
+                {
+                  "id": "osa-s179",
+                  "locator": "s 179(1)–(2)"
+                },
+                {
+                  "id": "cps-comms"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "other-analysis",
+          "title": "What the pattern suggests",
+          "kind": "Our analysis",
+          "paragraphs": [
+            {
+              "text": "Across these offences, the law often asks what the speaker meant, or what was likely, rather than what happened to anyone. The hypothetical offended person is therefore not a quirk of section 127. It is one version of a wider habit: criminal liability for speech built on purpose, likelihood or an objective standard. The exception in the table, section 4A, shows the habit is a choice, not a necessity.",
+              "sources": [
+                {
+                  "id": "ca-s127"
+                },
+                {
+                  "id": "poa-s5"
+                },
+                {
+                  "id": "poa-s4a"
+                },
+                {
+                  "id": "poa-s18"
+                },
+                {
+                  "id": "osa-s179"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reform",
+      "title": "Reform and fair warning",
+      "intro": "The breadth of section 127 has been noticed by the Law Commission and the courts.",
+      "entries": [
+        {
+          "id": "law-commission",
+          "title": "The Law Commission’s harm-based proposal",
+          "kind": "Law reform report, as cited by the High Court",
+          "paragraphs": [
+            {
+              "text": "The Law Commission recommended replacing section 127(1) with a harm-based communications offence: sending a communication likely to cause harm to a likely audience, intending that harm. It argued this would avoid the risk of juries or magistrates “importing their own subjective standards”. The High Court in Cobban and Borders noted the proposal. The grossly offensive limb of section 127 remains in force.",
+              "sources": [
+                {
+                  "id": "cobban",
+                  "locator": "Paras 54 and 71"
+                },
+                {
+                  "id": "law-commission-399",
+                  "locator": "Para 2.6"
+                },
+                {
+                  "id": "ca-s127"
+                }
+              ]
+            },
+            {
+              "text": "The reform tracker records a proposal from the Prosperity Institute that would replace section 127 and the related communications offences with one offence of communication that is “intentionally menacing and targeted”. That is a proposal, not law.",
+              "sources": [
+                {
+                  "id": "law-commission-399"
+                }
+              ],
+              "links": [
+                {
+                  "text": "reform tracker",
+                  "url": "/research/speech-law-reform/#draft-bill"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "advance-rulings",
+          "title": "Asking first: advance rulings",
+          "kind": "Petition proposal, attributed",
+          "paragraphs": [
+            {
+              "text": "If the line between offensive and grossly offensive is drawn after the event, by an objective standard, a speaker cannot check it beforehand. Petition 789876, by Mars Robertson, asks for an independent statutory body giving confidential, binding advance rulings on planned speech, publications and art. He writes: “Artistic freedom shouldn’t depend on my ability to guess a future court’s interpretation in advance”.",
+              "sources": [
+                {
+                  "id": "pet-text"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Petition 789876",
+                  "url": "/research/advance-speech-rulings/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "title": "Questions for further research",
+      "intro": "Open questions, not findings.",
+      "entries": [
+        {
+          "id": "research-questions",
+          "title": "Questions this page leaves open",
+          "kind": "Research method",
+          "paragraphs": [
+            {
+              "text": "These are questions for further research, not findings.",
+              "sources": []
+            }
+          ],
+          "table": {
+            "caption": "Questions for further research",
+            "columns": [
+              "Question",
+              "Where this page touches it"
+            ],
+            "rows": [
+              [
+                "Should actual harm be necessary before non-threatening offensive expression is criminalised?",
+                "The Law Commission proposed a harm-based offence"
+              ],
+              [
+                "How are “contemporary standards” of offensiveness established in practice, and by whom?",
+                "Collins: “usages and sensitivities may change over time”"
+              ],
+              [
+                "Can a defendant rely on evidence that the people who received the message found it amusing?",
+                "In Cobban and Borders the judge could disregard the recipients’ amusement"
+              ],
+              [
+                "How should courts distinguish provocative artistic or satirical expression from criminal abuse?",
+                "The CPS bar: more than satirical, iconoclastic or rude comment"
+              ],
+              [
+                "How can people tell, before communicating, where offensive ends and grossly offensive begins?",
+                "The Law Commission called “grossly offensive” susceptible to subjective definition"
+              ],
+              [
+                "Should there be binding advance rulings on planned expression?",
+                "Petition 789876 asks for binding advance rulings"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "conclusion",
+      "title": "Conclusion",
+      "intro": "What the sources support, in short.",
+      "entries": [
+        {
+          "id": "conclusion-note",
+          "title": "No offence taken, offence committed: the legal version",
+          "kind": "Our analysis",
+          "paragraphs": [
+            {
+              "text": "It is possible to commit an offence of sending a grossly offensive message without anyone being shown to have been offended, and without the message being received. The House of Lords said so in 2006, and the High Court applied it in 2024 to messages the recipients found amusing. The limit is just as important: the message must still be grossly offensive by an objective standard in its context, the sender must have the required state of mind, and the conviction must be proportionate.",
+              "sources": [
+                {
+                  "id": "cobban",
+                  "locator": "Paras 28, 59 and 111"
+                },
+                {
+                  "id": "ca-s127"
+                }
+              ]
+            },
+            {
+              "text": "The hypothetical offence experienced by nobody can result in actual punishment experienced by somebody. Whether that is the right design is a question for Parliament, and one that the advance rulings petition puts in practical terms.",
+              "sources": [
+                {
+                  "id": "cobban"
+                }
+              ],
+              "links": [
+                {
+                  "text": "advance rulings petition",
+                  "url": "/research/advance-speech-rulings/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "limits",
+          "title": "Sources and limits",
+          "kind": "Research method",
+          "paragraphs": [
+            {
+              "text": "Statutes were read from legislation.gov.uk in their current revised form. Cobban and Borders was read from the National Archives, which reproduces the key passages of Collins; we quote Collins as reproduced there. The comparison of other speech offences follows the statutory text; we have not surveyed every case on those offences. This page does not advise on any individual case.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "satirical-commentary",
+      "title": "Satirical commentary",
+      "intro": "Satire. This section is commentary on the idea of an offence with no offended person. It is not a statement of law, not a finding about any case, and not encouragement to send abusive messages.",
+      "entries": [
+        {
+          "id": "satire-tagline",
+          "title": "No offence taken. Offence committed.",
+          "kind": "Satirical commentary",
+          "paragraphs": [
+            {
+              "text": "Nobody needs to cry. Nobody needs to complain. Nobody needs to feel offended. The intended recipient does not even need to receive the message. The hypothetical offended person, who may not exist, is offended on everyone’s behalf. Welcome to hypothetical offensiveness.",
+              "sources": []
+            },
+            {
+              "text": "The artist fails spectacularly at offending the minister, and may still be prosecuted. The offence is assessed objectively. The punishment is experienced subjectively.",
+              "sources": []
+            }
+          ]
+        }
+      ],
+      "after_sources": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "ca-s127",
+      "title": "Communications Act 2003, section 127: improper use of public electronic communications network",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2003/21/section/127",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "collins",
+      "title": "DPP v Collins [2006] UKHL 40",
+      "publisher": "House of Lords",
+      "type": "Judgment (House of Lords)",
+      "url": "https://publications.parliament.uk/pa/ld200506/ldjudgmt/jd060719/collin-1.htm",
+      "date": "2006-07-19",
+      "checked": "2026-11-11"
+    },
+    {
+      "id": "cobban",
+      "title": "Cobban and Borders v DPP [2024] EWHC 1908 (Admin)",
+      "publisher": "High Court, Divisional Court (Lady Carr of Walton-on-the-Hill CJ and Saini J)",
+      "type": "Judgment (High Court)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2024/1908",
+      "date": "2024-07-26",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "uksc-1002",
+      "title": "Cobban and another v Director of Public Prosecutions, UKSC/2024/1002: permission to appeal refused",
+      "publisher": "UK Supreme Court",
+      "type": "Court case record",
+      "url": "https://www.supremecourt.uk/cases/uksc-2024-1002",
+      "date": "2025-01-27",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "cps-comms",
+      "title": "Communications Offences: prosecution guidance",
+      "publisher": "Crown Prosecution Service",
+      "type": "Prosecution guidance",
+      "url": "https://www.cps.gov.uk/prosecution-guidance/communications-offences",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "mca-s1",
+      "title": "Malicious Communications Act 1988, section 1",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1988/27/section/1",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "poa-s5",
+      "title": "Public Order Act 1986, section 5: harassment, alarm or distress",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1986/64/section/5",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "poa-s4a",
+      "title": "Public Order Act 1986, section 4A: intentional harassment, alarm or distress",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1986/64/section/4A",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "poa-s18",
+      "title": "Public Order Act 1986, section 18: use of words or behaviour or display of written material (racial hatred)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1986/64/section/18",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "poa-s19",
+      "title": "Public Order Act 1986, section 19: publishing or distributing written material (racial hatred)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1986/64/section/19",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "poa-s29b",
+      "title": "Public Order Act 1986, section 29B: use of words or behaviour or display of written material (religious hatred, sexual orientation)",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1986/64/section/29B",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "poa-s29j",
+      "title": "Public Order Act 1986, section 29J: protection of freedom of expression",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1986/64/section/29J",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "osa-s179",
+      "title": "Online Safety Act 2023, section 179: false communications offence",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2023/50/section/179",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "law-commission-399",
+      "title": "Modernising Communications Offences — Law Com No 399, final report",
+      "publisher": "Law Commission",
+      "type": "Official final report (PDF)",
+      "url": "https://assets.publishing.service.gov.uk/media/61ba022ad3bf7f05539de6f5/Modernising-Communications-Offences-2021-Law-Com-No-399.pdf",
+      "date": "2021-07-21",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "pet-text",
+      "title": "Petition 789876 as submitted: “Create a statutory body to give binding advance rulings on planned expression”",
+      "publisher": "UK Parliament Petitions (text as confirmed to the creator)",
+      "type": "Petition text",
+      "url": "https://petition.parliament.uk/",
+      "date": "2026-12-06",
+      "checked": "2026-12-06"
+    }
+  ]
+}
