@@ -74,14 +74,14 @@ test("message ultra describes the threat and the support in brackets instead of 
 
 test("the speech offences category links only to pages and anchors that exist", async () => {
   const c = await json("data/categories/speech-offences.json");
-  assert.deepEqual(c.chapters.map((ch) => ch.title), ["Grossly offensive", "Private chats and cloud notes", "Supporting Hamas", "Supporting Palestine Action", "Defamation", "“Your mother was raped by a dog”", "Message ultra", "What we can say, and what we can’t", "Reform tracker", "The case register"]);
+  assert.deepEqual(c.chapters.map((ch) => ch.title), ["Grossly offensive", "Private chats and cloud notes", "The hypothetical offended person", "Supporting Hamas", "Supporting Palestine Action", "Defamation", "“Your mother was raped by a dog”", "Message ultra", "What we can say, and what we can’t", "Reform tracker", "The case register"]);
   const html = await read("public/speech-offences/index.html");
   for (const ch of c.chapters) assert.ok(html.includes(`href="${ch.href}"`), ch.href);
   assert.match(html, /Nothing here supports any proscribed organisation/);
   assert.ok((await read("public/sitemap.xml")).includes("https://independenttribunal.org/speech-offences/"));
   assert.ok((await read("public/llms.txt")).includes("[Speech offences](https://independenttribunal.org/speech-offences/)"));
   assert.ok((await read("public/llms-full.txt")).includes("Message ultra <https://independenttribunal.org/research/message-ultra/>"));
-  assert.equal((await json("public/data/categories/speech-offences.json")).chapters.length, 10);
+  assert.equal((await json("public/data/categories/speech-offences.json")).chapters.length, 11);
   // Reached through the Freedom of speech category, which holds the menu slot.
   assert.ok((await json("data/categories/freedom-of-speech.json")).chapters.some((ch) => ch.href === "/speech-offences/"));
   // The validator rejects a missing page and a missing anchor.
