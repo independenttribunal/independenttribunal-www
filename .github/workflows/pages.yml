@@ -34,6 +34,8 @@ jobs:
           test -s dist/client/site-shell.css
           test -s dist/client/about.html
           test -s dist/client/llms.txt
+          test -s dist/client/search-index.json
+          test -s dist/client/search.js
           test -s dist/client/data/index.json
           test -s dist/client/legal/index.html
           test -s dist/client/uk-timeline/index.html

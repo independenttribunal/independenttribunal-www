@@ -13,6 +13,7 @@ export function renderSiteHeader({ navigation, path = "/" }) {
       const section = !current && href !== "/" && normalize(path).startsWith(`${href}/`);
       return `<a href="${e(link.href)}"${current ? ' aria-current="page"' : section ? ' aria-current="location"' : ""}>${e(link.label)}</a>`;
     }).join("")}</nav>
+    <button class="global-search" type="button" aria-label="Search the site" aria-haspopup="dialog" aria-keyshortcuts="/ Control+K Meta+K" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Search</span><kbd>/</kbd></button>
     <a class="global-app" href="${e(navigation.app.href)}">${e(navigation.app.label)} <span aria-hidden="true">↗</span></a>
   </header></div>`;
 }
@@ -26,5 +27,5 @@ export function renderSiteFooter({ navigation, site }) {
     <nav aria-label="Related projects"><h2>Related projects</h2>${links([{label:"War Crimes documentation",href:"https://warcrimes.planetarycouncil.org/"}])}</nav>
     <nav aria-label="Community and contact"><h2>Contact</h2>${links([{label:"Telegram · most current",href:site.contact.telegram},{label:"X / Twitter",href:site.contact.x},{label:"GitHub",href:site.source_repo},{label:"Corrections and sources",href:site.contact.issues}])}${site.contact.private ? `<a href="mailto:${e(site.contact.private)}">Private contact</a>` : ""}<p>Do not post private case material publicly.</p></nav>
     <div class="global-footer-bottom"><span>© 2026 Independent Tribunal</span><a href="${e(site.license.url)}">Our text and data: ${e(site.license.name)}</a></div>
-  </footer></div><script src="/read-aloud.js" defer></script>`;
+  </footer></div><script src="/read-aloud.js" defer></script><script src="/search.js" defer></script>`;
 }
