@@ -3,8 +3,8 @@
   "path": "/freedom-of-speech/",
   "title": "Freedom of speech",
   "lede": "Who decides what may be said, when they decide it, and how it could work better.",
-  "intro": "This category is about the freedom. Its companion, Speech offences, is about the crimes. Start with the petition, then the people the law imagines, the certainty it does not give, and the reforms on the table. Each chapter links to a sourced page, and commentary is labelled as commentary. Nothing here supports any proscribed organisation.",
-  "checked": "2026-12-07",
+  "intro": "This category is about the freedom. Its companion, Speech offences, is about the crimes. Start with the petition, then the people the law imagines, the line between offensive and grossly offensive, the certainty the law does not give, and the reforms on the table. Each chapter links to a sourced page, and commentary is labelled as commentary. Nothing here supports any proscribed organisation.",
+  "checked": "2026-12-08",
   "chapters": [
     {
       "title": "Ask before you speak",
@@ -68,6 +68,21 @@
       "title": "The hypothetical reader and the real judge",
       "href": "/research/hypothetical-reader/",
       "summary": "The law imagines a reasonable reader and a reasonably enlightened society. A real person does the imagining."
+    },
+    {
+      "title": "Offensive or grossly offensive",
+      "href": "/research/offensive-vs-grossly-offensive/",
+      "summary": "Mere offensiveness is not the section 127(1)(a) crime. Gross offensiveness is the statutory word. Invented observer scores on that page are labelled as invented.",
+      "links": [
+        {
+          "label": "The statutory threshold",
+          "href": "/research/offensive-vs-grossly-offensive/#threshold"
+        },
+        {
+          "label": "One adjudicator, a societal standard",
+          "href": "/research/offensive-vs-grossly-offensive/#single-observer"
+        }
+      ]
     },
     {
       "title": "The acquittal–legal certainty paradox",

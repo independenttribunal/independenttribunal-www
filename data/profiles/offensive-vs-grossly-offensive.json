@@ -1,0 +1,424 @@
+{
+  "id": "offensive-vs-grossly-offensive",
+  "category": "legal-study",
+  "title": "Offensive or grossly offensive",
+  "subtitle": "Section 127(1)(a) of the Communications Act 2003 punishes a grossly offensive message. Mere offensiveness is not that crime. The line is a legal standard, not a score.",
+  "summary": "A message can offend someone and still sit outside section 127(1)(a). The crime, on this limb, is sending a message that is grossly offensive, or of an indecent, obscene or menacing character, by a public electronic communications network. On 8 December 2026 the statute still says that. The Online Safety Act 2023 repealed the false-message limbs in section 127(2)(a) and (b). It did not repeal the grossly offensive limb, and it did not remove the word menacing from section 127(1)(a). How a court tells offensive from grossly offensive is the question this page studies. The cases themselves are on the companion study.",
+  "scope": "England and Wales. This page is the threshold, the open texture of the standard, and what reform did and did not change. DPP v Collins, Cobban, Chambers, private messages and cloud notes are on Grossly offensive. Connolly v DPP and Chambers v DPP were not re-read for this page. Invented observer scores are illustrations. They are not evidence and they are not the law.",
+  "status_note": "On 8 December 2026 we read section 127 on legislation.gov.uk (the data.xml text), the Crown Prosecution Service communications offences guidance, and the Government publication page for the Law Commission report Modernising Communications Offences. We did not re-read Collins, Cobban, Chambers or Connolly, and we did not open the Law Commission PDF. Where this page states what Collins held, it is reporting the companion study, whose status note records a full reading of the House of Lords judgment on 11 November 2026. Handyside’s “offend, shock or disturb” formulation is taken from this site’s Press and genocide study, which records a reading of the HUDOC judgment. This is legal research, not legal advice.",
+  "jurisdiction": "England and Wales",
+  "checked": "2026-12-08",
+  "tags": [
+    "uk",
+    "speech-offences",
+    "freedom-of-expression",
+    "communications"
+  ],
+  "related": [
+    {
+      "id": "grossly-offensive",
+      "title": "Grossly offensive: when a message becomes a crime"
+    },
+    {
+      "id": "hypothetical-reader",
+      "title": "The hypothetical reader, the hypothetical society and the real judge"
+    },
+    {
+      "id": "hypothetical-offended-person",
+      "title": "The hypothetical offended person: offending someone without offending anyone"
+    },
+    {
+      "id": "advance-speech-rulings",
+      "title": "Ask before you speak: binding advance rulings"
+    },
+    {
+      "id": "acquittal-legal-certainty-paradox",
+      "title": "The acquittal–legal certainty paradox"
+    },
+    {
+      "id": "press-and-genocide",
+      "title": "Beyond the freedom: press and genocide"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "Mere offence",
+      "value": "Not this crime",
+      "detail": "Section 127(1)(a) requires a grossly offensive message, or one of an indecent, obscene or menacing character",
+      "target": "threshold"
+    },
+    {
+      "label": "The scale",
+      "value": "Not a number",
+      "detail": "Observer scores on this page are invented. They do not decide legality",
+      "target": "spectrum"
+    },
+    {
+      "label": "Who imagines society",
+      "value": "A real adjudicator",
+      "detail": "Single Observer Paradox is a research label, not a doctrine",
+      "target": "single-observer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "threshold",
+      "title": "The statutory threshold",
+      "intro": "The words of the offence, as they stood on legislation.gov.uk on 8 December 2026.",
+      "entries": [
+        {
+          "id": "the-limb",
+          "title": "What section 127(1)(a) still says",
+          "kind": "Legislation",
+          "date": "2026-12-08",
+          "citation": "Communications Act 2003, section 127",
+          "paragraphs": [
+            {
+              "text": "Section 127(1)(a) makes it an offence to send, by means of a public electronic communications network, “a message or other matter that is grossly offensive or of an indecent, obscene or menacing character”. Section 127(1)(b) covers causing any such message or matter to be so sent. The word in the statute is grossly offensive. Offensive, on its own, is not the word.",
+              "evidence": "checked",
+              "sources": [
+                {
+                  "id": "ca-s127",
+                  "locator": "s 127(1)(a) and (b), data.xml, 8 December 2026"
+                }
+              ]
+            },
+            {
+              "text": "Other offences can apply to the same words. This page is about this limb. A threat, a deliberate lie, a terrorism offence or a defamation claim is a different legal question, dealt with on other pages of this site.",
+              "evidence": "checked",
+              "sources": [
+                {
+                  "id": "ca-s127",
+                  "locator": "s 127(1)(a)"
+                },
+                {
+                  "id": "cps-comms",
+                  "locator": "communications offences, read 8 December 2026"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "what-was-repealed",
+          "title": "What the Online Safety Act repealed, and what it left",
+          "kind": "Legislation",
+          "date": "2024-01-31",
+          "citation": "Online Safety Act 2023, section 189(1); Communications Act 2003, section 127",
+          "paragraphs": [
+            {
+              "text": "Section 127(2)(a) and (b), the limbs about a message the sender knows to be false, sent for the purpose of causing annoyance, inconvenience or needless anxiety, are marked repealed for England and Wales and Northern Ireland from 31 January 2024, by section 189(1) of the Online Safety Act 2023. The repeal note on legislation.gov.uk says so. Section 127(2)(c), persistently making use of a public electronic communications network for that purpose, is not inside that repeal.",
+              "evidence": "checked",
+              "sources": [
+                {
+                  "id": "ca-s127",
+                  "locator": "s 127(2)(a)–(c); repeal commentary, 31 January 2024"
+                }
+              ]
+            },
+            {
+              "text": "The Crown Prosecution Service guidance, read on 8 December 2026, says the Online Safety Act repealed the provisions of the Malicious Communications Act 1988 and the Communications Act 2003 dealing with false messages, and the provisions of the 1988 Act relating to threatening communications. It says the 1988 Act and the 2003 Act continue to encompass grossly offensive and indecent messages, and that the 2003 Act also encompasses messages which are obscene or menacing, and persistently making use of a public communications network. New offences from 31 January 2024 include a false communications offence under section 179 and a threatening communications offence under section 181.",
+              "evidence": "checked",
+              "sources": [
+                {
+                  "id": "cps-comms",
+                  "locator": "introduction, read 8 December 2026"
+                }
+              ]
+            },
+            {
+              "text": "The grossly offensive limb was not repealed. The word menacing remains in section 127(1)(a). A threatening communications offence under the Online Safety Act is a separate offence. It is not a deletion of “menacing character” from section 127.",
+              "evidence": "checked",
+              "sources": [
+                {
+                  "id": "ca-s127",
+                  "locator": "s 127(1)(a)"
+                },
+                {
+                  "id": "cps-comms",
+                  "locator": "OSA 2023, sections 179 and 181"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-standard",
+      "title": "The standard is not a personal reaction",
+      "intro": "Collins is the leading case. This page reports what the companion study recorded after reading the judgment. It does not pretend to a fresh reading on 8 December 2026.",
+      "entries": [
+        {
+          "id": "collins-as-recorded",
+          "title": "What the companion study records from Collins",
+          "kind": "Companion study",
+          "citation": "DPP v Collins [2006] UKHL 40, as recorded on Grossly offensive",
+          "paragraphs": [
+            {
+              "text": "The companion study, Grossly offensive, records a full reading of the House of Lords judgment on 11 November 2026. It records Lord Bingham’s standard as “reasonably enlightened, but not perfectionist, contemporary standards”. It records that the section itself says nothing about the sender’s state of mind, and that Lord Bingham read one in: the sender must intend the words to be grossly offensive to those to whom they relate, or be aware that they may be taken that way. The precise paragraphs are on that page and in the judgment. This page does not replace either.",
+              "evidence": "supported",
+              "sources": [
+                {
+                  "id": "grossly-offensive-page",
+                  "locator": "status note; the test; mental element"
+                }
+              ]
+            },
+            {
+              "text": "The same companion study records that the offence is about the message sent over the public network, and that nobody has to read it and nobody has to be offended for the offence to be complete. Actual offence, by itself, is not the crime. The hypothetical offended person page is the study of offending someone without offending anyone.",
+              "evidence": "supported",
+              "sources": [
+                {
+                  "id": "grossly-offensive-page",
+                  "locator": "subtitle and the test"
+                },
+                {
+                  "id": "hypothetical-offended",
+                  "locator": "companion page"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "not-re-read",
+          "title": "Judgments named, and not re-read, for this page",
+          "kind": "Coverage limitation",
+          "paragraphs": [
+            {
+              "text": "Connolly v DPP [2007] EWHC 237 (Admin) is named in the research brief as a case on gross offensiveness and proportionality. This page has not re-read that judgment, and it states no holding from it. Chambers v DPP [2012] EWHC 2157 (Admin) is the menacing limb, not this page’s subject. The companion study records Chambers. Cobban and Borders v DPP [2024] EWHC 1908 (Admin), the private WhatsApp case, is also on that study. This page does not restate those facts.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spectrum",
+      "title": "A spectrum that is not a scale",
+      "intro": "Inoffensive, unpleasant, insulting, offensive, very offensive and grossly offensive are ways of talking. Only one of them is the statutory word. There is no numerical boundary in section 127.",
+      "entries": [
+        {
+          "id": "no-number",
+          "title": "No score is prescribed",
+          "kind": "Legislation",
+          "paragraphs": [
+            {
+              "text": "Section 127(1)(a) does not set a number, a percentage, or a count of offended readers. A court applies the statutory words. Disagreement among readers is not, by itself, a finding that the message was grossly offensive, and it is not a finding of judicial misconduct.",
+              "evidence": "checked",
+              "sources": [
+                {
+                  "id": "ca-s127",
+                  "locator": "s 127(1)(a)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "invented-scores",
+          "title": "Five invented observers",
+          "kind": "Satirical commentary",
+          "table": {
+            "caption": "Invented reactions to one imaginary message. These scores are made up for this page. They do not establish legality.",
+            "columns": [
+              "Observer",
+              "Invented score",
+              "Invented reaction"
+            ],
+            "rows": [
+              ["A", "1", "Funny"],
+              ["B", "3", "Distasteful"],
+              ["C", "5", "Offensive"],
+              ["D", "8", "Extremely offensive"],
+              ["E", "10", "Grossly offensive"]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "The table is an illustration of a familiar fact: the same words can be funny to one person and grossly offensive to another. The scores are invented. They are not a survey, not a judicial direction, and not a way of deciding a charge. Observer E’s reaction does not convict. Observer A’s amusement does not acquit.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "single-observer",
+      "title": "The Single Observer Paradox",
+      "intro": "A proposed research label for a real institutional fact: a societal standard is applied by whoever is sitting. The label is not a doctrine, and this page does not claim a statutory rule about how many magistrates sit.",
+      "entries": [
+        {
+          "id": "the-label",
+          "title": "A label, not a rule of court composition",
+          "kind": "Research method",
+          "paragraphs": [
+            {
+              "text": "Single Observer Paradox is a name proposed for this research. It is not a phrase in section 127, and it is not a holding we are attributing to a court. The question it names is how an adjudicator distinguishes a personal reaction from the “reasonably enlightened, but not perfectionist, contemporary standards” recorded in the companion study of Collins. Whether a particular summary trial is heard by a district judge sitting alone, or by a lay bench, is a question of court composition. This page has not re-checked those composition rules on 8 December 2026.",
+              "sources": []
+            },
+            {
+              "text": "Imagining several readers can be a useful way to test a draft. A reasonable reader familiar with satire, a reasonable reader who is not, a reasonable member of the group referred to, and a reasonable reader who has the full context, are prompts. They are not votes, and no requirement to run that simulation has been identified in the authorities cited on this page. A thought experiment is not a survey. A survey would not replace the legal standard.",
+              "sources": []
+            }
+          ]
+        },
+        {
+          "id": "open-questions",
+          "title": "Questions this label is for",
+          "kind": "Research method",
+          "paragraphs": [
+            {
+              "text": "How does the adjudicator separate personal sensitivity from the societal standard? Would another adjudicator classify the same words differently, and what follows from that for the speaker who has to decide before publication? What evidence of contemporary standards is actually received? How are minority perspectives heard without giving the most sensitive observer a veto? These are research questions. They are not findings that any court has misapplied the test.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "expression",
+      "title": "Article 10, satire, and hindsight",
+      "intro": "Protection and restriction are both part of the law. A satire label is not an immunity, and an acquittal is not a ruling in advance.",
+      "entries": [
+        {
+          "id": "handyside-as-recorded",
+          "title": "Offend, shock or disturb, as already recorded on this site",
+          "kind": "Companion study",
+          "paragraphs": [
+            {
+              "text": "The Press and genocide study records the starting point in Handyside v United Kingdom: Article 10 protects expression that offends, shocks or disturbs the state or any sector of the population. That study’s status note says Handyside was read on HUDOC. This page has not re-opened the judgment on 8 December 2026. The formulation is a starting point, not a defence that ends the case. Article 10 is subject to restrictions prescribed by law and necessary in a democratic society. Satire, political context, audience and purpose can matter. They are not a categorical immunity, and a satire label does not decide the charge.",
+              "evidence": "supported",
+              "sources": [
+                {
+                  "id": "press-and-genocide",
+                  "locator": "Handyside formulation"
+                },
+                {
+                  "id": "handyside",
+                  "locator": "HUDOC 001-57499; not re-read on 8 December 2026"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hindsight",
+          "title": "The speaker decides first. The court decides afterwards.",
+          "kind": "Research method",
+          "paragraphs": [
+            {
+              "text": "The speaker has to judge the risk before sending. The court applies the standard afterwards, with the message, the context and the arguments in front of it. The acquittal–legal certainty paradox records why one person’s acquittal does not tell everyone else that the same words are lawful. Open-textured standards are not automatically incompatible with Article 7. This page does not decide that section 127 fails Article 7 or Article 10.",
+              "sources": []
+            },
+            {
+              "text": "Binding advance rulings on planned expression are a proposal on the Ask before you speak page. They are not an existing entitlement. A planned freedom-of-information programme, asking CPS, the Ministry of Justice, the Home Office and the Department for Science, Innovation and Technology for records they already hold on training, consistency and the decision to retain gross offensiveness, has not been sent.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reform",
+      "title": "What the reform papers say, and what the statute still says",
+      "intro": "A proposal to replace the offence is not the same thing as repeal. The text in force is the text in force.",
+      "entries": [
+        {
+          "id": "law-commission-page",
+          "title": "The publication page, read on 8 December 2026",
+          "kind": "Official publication page",
+          "date": "2021-07-21",
+          "citation": "Modernising Communications Offences: A final report",
+          "paragraphs": [
+            {
+              "text": "The Government publication page, read on 8 December 2026, says the Law Commission published recommendations on 21 July 2021. It says the report would reform the communications offences in section 1 of the Malicious Communications Act 1988 and section 127 of the Communications Act 2003, that those offences do not provide consistent protection from harm, and that in some instances they disproportionately interfere with freedom of expression. The page is a publication record. This review did not open the PDF, and it does not restate any recommendation that appears only in the PDF.",
+              "evidence": "checked",
+              "sources": [
+                {
+                  "id": "law-commission",
+                  "locator": "publication page, 21 July 2021"
+                }
+              ]
+            },
+            {
+              "text": "The companion study records, from its 11 November 2026 reading, that the Law Commission proposed replacing section 127(1) with an offence based on likely harm, and that the Government did not take that proposal forward. That sentence lives on the companion page. Today’s check of the statute is the check that matters for what is in force: section 127(1)(a) still includes grossly offensive, indecent, obscene and menacing.",
+              "evidence": "supported",
+              "sources": [
+                {
+                  "id": "grossly-offensive-page",
+                  "locator": "Law Commission proposal, as recorded 11 November 2026"
+                },
+                {
+                  "id": "ca-s127",
+                  "locator": "s 127(1)(a), 8 December 2026"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ca-s127",
+      "title": "Communications Act 2003, section 127",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2003/21/section/127",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "cps-comms",
+      "title": "Communications offences",
+      "publisher": "Crown Prosecution Service",
+      "type": "Prosecution guidance",
+      "url": "https://www.cps.gov.uk/prosecution-guidance/communications-offences",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "law-commission",
+      "title": "Modernising Communications Offences: A final report",
+      "publisher": "Law Commission, on GOV.UK",
+      "type": "Official publication page",
+      "url": "https://www.gov.uk/government/publications/modernising-communications-offences-a-final-report",
+      "date": "2021-07-21",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "grossly-offensive-page",
+      "title": "Grossly offensive: when a message becomes a crime",
+      "publisher": "Independent Tribunal",
+      "type": "Companion study",
+      "url": "https://independenttribunal.org/research/grossly-offensive/",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "hypothetical-offended",
+      "title": "The hypothetical offended person",
+      "publisher": "Independent Tribunal",
+      "type": "Companion study",
+      "url": "https://independenttribunal.org/research/hypothetical-offended-person/",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "press-and-genocide",
+      "title": "Beyond the freedom: press and genocide",
+      "publisher": "Independent Tribunal",
+      "type": "Companion study",
+      "url": "https://independenttribunal.org/research/press-and-genocide/",
+      "checked": "2026-12-08"
+    },
+    {
+      "id": "handyside",
+      "title": "Handyside v United Kingdom, application no. 5493/72",
+      "publisher": "European Court of Human Rights, HUDOC",
+      "type": "Judgment record",
+      "url": "https://hudoc.echr.coe.int/eng?i=001-57499",
+      "date": "1976-12-07",
+      "checked": "2026-12-08"
+    }
+  ]
+}

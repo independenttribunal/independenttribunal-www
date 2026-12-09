@@ -1,0 +1,316 @@
+{
+  "id": "lying-to-the-police",
+  "order": 7,
+  "featured": false,
+  "title": "Lying to the police",
+  "label": "Silence · false reports · perverting the course of justice",
+  "jurisdiction": "England and Wales",
+  "tags": [
+    "police",
+    "criminal-procedure",
+    "evidence",
+    "public-justice"
+  ],
+  "summary": "There is no general offence of lying to a detective. There is also no right to mislead one. Silence is protected and then qualified. A knowingly false report can be wasting police time. A sworn lie in a judicial proceeding can be perjury. An act intended to pervert the course of justice can be a common-law offence whose maximum is life. The maximum is not the typical sentence. This page does not advise anyone to lie.",
+  "rule": "Liability for what is said to the police depends on the conduct, the intention, and the elements of a specific offence. An ordinary police interview is not a judicial proceeding, so the Perjury Act 1911 does not apply to it. Silence is not itself that Act. Under section 34 of the Criminal Justice and Public Order Act 1994, a court or jury may draw such inferences as appear proper from a failure to mention a fact later relied on, in the circumstances the section sets. Section 38(3) forbids a conviction based solely on that inference.",
+  "nuance": [
+    "The police caution, in PACE Code C 2023, says: “You do not have to say anything. But it may harm your defence if you do not mention when questioned something which you later rely on in Court. Anything you do say may be given in evidence.” The right and the risk are in the same sentence. Section 34 is the statute behind the middle sentence. It is not a crime of staying quiet. It is a rule about what a later court may make of the silence, and only where a fact later relied on could reasonably have been mentioned at the time.",
+    "Section 38(3) is the limit. A person shall not have the case sent to the Crown Court for trial, have a case to answer, or be convicted solely on an inference from a failure or refusal mentioned in section 34(2), 35(3), 36(2) or 37(2). Silence can be used. It cannot be the whole case.",
+    "Where a specific statute covers the conduct, the Crown Prosecution Service cites R v Rimmington [2005] UKHL 63 for the practice of charging that statute unless there is good reason to charge a common-law offence instead. CPS guidance says the mere provision of false details should not be prosecuted as perverting the course of justice. A significant diversion of police resources may be wasting police time. An allegation which results in arrest, prosecution or conviction might better be charged as perverting. Those are charging distinctions. They are not a finding about any individual interview."
+  ],
+  "why_it_matters": "People hear one rule: do not lie to the police. The law is several rules. A denial is not automatically a crime. A false report can be. A false confession extracted by oppression is a different wrong, governed by section 76 of the Police and Criminal Evidence Act 1984. Truth is not the same thing as confession. Silence is not the same thing as deception. Inaccuracy is not the same thing as dishonesty. This page separates those ideas. It is legal research, not legal advice, and it does not advocate lying to investigators.",
+  "case_line": "Statutes read on legislation.gov.uk on 8 December 2026: Criminal Law Act 1967, section 5; Perjury Act 1911, section 1; Police and Criminal Evidence Act 1984, sections 58, 76 and 78; Criminal Justice and Public Order Act 1994, sections 34 and 38. Charging and sentencing text read the same day from the Crown Prosecution Service, the Code for Crown Prosecutors, and the Sentencing Council.",
+  "sections": [
+    {
+      "id": "not-advice",
+      "title": "What this page is",
+      "paragraphs": [
+        "This is an account of the existing framework and of tensions inside it. It does not advocate lying to investigators. It does not set out how to mislead an interview, and it does not set out how an investigator should deceive a suspect. Classifications below are general. They are not advice for a particular interview. Anyone facing questions should take their own legal advice."
+      ]
+    },
+    {
+      "id": "during-an-interview",
+      "title": "What the law already distinguishes",
+      "paragraphs": [
+        "The rows are a map of legal categories. They are not a permission slip. “Permitted” means no offence is committed by that conduct alone. It does not mean the answer is wise, or that a later court will treat it as helpful."
+      ],
+      "table": {
+        "columns": [
+          "Conduct",
+          "Legal position"
+        ],
+        "rows": [
+          [
+            "Remaining silent",
+            "The caution says you do not have to say anything. Section 34 may allow an inference if a fact later relied on was not mentioned when it was reasonable to mention it. Section 38(3) forbids a conviction based solely on that inference."
+          ],
+          [
+            "Asking for a solicitor",
+            "Section 58 of the Police and Criminal Evidence Act 1984: a person arrested and held in custody in a police station or other premises is entitled, if he requests it, to consult a solicitor privately at any time. Delay is permitted only to the extent the section allows. At an authorised place of detention, section 34(2A) withholds the silence inference if there was no opportunity to consult a solicitor before the questioning, charge or information."
+          ],
+          [
+            "Asking for clarification, expressing genuine uncertainty, saying you cannot remember, declining to speculate",
+            "Not offences in themselves. A later dispute about whether the uncertainty was genuine is a question of fact."
+          ],
+          [
+            "An honest factual mistake",
+            "Not inherently criminal. Wasting police time and perjury both require knowledge that the report or statement is false, or, for perjury, that the maker does not believe it to be true."
+          ],
+          [
+            "Correcting an earlier statement",
+            "A correction can be made. It does not automatically erase liability for what was said before, if an offence was already complete."
+          ],
+          [
+            "Denying an allegation",
+            "Not automatically a separate offence. CPS guidance says mere provision of false details should not be charged as perverting the course of justice."
+          ],
+          [
+            "Knowingly making a false report that causes wasteful employment of the police",
+            "Section 5(2) of the Criminal Law Act 1967. Summary only. Maximum six months, a level 4 fine, or both. Proceedings need the consent of the Director of Public Prosecutions."
+          ],
+          [
+            "Fabricating evidence, or deliberately causing an innocent person to be suspected",
+            "The Crown Prosecution Service gives these as examples of what may amount to perverting the course of justice: an act or series of acts which has a tendency to pervert, and which is intended to pervert, the course of public justice."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "silence",
+      "title": "The caution and section 34",
+      "paragraphs": [
+        "Code C states the caution in these words: “You do not have to say anything. But it may harm your defence if you do not mention when questioned something which you later rely on in Court. Anything you do say may be given in evidence.”",
+        "Section 34 applies where the accused, before charge, is questioned under caution by a constable trying to discover whether or by whom the offence was committed, and fails to mention a fact later relied on in defence, being a fact which in the circumstances he could reasonably have been expected to mention. It also covers a failure on being charged or officially informed that he might be prosecuted, and a failure in post-charge questioning under section 22 of the Counter-Terrorism Act 2008. Where it applies, a court or jury may draw such inferences from the failure as appear proper.",
+        "The research question is the one the caution already states. A protection that can be used against the person who uses it is still a protection, and it is a qualified one. This page does not propose abolishing section 34. It records the qualification."
+      ]
+    },
+    {
+      "id": "offences",
+      "title": "Three offences that are not the same crime",
+      "paragraphs": [
+        "The statutory or common-law maximum is the ceiling. The Sentencing Council guideline for perverting the course of justice, effective from 1 October 2023 and last updated on 5 October 2026, states an offence range from a community order to seven years’ custody, with a maximum of life imprisonment, triable only on indictment."
+      ],
+      "table": {
+        "columns": [
+          "Offence",
+          "Legal basis",
+          "Maximum, as stated in the source"
+        ],
+        "rows": [
+          [
+            "Wasting police time",
+            "[Criminal Law Act 1967, section 5(2)](https://www.legislation.gov.uk/ukpga/1967/58/section/5)",
+            "Six months, or a level 4 fine, or both. Summary only. CPS states the same six-month summary maximum."
+          ],
+          [
+            "Perjury",
+            "[Perjury Act 1911, section 1](https://www.legislation.gov.uk/ukpga/Geo5/1-2/6/section/1)",
+            "The Act still says penal servitude for a term not exceeding seven years. CPS states the maximum as seven years’ imprisonment, triable only on indictment. An ordinary police interview is not a judicial proceeding."
+          ],
+          [
+            "Perverting the course of justice",
+            "Common law, as described in [CPS guidance](https://www.cps.gov.uk/prosecution-guidance/public-justice-offences)",
+            "Life. Triable only on indictment. The guideline range runs from a community order to seven years’ custody."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "perjury-line",
+      "title": "Why a police interview is not perjury",
+      "paragraphs": [
+        "Section 1 of the Perjury Act 1911 applies to a person lawfully sworn as a witness or interpreter in a judicial proceeding who wilfully makes a material statement which he knows to be false or does not believe to be true. “Judicial proceeding” includes a proceeding before any court, tribunal, or person having by law power to hear, receive and examine evidence on oath. A statement not made before the tribunal itself can still count if it is made on oath before a person authorised to administer the oath and to record or authenticate the statement.",
+        "A detective’s interview under caution is not that proceeding. The Cash for Honours study already sets out why the accounts given in that investigation were not on oath, and why a false answer at a later trial would have been a different matter. This page does not re-investigate those facts. It uses the distinction.",
+        "Section 5(1) of the Criminal Law Act 1967 is a different offence again: accepting consideration for not disclosing information about an offence, with a maximum of two years on indictment. It is not the wasting-police-time offence in section 5(2)."
+      ]
+    },
+    {
+      "id": "perverting",
+      "title": "Perverting the course of justice",
+      "paragraphs": [
+        "CPS guidance, revised 18 September 2024 and read on 8 December 2026, says the offence is committed when an accused does an act or series of acts which has a tendency to pervert, and which is intended to pervert, the course of public justice. The course of justice must already exist. It starts when an event has occurred from which an investigation can reasonably be expected, or when an investigation has begun. The offence is complete when the acts are done. CPS says it is charged at common law, not under the Criminal Attempts Act 1981, citing R v Williams. The words “attempting to” should not appear in the charge.",
+        "CPS lists, among examples, causing a person to be arrested or to fall under suspicion. It also says that an assessment of culpability and harm is particularly important when false details are given, and that mere provision of false details should not be prosecuted as this offence. A false allegation that produces a significant diversion of resources may be wasting police time. One that results in arrest, let alone prosecution or conviction, might better be perverting the course of justice.",
+        "The House of Lords passage CPS quotes from Rimmington is the charging practice: conduct falling within a specific statutory provision should be prosecuted under that provision unless there is good reason otherwise. This page has not re-read the House of Lords judgment. The quotation is taken from the CPS guidance."
+      ]
+    },
+    {
+      "id": "proportionality",
+      "title": "Proportionality is an argument, not a second statute",
+      "paragraphs": [
+        "Should the maximum for obstructing justice be higher than the maximum for the offence being investigated? That is a reform argument. It is not a rule this page has found in the statutes above. Concealing a minor theft, and deliberately causing an innocent person to be imprisoned for it, are different wrongs. A cap tied to the underlying offence could under-punish the second. Treating every denial as if it were the second would ignore the charging distinction CPS already draws. No proposal on this page changes the maxima now in force."
+      ]
+    },
+    {
+      "id": "incentives",
+      "title": "Guilty pleas, confessions, and two standards of proof",
+      "paragraphs": [
+        "The Sentencing Council guideline on reduction for a guilty plea, effective from 1 June 2017, says the maximum level of reduction is one-third where a guilty plea is indicated at the first stage of proceedings, subject to the exceptions in section F of that guideline. The reduction is for the plea. It is not a reward stated in the guideline for giving a truthful account in a police interview.",
+        "An illustrative six-year sentence reduced by one third is four years. That arithmetic is an illustration on this page. It is not a worked example in the guideline. An early plea can be rational for a guilty defendant. It can also be pressure on an innocent defendant who fears conviction. The existence of that pressure is an argument about the system. It is not a finding that any particular plea was false.",
+        "Section 76 of the Police and Criminal Evidence Act 1984 is the confession rule. Where it is represented that a confession was or may have been obtained by oppression, or in consequence of anything said or done which was likely, in the circumstances, to render unreliable any confession which might be made in consequence, the court shall not allow it to be given in evidence unless the prosecution proves beyond reasonable doubt that it was not obtained in that way. Oppression includes torture, inhuman or degrading treatment, and the use or threat of violence.",
+        "The Code for Crown Prosecutors, the eighth edition of 26 October 2018, separates two tests. At the evidential stage, prosecutors ask whether a jury, bench, or judge, properly directed, is more likely than not to convict. A court may convict only if it is sure. “Beyond all doubt”, “beyond reasonable doubt”, and “more likely than not” are not the same standard, and none of them is a fixed percentage. The charging test is not the trial standard. Informal wording in a particular CPS decision, including the Cash for Honours decision, does not create a new standard of proof. That decision’s wording is analysed on the Cash for Honours page."
+      ]
+    },
+    {
+      "id": "investigator-deception",
+      "title": "Whether investigators may lie is an open question on this page",
+      "paragraphs": [
+        "Suspects and investigators are not in the same legal position. Investigators exercise coercive powers. This page does not answer whether a detective may misrepresent evidence, invent a confession by someone else, or use another deception. It does not describe how such a deception would be carried out.",
+        "Two statutes frame the question without closing it. Section 76 asks whether a confession may have been obtained by oppression or by anything said or done likely to render a confession unreliable. Section 78 provides that the court may refuse to allow prosecution evidence if, having regard to all the circumstances, including how it was obtained, admission would have such an adverse effect on the fairness of the proceedings that the court ought not to admit it. Those sections are not a list of permitted tricks.",
+        "The College of Policing page on investigative interviewing was not opened for this review. A fetch on 8 December 2026 failed on the TLS handshake. The PEACE model is therefore not cited here as checked. Training materials on permissible and impermissible deception are a planned records request, not a request that has been sent."
+      ]
+    },
+    {
+      "id": "truth-framework",
+      "title": "A hypothetical framework, not a Bill",
+      "paragraphs": [
+        "The table is a discussion draft. It is not existing law, not CPS policy, and not a settled reform proposal. Any real incentive would have to preserve the privilege against self-incrimination and avoid paying people to confess to something they did not do."
+      ],
+      "table": {
+        "columns": [
+          "Conduct",
+          "Proposed treatment, for discussion only"
+        ],
+        "rows": [
+          ["Silence", "Protected, subject to the inferences section 34 already allows"],
+          ["Genuine uncertainty", "Encouraged"],
+          ["Honest mistakes", "Protected"],
+          ["Voluntary correction", "Encouraged"],
+          ["Verifiable truthful cooperation", "A possible positive incentive, not a guilty plea by another name"],
+          ["Deliberate material deception", "Accountability proportionate to the harm to justice, consistent with the right not to incriminate oneself"],
+          ["Fabricated evidence", "Serious liability, as the common law already treats acts intended to pervert justice"],
+          ["Deliberately incriminating an innocent person", "Aggravated liability"],
+          ["Institutional dishonesty", "Accountability where public power is abused. No new offence is drafted on this page"]
+        ]
+      }
+    },
+    {
+      "id": "game",
+      "title": "Incentives do not line up by themselves",
+      "paragraphs": [
+        "A guilty suspect may want to avoid conviction. An innocent suspect may want to avoid a wrongful one. Investigators want an account they can use. Prosecutors have to apply the Full Code Test. The public interest is in a true and fair result, not in the largest number of admissions. The table is a classification of statements. It is not a psychological claim about any real suspect."
+      ],
+      "table": {
+        "columns": [
+          "Underlying status",
+          "Statement",
+          "What the statement is"
+        ],
+        "rows": [
+          ["Innocent", "Truthful", "An accurate denial"],
+          ["Guilty", "Truthful", "A genuine confession"],
+          ["Innocent", "Dishonest", "Dishonesty. It does not prove the original offence"],
+          ["Guilty", "Dishonest", "Concealment or deception"],
+          ["Either", "Honestly inaccurate", "A mistake, which is not the same as dishonesty"]
+        ]
+      }
+    }
+  ],
+  "research_questions": {
+    "intro": "These are requests and reading tasks that have not been done. No freedom-of-information request has been sent. A planned request is not a disclosure.",
+    "groups": [
+      {
+        "title": "Records to ask for, when the requests are actually made",
+        "questions": [
+          "Crown Prosecution Service: charging guidance that distinguishes a dishonest denial from wasting police time and from perverting the course of justice, beyond the passages already quoted on this page.",
+          "College of Policing: training materials on investigative deception. The interviewing page itself was not opened on 8 December 2026.",
+          "Ministry of Justice: sentencing data on obstruction relative to the underlying offence.",
+          "Home Office: assessments of the adverse-inference provisions.",
+          "Independent Office for Police Conduct: recorded cases of deliberate investigator dishonesty in interviews.",
+          "Sentencing Council: any research distinguishing truthful cooperation from the guilty-plea reduction."
+        ]
+      },
+      {
+        "title": "Law still to read",
+        "questions": [
+          "The judgments that draw the line between a denial and perverting the course of justice, including R v Rimmington and R v Williams, which this page knows through the CPS quotation and citation.",
+          "Comparative interviewing frameworks. No foreign model is adopted here."
+        ]
+      }
+    ]
+  },
+  "history": [
+    {
+      "date": "1911",
+      "date_label": "1911",
+      "text": "The Perjury Act 1911, section 1, requires a wilful material falsehood on oath in a judicial proceeding. The Act still states a maximum of penal servitude not exceeding seven years.",
+      "sources": ["perjury-act-1911-s1"]
+    },
+    {
+      "date": "1967",
+      "date_label": "1967",
+      "text": "The Criminal Law Act 1967, section 5(2), creates the summary offence of causing wasteful employment of the police by a knowingly false report. The maximum is six months, a level 4 fine, or both.",
+      "sources": ["cla-1967-s5"]
+    },
+    {
+      "date": "1984",
+      "date_label": "1984",
+      "text": "The Police and Criminal Evidence Act 1984. Section 58 is the right of a person in custody to consult a solicitor. Section 76 excludes confessions that may have been obtained by oppression or in circumstances likely to make them unreliable, unless the prosecution proves otherwise beyond reasonable doubt. Section 78 is the discretion to exclude unfair evidence.",
+      "sources": ["pace-1984-s58", "pace-1984-s76", "pace-1984-s78"]
+    },
+    {
+      "date": "1994",
+      "date_label": "1994",
+      "text": "The Criminal Justice and Public Order Act 1994. Section 34 allows proper inferences from a failure to mention a fact later relied on. Section 38(3) forbids a conviction based solely on that inference.",
+      "sources": ["cjpoa-1994-s34", "cjpoa-1994-s38"]
+    },
+    {
+      "date": "2005",
+      "date_label": "2005",
+      "text": "R v Rimmington [2005] UKHL 63, as quoted by the Crown Prosecution Service: conduct falling within a specific statutory provision should be prosecuted under that provision unless there is good reason otherwise. This page has not re-read the judgment.",
+      "sources": ["cps-public-justice-offences"]
+    },
+    {
+      "date": "2017-06-01",
+      "date_label": "JUN 2017",
+      "text": "The Sentencing Council guilty-plea guideline takes effect. The maximum reduction is one third where a plea is indicated at the first stage of proceedings, subject to the exceptions in section F.",
+      "sources": ["sentencing-council-guilty-plea"]
+    },
+    {
+      "date": "2018-10-26",
+      "date_label": "OCT 2018",
+      "text": "The eighth edition of the Code for Crown Prosecutors. The evidential test is whether a court is more likely than not to convict. The court itself must be sure.",
+      "sources": ["code-for-crown-prosecutors"]
+    },
+    {
+      "date": "2023",
+      "date_label": "2023",
+      "text": "PACE Code C 2023 states the caution: you do not have to say anything; it may harm your defence if you do not mention when questioned something you later rely on in court; anything you do say may be given in evidence.",
+      "sources": ["pace-code-c-2023"]
+    },
+    {
+      "date": "2023-10-01",
+      "date_label": "OCT 2023",
+      "text": "The Sentencing Council guideline on perverting the course of justice takes effect. It was last updated on 5 October 2026. Maximum: life imprisonment. Offence range: community order to seven years’ custody.",
+      "sources": ["sentencing-council-pcj"]
+    },
+    {
+      "date": "2024-09-18",
+      "date_label": "SEP 2024",
+      "text": "The Crown Prosecution Service public-justice guidance, as revised on this date and read on 8 December 2026, states the elements of perverting the course of justice and says mere false details should not be charged as that offence.",
+      "sources": ["cps-public-justice-offences"]
+    }
+  ],
+  "sources": [
+    "cjpoa-1994-s34",
+    "cjpoa-1994-s38",
+    "cla-1967-s5",
+    "perjury-act-1911-s1",
+    "pace-1984-s58",
+    "pace-1984-s76",
+    "pace-1984-s78",
+    "pace-code-c-2023",
+    "cps-public-justice-offences",
+    "sentencing-council-pcj",
+    "sentencing-council-guilty-plea",
+    "code-for-crown-prosecutors"
+  ],
+  "related": {
+    "pages": [
+      {
+        "title": "Cash for Honours: why a police interview is not perjury",
+        "href": "/research/cash-for-honours-inquiry/#legal-nuances"
+      }
+    ]
+  },
+  "checked": "2026-12-08"
+}
