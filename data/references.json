@@ -1595,5 +1595,92 @@
       "summary": "Eighth edition, 26 October 2018. The evidential stage asks whether a jury, bench or judge, properly directed, is more likely than not to convict. A court may convict only if it is sure.",
       "checked": "2026-12-08"
     }
+,
+    {
+      "id": "gus-religious-denominations-2019-2021",
+      "title": "Religious denominations in Poland 2019–2021",
+      "publisher": "Statistics Poland",
+      "date": "2022",
+      "url": "https://stat.gov.pl/files/gfx/portalinformacyjny/en/defaultaktualnosci/3632/1/3/1/religious_denominations_in_poland_2019-2021.pdf",
+      "type": "report",
+      "jurisdiction": "Poland",
+      "topics": [
+        "religious-organisations"
+      ],
+      "summary": "Warsaw, December 2022. The profile of Liga Muzułmańska w RP, code 2.1.02, records register number 158, entry on 6 January 2004, establishment in 2001 and registration in 2004. Membership figures marked as estimates are not treated as findings.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "mswia-religious-register",
+      "title": "Rejestr kościołów i innych związków wyznaniowych",
+      "publisher": "Ministry of the Interior and Administration",
+      "date": "2026-10-28",
+      "url": "https://www.gov.pl/web/mswia/rejestr-kosciolow-i-innych-zwiazkow-wyznaniowych",
+      "type": "official",
+      "jurisdiction": "Poland",
+      "topics": [
+        "religious-organisations"
+      ],
+      "summary": "Official register page. It offers eRejestr_27102026.DOC, created 27 October 2026; that file was not opened. The page states that a final judgment of gross violation of the law or the statute leads the minister to strike the association from the register.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "opensanctions-eg-league-poland",
+      "title": "OpenSanctions entity: الرابطة الإسلامية في بولندا",
+      "publisher": "OpenSanctions",
+      "date": "2026-11-12",
+      "url": "https://www.opensanctions.org/entities/eg-terr-830c829068ff8250edd977333a29c221f146ded6/",
+      "type": "dataset",
+      "jurisdiction": "Egypt",
+      "topics": [
+        "sanctions-data",
+        "terrorism-law"
+      ],
+      "summary": "Identifier eg-terr-830c829068ff8250edd977333a29c221f146ded6. Arabic name first seen 12 November 2026. Polish and English aliases recorded 13 November 2026. One source: the Egypt Domestic Terrorist List. The counter-sanctioned topic is the database’s label, inferred from that source.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "opensanctions-eg-terrorists",
+      "title": "Egypt Domestic Terrorist List",
+      "publisher": "OpenSanctions",
+      "date": "2026-11-13",
+      "url": "https://www.opensanctions.org/datasets/eg_terrorists/",
+      "type": "dataset",
+      "jurisdiction": "Egypt",
+      "topics": [
+        "sanctions-data",
+        "terrorism-law"
+      ],
+      "summary": "Dataset published from the Money Laundering Combating Unit. Tags list.sanction, risk.terror, publisher.eg. Described as a list of local terrorist entities pursuant to Security Council resolution 1373. Frequency daily. Last change recorded on the page as 13 November 2026.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "egyptian-gazette-listing-2026-11-10",
+      "title": "Egypt lists 35 entities, 36 individuals as terrorists for 5 years",
+      "publisher": "Egyptian Gazette",
+      "date": "2026-11-10",
+      "url": "https://egyptian-gazette.com/egypt/egypt-lists-35-entities-36-individuals-as-terrorists-for-5-years/",
+      "type": "article",
+      "jurisdiction": "Egypt",
+      "topics": [
+        "terrorism-law"
+      ],
+      "summary": "State-media report of 10 November 2026, attributed to MENA. Case No. 11108 of 2026, 35 entities and 36 individuals, five years, Issue No. 250 (Supplement). Names the Muslim Association of Britain. Does not name the Polish organisation in the text read.",
+      "checked": "2026-12-09"
+    },
+    {
+      "id": "ahram-mena-correction-2026-12-02",
+      "title": "Correction: Egypt adds Council of European Muslims, 36 individuals to terrorist lists",
+      "publisher": "Ahram Online",
+      "date": "2026-12-02",
+      "url": "https://english.ahram.org.eg/News/582226.aspx",
+      "type": "article",
+      "jurisdiction": "Egypt",
+      "topics": [
+        "terrorism-law"
+      ],
+      "summary": "MENA correction of 2 December 2026. The 10 November report named the Islamic Society of Britain; the stated correct name is the Muslim Association of Britain. Repeats case No. 11108 of 2026 and a hearing on 10 November. Does not name the Polish organisation.",
+      "checked": "2026-12-09"
+    }
   ]
 }

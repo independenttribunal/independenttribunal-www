@@ -1,0 +1,140 @@
+{
+  "id": "designation-without-the-judgment",
+  "order": 8,
+  "featured": false,
+  "title": "A list can travel without the judgment",
+  "label": "Designation · recognition · propagation",
+  "jurisdiction": "Comparative · Egypt, Poland, and a public database",
+  "tags": [
+    "terrorism-law",
+    "designation",
+    "evidence",
+    "sanctions-data"
+  ],
+  "summary": "A state can publish a terrorist designation. Another state need not adopt it. A database can still copy it, and a screening system can then treat the copy as a risk signal. The copy is not a second investigation. On 12 November 2026 OpenSanctions recorded an Egyptian list entry for الرابطة الإسلامية في بولندا from one source. That is the example. It is not a finding that the organisation committed any act.",
+  "rule": "A terrorist designation is a legal act of the authority that makes it. It binds that legal system to the extent its own law says. It does not, by itself, amend another country’s criminal law, religious register or sanctions list. A later publication of the same act, including in a commercial or public screening database, is evidence that the act was copied. It is not independent evidence of the underlying conduct.",
+  "nuance": [
+    "OpenSanctions’ entity page, read on 9 December 2026, shows one source and one dataset for this record: the Egypt Domestic Terrorist List, published by Egypt’s Money Laundering Combating Unit. The Arabic name was first seen on 12 November 2026. The Polish legal name and an English alias were recorded the next day. The dataset page describes the list as local terrorist entities and terrorists pursuant to Security Council resolution 1373, and tags it as sanctions and terrorism risk. That description is the database’s account of the Egyptian publisher. This page has not re-read the resolution. A domestic list maintained by reference to an international obligation is still a domestic list until another jurisdiction adopts the particular name.",
+    "The same page labels the record “Counter-sanctioned” and explains that label as its category for designations imposed by countries it describes as having weak democratic institutions. The label is inferred from that one source. It is not a designation by Poland, the European Union or the United Nations, and it is not a finding by the Independent Tribunal about Egypt.",
+    "Three names are proposed here for the pattern. They are not doctrines. Algorithmic extraterritoriality: a domestic classification acquires practical effects abroad through information systems, without another government recognising it. Evidential circularity: repeated publication of one designation is mistaken for several independent proofs. Asymmetric correction: the classification spreads more readily than a later correction. The British example is a reporting error, not a court error this page has verified. MENA’s correction of 2 December 2026 says a 10 November report named the Islamic Society of Britain when the name was the Muslim Association of Britain. Whether any database stored the first name was not checked."
+  ],
+  "why_it_matters": "A classification can become queryable worldwide without the judgment, the evidence or the procedure becoming law anywhere else. Banks and screening tools may never read the gazette. They may read the row. The row should be counted once. Poland’s religious-register law, as the Interior Ministry describes it, removes an entry after a final domestic judgment that the activity grossly violates Polish law or the statute, not because a foreign list exists. No such Polish proceeding is shown here. This page does not support any organisation, and it does not treat the Egyptian classification as proved.",
+  "case_line": "Worked example: [Liga Muzułmańska w RP and Egypt’s 2026 terrorist list](/research/muslim-league-poland-egypt/). OpenSanctions identifier eg-terr-830c829068ff8250edd977333a29c221f146ded6. Statistics Poland records register number 158, entered on 6 January 2004. The 27 October 2026 register file was not opened.",
+  "sections": [
+    {
+      "id": "what-copied",
+      "title": "What was copied, and what was not",
+      "paragraphs": [
+        "The Egyptian Gazette of 10 November 2026, citing MENA, reports case No. 11108 of 2026, 35 entities and 36 individuals, five years, published in Issue No. 250 (Supplement). It names the Muslim Association of Britain. It does not, in the text read here, name the Polish organisation. The Polish name on OpenSanctions matches the Arabic line that the Law and Democracy Support Foundation translated as item 10, and that Polish newspapers identified with Liga Muzułmańska w RP. The gazette file itself has not been inspected.",
+        "No refusal of a payment, a job or a licence was found in the sources read on 9 December 2026. The practical effect is possible. It is not established."
+      ]
+    },
+    {
+      "id": "eight-questions",
+      "title": "Designation provenance and recognition",
+      "paragraphs": [
+        "A proposed checklist for any foreign terrorist list, including this one. It is a research method. It is not a legal test and not a finding."
+      ],
+      "table": {
+        "columns": [
+          "Question",
+          "What would count as an answer"
+        ],
+        "rows": [
+          ["Identity", "A legal name, a registration number and a jurisdiction, not only a translation."],
+          ["Definition", "Which statute’s definition of terrorism was applied."],
+          ["Evidence", "Organisation-specific conduct, not the fact of the list."],
+          ["Procedure", "Notice, reasons and a real chance to challenge them."],
+          ["Designation", "The exact legal classification, its duration and its publisher."],
+          ["Recognition", "A separate legal act by the receiving state. Silence is not recognition."],
+          ["Propagation", "Which databases repeat the act, and whether they still show one source."],
+          ["Remedy", "How a wrong or expired row is corrected downstream, not only in the original gazette."]
+        ]
+      }
+    },
+    {
+      "id": "not-the-same-lists",
+      "title": "Lists that are not this list",
+      "paragraphs": [
+        "An entry on an Egyptian domestic list is not an entry on a Polish financial-sanctions list, a European Union terrorist list, a United Nations list, or a United Kingdom proscription. Whether Poland’s General Inspector of Financial Information considered the designation was not established. Whether Egypt sent underlying evidence, or only the fact of designation, was not established. Those are the questions a public-information request would ask. No request has been sent.",
+        "The Interior Ministry’s page, read on 9 December 2026, states a domestic route that is easy to confuse with a foreign list. If a final judgment finds that a church or other religious association grossly violates the law or its statute, the minister strikes it from the register, after liquidation proceedings. That route was not shown to have been used."
+      ]
+    }
+  ],
+  "research_questions": {
+    "intro": "No freedom-of-information request has been sent. A planned request is not a disclosure.",
+    "groups": [
+      {
+        "title": "Records to ask for",
+        "questions": [
+          "Polish Ministry of the Interior: the current status of register number 158, and any proceeding to remove it.",
+          "Polish Ministry of Foreign Affairs: what, if anything, Egypt communicated about this organisation, evidence or only the designation.",
+          "Internal Security Agency: the assessment framework, to the extent records are disclosable.",
+          "General Inspector of Financial Information: whether the designation was considered for a Polish financial restriction.",
+          "UK Home Office: any assessment of the same Egyptian decision. A reported Lords question HL6275 was not found on parliament.uk on 9 December 2026."
+        ]
+      }
+    ]
+  },
+  "history": [
+    {
+      "date": "1989",
+      "date_label": "1989",
+      "text": "The Act of 17 May 1989 on guarantees of freedom of conscience and religion, as the Interior Ministry’s register page describes it, is the statute under which a church or other religious association is entered, and under which a final judgment of gross illegality can lead to removal.",
+      "sources": ["mswia-religious-register"]
+    },
+    {
+      "date": "2004-01-06",
+      "date_label": "JAN 2004",
+      "text": "Statistics Poland’s 2022 book records 6 January 2004 as the date Liga Muzułmańska w RP was entered as number 158. The book is not a 2026 extract.",
+      "sources": ["gus-religious-denominations-2019-2021"]
+    },
+    {
+      "date": "2022",
+      "date_label": "2022",
+      "text": "Statistics Poland publishes Religious denominations in Poland 2019–2021, Warsaw, December 2022. The League’s profile is code 2.1.02.",
+      "sources": ["gus-religious-denominations-2019-2021"]
+    },
+    {
+      "date": "2026-10-27",
+      "date_label": "OCT 2026",
+      "text": "The Interior Ministry page offers a register file created on 27 October 2026. This review did not open it.",
+      "sources": ["mswia-religious-register"]
+    },
+    {
+      "date": "2026-11-10",
+      "date_label": "NOV 2026",
+      "text": "The Egyptian Gazette, citing MENA, reports the five-year listing in case No. 11108 of 2026. Polish newspapers date the gazette publication to 9 November. The gazette file was not inspected.",
+      "sources": ["egyptian-gazette-listing-2026-11-10"]
+    },
+    {
+      "date": "2026-11-12",
+      "date_label": "12 NOV 2026",
+      "text": "OpenSanctions first shows the Arabic name, from the Egypt Domestic Terrorist List. The Polish and English aliases follow on 13 November. One source.",
+      "sources": ["opensanctions-eg-league-poland", "opensanctions-eg-terrorists"]
+    },
+    {
+      "date": "2026-12-02",
+      "date_label": "2 DEC 2026",
+      "text": "MENA’s correction, published by Ahram Online, says the 10 November report named the Islamic Society of Britain instead of the Muslim Association of Britain. The correction does not mention the Polish organisation.",
+      "sources": ["ahram-mena-correction-2026-12-02"]
+    }
+  ],
+  "sources": [
+    "gus-religious-denominations-2019-2021",
+    "mswia-religious-register",
+    "opensanctions-eg-league-poland",
+    "opensanctions-eg-terrorists",
+    "egyptian-gazette-listing-2026-11-10",
+    "ahram-mena-correction-2026-12-02"
+  ],
+  "related": {
+    "pages": [
+      {
+        "title": "Liga Muzułmańska w RP and Egypt’s 2026 terrorist list",
+        "href": "/research/muslim-league-poland-egypt/"
+      }
+    ]
+  },
+  "checked": "2026-12-09"
+}
