@@ -27,3 +27,27 @@ main > .lede { max-width:760px; }
 .pa-sources { font:.85rem/1.7 var(--it-sans); }.pa-sources li { margin:.8rem 0; }
 section[id] { scroll-margin-top:1rem; }a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible { outline:3px solid var(--gold); outline-offset:3px; }
 @media(max-width:650px) { .pa-questions,.pa-related,.pa-report { grid-template-columns:1fr; }.pa-report { padding:1.2rem; }.pa-report img { max-width:180px; }.pa-controls { flex-direction:column; align-items:stretch; }.pa-status { padding:1.2rem; }.pa-questions { gap:.5rem; } }
+/* Shenstone sale section (December 2026) */
+.pa-sale { margin:3rem 0; padding-top:1.5rem; border-top:2px solid var(--it-ink); }
+.pa-sale h3 { margin-top:2.4rem; }
+.pa-sale h3[id] { scroll-margin-top:1rem; }
+.pa-quotes { list-style:none; padding:0; margin:1rem 0; }
+.pa-quotes li { margin:0 0 1.1rem; }
+.pa-quotes blockquote { margin:0 0 .3rem; padding:.2rem 0 .2rem 1rem; border-left:3px solid var(--it-accent); }
+.pa-quotes blockquote p { margin:0; font-weight:600; }
+.pa-table-wrap { overflow-x:auto; margin:1.2rem 0; border:1px solid var(--it-line); -webkit-overflow-scrolling:touch; }
+.pa-table { width:100%; border-collapse:collapse; font:.9rem/1.5 var(--it-sans); background:var(--it-paper); }
+.pa-table caption { text-align:left; padding:.8rem 1rem; font:500 .78rem/1.5 var(--it-mono, var(--it-sans)); color:var(--it-muted); border-bottom:1px solid var(--it-line); }
+.pa-table th,.pa-table td { padding:.6rem 1rem; border-bottom:1px solid var(--it-line); text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+.pa-table thead th { text-align:right; font:500 .74rem/1.4 var(--it-mono, var(--it-sans)); text-transform:uppercase; letter-spacing:.04em; color:var(--it-muted); vertical-align:bottom; white-space:normal; }
+.pa-table thead th:first-child,.pa-table tbody th { text-align:left; }
+.pa-timeline { list-style:none; padding:0; margin:1rem 0; border-left:1px solid var(--it-line); }
+.pa-timeline li { position:relative; padding:0 0 1rem 1.4rem; }
+.pa-timeline li::before { content:""; position:absolute; left:-4px; top:.6em; width:7px; height:7px; background:var(--it-accent); }
+.pa-timeline time { display:block; font:500 .76rem/1.5 var(--it-mono, var(--it-sans)); text-transform:uppercase; letter-spacing:.04em; color:var(--it-muted); }
+@media(max-width:650px) {
+  .pa-table { font-size:.78rem; }
+  .pa-table caption { padding:.6rem .6rem; }
+  .pa-table th,.pa-table td { padding:.5rem .35rem; }
+  .pa-table thead th { font-size:.64rem; }
+}
