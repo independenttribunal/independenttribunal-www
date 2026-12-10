@@ -14,7 +14,7 @@ test("Craig Wright docket: court findings verified, fraud framing tied to the ju
   assert.equal(p.id, id);
   assert.equal(p.category, "legal-study");
   assert.equal(p.title, "The Craig Wright docket");
-  assert.equal(p.checked, "2026-11-12");
+  assert.equal(p.checked, "2026-12-10");
   assert.match(p.subtitle, /court record on his claim to be Satoshi Nakamoto/);
   assert.match(p.status_note, /has not been charged with, or convicted of, a criminal offence of perjury or forgery/);
   assert.match(p.status_note, /Planetary Council/);
@@ -30,6 +30,12 @@ test("Craig Wright docket: court findings verified, fraud framing tied to the ju
   assert.equal(sources.get("mccormack-3343").url, "https://www.judiciary.uk/wp-content/uploads/2022/12/Wright-v-McCormack-Final-Judgment-for-Hand-Down.pdf");
   assert.equal(sources.get("ver-2094").url, "https://caselaw.nationalarchives.gov.uk/ewhc/qb/2019/2094");
   assert.equal(sources.get("pc-original").url, "https://planetarycouncil.org/bitcoin-movie-craig-wright-is-a-fraud.html");
+  assert.equal(sources.get("galaxy-dec5").url, "https://x.com/glxyresearch/status/2129301208070304135");
+  assert.equal(sources.get("galaxy-dec7").url, "https://x.com/glxyresearch/status/2129778000338067942");
+  assert.equal(sources.get("biggo-miner").url, "https://finance.biggo.com/news/7061d039-fd59-4589-939b-392305c7e3e4");
+  assert.equal(sources.get("foi-cps").url, "https://www.whatdotheyknow.com/request/dr_craig_wright_and_i_have_no_do");
+  assert.equal(sources.get("foi-hmcts").url, "https://www.whatdotheyknow.com/request/dr_craig_wright_and_i_have_no_do_2");
+  assert.equal(sources.get("copa-3135").url, "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/3135");
 
   const entries = new Map(p.sections.flatMap((s) => s.entries).map((e) => [e.id, e]));
   const text = (id) => entries.get(id).paragraphs.map((x) => x.text).join(" ");
@@ -90,4 +96,24 @@ test("Craig Wright docket: court findings verified, fraud framing tied to the ju
   assert.match(text("restraint-order"), /until 7 March 2028/);
   assert.match(text("restraint-order"), /The judge accepted those submissions/);
   assert.doesNotMatch(text("restraint-order"), /The judge, drawing the threads together, said it was/);
+
+  const nonJudicial = p.sections.find((s) => s.id === "non-judicial");
+  assert.equal(nonJudicial.title, "Non-judicial findings");
+  assert.equal(p.sections.at(-2).id, "non-judicial");
+  assert.equal(p.sections.at(-1).id, "about");
+  assert.match(text("keys-moved"), /a liar and a fraud/);
+  assert.match(text("keys-moved"), /10,000 BTC/);
+  assert.match(text("keys-moved"), /15,400 BTC/);
+  assert.match(text("keys-moved"), /112 belong to the 145/);
+  assert.match(text("keys-moved"), /does not name the holder|not named|names the holder/);
+  assert.match(text("keys-moved"), /not a judgment that Dr Wright committed a criminal offence/);
+  assert.match(text("keys-moved"), /not a finding that the spender is Satoshi/);
+  assert.match(text("foi-papers"), /the papers were sent/);
+  assert.match(text("foi-papers"), /whether the papers were received/);
+  assert.match(text("foi-papers"), /No referral will take place until after the Contempt Hearing/);
+  assert.match(text("foi-papers"), /does not say whether the CPS has replied/);
+  assert.match(text("foi-papers"), /sent two requests/);
+  assert.match(text("foi-papers"), /so that the public record of whether the papers moved is complete/);
+  assert.match(text("limits"), /did not re-verify the transactions/);
+  assert.match(text("keys-moved"), /not suspected of being Satoshi Nakamoto/);
 });

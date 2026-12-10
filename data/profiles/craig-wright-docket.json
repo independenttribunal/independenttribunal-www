@@ -3,11 +3,11 @@
   "category": "legal-study",
   "title": "The Craig Wright docket",
   "subtitle": "The court record on his claim to be Satoshi Nakamoto.",
-  "summary": "Every court that has examined Craig Steven Wright’s claim to be Satoshi Nakamoto, what each one found, and what followed. In COPA v Wright [2024] EWHC 1198 (Ch), Mr Justice Mellor declared as fact that Dr Wright is not the author of the Bitcoin white paper, did not operate the Satoshi pseudonym, did not create the Bitcoin system and did not write its original software. The judge found that he “lied to the Court extensively and repeatedly,” forged documents “on a grand scale,” and used the courts “as a vehicle for fraud.” Those are the court’s words, not this site’s allegation. A later judgment referred the papers to the Crown Prosecution Service. As of this review, no charging decision has been published. Dr Wright has not been charged with, or convicted of, a criminal offence of perjury or forgery. The word “fraud” on this page is tied to those court findings, and to an Oslo judgment that found ample factual basis for calling him a fraud in a defamation case. A $70 million feature film is not a finding of fact.",
-  "scope": "Civil and related proceedings in England and Wales, the United States, Norway and Australia, 2015 to 2026, in which Dr Wright’s Satoshi claim, or litigation built on it, was tested. The page also records a 2024 referral to the Crown Prosecution Service, a 2024 contempt sentence, a 2025 general civil restraint order, and reporting about a feature film. It is a court-record study, not a criminal charge sheet, and it is not legal advice.",
-  "status_note": "The main COPA judgments, the McCormack consequentials judgment, Wright v Ver, the 2025 restraint-order judgment and the Court of Appeal decisions cited were read from the official PDFs or Find Case Law on 12 November 2026. Key quotations from COPA v Wright [2024] EWHC 1198 (Ch) and [2024] EWHC 1809 (Ch) were checked against those official texts, including paragraphs [2], [5], [7], [63]–[64], [137], [915] and [926] of the May judgment and paragraph [199] of the July judgment. The Oslo wording is taken from contemporaneous English-language reporting, not from an official translation of the Norwegian judgment inspected here. The Kleiman sanctions language is taken from secondary accounts of the US order, not from the order PDF inspected in this review. The December 2024 contempt sentence and the November 2024 refusal of permission to appeal are taken from contemporaneous reporting; official sentencing remarks and the Court of Appeal determination were not inspected as official files in this review. No public CPS charging decision was identified as of 12 November 2026. This page was first published on Planetary Council and is maintained here. Dr Wright has not been charged with, or convicted of, a criminal offence of perjury or forgery. Nothing on this page says that he has.",
+  "summary": "Every court that has examined Craig Steven Wright’s claim to be Satoshi Nakamoto, what each one found, and what followed. In COPA v Wright [2024] EWHC 1198 (Ch), Mr Justice Mellor declared as fact that Dr Wright is not the author of the Bitcoin white paper, did not operate the Satoshi pseudonym, did not create the Bitcoin system and did not write its original software. The judge found that he “lied to the Court extensively and repeatedly,” forged documents “on a grand scale,” and used the courts “as a vehicle for fraud.” Those are the court’s words, not this site’s allegation. A later judgment referred the papers to the Crown Prosecution Service. As of this review, no charging decision has been published. Dr Wright has not been charged with, or convicted of, a criminal offence of perjury or forgery. The word “fraud” on this page is tied to those court findings, and to an Oslo judgment that found ample factual basis for calling him a fraud in a defamation case. A $70 million feature film is not a finding of fact. In December 2026 Galaxy Research reported that keys which had signed a May 2020 message calling Dr Wright “a liar and a fraud,” and saying he did not hold those keys, had spent block rewards mined in December 2009 and January 2010, including addresses he had listed as his own. That is evidence of key control. It is not a judgment. On 3 December 2026 two Freedom of Information requests asked whether the referral papers were sent to the Crown Prosecution Service and whether they were received. The request to HM Courts and Tribunals Service was still awaiting a response on 10 December 2026.",
+  "scope": "Civil and related proceedings in England and Wales, the United States, Norway and Australia, 2015 to 2026, in which Dr Wright’s Satoshi claim, or litigation built on it, was tested. The page also records a 2024 referral to the Crown Prosecution Service, a 2024 contempt sentence, a 2025 general civil restraint order, and reporting about a feature film. A final chapter records non-judicial material: on-chain spending in December 2026 by keys tied to a May 2020 message about addresses Dr Wright had listed, and two Freedom of Information requests of 3 December 2026 about whether the referral papers were sent and received. It is a court-record study, not a criminal charge sheet, and it is not legal advice.",
+  "status_note": "The main COPA judgments, the McCormack consequentials judgment, Wright v Ver, the 2025 restraint-order judgment and the Court of Appeal decisions cited were read from the official PDFs or Find Case Law on 12 November 2026. Key quotations from COPA v Wright [2024] EWHC 1198 (Ch) and [2024] EWHC 1809 (Ch) were checked against those official texts, including paragraphs [2], [5], [7], [63]–[64], [137], [915] and [926] of the May judgment and paragraph [199] of the July judgment. The Oslo wording is taken from contemporaneous English-language reporting, not from an official translation of the Norwegian judgment inspected here. The Kleiman sanctions language is taken from secondary accounts of the US order, not from the order PDF inspected in this review. The December 2024 contempt sentence and the November 2024 refusal of permission to appeal are taken from contemporaneous reporting; official sentencing remarks and the Court of Appeal determination were not inspected as official files in this review. No public CPS charging decision was identified as of 12 November 2026. On 10 December 2026 the page was updated from Galaxy Research’s posts of 5 and 7 December 2026, Decrypt’s report of the later post, BigGo’s report of the earlier post, paragraph [55] of COPA v Wright [2024] EWHC 3135 (Ch) as published by the National Archives and read via ICLR, and the HMCTS Freedom of Information request, which was awaiting a response. The parallel CPS request is linked. Its correspondence was not retrieved in this review, so no CPS reply is described. This page was first published on Planetary Council and is maintained here. Dr Wright has not been charged with, or convicted of, a criminal offence of perjury or forgery. Nothing on this page says that he has.",
   "jurisdiction": "England and Wales, with proceedings also in the United States, Norway and Australia",
-  "checked": "2026-11-12",
+  "checked": "2026-12-10",
   "tags": [
     "craig-wright",
     "bitcoin",
@@ -71,6 +71,12 @@
       "value": "General CRO, three years",
       "detail": "Mellor J granted a General Civil Restraint Order on 7 March 2025, with reasons on 12 May 2025, lasting until 7 March 2028: no claim or application in the High Court or a county court without a judge’s prior permission",
       "target": "restraint-order"
+    },
+    {
+      "label": "The keys he listed",
+      "value": "112 of 145 spent",
+      "detail": "Galaxy Research, 7 December 2026: of the addresses that signed the May 2020 message, 112 rewards had been spent. Not a judgment, and the holder is not named",
+      "target": "keys-moved"
     }
   ],
   "featured_source": "copa-1198",
@@ -1115,6 +1121,130 @@
       ]
     },
     {
+      "id": "non-judicial",
+      "title": "Non-judicial findings",
+      "intro": "This chapter is not a judgment. It records two things that sit outside the court record and bear on it. The first is control of private keys Dr Wright had listed as his own, shown by signatures on the Bitcoin network. The second is two Freedom of Information requests asking whether the referral papers left the court and whether they reached the Crown Prosecution Service.",
+      "entries": [
+        {
+          "id": "keys-moved",
+          "title": "The keys he listed have now spent the coins",
+          "kind": "On-chain analysis",
+          "date": "2026-12-07",
+          "paragraphs": [
+            {
+              "text": "In May 2020, 145 addresses Dr Wright had filed in Kleiman v. Wright as his own signed a message: “Craig Steven Wright is a liar and a fraud. He doesn't have the keys used to sign this message.” The message went on to call the Lightning Network a significant achievement, to argue for continued work on on-chain capacity, and to close with “We are all Satoshi.” That signing was reported at the time. It was not a court finding. Spending one of those block rewards requires a signature from the same key.",
+              "sources": [
+                {
+                  "id": "decrypt-addresses",
+                  "locator": "25 May 2020 report of the signed message, and the list filed in Kleiman v. Wright"
+                },
+                {
+                  "id": "galaxy-dec5",
+                  "locator": "5 December 2026: the 145 addresses were on the list Wright filed as his own, and each 2020 signature matches a 2009–2010 block-reward key"
+                }
+              ]
+            },
+            {
+              "text": "On 5 December 2026 Galaxy Research reported that this early miner had moved 200 block rewards mined between December 2009 and January 2010, 10,000 BTC, which the firm valued at about $440 million. It said it had verified all 145 signatures from May 2020, and that 73 of those 145 rewards had by then been swept. It said the miner is not suspected of being Satoshi Nakamoto. BigGo, reporting that post, said the coins were being swept from bare public-key addresses into newer P2WSH outputs, and that Galaxy did not read the activity as a sale.",
+              "sources": [
+                {
+                  "id": "galaxy-dec5",
+                  "locator": "5 December 2026 post: 200 rewards, 10,000 BTC, about $440 million; 73 of 145 swept; not suspected of being Satoshi"
+                },
+                {
+                  "id": "biggo-miner",
+                  "locator": "7 December 2026 report of the same post, including the address-type change and that Galaxy did not read it as a sale"
+                }
+              ]
+            },
+            {
+              "text": "On 7 December 2026 Galaxy updated the count. Since 2 December the sweep had moved 308 block rewards from those same months, 15,400 BTC, which it valued at about $714 million, none of which had moved before. Of the rewards swept, 112 belong to the 145 addresses that signed the May 2020 message. Galaxy estimates the holder may sweep about 420 rewards in all, roughly 21,000 BTC, with about 110 still to move, roughly 5,500 BTC, which it valued at about $255 million. It said a looser set of 153 further unmoved rewards would put the total near 460 rewards, about 23,000 BTC. It tied the runs by a fingerprint left in the 2009 mining software and by coins spent together in 2010 and 2011.",
+              "sources": [
+                {
+                  "id": "galaxy-dec7",
+                  "locator": "7 December 2026 post"
+                },
+                {
+                  "id": "decrypt-sweep",
+                  "locator": "7 December 2026: 112 of the 2020 rewards, 5,600 BTC, and Galaxy’s estimate of 21,000 to 23,000 BTC"
+                }
+              ]
+            },
+            {
+              "text": "The keys are the same. The person may not be. In the thread of its 5 December post, Galaxy said it cannot be certain the 2026 spender is the same person who signed in 2020. The keys are the same, and if it is not the same person, that person shared the keys. Decrypt, reporting Galaxy’s model, said only nine of the 308 rewards would have been expected to overlap the 2020 signers by chance, and that the actual number was more than twelve times that. The same article says the signatures show control of the same keys and do not prove that the same person still controls them. It also reports that Chainalysis found in 2020 that the 145 addresses held 7,250 BTC, and that Galaxy does not treat the miner as Satoshi because the blocks fall outside the Patoshi pattern associated with Bitcoin’s creator. Of the 145 rewards, Decrypt reported that 33 remained unspent, holding 1,650 BTC. Neither Galaxy’s posts nor the reporting read for this review names the holder. Moving the coins shows control of the keys at the time of the spend. It is not a judgment that Dr Wright committed a criminal offence, and it is not a finding that the spender is Satoshi Nakamoto.",
+              "sources": [
+                {
+                  "id": "galaxy-dec5",
+                  "locator": "thread of the 5 December 2026 post: the keys match, and the firm is not certain it is the same person"
+                },
+                {
+                  "id": "galaxy-dec7",
+                  "locator": "112 of the swept rewards are among the 145 that signed in May 2020"
+                },
+                {
+                  "id": "decrypt-sweep",
+                  "locator": "chance overlap, the Patoshi caveat, Chainalysis’s 2020 figure, and 33 rewards still unspent"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "foi-papers",
+          "title": "Were the papers sent, and were they received?",
+          "kind": "Freedom of Information request",
+          "date": "2026-12-03",
+          "paragraphs": [
+            {
+              "text": "On 3 December 2026 Mars Robertson sent two requests under the Freedom of Information Act 2000, one to each side of the referral, so that the public record of whether the papers moved is complete. The request to HM Courts and Tribunals Service asks whether the papers were sent. The request to the Crown Prosecution Service asks whether the papers were received. Both are published on WhatDoTheyKnow. The courts request was read for this review on 10 December 2026. It was waiting for a response. WhatDoTheyKnow stated that HMCTS should respond promptly and normally no later than 6 January 2027. The Disclosure Team at the Ministry of Justice sent an automated acknowledgement the same day the request was delivered, and said a response under the Act is expected within 20 working days. The CPS correspondence page was not retrieved in this review, so this page does not say whether the CPS has replied. It does record that the request was sent.",
+              "sources": [
+                {
+                  "id": "foi-hmcts",
+                  "locator": "request of 3 December 2026, read 10 December 2026; status then was awaiting a response, normally by 6 January 2027"
+                },
+                {
+                  "id": "foi-cps",
+                  "locator": "request sent 3 December 2026; the thread itself was not retrieved on 10 December 2026, so no reply is described"
+                }
+              ],
+              "links": [
+                {
+                  "text": "The request to HM Courts and Tribunals Service",
+                  "url": "https://www.whatdotheyknow.com/request/dr_craig_wright_and_i_have_no_do_2"
+                },
+                {
+                  "text": "The request to the Crown Prosecution Service",
+                  "url": "https://www.whatdotheyknow.com/request/dr_craig_wright_and_i_have_no_do"
+                }
+              ]
+            },
+            {
+              "text": "The referral described above is not a charge. On 6 December 2024, in COPA v Wright [2024] EWHC 3135 (Ch), paragraph [55], Mellor J returned to it. He recorded that he had decided, in the July judgment at paragraph [199], to refer the Identity Trial papers to the CPS, and that he had made clear the referral would not take place until after the appeal process had concluded. The paragraph ends: “No referral will take place until after the Contempt Hearing.” The contempt proceedings recorded above were in December 2024. Whether the papers were sent after that hearing, and whether the CPS received them, is what the two requests ask. They ask for administrative records of transmission: whether the papers were sent, the date, the sender by role, any acknowledgement of receipt, and, if they were not sent, a statement of that fact. They do not ask for the content of the papers. As of 10 December 2026, no answer had been published on the courts request. This page does not fill that gap.",
+              "sources": [
+                {
+                  "id": "copa-3135",
+                  "locator": "paragraph [55], judgment of 6 December 2024"
+                },
+                {
+                  "id": "copa-1809",
+                  "locator": "paragraph [199], the decision to refer"
+                },
+                {
+                  "id": "foi-hmcts",
+                  "locator": "the questions put to HMCTS, and the absence of a substantive reply on 10 December 2026"
+                },
+                {
+                  "id": "fortune-contempt",
+                  "locator": "contempt proceedings in December 2024, as reported"
+                }
+              ],
+              "quote": false
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "about",
       "title": "About this page",
       "intro": "Where the page came from, what was checked for this review, and what was not.",
@@ -1140,7 +1270,7 @@
           "kind": "Coverage limitation",
           "paragraphs": [
             {
-              "text": "This review did not inspect official files for the Oslo judgment, the Kleiman sanctions order, the Court of Appeal’s refusal of permission in the COPA identity appeal, or the December 2024 contempt sentencing remarks. Those passages are attributed to the reporting or commentary cited. No public CPS charging decision was found as of 12 November 2026; that is not the same as a CPS statement that the referral is still live, or that it has been dropped. The film’s finished content has not been inspected.",
+              "text": "This review did not inspect official files for the Oslo judgment, the Kleiman sanctions order, the Court of Appeal’s refusal of permission in the COPA identity appeal, or the December 2024 contempt sentencing remarks. Those passages are attributed to the reporting or commentary cited. No public CPS charging decision was found as of 12 November 2026; that is not the same as a CPS statement that the referral is still live, or that it has been dropped. The December 2026 coin movements are taken from Galaxy Research’s posts and from reporting of those posts. This review did not re-verify the transactions on the Bitcoin network. The holder of the keys is not named in those sources. Paragraph [55] of [2024] EWHC 3135 (Ch) was read from the National Archives text as published by ICLR, not from a judiciary.uk PDF. The HMCTS Freedom of Information thread was read on 10 December 2026 and had no substantive reply. The CPS thread was not retrieved, so no CPS reply is described. The film’s finished content has not been inspected.",
               "sources": []
             }
           ]
@@ -1556,6 +1686,69 @@
       "url": "https://www.forbes.com/sites/thomasbrewster/2016/05/05/craig-wright-says-sorry-he-cant-offer-proof-hes-bitcoin-creator-satoshi/",
       "checked": "2026-11-12",
       "date": "2016-05-05"
+    },
+    {
+      "id": "galaxy-dec5",
+      "title": "This early miner has now moved 200 block rewards",
+      "publisher": "Galaxy Research",
+      "type": "On-chain analysis",
+      "url": "https://x.com/glxyresearch/status/2129301208070304135",
+      "checked": "2026-12-10",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "biggo-miner",
+      "title": "Early Bitcoin Miner Who Called Craig Wright a Fraud Moves $440M in 2009-Era Coins",
+      "publisher": "BigGo Finance",
+      "type": "News report",
+      "url": "https://finance.biggo.com/news/7061d039-fd59-4589-939b-392305c7e3e4",
+      "checked": "2026-12-10",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "galaxy-dec7",
+      "title": "The sweep of some of Bitcoin’s earliest mining rewards continues",
+      "publisher": "Galaxy Research",
+      "type": "On-chain analysis",
+      "url": "https://x.com/glxyresearch/status/2129778000338067942",
+      "checked": "2026-12-10",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "decrypt-sweep",
+      "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+      "publisher": "Decrypt",
+      "type": "News report",
+      "url": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+      "checked": "2026-12-10",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "foi-hmcts",
+      "title": "Dr Craig Wright and “I have no doubt that I should refer”: were the papers sent?",
+      "publisher": "WhatDoTheyKnow",
+      "type": "Freedom of Information request",
+      "url": "https://www.whatdotheyknow.com/request/dr_craig_wright_and_i_have_no_do_2",
+      "checked": "2026-12-10",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "foi-cps",
+      "title": "Freedom of Information request to the Crown Prosecution Service on the Wright referral papers",
+      "publisher": "WhatDoTheyKnow",
+      "type": "Freedom of Information request",
+      "url": "https://www.whatdotheyknow.com/request/dr_craig_wright_and_i_have_no_do",
+      "checked": "2026-12-10",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "copa-3135",
+      "title": "Crypto Open Patent Alliance v Wright [2024] EWHC 3135 (Ch)",
+      "publisher": "The National Archives (Find Case Law)",
+      "type": "Judgment (High Court)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/3135",
+      "checked": "2026-12-10",
+      "date": "2024-12-06"
     }
   ]
 }
