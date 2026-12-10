@@ -60,12 +60,6 @@
       "value": "Denies supporting Palestine Action",
       "detail": "Says the UK decision followed a panel with its co-founder",
       "target": "uk-account"
-    },
-    {
-      "label": "Independent Tribunal view",
-      "value": "Attributed opinion only",
-      "detail": "Mars Robertson’s assessment, kept separate from the sourced sections",
-      "target": "view-text"
     }
   ],
   "sections": [
@@ -723,29 +717,6 @@
       ]
     },
     {
-      "id": "view",
-      "title": "Independent Tribunal view",
-      "intro": "This section is opinion and is labelled as such. It is separate from the sourced sections above, which do not depend on it.",
-      "entries": [
-        {
-          "id": "view-text",
-          "title": "Mars Robertson’s assessment",
-          "kind": "Independent Tribunal position",
-          "paragraphs": [
-            {
-              "text": "Mars Robertson, who maintains this site, asked for this page and described Malm as a “legend”. That is his personal assessment of Malm as a writer and public figure. It is an opinion, not a finding of fact, and it is not an endorsement of damaging property, of any proscribed organisation or of any statement quoted on this page.",
-              "sources": [
-                {
-                  "id": "editorial",
-                  "locator": "Opinion is labelled"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "limits",
       "title": "Open questions and limits",
       "intro": "What is not known, and what this page could not check.",
@@ -1006,14 +977,6 @@
       "type": "Opinion (critical, from the left)",
       "url": "https://www.readthemaple.com/how-to-blow-up-a-pipeline-and-the-futility-of-sabotage-liberalism/",
       "date": "2023-05-09",
-      "checked": "2026-12-10"
-    },
-    {
-      "id": "editorial",
-      "title": "Editorial standards",
-      "publisher": "Independent Tribunal",
-      "type": "Our policy",
-      "url": "https://independenttribunal.org/legal/editorial-standards/",
       "checked": "2026-12-10"
     }
   ]
