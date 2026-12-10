@@ -80,6 +80,28 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist/client
+      # deploy-pages looks up the artifact once. GitHub often has not listed it yet.
+      # Retry the deploy only. A second upload makes the lookup fail on duplicate artifacts.
+      # https://github.com/actions/deploy-pages/issues/451
       - name: Deploy website
         id: deployment
         uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Wait before retrying the deploy
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 15
+      - name: Deploy website, retry
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Wait before the last deploy attempt
+        if: steps.deployment_retry.outcome == 'failure'
+        run: sleep 45
+      - name: Deploy website, last attempt
+        id: deployment_last
+        if: steps.deployment_retry.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+      - name: Require a successful deploy
+        if: steps.deployment.outcome != 'success' && steps.deployment_retry.outcome != 'success' && steps.deployment_last.outcome != 'success'
+        run: exit 1
