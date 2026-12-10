@@ -30,6 +30,9 @@ test("Andreas Malm profile: validates, keeps house style, and states the UK and 
   assert.match(quote.text, /^Marius Bickhardt, a PhD student/);
   assert.match(quote.text, /Uber Eats delivery guys/);
   // The opinion is confined to the labelled section.
-  assert.equal(entries.get("view-text").kind, "Independent Tribunal position");
-  assert.equal(all.match(/legend/gi).length, 1);
+  // No opinion or assessment section: the page stays independent.
+  assert.ok(!entries.has("view-text"));
+  assert.ok(!p.sections.some((s) => s.id === "view"));
+  assert.doesNotMatch(all, /legend/i);
+  assert.doesNotMatch(all, /Independent Tribunal view|Independent Tribunal position|Mars Robertson|editorial-standards|Opinion is labelled/i);
 });
