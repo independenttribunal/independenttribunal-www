@@ -4,7 +4,7 @@
   "subtitle": "Swedish climate academic: the UK cancellation of his travel authorisation and the French ban and removal, as reported",
   "disclaimer": "This page draws only on publicly available sources and media reporting.",
   "summary": "Andreas Malm is a Swedish climate academic at Lund University and the author of How to Blow Up a Pipeline. In October 2026 the UK Home Office cancelled his electronic travel authorisation, saying his presence was not conducive to the public good; it says this is not a ban. On 3 December 2026 French police arrested him in Paris, and on 4 December he was flown to Sweden under a ministerial ban, which the interior minister justified as a threat to public order. This page sets out what the authorities, Malm, his supporters and his critics say, and what is still unknown.",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "jurisdiction": "UK · France · Sweden",
   "tags": [
     "uk",
@@ -512,6 +512,57 @@
             }
           ],
           "date": "2026-12-10"
+        },
+        {
+          "id": "france-beaud",
+          "title": "A law expert’s view: civil liberties, and which freedom is at stake",
+          "kind": "Opinion interview, as published by Le Monde",
+          "date": "2026-12-10",
+          "paragraphs": [
+            {
+              "text": "On 10 December 2026 Le Monde published an interview by Anne Dujin with Olivier Beaud, whom Le Monde describes as a law expert and a professor of public law, and the author of Les Libertés universitaires à l’abandon? Pour une reconnaissance pleine et entière de la liberté académique. Le Monde’s English headline quotes Beaud: “To invoke academic freedom, there must be an academic subject”.",
+              "sources": [
+                {
+                  "id": "lemonde-beaud",
+                  "locator": "Headline and introduction"
+                }
+              ]
+            },
+            {
+              "text": "Le Monde’s standfirst says: “The arrest of the Swedish academic has set a dangerous precedent for civil liberties, law expert Olivier Beaud said in an interview. Beaud also explains why, in his view, the nature of the planned event meant that freedom of expression, rather than academic freedom, is the relevant right to defend.” The planned event was the discussion at the Sorbonne institute to which Malm had been invited.",
+              "sources": [
+                {
+                  "id": "lemonde-beaud",
+                  "locator": "Standfirst"
+                }
+              ]
+            },
+            {
+              "text": "This contrasts with the academic-freedom framing used by several supporters. Malm called his expulsion “an unprecedented infringement on academic freedom in the heart of Europe”; the Paris 1 unions wrote that “the university must remain a place of free discussion” and invoked academic freedom; the Committee for Academic Freedom raised concerns about academic freedom; an open letter cited by Le Monde warned of “deepening state repression of academic freedom, freedom of expression, and the right to political dissent”; and Lund’s vice-chancellor spoke of academic freedom and freedom of expression. Beaud’s view, as Le Monde summarises it, is that the relevant right in this case is freedom of expression, while he still describes the arrest as a dangerous precedent for civil liberties.",
+              "sources": [
+                {
+                  "id": "lemonde-beaud",
+                  "locator": "Standfirst and introduction"
+                },
+                {
+                  "id": "aj-fr",
+                  "locator": "Malm’s words"
+                },
+                {
+                  "id": "parisien",
+                  "locator": "University unions"
+                },
+                {
+                  "id": "caf",
+                  "locator": "Academic freedom"
+                },
+                {
+                  "id": "aj-fr",
+                  "locator": "Lund University statement"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -773,7 +824,11 @@
           "kind": "Coverage limitation",
           "paragraphs": [
             {
-              "text": "This is a selected public-record profile, not a complete account. Events are recent and developing: the page reflects sources reviewed on 10 December 2026.",
+              "text": "This is a selected public-record profile, not a complete account. Events are recent and developing: the page reflects sources reviewed on 11 December 2026.",
+              "sources": []
+            },
+            {
+              "text": "The Le Monde interview with Olivier Beaud (10 December 2026) is for subscribers. Only its headline, standfirst and opening paragraphs could be read, in the English and French editions, including in archived copies. Beaud’s reasoning about why the planned event was not an academic subject, and any other points he made, could not be read and are not reported here.",
               "sources": []
             },
             {
@@ -978,6 +1033,15 @@
       "url": "https://www.readthemaple.com/how-to-blow-up-a-pipeline-and-the-futility-of-sabotage-liberalism/",
       "date": "2023-05-09",
       "checked": "2026-12-10"
+    },
+    {
+      "id": "lemonde-beaud",
+      "title": "Arrest of Andreas Malm: ‘To invoke academic freedom, there must be an academic subject’",
+      "publisher": "Le Monde in English (interview by Anne Dujin)",
+      "type": "Opinion interview (subscribers only; headline, standfirst and opening read, rest paywalled)",
+      "url": "https://www.lemonde.fr/en/opinion/article/2026/12/10/arrest-of-andreas-malm-to-invoke-academic-freedom-there-must-be-an-academic-subject_6800389_23.html",
+      "date": "2026-12-10",
+      "checked": "2026-12-11"
     }
   ]
 }

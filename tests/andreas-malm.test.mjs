@@ -29,10 +29,18 @@ test("Andreas Malm profile: validates, keeps house style, and states the UK and 
   const quote = entries.get("france-arrest").paragraphs.find((x) => x.quote);
   assert.match(quote.text, /^Marius Bickhardt, a PhD student/);
   assert.match(quote.text, /Uber Eats delivery guys/);
-  // The opinion is confined to the labelled section.
   // No opinion or assessment section: the page stays independent.
   assert.ok(!entries.has("view-text"));
   assert.ok(!p.sections.some((s) => s.id === "view"));
   assert.doesNotMatch(all, /legend/i);
+  // Beaud’s analysis is attributed, and sits with the France reactions it contrasts with.
+  const beaud = entries.get("france-beaud");
+  assert.ok(beaud);
+  assert.match(beaud.paragraphs.map((x) => x.text).join(" "), /law expert and a professor of public law/);
+  assert.match(beaud.paragraphs[0].text, /To invoke academic freedom, there must be an academic subject/);
+  assert.match(beaud.paragraphs[1].text, /dangerous precedent for civil liberties/);
+  const france = p.sections.find((s) => s.id === "france");
+  assert.ok(france.entries.findIndex((e) => e.id === "france-beaud") > france.entries.findIndex((e) => e.id === "france-reaction"));
+  assert.doesNotMatch(all, /chilling/i);
   assert.doesNotMatch(all, /Independent Tribunal view|Independent Tribunal position|Mars Robertson|editorial-standards|Opinion is labelled/i);
 });
