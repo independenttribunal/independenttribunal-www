@@ -1,0 +1,508 @@
+{
+  "id": "border-device-laws",
+  "category": "legal-study",
+  "title": "Crossing a UK border with devices",
+  "subtitle": "Which laws let officers search your phone, when you must unlock it, and what refusing costs",
+  "summary": "A guide to the six legal routes by which officers can examine or demand access to phones and laptops at United Kingdom ports and airports, read from the legislation and the Home Office code of practice, with a crossing checklist built on them.",
+  "checked": "2026-12-11",
+  "jurisdiction": "United Kingdom · ports, airports and the Northern Ireland border area",
+  "tags": [
+    "uk",
+    "terrorism-law",
+    "privacy",
+    "legal-process",
+    "research"
+  ],
+  "scope": "Public legal information, not legal advice. It covers powers over travellers at United Kingdom ports; it does not cover other countries, police powers after arrest in general, or the detail of Scottish and Northern Irish procedure. Independent Tribunal's own reading is labelled as such.",
+  "status_note": "Checked 11 December 2026 against legislation.gov.uk, the Schedule 7 code of practice dated October 2025, and Home Office guidance on the Border Security, Asylum and Immigration Act 2025. Codes and guidance are revised often: check the current version before relying on this page.",
+  "related": [
+    {
+      "id": "fahad-ansari",
+      "title": "Fahad Ansari: the Schedule 7 challenge"
+    },
+    {
+      "id": "ripa-2000-independent-disclosure",
+      "title": "RIPA 2000 and compelled disclosure"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "Strongest power",
+      "value": "Schedule 7",
+      "detail": "No suspicion · passwords included",
+      "target": "at-a-glance"
+    },
+    {
+      "label": "Refusing at the port",
+      "value": "Up to 3 months",
+      "detail": "Schedule 7, paragraph 18",
+      "target": "schedule-7-passwords"
+    },
+    {
+      "label": "Refusing a written notice",
+      "value": "Up to 5 years",
+      "detail": "RIPA section 53 · national security cases",
+      "target": "ripa"
+    }
+  ],
+  "artworks": [
+    {
+      "src": "/images/schedule-7-evidence-bag.webp",
+      "width": 1200,
+      "height": 1200,
+      "alt": "Illustration: a phone showing 'Enter passcode' sealed in a clear evidence bag on a burgundy background. A yellow tag reads: questioning 1 hour, detention 6 hours, device 7 days, copies longer. The heading reads Schedule 7, Terrorism Act 2000: no suspicion needed; refusing the passcode is an offence.",
+      "caption": "Independent Tribunal illustration of the Schedule 7 time limits. The 7-day limit applies to the device, not to copies of its data.",
+      "transcript": "Schedule 7 · Terrorism Act 2000. No suspicion needed. Refusing the passcode is an offence. Evidence · sealed. Enter passcode. Questioning: 1 hr. Detention: 6 hrs. Device: 7 days. Copies: longer. Independent Tribunal · Public legal information, not legal advice.",
+      "after_section": "at-a-glance"
+    }
+  ],
+  "sections": [
+    {
+      "id": "at-a-glance",
+      "title": "Six routes to your phone, compared",
+      "intro": "The duty to unlock a device depends on which power the officer is using. Ask which one it is: the answer changes what you must do.",
+      "entries": [
+        {
+          "id": "powers-table",
+          "title": "The powers side by side",
+          "kind": "Comparison of legislation and official guidance",
+          "table": {
+            "caption": "Powers over travellers' devices at United Kingdom ports",
+            "columns": [
+              "Power",
+              "Who and when",
+              "Suspicion needed",
+              "Must you unlock?",
+              "If you refuse"
+            ],
+            "rows": [
+              [
+                "Schedule 7, Terrorism Act 2000",
+                "Any traveller at a port or the Northern Ireland border area, to decide whether they are concerned in terrorism",
+                "No",
+                "Yes. The code says requested information may include passwords, and access by fingerprint or face",
+                "Offence: up to 3 months' imprisonment, a fine, or both"
+              ],
+              [
+                "Schedule 3, Counter-Terrorism and Border Security Act 2019",
+                "Any traveller, to decide whether they are engaged in hostile activity for a foreign state",
+                "No",
+                "Duty to give any information requested",
+                "Offence: up to 51 weeks in England and Wales, 3 months in Scotland and Northern Ireland, a fine, or both"
+              ],
+              [
+                "Schedule 2, Immigration Act 1971",
+                "People not yet shown to be British, entitled to enter, or holding leave",
+                "Not for the search for documents",
+                "Documents may be on a phone; refusal has consequences",
+                "Refusal of entry, a possible offence under section 26(1)(b), seizure of the phone"
+              ],
+              [
+                "Customs and Excise Management Act 1979",
+                "Baggage and goods; personal searches need reasonable suspicion",
+                "For searching the person",
+                "Officers may request access; no power to compel a password is cited",
+                "Goods can be detained under customs law"
+              ],
+              [
+                "Sections 22 to 29, Border Security, Asylum and Immigration Act 2025",
+                "Only people who arrived without required leave or clearance",
+                "Reasonable grounds to suspect",
+                "No. The Home Office says there is no power to compel access credentials",
+                "Officers use technical means instead"
+              ],
+              [
+                "Part III, Regulation of Investigatory Powers Act 2000",
+                "Anyone, anywhere, by written notice with authorisation",
+                "Notice must be necessary and proportionate",
+                "Yes, if served a section 49 notice",
+                "Offence: up to 2 years, 5 in national security or child indecency cases"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "The Schedule 7 and Schedule 3 rows are read from the legislation and the Schedule 7 code. The immigration and customs rows come from a Home Office answer to a parliamentary written question, as republished by Parallel Parliament; the answer did not address passwords directly. The 2025 Act row comes from Home Office policy guidance.",
+              "sources": [
+                {
+                  "id": "schedule-7"
+                },
+                {
+                  "id": "sch7-code"
+                },
+                {
+                  "id": "ctbsa-sch3"
+                },
+                {
+                  "id": "hl-answer"
+                },
+                {
+                  "id": "bsai-guidance"
+                },
+                {
+                  "id": "ripa-53"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schedule-7",
+      "title": "Schedule 7: the power that matters most",
+      "intro": "It is suspicion-less and it covers passwords. The code of practice also gives travellers protections that are worth knowing by paragraph number.",
+      "entries": [
+        {
+          "id": "schedule-7-passwords",
+          "title": "Passwords, biometrics and limits",
+          "kind": "Legislation and statutory code",
+          "paragraphs": [
+            {
+              "text": "A traveller must give the examining officer any information in their possession that the officer requests. After 1 hour, questioning can continue only if the person is detained, and detention ends no later than 6 hours after questioning began. Wilfully failing to comply, or obstructing or seeking to frustrate the examination, is an offence carrying up to 3 months' imprisonment, a fine, or both.",
+              "sources": [
+                {
+                  "id": "schedule-7",
+                  "locator": "Paragraphs 5, 6A and 18"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "The code says requested information may include passwords to electronic devices, and that access must be given even where it needs a fingerprint, voice or face. The search power does not extend to using information from one device to get into other devices or accounts.",
+              "sources": [
+                {
+                  "id": "sch7-code",
+                  "locator": "Paragraphs 55 and 61"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "A device can be held for examination for up to 7 days. Copies of its data can be kept longer, while needed to decide whether the person is concerned in terrorism, as evidence, or for a deportation decision.",
+              "sources": [
+                {
+                  "id": "schedule-7",
+                  "locator": "Paragraphs 11 and 11A"
+                },
+                {
+                  "id": "sch7-code",
+                  "locator": "Paragraphs 66 to 68"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        },
+        {
+          "id": "protected-material",
+          "title": "Legally privileged and journalistic material",
+          "kind": "Statutory code",
+          "paragraphs": [
+            {
+              "text": "Officers may not ask questions whose answers would disclose legally privileged information or a journalistic source. Material cannot be examined where the officer has reasonable grounds to believe it is protected material. If it cannot be separated, the device must be returned and copies destroyed, or the device passed to a police forensic unit for independent sifting, with independent counsel reviewing the results.",
+              "sources": [
+                {
+                  "id": "sch7-code",
+                  "locator": "Paragraphs 44 and 70 to 75"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "Independent Tribunal's reading: these rules only help if the officer knows the material is protected. Say so clearly and early. Fahad Ansari's case shows the rules on paper do not prevent a privileged work phone being downloaded, and that the reasons may stay secret.",
+              "sources": [
+                {
+                  "id": "sch7-code",
+                  "locator": "Paragraphs 70 to 72"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "solicitor",
+          "title": "The right to a solicitor",
+          "kind": "Legislation and statutory code",
+          "paragraphs": [
+            {
+              "text": "A person detained under Schedule 7 may consult a solicitor privately, as soon as reasonably practicable, and must be told of that right on first being detained. The code adds that this is at public expense, and that questioning must be postponed until the consultation unless the officer reasonably believes postponing would prejudice the examination.",
+              "sources": [
+                {
+                  "id": "sch8-7",
+                  "locator": "Paragraph 7"
+                },
+                {
+                  "id": "sch7-code",
+                  "locator": "Paragraphs 88 to 92"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "Someone examined but not yet detained has no entitlement to a solicitor; access is at the officer's discretion. A senior officer can authorise a delay in exceptional circumstances.",
+              "sources": [
+                {
+                  "id": "sch7-code",
+                  "locator": "Paragraphs 47 and 95 to 98"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        },
+        {
+          "id": "selection",
+          "title": "Who gets stopped, and how to complain",
+          "kind": "Statutory code",
+          "paragraphs": [
+            {
+              "text": "Selection must not be arbitrary and must be informed by the terrorism threat. Protected characteristics such as race or religion are not appropriate selection criteria except where linked to considerations relating to that threat. Complaints go to the chief officer of the police force for the port, or to the Independent Office for Police Conduct.",
+              "sources": [
+                {
+                  "id": "sch7-code",
+                  "locator": "Paragraphs 27, 31, 32 and section 7"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schedule-3",
+      "title": "Schedule 3: the hostile-state version",
+      "intro": "Added in 2019. The same shape as Schedule 7, aimed at activity for a foreign state.",
+      "entries": [
+        {
+          "id": "schedule-3-rules",
+          "title": "Similar duties, more oversight of confidential material",
+          "kind": "Legislation",
+          "paragraphs": [
+            {
+              "text": "The powers apply whether or not there are grounds to suspect the person. The person must give requested information and hand over specified documents. Questioning without detention is limited to 1 hour, and detention to 6 hours.",
+              "sources": [
+                {
+                  "id": "ctbsa-sch3",
+                  "locator": "Paragraphs 1, 3, 4 and 5"
+                }
+              ],
+              "evidence": "checked"
+            },
+            {
+              "text": "Unlike Schedule 7, retaining an article or copy to prevent a hostile act or serious harm requires the Investigatory Powers Commissioner to be informed. Confidential material, including legally privileged items and confidential journalistic material, can be kept and used only with the Commissioner's authorisation.",
+              "sources": [
+                {
+                  "id": "ctbsa-sch3",
+                  "locator": "Paragraphs 11 to 22"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ripa",
+      "title": "Away from the border: written disclosure notices",
+      "intro": "A clean travel phone protects you at the port. It does not protect the data you keep at home.",
+      "entries": [
+        {
+          "id": "ripa-53",
+          "title": "Section 49 notices and the section 53 offence",
+          "kind": "Legislation",
+          "paragraphs": [
+            {
+              "text": "Knowingly failing to make the disclosure a section 49 notice requires is an offence. The maximum on indictment is 5 years in a national security or child indecency case and 2 years otherwise. A person shown to have had a key before the notice is presumed still to have it, unless they raise enough evidence to the contrary.",
+              "sources": [
+                {
+                  "id": "ripa-53",
+                  "locator": "Section 53(1) to (5B)"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "crossing-guide",
+      "title": "Crossing checklist, built on these laws",
+      "intro": "Carry nothing worth taking, comply, then challenge. At a United Kingdom port, refusing is usually the offence.",
+      "entries": [
+        {
+          "id": "checklist",
+          "title": "Before, at the border, afterwards",
+          "kind": "Practical guide",
+          "table": {
+            "caption": "Border device checklist",
+            "columns": [
+              "When",
+              "What to do",
+              "Why"
+            ],
+            "rows": [
+              [
+                "Before",
+                "1. Travel with a wiped phone and laptop, signed out of main email, cloud and messaging accounts",
+                "Schedule 7 reaches whatever is on the device; the code bars using it to reach other accounts"
+              ],
+              [
+                "Before",
+                "2. Keep privileged legal material and journalistic sources off travel devices",
+                "Protection depends on officers recognising it; sifting takes time"
+              ],
+              [
+                "Before",
+                "3. Keep backups at home and a solicitor's number on paper",
+                "The device can be held for 7 days and copies longer"
+              ],
+              [
+                "At the border",
+                "4. Ask which power is being used",
+                "Duties differ: compelled under Schedule 7 and Schedule 3, not under the 2025 Act"
+              ],
+              [
+                "At the border",
+                "5. Say clearly if anything is legally privileged or journalistic",
+                "Paragraphs 44 and 70 of the code"
+              ],
+              [
+                "At the border",
+                "6. If detained, ask for a solicitor and say questioning should wait",
+                "Paragraph 89 of the code"
+              ],
+              [
+                "At the border",
+                "7. Give passcodes if demanded under Schedule 7 or Schedule 3, or decide openly in advance to accept the offence",
+                "Refusal is the offence, whatever the reason"
+              ],
+              [
+                "At the border",
+                "8. Never trigger a duress wipe during the examination",
+                "Very likely 'seeking to frustrate' the examination"
+              ],
+              [
+                "After",
+                "9. Write an account the same day; ask for a receipt and the return date",
+                "Evidence for a complaint or judicial review"
+              ],
+              [
+                "After",
+                "10. Change passwords for accounts the device could reach; complain or seek advice promptly",
+                "Judicial review deadlines are short"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "The duties, time limits and protections behind this checklist are in Schedule 7 and its code of practice. Rows 7 and 8 are Independent Tribunal's reading of paragraph 18, informed by the Rabbani conviction.",
+              "sources": [
+                {
+                  "id": "schedule-7",
+                  "locator": "Paragraph 18"
+                },
+                {
+                  "id": "sch7-code"
+                },
+                {
+                  "id": "register"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What this page does not cover",
+      "intro": "Coverage limits, stated so the gaps are visible.",
+      "after_sources": true,
+      "entries": [
+        {
+          "id": "limits-entry",
+          "title": "Coverage limitation",
+          "kind": "Coverage limitation",
+          "paragraphs": [
+            {
+              "text": "This page does not cover foreign border regimes, devices seized after arrest under general police powers, Scottish and Northern Irish procedural differences in detail, or the commencement status of every provision of the 2025 Act. It is not legal advice; speak to a solicitor before travelling if you expect to be stopped.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "schedule-7",
+      "title": "Terrorism Act 2000, Schedule 7",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "checked": "2026-12-11",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/11/schedule/7"
+    },
+    {
+      "id": "sch7-code",
+      "title": "Examining Officers and Review Officers under Schedule 7 to the Terrorism Act 2000: Code of Practice",
+      "publisher": "Home Office · GOV.UK",
+      "type": "Statutory code of practice",
+      "date": "2025-10-14",
+      "checked": "2026-12-11",
+      "url": "https://www.gov.uk/government/publications/codes-of-practice-for-officers-using-examination-powers-at-ports/examining-officers-and-review-officers-under-schedule-7-to-the-terrorism-act-2000-accessible-version"
+    },
+    {
+      "id": "sch8-7",
+      "title": "Terrorism Act 2000, Schedule 8, paragraph 7",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "checked": "2026-12-11",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/11/schedule/8/paragraph/7"
+    },
+    {
+      "id": "ctbsa-sch3",
+      "title": "Counter-Terrorism and Border Security Act 2019, Schedule 3",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "checked": "2026-12-11",
+      "url": "https://www.legislation.gov.uk/ukpga/2019/3/schedule/3"
+    },
+    {
+      "id": "ripa-53",
+      "title": "Regulation of Investigatory Powers Act 2000, section 53",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "checked": "2026-12-11",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/23/section/53"
+    },
+    {
+      "id": "bsai-guidance",
+      "title": "Border Security, Asylum and Immigration Act 2025: seizure of electronic devices policy guidance",
+      "publisher": "Home Office · GOV.UK",
+      "type": "Official guidance",
+      "checked": "2026-12-11",
+      "url": "https://www.gov.uk/government/publications/powers-and-operational-procedure/border-security-asylum-and-immigration-act-2025-seizure-of-electronic-devices-policy-guidance-accessible"
+    },
+    {
+      "id": "hl-answer",
+      "title": "UK Border Force: right of search (HL8093)",
+      "publisher": "Parallel Parliament · republished Home Office answer",
+      "type": "Parliamentary written answer, as republished",
+      "checked": "2026-12-11",
+      "url": "https://www.parallelparliament.co.uk/question/HL8093/uk-border-force-right-of-search"
+    },
+    {
+      "id": "register",
+      "title": "Brit broke anti-terror law by refusing to cough up passwords to cops",
+      "publisher": "The Register",
+      "type": "Court reporting",
+      "date": "2017-09-25",
+      "checked": "2026-12-04",
+      "url": "https://www.theregister.com/2017/09/25/rabbani_guilty_of_terrorism_charge_for_refusing_to_give_uk_police_iphone_password/"
+    }
+  ]
+}
