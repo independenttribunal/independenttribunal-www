@@ -131,5 +131,36 @@ body:has(.ra-bar.ra-floating.ra-active) { padding-bottom:9rem; scroll-padding-bo
 .ss-snippet { color:var(--it-ink-2); font-size:14px; line-height:1.5; }
 .ss-results mark,mark.ss-mark { background:var(--it-mark); color:var(--it-ink); padding:0 1px; }
 mark.ss-current { outline:2px solid var(--it-accent); outline-offset:1px; }
-@media(max-width:580px) { .ss-dialog { margin-top:12px; max-height:calc(100vh - 24px); } }
+/* Close button: "Esc" hint on desktop, a tap-sized "Close" on phones and touch screens. */
+.ss-close-label { display:none; align-items:center; gap:6px; }
+.ss-close-label svg { width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:2.4; stroke-linecap:round; }
+.ss-close:focus-visible { outline:2px solid var(--it-focus); outline-offset:2px; }
+html.ss-open, html.ss-open body { overscroll-behavior:none; }
+@media(max-width:580px), (max-width:960px) and (pointer:coarse) {
+  /* Phone header: the search button moves up beside the app button as a solid, labelled button. */
+  /* The brand and app button already fill the top row at 390px, so Search sits at the right end of the section rail. */
+  .global-header { grid-template-columns:minmax(0,1fr) auto auto; grid-template-areas:"brand brand app" "nav nav search"; column-gap:10px; }
+  .global-header .global-search { justify-self:end; align-self:center; min-height:44px; min-width:44px; margin-top:8px; padding:0 12px; gap:7px; border-color:var(--it-ink); background:var(--it-ink); color:#fff; font-size:14px; font-weight:700; }
+  .global-header .global-search:hover { background:var(--it-accent); border-color:var(--it-accent); color:#fff; }
+  .global-header .global-search span { display:inline; }
+  .global-header .global-search kbd { display:none; }
+  .global-header .global-search svg { width:18px; height:18px; }
+  .global-header .global-app { min-height:44px; }
+  .global-header nav { margin-top:8px; align-items:center; }
+
+  /* Phone search: a full-screen sheet pinned to the visible viewport, clear of the status bar. */
+  .ss-dialog { position:fixed; inset:0; top:var(--ss-vvt,0px); left:0; right:0; bottom:auto; width:100%; max-width:100%; min-width:0; height:var(--ss-vvh,100vh); max-height:var(--ss-vvh,100vh); margin:0; border:0; border-radius:0; box-shadow:none; overflow:hidden; }
+  @supports (height:100dvh) { .ss-dialog { height:var(--ss-vvh,100dvh); max-height:var(--ss-vvh,100dvh); } }
+  .ss-dialog::backdrop { background:var(--it-paper); }
+  .ss-head { padding:calc(12px + env(safe-area-inset-top,0px)) max(14px,env(safe-area-inset-right,0px)) 0 max(14px,env(safe-area-inset-left,0px)); gap:6px 8px; }
+  .ss-label { font-size:13px; }
+  .ss-input { min-height:48px; font-size:17px; -webkit-appearance:none; appearance:none; }
+  .ss-close { min-width:44px; min-height:48px; padding:0 12px; border-color:var(--it-ink); color:var(--it-ink); font:700 15px/1 var(--it-sans); }
+  .ss-close-esc { display:none; }
+  .ss-close-label { display:inline-flex; }
+  .ss-help { margin:8px max(14px,env(safe-area-inset-right,0px)) 0 max(14px,env(safe-area-inset-left,0px)); }
+  .ss-status { margin:6px max(14px,env(safe-area-inset-right,0px)) 8px max(14px,env(safe-area-inset-left,0px)); }
+  .ss-results { flex:1 1 auto; min-height:0; padding:0 6px calc(12px + env(safe-area-inset-bottom,0px)); overscroll-behavior:contain; -webkit-overflow-scrolling:touch; }
+  .ss-hit { padding:14px 10px; }
+}
 @media print { .global-search,.ss-dialog { display:none; } mark.ss-mark { background:none; } }

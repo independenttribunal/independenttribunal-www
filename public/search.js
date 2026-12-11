@@ -97,7 +97,7 @@
   dialog.setAttribute("aria-label", "Search the site");
   dialog.innerHTML = `<div class="ss-head"><label class="ss-label" for="ss-input">Search Independent Tribunal</label>
     <input id="ss-input" class="ss-input" type="search" autocomplete="off" spellcheck="false" placeholder="Try: Division 252, Chamberlain, section 13" aria-describedby="ss-help" aria-controls="ss-results">
-    <button type="button" class="ss-close" aria-label="Close search">Esc</button></div>
+    <button type="button" class="ss-close" aria-label="Close search"><span class="ss-close-esc" aria-hidden="true">Esc</span><span class="ss-close-label" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg>Close</span></button></div>
     <p id="ss-help" class="ss-help">Every word must appear. Put "an exact phrase" in quotes. Results link to the paragraph.</p>
     <p class="ss-status" role="status" aria-live="polite"></p>
     <ol id="ss-results" class="ss-results"></ol>`;
@@ -151,10 +151,36 @@
   dialog.querySelector(".ss-close").addEventListener("click", () => dialog.close());
   dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });
 
+  // Phones: keep the dialog inside the visible area while the on-screen keyboard is open.
+  // iOS Safari shrinks and shifts the visual viewport for the keyboard without resizing the
+  // layout viewport, so a full-screen dialog sized in vh/dvh would extend behind the keyboard.
+  const vv = window.visualViewport;
+  const fitViewport = () => {
+    if (!vv || !dialog.open) return;
+    dialog.style.setProperty("--ss-vvh", `${Math.round(vv.height)}px`);
+    dialog.style.setProperty("--ss-vvt", `${Math.round(vv.offsetTop)}px`);
+  };
+  vv?.addEventListener("resize", fitViewport);
+  vv?.addEventListener("scroll", fitViewport);
+  let rootOverflow = "";
+  const unlock = () => {
+    document.documentElement.classList.remove("ss-open");
+    document.documentElement.style.overflow = rootOverflow;
+    dialog.style.removeProperty("--ss-vvh");
+    dialog.style.removeProperty("--ss-vvt");
+  };
+  dialog.addEventListener("close", unlock);
+
   const open = () => {
     if (!dialog.isConnected) document.body.append(dialog);
-    if (!dialog.open) dialog.showModal();
-    input.focus();
+    if (!dialog.open) {
+      rootOverflow = document.documentElement.style.overflow;
+      document.documentElement.classList.add("ss-open");
+      document.documentElement.style.overflow = "hidden"; // no background scroll behind the dialog
+      dialog.showModal();
+    }
+    fitViewport();
+    input.focus({ preventScroll: true });
     input.select();
     if (!index) load().then(render).catch(() => { status.textContent = "Search could not load. Your browser’s find on page (Ctrl/Cmd+F) still works."; });
   };
