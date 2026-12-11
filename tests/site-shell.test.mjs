@@ -49,10 +49,10 @@ test("footer has one consistent set of community links and no placeholder contac
   const html = renderSiteFooter({ navigation, site });
   for (const url of [site.contact.telegram, site.contact.x, site.source_repo, site.contact.issues]) assert.ok(html.includes(`href="${url}"`));
   assert.doesNotMatch(html, /mailto:|private contact address is being set up|not a court/i);
-  assert.match(html, /Agreement between models is not proof/);
+  assert.match(html, /every outlet carries a narrative/);
+  assert.doesNotMatch(html, /Do not post private case material publicly/);
   assert.match(html, /href="\/legal\/publish-first\/"/);
-  assert.match(html, /no human in the loop and no human reading/);
-  assert.match(html, /you are suing the model/);
+  assert.doesNotMatch(html, /suing the model/);
 });
 
 test("every page loads the free read-aloud player from the shared footer", async () => {
