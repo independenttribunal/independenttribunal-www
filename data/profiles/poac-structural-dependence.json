@@ -1,0 +1,1505 @@
+{
+  "id": "poac-structural-dependence",
+  "category": "legal-study",
+  "title": "POAC: structural dependence, not independence",
+  "subtitle": "The government appoints, pays and schedules the body that reviews the Home Secretary’s refusals to lift a terrorism ban. When the body rules against the government, the win goes back to the government and Parliament to carry out.",
+  "summary": "The Proscribed Organisations Appeal Commission can find that the Home Secretary was wrong. It cannot take an organisation off the list. Its members are appointed and paid by the Lord Chancellor, with no statutory independent selection and no fixed term. A successful appeal produces only a duty to put an order to Parliament “as soon as is reasonably practicable”, and that duty is paused while the government appeals. Two Independent Reviewers called proscription a one-way street and recommended time limits; the government rejected them. We find a structural conflict of interest, not corruption. The Hamas appeal is listed for a strike-out hearing on 15–16 December 2026.",
+  "checked": "2026-12-11",
+  "jurisdiction": "United Kingdom",
+  "tags": [
+    "uk",
+    "terrorism-act",
+    "proscription",
+    "poac",
+    "judicial-independence",
+    "separation-of-powers",
+    "reform"
+  ],
+  "scope": "United Kingdom · Terrorism Act 2000, sections 3–7, 10 and 123, and Schedule 3; the Constitutional Reform Act 2005; ECHR Article 6 case law; Independent Reviewer reports, 2012–2026; PMOI, LTTE and Palestine Action litigation.",
+  "status_note": "Statute read as revised on legislation.gov.uk on 11 December 2026. The Hamas hearing details come from the appellants’ lawyers and press reports. Independent Tribunal and Planetary Council are affiliated projects, and Planetary Council is involved in the Hamas deproscription effort. Research, not legal advice.",
+  "related": [
+    {
+      "id": "hamas-deproscription",
+      "title": "Hamas deproscription: the legal challenge"
+    },
+    {
+      "id": "palestine-action-stitch-up",
+      "title": "The Palestine Action “stitch-up”: the vote, the judges, the record"
+    },
+    {
+      "id": "judge-in-your-own-cause",
+      "title": "Judge in your own cause? Who decides whether a judge is biased"
+    }
+  ],
+  "research_links": [
+    {
+      "id": "proscription-litigation",
+      "title": "Palestine Action proscription litigation"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "Appointed and paid by",
+      "value": "Lord Chancellor",
+      "detail": "Members, chairman, staff, pay and sittings: Schedule 3",
+      "target": "statute"
+    },
+    {
+      "label": "After a win",
+      "value": "No removal power",
+      "detail": "The Home Secretary lays an order; both Houses vote",
+      "target": "mechanism"
+    },
+    {
+      "label": "Time limits",
+      "value": "Rejected",
+      "detail": "Recommended by Anderson and Hall; refused every time",
+      "target": "reviewers"
+    },
+    {
+      "label": "Hamas appeal",
+      "value": "15–16 Dec 2026",
+      "detail": "Strike-out hearing, as announced by the appellants’ lawyers",
+      "target": "hearing"
+    }
+  ],
+  "sections": [
+    {
+      "id": "verdict",
+      "title": "The short answer: dependence by design, not by accident",
+      "intro": "Our assessment of the three charges usually made against POAC — corrupt, conflicted, careless — tested against the statute and the record.",
+      "entries": [
+        {
+          "id": "premise-check",
+          "kind": "Our analysis",
+          "title": "Corrupt? Conflicted? Careless?",
+          "paragraphs": [
+            {
+              "text": "Corrupt or fraudulent: we found no evidence of bad faith by any member, chair or minister, and we do not allege it. The two published appeals that POAC has decided on their merits both went against the Home Secretary at least once: the PMOI in 2007, upheld by the Court of Appeal, and the LTTE in 2020. The court that quashed Palestine Action’s proscription in February 2026 included the current POAC chair.",
+              "sources": [
+                {
+                  "id": "pmoi-poac",
+                  "locator": "[360]"
+                },
+                {
+                  "id": "alton",
+                  "locator": "paras 45–46, 58"
+                },
+                {
+                  "id": "pq-126076"
+                },
+                {
+                  "id": "ammori-dc-2026",
+                  "locator": "[138], [150]"
+                },
+                {
+                  "id": "swift-chair"
+                }
+              ]
+            },
+            {
+              "text": "Conflict of interest: yes, but structural, not personal. Every appeal to POAC has the Home Secretary as respondent. Another member of the same Cabinet, the Lord Chancellor, appoints its members and its chairman, sets their terms, pays them, appoints the staff, directs when and where it sits, and makes its procedural rules. If POAC rules against the Home Secretary, the Home Secretary must then lay the removal order, and both Houses must approve it. The government is a party at the start, the paymaster in the middle and the gatekeeper at the end.",
+              "sources": [
+                {
+                  "id": "tact-sch3",
+                  "locator": "paras 1–5"
+                },
+                {
+                  "id": "tact-s5",
+                  "locator": "(4), (5)"
+                },
+                {
+                  "id": "tact-s123",
+                  "locator": "(4), (5)"
+                }
+              ]
+            },
+            {
+              "text": "Careless (“nobody thought this through”): wrong, and the truth is worse. The design has been examined and criticised on the record for fourteen years. Two Independent Reviewers of Terrorism Legislation, David Anderson and Jonathan Hall, recommended that proscriptions should lapse unless renewed. Hall reported in 2021 that this was rejected by the government, “as have all similar recommendations by my predecessors”. In May 2025 the government said the deproscription processes “have operated in a functional way” and that there are “no current plans to change them”. The structure is not an oversight. It is a choice that has been defended.",
+              "sources": [
+                {
+                  "id": "anderson-2011",
+                  "locator": "paras 4.51–4.52, 4.66"
+                },
+                {
+                  "id": "hall-2018",
+                  "locator": "para 3.62"
+                },
+                {
+                  "id": "hall-2019",
+                  "locator": "para 3.21"
+                },
+                {
+                  "id": "pq-48458"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "who-controls",
+          "kind": "Statutory map",
+          "title": "Who controls each step",
+          "paragraphs": [
+            {
+              "text": "The table follows the Terrorism Act 2000 as revised on legislation.gov.uk, read on 11 December 2026. “Executive” means a government minister.",
+              "sources": [
+                {
+                  "id": "tact-s4"
+                },
+                {
+                  "id": "tact-s5"
+                },
+                {
+                  "id": "tact-s6"
+                },
+                {
+                  "id": "tact-sch3"
+                },
+                {
+                  "id": "tact-s123"
+                }
+              ]
+            }
+          ],
+          "table": {
+            "caption": "The deproscription route, step by step",
+            "columns": [
+              "Step",
+              "Who decides",
+              "Statute",
+              "Independent of the government?"
+            ],
+            "rows": [
+              [
+                "Ban an organisation",
+                "Home Secretary, then both Houses",
+                "s3; s123(4)",
+                "No (Parliament can approve or reject)"
+              ],
+              [
+                "Ask for the ban to be lifted",
+                "Home Secretary decides the application",
+                "s4",
+                "No: the same department reconsiders its own decision"
+              ],
+              [
+                "Appoint POAC members and chairman",
+                "Lord Chancellor",
+                "Sch 3 para 1(1)–(2)",
+                "No"
+              ],
+              [
+                "Set members’ tenure",
+                "Lord Chancellor’s terms of appointment",
+                "Sch 3 para 1(3)",
+                "No fixed term in statute"
+              ],
+              [
+                "Pay, pensions, gratuities, compensation for leaving",
+                "Lord Chancellor",
+                "Sch 3 para 3",
+                "No"
+              ],
+              [
+                "Appoint staff",
+                "Lord Chancellor",
+                "Sch 3 para 2",
+                "No"
+              ],
+              [
+                "Decide when and where it sits",
+                "Lord Chancellor, after consulting the three chief justices",
+                "Sch 3 para 4(1)",
+                "Partly"
+              ],
+              [
+                "Make procedural rules, including closed material",
+                "Lord Chancellor; draft approved by both Houses",
+                "Sch 3 para 5",
+                "Partly"
+              ],
+              [
+                "Hear and decide the appeal",
+                "Three members, one who holds or has held high judicial office",
+                "s5(3); Sch 3 para 4(3)",
+                "Yes, on judicial-review principles only"
+              ],
+              [
+                "Turn a win into removal",
+                "Home Secretary must lay the order “as soon as is reasonably practicable”",
+                "s5(5)",
+                "No"
+              ],
+              [
+                "Pause a win",
+                "Home Secretary need not act until any further appeal is finally decided",
+                "s6(3)",
+                "No"
+              ],
+              [
+                "Remove the ban",
+                "Both Houses approve, or an urgency order lapses after 40 days unless both approve",
+                "s123(4)–(5)",
+                "No"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "meta-outrage",
+          "kind": "Satirical commentary",
+          "title": "Meta-outrage",
+          "paragraphs": [
+            {
+              "text": "Shocked and appalled used to be a reaction. Here it is the baseline. This page is written from meta-outrage: outraged that we are no longer outraged. The appeal body is appointed, paid and scheduled by the government it reviews, and when it rules against that government the win is handed back to the government and Parliament to complete. Nothing on this page needs a conspiracy. That is the point.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hamas-hearing",
+      "title": "Now: the Hamas appeal at POAC, 15–16 December 2026",
+      "intro": "What is announced, who announced it, and what it does and does not decide. Interest declared below.",
+      "entries": [
+        {
+          "id": "hearing",
+          "kind": "Reported by the appellant’s lawyers",
+          "title": "A strike-out hearing, not a merits hearing",
+          "paragraphs": [
+            {
+              "text": "Riverway Law, acting for the appellants, announces a POAC hearing on 15 and 16 December 2026 at 10am at Field House, 15–25 Bream’s Buildings, London EC4A 1DZ, with Dr Mousa Abu Marzouk as appellant. The hearing is reported to decide the Home Secretary’s application to strike the appeal out. Riverway says that if the strike-out succeeds, the appeal ends without the evidence being assessed. That is the appellants’ characterisation, not a ruling.",
+              "sources": [
+                {
+                  "id": "pc-hamas"
+                },
+                {
+                  "id": "riverway-x"
+                }
+              ]
+            },
+            {
+              "text": "Earlier steps, from press reports rather than court documents: the Home Secretary refused the application in July 2025; an appeal was filed with POAC on 19 August 2025; at a hearing on 26 March 2026, presided over by Mr Justice Swift as POAC chair, the government was ordered to explain its position by 20 May. 5Pillars reported in November 2026 that a full hearing is expected in late 2027.",
+              "sources": [
+                {
+                  "id": "mee-2025"
+                },
+                {
+                  "id": "mee-2026"
+                },
+                {
+                  "id": "5pillars"
+                }
+              ]
+            },
+            {
+              "text": "A ministerial answer in July 2025 said that “no assessment” had yet been made of what the appeal would cost.",
+              "sources": [
+                {
+                  "id": "pq-66714"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "interest",
+          "kind": "Declaration of interest",
+          "title": "Our interest, declared",
+          "paragraphs": [
+            {
+              "text": "Independent Tribunal and Planetary Council are closely affiliated projects. Planetary Council says it is taking part in the Hamas deproscription process through Freedom of Information requests, and publishes the hearing details. Read this page with that in mind, and check every claim against the primary sources listed. Nothing here is support for any armed group or for violence against anyone.",
+              "sources": [
+                {
+                  "id": "pc-hamas"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "appointment",
+      "title": "Appointment, tenure and money",
+      "intro": "What the statute says, a correction to drafts now circulating, and how courts test independence.",
+      "entries": [
+        {
+          "id": "statute",
+          "kind": "Statutory text",
+          "title": "The Lord Chancellor’s powers in Schedule 3",
+          "paragraphs": [
+            {
+              "text": "“The Commission shall consist of members appointed by the Lord Chancellor.” “The Lord Chancellor shall appoint one of the members as chairman.” “A member shall hold and vacate office in accordance with the terms of his appointment.”",
+              "sources": [
+                {
+                  "id": "tact-sch3",
+                  "locator": "para 1(1)–(3)"
+                }
+              ],
+              "quote": true
+            },
+            {
+              "text": "The Lord Chancellor may also appoint officers and staff, and may pay members and staff “remuneration, allowances, pensions and gratuities”. Paragraph 3(b) allows compensation to a former member where “special circumstances” justify it, and paragraph 3(c) covers the Commission’s expenses. The Commission sits when and where the Lord Chancellor directs, after consulting the Lord Chief Justice of England and Wales, the Lord President of the Court of Session and the Lord Chief Justice of Northern Ireland. That consultation duty was added by the Constitutional Reform Act 2005.",
+              "sources": [
+                {
+                  "id": "tact-sch3",
+                  "locator": "paras 2, 3, 4(1); amendment notes"
+                }
+              ]
+            },
+            {
+              "text": "The Special Immigration Appeals Commission (SIAC) uses the same model: members, chairman, staff and pay are all in the Lord Chancellor’s hands, with tenure set by the terms of appointment. POAC is not an outlier among the UK’s national-security commissions. It is the template.",
+              "sources": [
+                {
+                  "id": "siac-sch1",
+                  "locator": "paras 1–3, 7–8"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jac-correction",
+          "kind": "Correction",
+          "title": "The Judicial Appointments Commission is not in the statute",
+          "paragraphs": [
+            {
+              "text": "Several AI-assisted drafts of this analysis say that the Constitutional Reform Act 2005 brought POAC under Judicial Appointments Commission selection through Schedule 14. We read Schedule 14 in full on 11 December 2026. The Proscribed Organisations Appeal Commission does not appear in it, as a member or as chairman. We found no statutory requirement for independent selection of POAC members.",
+              "sources": [
+                {
+                  "id": "cra-sch14"
+                }
+              ]
+            },
+            {
+              "text": "Recent appointments are documented only in part. The judiciary announced that the Lord Chancellor appointed Mr Justice Swift as chairman of SIAC, POAC and the Pathogens Access Appeal Commission from 15 October 2025. Two barristers’ chambers announced in May 2026 that Jonathan Glasson KC and Jonathan Moffett KC had been appointed POAC legal members. Neither announcement says who selected them or on what terms. We have found no published selection exercise. That is a gap in the public record, not evidence of impropriety.",
+              "sources": [
+                {
+                  "id": "swift-chair"
+                },
+                {
+                  "id": "glasson"
+                },
+                {
+                  "id": "moffett"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "strasbourg",
+          "kind": "Legal test",
+          "title": "How courts judge independence",
+          "paragraphs": [
+            {
+              "text": "The European Court of Human Rights asks about “the manner of appointment of its members and their term of office, the existence of guarantees against outside pressures and the question whether the body presents an appearance of independence”.",
+              "sources": [
+                {
+                  "id": "findlay",
+                  "locator": "§73"
+                }
+              ],
+              "quote": true
+            },
+            {
+              "text": "Appointment by a minister is not enough on its own to fail that test. In Campbell and Fell the court held that Home Secretary appointment did not establish a lack of independence: “to hold otherwise would mean that judges appointed by or on the advice of a Minister having responsibilities in the field of the administration of the courts were also not ‘independent’”.",
+              "sources": [
+                {
+                  "id": "campbell-fell",
+                  "locator": "§79"
+                }
+              ]
+            },
+            {
+              "text": "Short, renewable, executive-controlled tenure is the stronger point. In Starrs v Ruxton (1999), the Scottish High Court of Justiciary reportedly held that the one-year limit on temporary sheriffs’ appointments, and the executive’s power to recall them, were incompatible with the independence Article 6 requires. We have read only a headnote, not the judgment. POAC’s statute sets no term at all, so whether its members are protected depends on appointment terms that are not published.",
+              "sources": [
+                {
+                  "id": "starrs",
+                  "locator": "headnote; primary text not retrieved"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "counterweights",
+          "kind": "Fairness to the other side",
+          "title": "What protects POAC’s independence",
+          "paragraphs": [
+            {
+              "text": "Every sitting has three members, one of whom must hold or have held high judicial office. Since 2005 the Lord Chancellor must consult the three chief justices about sittings. Ministers are under a statutory duty to “uphold the continued independence of the judiciary” and “must not seek to influence particular judicial decisions” through special access. Procedural rules need the approval of both Houses.",
+              "sources": [
+                {
+                  "id": "tact-sch3",
+                  "locator": "paras 4(1), 4(3), 5(5)"
+                },
+                {
+                  "id": "cra-s3",
+                  "locator": "s3(1), (5)"
+                }
+              ]
+            },
+            {
+              "text": "The track record cuts against the idea of a captured tribunal. In the PMOI case, POAC found the Home Secretary’s refusal “perverse” and acknowledged that “a finding of perversity is uncommon”. The Court of Appeal approved its “intense and detailed scrutiny” of open and closed material. The weakness this page identifies is in the design, not in the people.",
+              "sources": [
+                {
+                  "id": "pmoi-poac",
+                  "locator": "[360]"
+                },
+                {
+                  "id": "alton",
+                  "locator": "paras 43, 46"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paradox",
+      "title": "The deproscription paradox: winning is not removal",
+      "intro": "POAC can decide that the Home Secretary was wrong. It cannot take an organisation off the list.",
+      "entries": [
+        {
+          "id": "mechanism",
+          "kind": "Statutory text",
+          "title": "Win, then wait for the government and Parliament",
+          "paragraphs": [
+            {
+              "text": "If POAC allows an appeal, “it may make an order”. The Home Secretary must then, “as soon as is reasonably practicable”, either lay a draft removal order before Parliament for approval by both Houses, or make an urgency order that “shall cease to have effect at the end of the period of 40 days” unless each House approves it. There is no fixed deadline, and no interim suspension of the ban.",
+              "sources": [
+                {
+                  "id": "tact-s5",
+                  "locator": "(4)–(5)"
+                },
+                {
+                  "id": "tact-s123",
+                  "locator": "(4)–(5)"
+                }
+              ]
+            },
+            {
+              "text": "Section 6(3) adds a pause: the Home Secretary need not act on a POAC order “until the final determination or disposal” of any further appeal, including to the Supreme Court. Jonathan Hall put it plainly in his 2020 report: “the Commission has no power to order that a group is deproscribed.”",
+              "sources": [
+                {
+                  "id": "tact-s6",
+                  "locator": "(3)"
+                },
+                {
+                  "id": "hall-2020",
+                  "locator": "para 3.37"
+                }
+              ]
+            },
+            {
+              "text": "Parliament keeps the last word. The statute obliges the Home Secretary to lay the order. It cannot oblige either House to vote for it. If a House refused, the statute provides no further remedy, and the ban would stay in force despite the judicial ruling. That has never happened: in 2008 neither House divided on the PMOI order. But a safeguard is measured against the bad day, not the good one.",
+              "sources": [
+                {
+                  "id": "tact-s5",
+                  "locator": "(5)"
+                },
+                {
+                  "id": "tact-s123",
+                  "locator": "(4)"
+                },
+                {
+                  "id": "pmoi-commons"
+                }
+              ]
+            },
+            {
+              "text": "One protection is real and rarely mentioned. Once a removal order is made after a successful appeal, section 7 requires the appeal court to quash convictions for proscription offences committed on or after the date of the refusal, and makes those cases eligible for miscarriage-of-justice compensation. But it switches on only after Parliament approves the order. Section 10 separately stops evidence from the deproscription process being used in a prosecution for those offences.",
+              "sources": [
+                {
+                  "id": "tact-s7",
+                  "locator": "(1)–(8)"
+                },
+                {
+                  "id": "tact-s10"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pmoi",
+          "kind": "Case study",
+          "title": "The PMOI: 207 days from win to removal",
+          "paragraphs": [
+            {
+              "text": "The People’s Mojahedin Organisation of Iran is the only organisation removed from the list through POAC.",
+              "sources": [
+                {
+                  "id": "home-office"
+                },
+                {
+                  "id": "anderson-2012",
+                  "locator": "para 5.18"
+                }
+              ]
+            }
+          ],
+          "table": {
+            "caption": "PMOI timeline, 2006–2008",
+            "columns": [
+              "Date",
+              "Event",
+              "Source"
+            ],
+            "rows": [
+              [
+                "30 November 2007",
+                "POAC allows the appeal and finds the refusal perverse (PC/02/2006)",
+                "POAC determination [360]–[362]"
+              ],
+              [
+                "7 May 2008",
+                "Court of Appeal refuses the Home Secretary permission to appeal",
+                "[2008] EWCA Civ 443, para 58"
+              ],
+              [
+                "21 May 2008",
+                "Draft removal order laid before both Houses",
+                "Hansard, 23 June 2008"
+              ],
+              [
+                "23 June 2008",
+                "Both Houses approve without a division; order made",
+                "SI 2008/1645; Hansard"
+              ],
+              [
+                "24 June 2008",
+                "In force (“the day after the day on which it is made”)",
+                "SI 2008/1645, art 1"
+              ],
+              [
+                "Total",
+                "207 days from POAC’s ruling; 48 from the Court of Appeal",
+                "Our calculation"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "pmoi-minister",
+          "kind": "Parliamentary record",
+          "title": "“We profoundly do not”",
+          "paragraphs": [
+            {
+              "text": "Laying the order, the Home Office minister Tony McNulty told the Commons that the government had complied, but that accepting POAC’s decision “does not mean we accept that POAC is right and our original position is wrong; we profoundly do not.” The Explanatory Memorandum says the order “gives effect to the decision of the Court of Appeal”.",
+              "sources": [
+                {
+                  "id": "pmoi-commons"
+                },
+                {
+                  "id": "pmoi-em",
+                  "locator": "para 4.2"
+                }
+              ]
+            },
+            {
+              "text": "Most of the 207 days were the government’s own further appeal. After the Court of Appeal ruled, the order was laid within 14 days. The PMOI case shows the system working when the government chooses to comply quickly. It does not show what happens when it does not.",
+              "sources": [
+                {
+                  "id": "alton"
+                },
+                {
+                  "id": "pmoi-order"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ltte",
+          "kind": "Case study",
+          "title": "The LTTE: won in 2020, refused again in 2021",
+          "paragraphs": [
+            {
+              "text": "POAC allowed the LTTE’s appeal on 21 October 2020. The minister said the appeal was allowed “on a procedural point”. The Home Secretary reconsidered and, in 2021, decided that the LTTE “should remain proscribed”. A second appeal, PC/06/2022, was dismissed on 21 June 2024. Winning before POAC bought a fresh decision from the same minister, not removal.",
+              "sources": [
+                {
+                  "id": "pq-126076"
+                },
+                {
+                  "id": "pq-53946"
+                },
+                {
+                  "id": "arumugam-2024",
+                  "locator": "[5], [167]"
+                },
+                {
+                  "id": "hall-2020",
+                  "locator": "para 3.34"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "one-way-street",
+      "title": "A one-way street, by choice",
+      "intro": "The record from the people the government appointed to review its own terrorism laws.",
+      "entries": [
+        {
+          "id": "record",
+          "kind": "Official record",
+          "title": "Applications, refusals and removals",
+          "paragraphs": [
+            {
+              "text": "David Anderson reported in 2012 that eleven deproscription applications were made between 2001 and 2011 and “all were rejected”, and wrote: “Proscription has become a one-way street.” By December 2016 he counted 14 applications, all refused, and noted that “the only means by which deproscription has ever been obtained has been by appeal from those refusals to POAC”.",
+              "sources": [
+                {
+                  "id": "anderson-2011",
+                  "locator": "paras 4.25(a), 4.51"
+                },
+                {
+                  "id": "anderson-2015",
+                  "locator": "para 5.17"
+                }
+              ]
+            },
+            {
+              "text": "Since then, three organisations have been removed after applications: the International Sikh Youth Federation (March 2016), Hezb-e Islami Gulbuddin (December 2017) and the Libyan Islamic Fighting Group (November 2019). In the ISYF case, MPs were told the Home Secretary informed POAC “on the very day that the reasons and the evidence were due” that she would not defend her refusal.",
+              "sources": [
+                {
+                  "id": "pq-13517"
+                },
+                {
+                  "id": "home-office"
+                },
+                {
+                  "id": "commons-2016"
+                }
+              ]
+            },
+            {
+              "text": "In 2013 a Lords minister said there had been no appeals to POAC since the PMOI case. The National Archives holds published POAC judgments only in the LTTE case. In Ammori, Mr Justice Chamberlain referred to “the two organisations whose cases have come before POAC to date”.",
+              "sources": [
+                {
+                  "id": "lords-2013"
+                },
+                {
+                  "id": "poac-tna"
+                },
+                {
+                  "id": "ammori-hc-2025",
+                  "locator": "[30(b)]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reviewers",
+          "kind": "Statutory review",
+          "title": "Time limits, recommended and rejected",
+          "paragraphs": [
+            {
+              "text": "Anderson recommended that “all new and existing proscriptions should lapse automatically after a given period of time (perhaps two years), unless the Secretary of State is prepared to make a case for renewal” before Parliament. Hall recommended in 2020 that proscription orders “should automatically lapse after a set period such as three years”. The government rejected both. In 2015 it said it was “appropriate to take a precautionary approach”.",
+              "sources": [
+                {
+                  "id": "anderson-2011",
+                  "locator": "paras 4.52, 4.66"
+                },
+                {
+                  "id": "hall-2018",
+                  "locator": "para 3.62"
+                },
+                {
+                  "id": "hall-2019",
+                  "locator": "para 3.21"
+                },
+                {
+                  "id": "gov-2015"
+                }
+              ]
+            },
+            {
+              "text": "Cost is a barrier in its own right. Anderson reported that people considering POAC “cited the likely expense – which in the case of PMOI ran into the hundreds of thousands of pounds – as a disincentive”. In the Lords he put the PMOI case at “some £300,000”, and Lord Carlile called the system “expensive and quite clunky”. Anderson also wrote that people “should not be put to the expense and uncertainty of resorting to POAC unless the Government is prepared to defend its judgement”.",
+              "sources": [
+                {
+                  "id": "anderson-2014",
+                  "locator": "para 4.12"
+                },
+                {
+                  "id": "lords-2018"
+                },
+                {
+                  "id": "anderson-2015",
+                  "locator": "para 5.18(d)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "palestine-action",
+      "title": "Palestine Action: the courts went around POAC",
+      "intro": "When the ban itself was challenged, the courts held that the POAC route was not an adequate remedy.",
+      "entries": [
+        {
+          "id": "ammori",
+          "kind": "Judgments",
+          "title": "Not a suitable alternative remedy",
+          "paragraphs": [
+            {
+              "text": "In July 2025, granting Huda Ammori permission for judicial review, Mr Justice Chamberlain held that an application to deproscribe “coupled with an appeal to POAC if the application is refused, is not a suitable alternative remedy in the circumstances of this case”. He noted that “it is very unlikely that an appeal would be listed before the middle of 2026”.",
+              "sources": [
+                {
+                  "id": "ammori-hc-2025",
+                  "locator": "[34], [68]"
+                }
+              ]
+            },
+            {
+              "text": "The Court of Appeal agreed in October 2025: sections 4 and 5 “are not, and are not intended as, a means of challenging the lawfulness of the initial decision to proscribe”, and the POAC route was “not an available, nor in any event an adequate, alternative remedy”. Jonathan Hall noted in 2026 that “hitherto POAC had been considered the sole legal mechanism for legal challenge to proscription”.",
+              "sources": [
+                {
+                  "id": "ammori-ca-2025",
+                  "locator": "[51], [57], [114]"
+                },
+                {
+                  "id": "hall-2024"
+                }
+              ]
+            },
+            {
+              "text": "In February 2026 the Divisional Court held that the proscription was “disproportionate” and quashed it. The Court of Appeal allowed the Home Secretary’s appeal on 15 June 2026, in a judgment numbered [2026] EWCA Civ 721 (the Supreme Court case page gives [2026] EWCA Civ 659). The Supreme Court heard the case on 4–5 November 2026, and judgment is awaited.",
+              "sources": [
+                {
+                  "id": "ammori-dc-2026",
+                  "locator": "[138], [150]"
+                },
+                {
+                  "id": "ammori-ca-2026",
+                  "locator": "[203]"
+                },
+                {
+                  "id": "ammori-uksc"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stress-test",
+      "title": "Stress test: the bad day",
+      "intro": "Safeguards are judged by what happens when cooperation stops. Each row is a hypothetical, not an allegation.",
+      "entries": [
+        {
+          "id": "scenarios",
+          "kind": "Our analysis",
+          "title": "Six bad days, and what the statute offers",
+          "paragraphs": [
+            {
+              "text": "The scenarios test the design, not any person. Where the statute is silent, the only remedy is further litigation, which costs the applicant more time and money.",
+              "sources": [
+                {
+                  "id": "tact-sch3"
+                },
+                {
+                  "id": "tact-s5"
+                },
+                {
+                  "id": "tact-s6"
+                },
+                {
+                  "id": "tact-s123"
+                }
+              ]
+            }
+          ],
+          "table": {
+            "caption": "Hypothetical failure modes and the statutory response",
+            "columns": [
+              "Scenario",
+              "What the statute provides",
+              "Gap"
+            ],
+            "rows": [
+              [
+                "A minister wants a friendlier bench",
+                "Lord Chancellor appoints; no statutory independent selection",
+                "No published selection process"
+              ],
+              [
+                "Pay or renewal used as leverage",
+                "Lord Chancellor sets pay, pensions, gratuities and terms",
+                "Terms and rates not published"
+              ],
+              [
+                "Sittings starved of time or staff",
+                "Lord Chancellor directs sittings after consulting the chief justices; appoints staff",
+                "No service standard; delay is open-ended"
+              ],
+              [
+                "The Home Secretary sits on a win",
+                "Duty to act “as soon as is reasonably practicable”; paused by any further appeal",
+                "No deadline; enforcement means another case"
+              ],
+              [
+                "One House votes the order down",
+                "Nothing further",
+                "The ban survives the ruling"
+              ],
+              [
+                "A minister re-decides after losing",
+                "Nothing stops a fresh refusal on new reasons",
+                "LTTE: won 2020, refused again 2021"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "build-the-new-one",
+      "title": "Build a new system: what a better design looks like",
+      "intro": "Options with trade-offs, not a manifesto. Each closes one gap identified above.",
+      "entries": [
+        {
+          "id": "reforms",
+          "kind": "Our recommendation — not legal advice",
+          "title": "Ten fixes, and what each costs",
+          "paragraphs": [
+            {
+              "text": "Several of these have been proposed by the government’s own Independent Reviewers and rejected. The New System starts from the same premise: decisions on an open record, by people selected at random, with remedies that take effect without asking the losing side.",
+              "sources": [
+                {
+                  "id": "anderson-2011",
+                  "locator": "para 4.66"
+                },
+                {
+                  "id": "hall-2018",
+                  "locator": "para 3.62"
+                }
+              ],
+              "links": [
+                {
+                  "text": "The New System",
+                  "url": "/new-system/"
+                }
+              ]
+            }
+          ],
+          "table": {
+            "caption": "Reform options",
+            "columns": [
+              "Now",
+              "Alternative",
+              "Trade-off"
+            ],
+            "rows": [
+              [
+                "Lord Chancellor appoints and pays",
+                "Statutory independent selection; pay set by an independent body",
+                "Less ministerial control over a security body"
+              ],
+              [
+                "Tenure set by unpublished terms",
+                "Fixed, non-renewable terms in statute",
+                "Less flexibility"
+              ],
+              [
+                "Win produces an order to lay a draft",
+                "POAC can remove the organisation directly",
+                "Moves a legislative act to a court"
+              ],
+              [
+                "Ban stays in force after a win",
+                "Automatic suspension pending Parliament",
+                "Risk if the court is wrong"
+              ],
+              [
+                "“As soon as is reasonably practicable”",
+                "Fixed deadline, with extensions approved by the court",
+                "Less operational flexibility"
+              ],
+              [
+                "Proscription lasts indefinitely",
+                "Lapse after 2–3 years unless renewed (Anderson, Hall)",
+                "Parliamentary time"
+              ],
+              [
+                "Applicant must ask the minister first",
+                "Direct appeal or automatic judicial review",
+                "More court workload"
+              ],
+              [
+                "Judicial-review standard",
+                "Full merits review",
+                "Courts deciding security facts"
+              ],
+              [
+                "Closed material by default",
+                "Stronger disclosure and gisting duties",
+                "National-security risk"
+              ],
+              [
+                "No published statistics",
+                "Annual report: applications, appeals, sitting days, cost",
+                "Modest administrative cost"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "research-next",
+      "title": "What we have not verified, and the FOI plan",
+      "intro": "The gaps in this page, stated plainly, and how to close them.",
+      "entries": [
+        {
+          "id": "gaps",
+          "kind": "Coverage limitation",
+          "title": "Not verified",
+          "paragraphs": [
+            {
+              "text": "The 2011–12 Home Affairs Committee written evidence quoted in drafts of this analysis was blocked to our tools, so we have not read it. A search index attributes one submission to Professor Clive Walker of the University of Leeds, whom Anderson names as his special adviser. The Committee’s own finding is reported through Anderson: “it is too difficult for some groups to obtain de-proscription”.",
+              "sources": [
+                {
+                  "id": "anderson-2013",
+                  "locator": "para 5.6, fn 98"
+                },
+                {
+                  "id": "anderson-2011",
+                  "locator": "para 4.54"
+                }
+              ]
+            },
+            {
+              "text": "We have also not read: the primary text of Starrs v Ruxton; the instrument’s own statement of who made the 2007 procedural rules (the statute gives that power to the Lord Chancellor); and the closed-material rules 14–16.",
+              "sources": [
+                {
+                  "id": "poac-rules"
+                },
+                {
+                  "id": "tact-sch3",
+                  "locator": "para 5"
+                }
+              ]
+            },
+            {
+              "text": "Not public, as far as we can find: members’ terms of appointment, the selection process, pay rates, any payments under paragraph 3(b), POAC’s sitting days and its annual cost. No written parliamentary question we found has asked about them.",
+              "sources": [
+                {
+                  "id": "tact-sch3",
+                  "locator": "paras 1(3), 3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "foi-plan",
+          "kind": "Research method",
+          "title": "Freedom of Information requests to send",
+          "paragraphs": [
+            {
+              "text": "Ministry of Justice: annual POAC expenditure; the pay rates and terms of appointment for the chairman and members; every payment under Schedule 3 paragraph 3(b); renewal and removal procedures.",
+              "sources": []
+            },
+            {
+              "text": "Judicial Appointments Commission: whether it ran any selection exercise for POAC, and if not, who did.",
+              "sources": []
+            },
+            {
+              "text": "HM Courts and Tribunals Service: appeals received, hearings, sitting days, outcomes and average duration, by year.",
+              "sources": []
+            },
+            {
+              "text": "Home Office: deproscription applications and decisions by year; internal guidance on “as soon as is reasonably practicable”; any contingency planning for a House rejecting a removal order.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "tact-s4",
+      "title": "Terrorism Act 2000, section 4 — Deproscription: application",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/11/section/4",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "tact-s5",
+      "title": "Terrorism Act 2000, section 5 — Deproscription: appeal",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/11/section/5",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "tact-s6",
+      "title": "Terrorism Act 2000, section 6 — Further appeal",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/11/section/6",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "tact-s7",
+      "title": "Terrorism Act 2000, section 7 — Appeal: effect on conviction, &c.",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/11/section/7",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "tact-s10",
+      "title": "Terrorism Act 2000, section 10 — Immunity",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/11/section/10",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "tact-s123",
+      "title": "Terrorism Act 2000, section 123 — Orders and regulations",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/11/section/123",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "tact-sch3",
+      "title": "Terrorism Act 2000, Schedule 3 — The Proscribed Organisations Appeal Commission",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/11/schedule/3",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "siac-sch1",
+      "title": "Special Immigration Appeals Commission Act 1997, Schedule 1",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1997/68/schedule/1",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "cra-sch14",
+      "title": "Constitutional Reform Act 2005, Schedule 14 — The Judicial Appointments Commission: relevant offices and enactments",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2005/4/schedule/14",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "cra-s3",
+      "title": "Constitutional Reform Act 2005, section 3 — Guarantee of continued judicial independence",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2005/4/section/3",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "poac-rules",
+      "title": "Proscribed Organisations Appeal Commission (Procedure) Rules 2007, SI 2007/1286",
+      "publisher": "legislation.gov.uk",
+      "type": "Secondary legislation",
+      "url": "https://www.legislation.gov.uk/uksi/2007/1286/contents/made",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "swift-chair",
+      "title": "SIAC, POAC and PAAC: appointment of the new chairman",
+      "publisher": "Courts and Tribunals Judiciary",
+      "type": "Official announcement",
+      "url": "https://www.judiciary.uk/appointments-and-retirements/special-immigration-appeals-commission-siac-proscribed-organisations-appeal-commission-poac-pathogens-access-appeal-commission-paac-appointment-of-the-new-chairman/",
+      "checked": "2026-12-11",
+      "date": "2025-10-21"
+    },
+    {
+      "id": "glasson",
+      "title": "Jonathan Glasson KC appointed legal member of the Proscribed Organisations Appeal Commission",
+      "publisher": "Matrix Chambers",
+      "type": "Chambers announcement",
+      "url": "https://www.matrixlaw.co.uk/news/jonathan-glasson-kc-appointed-legal-member-of-the-proscribed-organisations-appeal-commission/",
+      "checked": "2026-12-11",
+      "date": "2026-05-27"
+    },
+    {
+      "id": "moffett",
+      "title": "Jonathan Moffett KC appointed legal member of the Proscribed Organisations Appeal Commission",
+      "publisher": "11KBW",
+      "type": "Chambers announcement",
+      "url": "https://www.11kbw.com/knowledge-events/news/jonathan-moffett-kc-has-been-appointed-as-a-legal-members-of-the-proscribed-organisations-appeal-commission/",
+      "checked": "2026-12-11",
+      "date": "2026-05-26"
+    },
+    {
+      "id": "findlay",
+      "title": "Findlay v United Kingdom, no. 22107/93, judgment of 25 February 1997",
+      "publisher": "European Court of Human Rights (HUDOC)",
+      "type": "Judgment",
+      "url": "https://hudoc.echr.coe.int/eng?i=001-58016",
+      "checked": "2026-12-11",
+      "date": "1997-02-25"
+    },
+    {
+      "id": "campbell-fell",
+      "title": "Campbell and Fell v United Kingdom, nos. 7819/77 and 7878/77, judgment of 28 June 1984",
+      "publisher": "European Court of Human Rights (HUDOC)",
+      "type": "Judgment",
+      "url": "https://hudoc.echr.coe.int/eng?i=001-57456",
+      "checked": "2026-12-11",
+      "date": "1984-06-28"
+    },
+    {
+      "id": "starrs",
+      "title": "Starrs v Ruxton (temporary sheriffs), 2000 JC 208 — headnote",
+      "publisher": "vLex (secondary; primary text not retrieved)",
+      "type": "Case headnote",
+      "url": "https://vlex.co.uk/vid/starrs-v-ruxton-804895337",
+      "checked": "2026-12-11",
+      "date": "1999-11-11"
+    },
+    {
+      "id": "alton",
+      "title": "Secretary of State for the Home Department v Lord Alton of Liverpool & Ors [2008] EWCA Civ 443",
+      "publisher": "The National Archives — Find Case Law",
+      "type": "Judgment",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2008/443",
+      "checked": "2026-12-11",
+      "date": "2008-05-07"
+    },
+    {
+      "id": "pmoi-poac",
+      "title": "Lord Alton of Liverpool & Ors v Secretary of State for the Home Department, PC/02/2006, POAC determination",
+      "publisher": "Courts and Tribunals Judiciary",
+      "type": "Judgment",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2014/11/PC022006-PMOI-FINAL-JUDGMENT.pdf",
+      "checked": "2026-12-11",
+      "date": "2007-11-30"
+    },
+    {
+      "id": "pmoi-order",
+      "title": "Terrorism Act 2000 (Proscribed Organisations) (Amendment) Order 2008, SI 2008/1645",
+      "publisher": "legislation.gov.uk",
+      "type": "Secondary legislation",
+      "url": "https://www.legislation.gov.uk/uksi/2008/1645/made",
+      "checked": "2026-12-11",
+      "date": "2008-06-23"
+    },
+    {
+      "id": "pmoi-em",
+      "title": "Explanatory Memorandum to SI 2008/1645",
+      "publisher": "legislation.gov.uk",
+      "type": "Explanatory memorandum",
+      "url": "https://www.legislation.gov.uk/uksi/2008/1645/pdfs/uksiem_20081645_en.pdf",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "pmoi-commons",
+      "title": "House of Commons debate on the PMOI deproscription order, 23 June 2008 (HC Deb vol 478)",
+      "publisher": "Hansard",
+      "type": "Parliamentary record",
+      "url": "https://hansard.parliament.uk/Commons/2008-06-23/debates/08062346000001/",
+      "checked": "2026-12-11",
+      "date": "2008-06-23"
+    },
+    {
+      "id": "pmoi-lords",
+      "title": "House of Lords debate on the PMOI deproscription order, 23 June 2008",
+      "publisher": "Hansard",
+      "type": "Parliamentary record",
+      "url": "https://hansard.parliament.uk/Lords/2008-06-23/debates/08062349000003/",
+      "checked": "2026-12-11",
+      "date": "2008-06-23"
+    },
+    {
+      "id": "arumugam-2024",
+      "title": "Arumugam & Ors v Secretary of State for the Home Department, PC/06/2022 (LTTE), 21 June 2024",
+      "publisher": "The National Archives — Find Case Law",
+      "type": "Judgment",
+      "url": "https://caselaw.nationalarchives.gov.uk/tna.htkbhyr2",
+      "checked": "2026-12-11",
+      "date": "2024-06-21"
+    },
+    {
+      "id": "poac-tna",
+      "title": "Proscribed Organisations Appeal Commission — published judgments",
+      "publisher": "The National Archives — Find Case Law",
+      "type": "Case law index",
+      "url": "https://caselaw.nationalarchives.gov.uk/courts-and-tribunals/poac",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "anderson-2011",
+      "title": "David Anderson QC, The Terrorism Acts in 2011 (June 2012)",
+      "publisher": "Independent Reviewer of Terrorism Legislation",
+      "type": "Statutory review",
+      "url": "https://terrorismlegislationreviewer.independent.gov.uk/wp-content/uploads/2013/04/report-terrorism-acts-2011.pdf",
+      "checked": "2026-12-11",
+      "date": "2012-06-01"
+    },
+    {
+      "id": "anderson-2012",
+      "title": "David Anderson QC, The Terrorism Acts in 2012 (July 2013)",
+      "publisher": "Independent Reviewer of Terrorism Legislation",
+      "type": "Statutory review",
+      "url": "https://terrorismlegislationreviewer.independent.gov.uk/wp-content/uploads/2013/07/Report-on-the-Terrorism-Acts-in-2012-FINAL_WEB1.pdf",
+      "checked": "2026-12-11",
+      "date": "2013-07-01"
+    },
+    {
+      "id": "anderson-2013",
+      "title": "David Anderson QC, The Terrorism Acts in 2013 (July 2014)",
+      "publisher": "Independent Reviewer of Terrorism Legislation",
+      "type": "Statutory review",
+      "url": "https://terrorismlegislationreviewer.independent.gov.uk/wp-content/uploads/2014/07/Independent-Review-of-Terrorism-Report-2014-print2.pdf",
+      "checked": "2026-12-11",
+      "date": "2014-07-01"
+    },
+    {
+      "id": "anderson-2014",
+      "title": "David Anderson QC, The Terrorism Acts in 2014 (September 2015)",
+      "publisher": "Independent Reviewer of Terrorism Legislation",
+      "type": "Statutory review",
+      "url": "https://assets.publishing.service.gov.uk/media/5a81a3d640f0b62302698657/6_1256_EL_The_Terrorism_Act_Report_2015_FINAL_16_0915_WEB.pdf",
+      "checked": "2026-12-11",
+      "date": "2015-09-01"
+    },
+    {
+      "id": "anderson-2015",
+      "title": "David Anderson QC, The Terrorism Acts in 2015 (December 2016)",
+      "publisher": "Independent Reviewer of Terrorism Legislation",
+      "type": "Statutory review",
+      "url": "https://terrorismlegislationreviewer.independent.gov.uk/wp-content/uploads/2016/12/TERRORISM-ACTS-REPORT-1-Dec-2016-1.pdf",
+      "checked": "2026-12-11",
+      "date": "2016-12-01"
+    },
+    {
+      "id": "gov-2015",
+      "title": "Government response to the Independent Reviewer’s report on the Terrorism Acts in 2013, Cm 9032 (March 2015)",
+      "publisher": "Home Office",
+      "type": "Government response",
+      "url": "https://assets.publishing.service.gov.uk/media/5a74cdc840f0b619c865a919/Government_response_to_Independent_Reviewer_s_report__web_.pdf",
+      "checked": "2026-12-11",
+      "date": "2015-03-01"
+    },
+    {
+      "id": "hall-2018",
+      "title": "Jonathan Hall QC, The Terrorism Acts in 2018 (March 2020)",
+      "publisher": "Independent Reviewer of Terrorism Legislation",
+      "type": "Statutory review",
+      "url": "https://terrorismlegislationreviewer.independent.gov.uk/wp-content/uploads/2020/03/Terrorism-Acts-in-2018-Report.pdf",
+      "checked": "2026-12-11",
+      "date": "2020-03-01"
+    },
+    {
+      "id": "hall-2019",
+      "title": "Jonathan Hall QC, The Terrorism Acts in 2019 (March 2021)",
+      "publisher": "Independent Reviewer of Terrorism Legislation",
+      "type": "Statutory review",
+      "url": "https://assets.publishing.service.gov.uk/media/6059ea0ad3bf7f2f0cd61d00/THE_TERRORISM_ACTS_IN_2019_REPORT_Accessible.pdf",
+      "checked": "2026-12-11",
+      "date": "2021-03-01"
+    },
+    {
+      "id": "hall-2020",
+      "title": "Jonathan Hall QC, The Terrorism Acts in 2020 (April 2022)",
+      "publisher": "Independent Reviewer of Terrorism Legislation",
+      "type": "Statutory review",
+      "url": "https://terrorismlegislationreviewer.independent.gov.uk/wp-content/uploads/2022/04/Terrorism-Acts-in-2020.pdf",
+      "checked": "2026-12-11",
+      "date": "2022-04-01"
+    },
+    {
+      "id": "hall-2024",
+      "title": "Jonathan Hall KC, The Terrorism Acts in 2024 (April 2026)",
+      "publisher": "Independent Reviewer of Terrorism Legislation",
+      "type": "Statutory review",
+      "url": "https://assets.publishing.service.gov.uk/media/69f3618c161a319cff4fbb90/E03597662_-_IRTL_Annual_Report_2024_Accessible__002_.pdf",
+      "checked": "2026-12-11",
+      "date": "2026-04-01"
+    },
+    {
+      "id": "lords-2018",
+      "title": "House of Lords, Counter-Terrorism and Border Security Bill, report stage, 17 December 2018",
+      "publisher": "Hansard",
+      "type": "Parliamentary record",
+      "url": "https://hansard.parliament.uk/Lords/2018-12-17/debates/A45EE86B-0D09-472D-BF99-D64DDF9D5D20/",
+      "checked": "2026-12-11",
+      "date": "2018-12-17"
+    },
+    {
+      "id": "lords-2013",
+      "title": "House of Lords, Terrorism Act 2000 (Proscribed Organisations) (Amendment) (No. 2) Order 2013, 12 December 2013",
+      "publisher": "Hansard",
+      "type": "Parliamentary record",
+      "url": "https://hansard.parliament.uk/Lords/2013-12-12/debates/13121276000393/",
+      "checked": "2026-12-11",
+      "date": "2013-12-12"
+    },
+    {
+      "id": "commons-2016",
+      "title": "House of Commons, ISYF deproscription order, 15 March 2016",
+      "publisher": "Hansard",
+      "type": "Parliamentary record",
+      "url": "https://hansard.parliament.uk/Commons/2016-03-15/debates/16031573000001/",
+      "checked": "2026-12-11",
+      "date": "2016-03-15"
+    },
+    {
+      "id": "pq-48458",
+      "title": "Written question UIN 48458: effectiveness of the deproscription appeals process (answered 7 May 2025)",
+      "publisher": "UK Parliament",
+      "type": "Written answer",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-04-28/48458",
+      "checked": "2026-12-11",
+      "date": "2025-05-07"
+    },
+    {
+      "id": "pq-66714",
+      "title": "Written question UIN 66714: cost of the Hamas deproscription appeal (answered 16 July 2025)",
+      "publisher": "UK Parliament",
+      "type": "Written answer",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-07-10/66714",
+      "checked": "2026-12-11",
+      "date": "2025-07-16"
+    },
+    {
+      "id": "pq-126076",
+      "title": "Written question UIN 126076: LTTE and POAC (answered 14 December 2020)",
+      "publisher": "UK Parliament",
+      "type": "Written answer",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2020-12-07/126076",
+      "checked": "2026-12-11",
+      "date": "2020-12-14"
+    },
+    {
+      "id": "pq-53946",
+      "title": "Written question UIN 53946: LTTE proscription reconsidered (answered 1 November 2021)",
+      "publisher": "UK Parliament",
+      "type": "Written answer",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2021-09-23/53946",
+      "checked": "2026-12-11",
+      "date": "2021-11-01"
+    },
+    {
+      "id": "pq-13517",
+      "title": "Written question UIN 13517: organisations deproscribed since 2015 (answered 22 February 2024)",
+      "publisher": "UK Parliament",
+      "type": "Written answer",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2024-02-07/13517",
+      "checked": "2026-12-11",
+      "date": "2024-02-22"
+    },
+    {
+      "id": "home-office",
+      "title": "Proscribed terrorist groups or organisations (accessible version, updated 7 July 2026)",
+      "publisher": "Home Office",
+      "type": "Official list and guidance",
+      "url": "https://www.gov.uk/government/publications/proscribed-terror-groups-or-organisations--2/proscribed-terrorist-groups-or-organisations-accessible-version",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "ammori-hc-2025",
+      "title": "R (Ammori) v Secretary of State for the Home Department [2025] EWHC 2013 (Admin)",
+      "publisher": "The National Archives — Find Case Law",
+      "type": "Judgment",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2025/2013",
+      "checked": "2026-12-11",
+      "date": "2025-07-30"
+    },
+    {
+      "id": "ammori-ca-2025",
+      "title": "R (Ammori) v Secretary of State for the Home Department [2025] EWCA Civ 1311",
+      "publisher": "Courts and Tribunals Judiciary",
+      "type": "Judgment",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2025/10/Ammori-v-Secretary-of-State-for-the-Home-Department-17.10.25.pdf",
+      "checked": "2026-12-11",
+      "date": "2025-10-17"
+    },
+    {
+      "id": "ammori-dc-2026",
+      "title": "R (Ammori) v Secretary of State for the Home Department [2026] EWHC 292 (Admin)",
+      "publisher": "The National Archives — Find Case Law",
+      "type": "Judgment",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2026/292",
+      "checked": "2026-12-11",
+      "date": "2026-02-13"
+    },
+    {
+      "id": "ammori-ca-2026",
+      "title": "R (Ammori) v Secretary of State for the Home Department [2026] EWCA Civ 721",
+      "publisher": "Courts and Tribunals Judiciary",
+      "type": "Judgment",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2026/06/Final-open-judgment-APPROVED-Ammori-v-SSHD-1.pdf",
+      "checked": "2026-12-11",
+      "date": "2026-06-15"
+    },
+    {
+      "id": "ammori-uksc",
+      "title": "Ammori v Secretary of State for the Home Department, UKSC/2026/0099",
+      "publisher": "Supreme Court of the United Kingdom",
+      "type": "Case page",
+      "url": "https://www.supremecourt.uk/cases/uksc-2026-0099",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "pc-hamas",
+      "title": "Hamas deproscription: POAC, 15–16 December 2026",
+      "publisher": "Planetary Council",
+      "type": "Affiliated project page",
+      "url": "https://planetarycouncil.org/publications/hamas-deproscription.html",
+      "checked": "2026-12-11",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "riverway-x",
+      "title": "Riverway to the Sea on X, 9 December 2026",
+      "publisher": "Riverway Law (appellant’s lawyers)",
+      "type": "Party statement",
+      "url": "https://x.com/riverwaylaw/status/2130755619573354699",
+      "checked": "2026-12-11",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "mee-2025",
+      "title": "Hamas files second appeal to overturn UK terror designation",
+      "publisher": "Middle East Eye",
+      "type": "News report",
+      "url": "https://www.middleeasteye.net/news/hamas-files-second-appeal-overturn-uk-terror-designation",
+      "checked": "2026-12-11",
+      "date": "2025-08-19"
+    },
+    {
+      "id": "mee-2026",
+      "title": "UK judge orders home secretary to explain opposition to Hamas de-proscription appeal",
+      "publisher": "Middle East Eye",
+      "type": "News report",
+      "url": "https://www.middleeasteye.net/news/uk-judge-orders-home-secretary-explain-opposition-hamas-de-proscription-appeal",
+      "checked": "2026-12-11",
+      "date": "2026-03-26"
+    },
+    {
+      "id": "5pillars",
+      "title": "UK Jewish group launches legal bid to deproscribe Hamas",
+      "publisher": "5Pillars",
+      "type": "News report",
+      "url": "https://5pillarsuk.com/2026/11/27/uk-jewish-group-launches-legal-bid-to-deproscribe-hamas/",
+      "checked": "2026-12-11",
+      "date": "2026-11-27"
+    }
+  ]
+}

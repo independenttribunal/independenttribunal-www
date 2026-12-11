@@ -9,7 +9,7 @@
   "tags":["uk","proscription","legal-process","courts","research"],
   "scope":"Legal-process reporting, not endorsement of Hamas or its violence. Hamas remains a proscribed terrorist organisation in the UK. An application to change that status is not a decision changing it.",
   "status_note":"Checked 19 October 2026: the Home Office list still includes Hamas. A campaign update reports refusal in July 2025, an appeal in August 2025 and a 2026 procedural timetable. No final POAC determination or deproscription order has been located in this review; the timetable does not establish that its scheduled steps occurred.",
-  "related": [{"id": "terrorist-connection-add-on", "title": "Terrorist connection add-on"},{"id": "acquittal-legal-certainty-paradox", "title": "The acquittal–legal certainty paradox"},{"id": "muslim-league-poland-egypt", "title": "A foreign terrorist listing is a separate legal act"}],
+  "related": [{"id": "terrorist-connection-add-on", "title": "Terrorist connection add-on"},{"id": "acquittal-legal-certainty-paradox", "title": "The acquittal–legal certainty paradox"},{"id": "muslim-league-poland-egypt", "title": "A foreign terrorist listing is a separate legal act"},{"id": "poac-structural-dependence", "title": "POAC: structural dependence, not independence"}],
   "research_links":[{"id":"proscription-litigation","title":"Palestine Action proscription litigation — a separate case"},{"id":"terrorist-connection","title":"Section 69 in Parliament: the 2021 Hansard record"}],
   "highlights":[
     {"label":"Present UK status","value":"Still proscribed","detail":"Home Office list · checked 19 October 2026","target":"current-status"},
@@ -43,6 +43,9 @@
       ]},
       {"id":"reported-timetable","title":"May–July 2026 · a timetable, not confirmation of compliance","kind":"Reported deadlines","paragraphs":[
         {"text":"The update lists 20 May for the Home Secretary’s reasons, 26 June for Hamas’s response, and 31 July for further government statements and evidence. Those dates have passed, but this review has not obtained the filings or a later determination. Scheduled dates are not evidence that documents were filed or that an appeal succeeded.","sources":[{"id":"campaign-update","locator":"Published timetable"}]}
+      ]},
+      {"id":"strike-out-hearing","title":"15–16 December 2026 · strike-out hearing announced","kind":"Announced by the appellant’s lawyers","paragraphs":[
+        {"text":"Riverway Law announces a POAC hearing on 15 and 16 December 2026 at Field House, London, to decide the Home Secretary’s application to strike the appeal out. Riverway says a successful strike-out would end the appeal without the evidence being assessed. Planetary Council, an affiliated project, publishes the hearing details. This is an announcement, not an order we have inspected. For why even a win would not end the ban, see POAC: structural dependence, not independence.","sources":[{"id":"pc-hamas"},{"id":"riverway-x"}],"links":[{"text":"POAC: structural dependence, not independence","url":"/research/poac-structural-dependence/"}]}
       ]}
     ]},
     {"id":"ansari-disclosure","title":"Ansari’s separate Schedule 7 case","intro":"A challenge to a police stop and the handling of his phone, not a ruling on Hamas deproscription.","entries":[
@@ -94,6 +97,8 @@
     {"id":"warcrimes-oct7","title":"7 October 2023 Hamas-led attack on Israel","publisher":"Planetary Council · War Crimes Safari","type":"Documentation page","url":"https://warcrimes.planetarycouncil.org/hamas-oct7/","checked":"2026-11-12"},
     {"id":"warcrimes-designations","title":"Hamas terrorist designations and material-support laws","publisher":"Planetary Council · War Crimes Safari","type":"Documentation page","url":"https://warcrimes.planetarycouncil.org/hamas-designations/","checked":"2026-11-12"},
     {"id":"warcrimes-deproscription","title":"Deproscription: the lawful route to challenge a terrorist designation","publisher":"Planetary Council · War Crimes Safari","type":"Documentation page","url":"https://warcrimes.planetarycouncil.org/deproscription/","checked":"2026-11-12"},
-    {"id":"warcrimes-sinwar-memo","title":"The 2022 Sinwar memo: what is reported, what we don’t know","publisher":"Planetary Council · War Crimes Safari","type":"Documentation page","url":"https://warcrimes.planetarycouncil.org/2022-sinwar-memo-handwritten-october-7-plan-what-we-dont-know/","checked":"2026-11-12"}
+    {"id":"warcrimes-sinwar-memo","title":"The 2022 Sinwar memo: what is reported, what we don’t know","publisher":"Planetary Council · War Crimes Safari","type":"Documentation page","url":"https://warcrimes.planetarycouncil.org/2022-sinwar-memo-handwritten-october-7-plan-what-we-dont-know/","checked":"2026-11-12"},
+    {"id":"pc-hamas","title":"Hamas deproscription: POAC, 15–16 December 2026","publisher":"Planetary Council","type":"Affiliated project page","url":"https://planetarycouncil.org/publications/hamas-deproscription.html","checked":"2026-12-11","date":"2026-12-09"},
+    {"id":"riverway-x","title":"Riverway to the Sea on X, 9 December 2026","publisher":"Riverway Law (appellant’s lawyers)","type":"Party statement","url":"https://x.com/riverwaylaw/status/2130755619573354699","checked":"2026-12-11","date":"2026-12-09"}
   ]
 }
