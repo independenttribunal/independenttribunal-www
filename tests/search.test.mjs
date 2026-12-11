@@ -42,3 +42,26 @@ test("the built index covers the site, including the stitch-up page", async () =
   assert.ok(new Set(records.map((r) => r.u.split("#")[0])).size > 50);
   assert.ok(records.some((r) => r.u === "/research/palestine-action-stitch-up/#division" && /Division 252/.test(r.t)));
 });
+
+test("phone search is a visible labelled button and opens a full-screen sheet with a Close button", async () => {
+  const css = await read("public/site-shell.css");
+  const phone = css.slice(css.indexOf("/* Phone header:"));
+  assert.ok(phone.length > 0);
+  // The mobile search trigger shows its "Search" label on a solid background, at least 44px tall.
+  assert.match(phone, /\.global-header \.global-search \{[^}]*min-height:44px;[^}]*background:var\(--it-ink\); color:#fff;/);
+  assert.match(phone, /\.global-header \.global-search span \{ display:inline; \}/);
+  // The dialog fills the visible viewport: no side margins, no offset from the top, no width shortfall.
+  assert.match(phone, /\.ss-dialog \{ position:fixed; inset:0;[^}]*width:100%; max-width:100%;[^}]*margin:0;/);
+  assert.match(phone, /\.ss-dialog \{ height:var\(--ss-vvh,100dvh\)/);
+  assert.match(phone, /env\(safe-area-inset-top,0px\)/);
+  // 17px input text: iOS Safari does not auto-zoom into inputs of 16px or more.
+  const size = Number(phone.match(/\.ss-input \{[^}]*font-size:(\d+)px/)?.[1]);
+  assert.ok(size >= 16, `input font-size ${size}`);
+  assert.match(phone, /\.ss-close \{ min-width:44px; min-height:48px;/);
+  assert.match(phone, /\.ss-results \{[^}]*overscroll-behavior:contain;/);
+
+  const js = await read("public/search.js");
+  assert.match(js, /class="ss-close-label" aria-hidden="true"><svg[^>]*>.*<\/svg>Close<\/span>/);
+  assert.match(js, /visualViewport/);
+  assert.match(js, /dialog\.addEventListener\("close", unlock\)/);
+});
