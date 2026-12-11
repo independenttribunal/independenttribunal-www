@@ -63,6 +63,30 @@
       "target": "hearing"
     }
   ],
+  "evidence_image": {
+    "src": "/images/poac-structural-conflict-cover.webp",
+    "width": 2400,
+    "height": 1260,
+    "alt": "Cover: “Structural conflict of interest”, stamped “Textbook example — Exhibit: POAC”. Beneath, “The same government —” and five verbs: Proscribes (Home Secretary, Terrorism Act 2000 section 3); Reviews (Home Secretary, section 4); Appoints (Lord Chancellor, Schedule 3 paragraph 1); Pays (Lord Chancellor, Schedule 3 paragraph 3); Controls timing and venue (Lord Chancellor, Schedule 3 paragraph 4(1)).",
+    "caption": "Cover by Independent Tribunal. “The same government” means two ministers in one Cabinet: the Home Secretary and the Lord Chancellor. The Lord Chancellor directs sittings after consulting the three chief justices."
+  },
+  "og_image": {
+    "src": "/images/poac-structural-conflict-cover.jpg",
+    "width": 1200,
+    "height": 630,
+    "alt": "Structural conflict of interest, textbook example: the same government proscribes, reviews, appoints, pays and controls timing and venue. Exhibit: the Proscribed Organisations Appeal Commission."
+  },
+  "artworks": [
+    {
+      "src": "/images/poac-structural-conflict-infographic.webp",
+      "width": 1122,
+      "height": 1402,
+      "after_entry": "who-controls",
+      "alt": "Neon infographic titled “Structural conflict of interest: the same government proscribes, reviews, appoints, pays and controls the appeal”. Two flowcharts run from the government to a ban and to an appeal, ending with a white rabbit in a suit saying “I am not a terrorist. I am explaining the law as it is.”",
+      "caption": "Commentary graphic by Independent Tribunal and Planetary Council, reproduced as supplied. It simplifies: the appeal route omits the refusal that must come before any appeal, the Home Secretary’s option of an urgency order, and the section 6(3) pause while the government appeals further. Parliament, not ministers, approves bans and removals. “Same entity” means the same government, not the same minister. The line about revolutionary conditions is opinion, not a finding.",
+      "transcript": "Structural conflict of interest. The same government proscribes, reviews, appoints, pays and controls the appeal. Top row: Electorate (votes) → House of Commons (elected) → House of Lords (unelected) → The King (royal assent to legislation). Commons and Lords lead to Government: Prime Minister, Home Secretary, Lord Chancellor, other ministers. Left column, Proscription: how an organisation is banned. Home Secretary proposes a proscription order → House of Commons approves (voice vote or recorded division) → House of Lords approves (voice vote or recorded division). Warning box: voice vote or recorded division; July 2025: three unrelated organisations bundled in one order; objections in Commons and Lords; accused of a ‘stitch-up’. → Organisation proscribed. Right column, Appeal (deproscription): how an organisation can challenge the ban. Home Secretary considers a deproscription application → Proscribed Organisations Appeal Commission (POAC), formally appointed by the Lord Chancellor → Home Secretary must act “as soon as is reasonably practicable” → House of Commons approves removal from the list → House of Lords approves removal from the list → Organisation deproscribed. Bottom panel: “When reality reaches a sufficiently absurd level, history shows it creates revolutionary conditions.” A white rabbit in a suit says: “I am not a terrorist. I am explaining the law as it is.” Textbook example: same entity proscribes, reviews, appoints, pays and controls the timing and venue. Independent commentary by Independent Tribunal and Planetary Council."
+    }
+  ],
   "sections": [
     {
       "id": "verdict",
@@ -158,6 +182,9 @@
                 },
                 {
                   "id": "tact-s123"
+                },
+                {
+                  "id": "hmcts-pack"
                 }
               ]
             }
@@ -188,6 +215,12 @@
                 "Lord Chancellor",
                 "Sch 3 para 1(1)–(2)",
                 "No"
+              ],
+              [
+                "Recruit and vet members",
+                "HM Courts and Tribunals Service interview panel and Ministry of Justice security vetting; the Lord Chancellor decides",
+                "Not in statute (2020 recruitment pack)",
+                "No: the minister’s own department"
               ],
               [
                 "Set members’ tenure",
@@ -375,6 +408,14 @@
               ]
             },
             {
+              "text": "The courts service says the same thing in its own recruitment pack: “Non-legal members of SIAC, POAC and PAAC are not listed in Schedule 14 to the Constitutional Reform Act. This means that HMCTS is able to recruit them directly.” HM Courts and Tribunals Service is an agency of the Ministry of Justice. Appointment decisions “are made by the Lord Chancellor on the basis of recommendations put to him from the interview panel”.",
+              "sources": [
+                {
+                  "id": "hmcts-pack"
+                }
+              ]
+            },
+            {
               "text": "Recent appointments are documented only in part. The judiciary announced that the Lord Chancellor appointed Mr Justice Swift as chairman of SIAC, POAC and the Pathogens Access Appeal Commission from 15 October 2025. Two barristers’ chambers announced in May 2026 that Jonathan Glasson KC and Jonathan Moffett KC had been appointed POAC legal members. Neither announcement says who selected them or on what terms. We have found no published selection exercise. That is a gap in the public record, not evidence of impropriety.",
               "sources": [
                 {
@@ -431,7 +472,7 @@
           "title": "What protects POAC’s independence",
           "paragraphs": [
             {
-              "text": "Every sitting has three members, one of whom must hold or have held high judicial office. Since 2005 the Lord Chancellor must consult the three chief justices about sittings. Ministers are under a statutory duty to “uphold the continued independence of the judiciary” and “must not seek to influence particular judicial decisions” through special access. Procedural rules need the approval of both Houses.",
+              "text": "Every sitting has three members, one of whom must hold or have held high judicial office. Since 2005 the Lord Chancellor must consult the three chief justices about sittings. Ministers are under a statutory duty to “uphold the continued independence of the judiciary” and “must not seek to influence particular judicial decisions” through special access, although whether POAC’s members count as “the judiciary” for that duty is unsettled (see who checks, below). Procedural rules need the approval of both Houses.",
               "sources": [
                 {
                   "id": "tact-sch3",
@@ -439,7 +480,7 @@
                 },
                 {
                   "id": "cra-s3",
-                  "locator": "s3(1), (5)"
+                  "locator": "s3(1), (5), (7), (7A)"
                 }
               ]
             },
@@ -457,6 +498,257 @@
               ]
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "who-checks",
+      "title": "Who sits, who pays, who checks",
+      "intro": "The chair is a standing post; each appeal gets a panel of three; members are paid by the day; and no independent body vets them before appointment.",
+      "entries": [
+        {
+          "id": "who-sits",
+          "kind": "Statutory text",
+          "title": "A standing commission, a fresh panel for each appeal",
+          "paragraphs": [
+            {
+              "text": "POAC is a permanent body, not one assembled for each case. The Lord Chancellor appoints its members and picks one of them as chairman, on terms the statute does not fix. Each appeal is heard by three members, at least one of whom holds or has held high judicial office, and “the chairman or another member nominated by him shall preside”. Anyone who appeals faces the same structure: the same appointing minister, the same standing chair and the Home Secretary as the other party. Only the three people on the panel may change.",
+              "sources": [
+                {
+                  "id": "tact-sch3",
+                  "locator": "paras 1(1)–(3), 4(3)"
+                },
+                {
+                  "id": "poac-rules",
+                  "locator": "r 5"
+                }
+              ]
+            },
+            {
+              "text": "Neither the statute nor the 2007 rules says who chooses the three members for a particular appeal. The rules let the chairman, or another member with high judicial office, exercise some procedural powers alone. We have not found a published listing practice.",
+              "sources": [
+                {
+                  "id": "tact-sch3",
+                  "locator": "para 4(3)"
+                },
+                {
+                  "id": "poac-rules",
+                  "locator": "r 31"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "who-pays",
+          "kind": "Official pay schedules",
+          "title": "Paid by the day, except the chair",
+          "paragraphs": [
+            {
+              "text": "The Ministry of Justice’s 2026–27 fee table lists POAC under the name “Prescribed Organisation Appeal Commission”, which we take to be a typo. It sets the member’s daily fee at £581.30, including rolled-up holiday pay, so there is no retainer. In a year with no hearings, these members cost nothing.",
+              "sources": [
+                {
+                  "id": "fees-2026",
+                  "locator": "Tribunals table and note vii"
+                }
+              ]
+            },
+            {
+              "text": "The current chairman, Mr Justice Swift, is a serving High Court judge paid a salary of £242,289 a year whether or not POAC sits. The fee tables list no separate fee for POAC’s chair; we infer from that, but have not confirmed, that he receives nothing extra. The cost is hidden rather than absent: each POAC day is a day away from other High Court work. A retired High Court judge sitting instead would be paid £1,153.76 a day.",
+              "sources": [
+                {
+                  "id": "salaries-2026",
+                  "locator": "Salary Group 4"
+                },
+                {
+                  "id": "fees-retired-2026"
+                },
+                {
+                  "id": "swift-chair"
+                }
+              ]
+            },
+            {
+              "text": "Our estimate: two fee-paid members cost about £1,160 per hearing day, so a three-to-five-day hearing costs roughly £3,500 to £5,800 in members’ fees, plus paid reading days and travel. That is small next to the legal costs: in the House of Lords, Lord Anderson put the PMOI case at “some £300,000”.",
+              "sources": [
+                {
+                  "id": "fees-2026"
+                },
+                {
+                  "id": "hmcts-pack",
+                  "locator": "fees and sitting days"
+                },
+                {
+                  "id": "lords-2018"
+                }
+              ]
+            }
+          ],
+          "table": {
+            "caption": "Who is paid what, 2026–27",
+            "columns": [
+              "Seat",
+              "How paid",
+              "Rate",
+              "Source"
+            ],
+            "rows": [
+              [
+                "Chair (a serving High Court judge)",
+                "High Court salary; no POAC fee listed",
+                "£242,289 a year, paid regardless",
+                "Judicial salaries 2026–27"
+              ],
+              [
+                "Presiding retired High Court judge",
+                "Daily fee",
+                "£1,153.76 a day sat",
+                "Sitting-in-retirement fees 2026–27"
+              ],
+              [
+                "Other members",
+                "Daily fee with holiday pay rolled in",
+                "£581.30 a day sat",
+                "Judicial fees 2026–27"
+              ],
+              [
+                "Non-legal member, 2020",
+                "Daily fee plus reading, preparation and travel",
+                "£453.18 a day sat (2020)",
+                "HMCTS recruitment pack"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "security-seat",
+          "kind": "Official recruitment record",
+          "title": "One seat for the security establishment",
+          "paragraphs": [
+            {
+              "text": "The courts service’s 2020 recruitment pack says: “The non-legal member sits, as one of a panel of three, to hear and decide appeals to SIAC, to POAC and to PAAC.” Applicants needed Developed Vetting, the highest routine security clearance, and “as a guide, past recruits have held ambassadorial rank, brigadier rank or above, or an equivalent rank in the police or security services.” Their task is to bring “experience of handling and assessing secret intelligence”.",
+              "sources": [
+                {
+                  "id": "hmcts-pack"
+                }
+              ]
+            },
+            {
+              "text": "The case for this is real: POAC cases turn on secret intelligence, and someone who has weighed it professionally can test it. The case against is structural: one of the three decision-makers in a case against the state is chosen for a senior career inside the state. The pack also asked candidates to commit to at least five years and expected at most 15 to 20 sitting days a year. It dates from 2020; we have not confirmed that a non-legal member sat in the Hamas appeal or other recent POAC cases.",
+              "sources": [
+                {
+                  "id": "hmcts-pack"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "who-vets",
+          "kind": "Our analysis",
+          "title": "Who checks that the members are independent?",
+          "paragraphs": [
+            {
+              "text": "Before appointment, nobody independent. The Lord Chancellor is a Cabinet minister, recommended by the Prime Minister, who need only consider the candidate “qualified by experience”; ministerial experience counts. The Lord Chancellor appoints POAC’s members through a process run by the Ministry of Justice. The vetting we found is security clearance and good-character checks. It tests whether the state can trust a candidate, not whether the candidate is independent of the state.",
+              "sources": [
+                {
+                  "id": "cra-s2"
+                },
+                {
+                  "id": "tact-sch3",
+                  "locator": "para 1"
+                },
+                {
+                  "id": "hmcts-pack"
+                }
+              ]
+            },
+            {
+              "text": "In 2005 Parliament removed this very conflict for ordinary judges: the Judicial Appointments Commission now selects them, and the Lord Chancellor can only accept, reject or ask for reconsideration. POAC was left outside that system, and it still is.",
+              "sources": [
+                {
+                  "id": "cra-sch14"
+                },
+                {
+                  "id": "hmcts-pack"
+                }
+              ]
+            },
+            {
+              "text": "The statutory independence duty may not even reach POAC. Section 3 of the Constitutional Reform Act defines “the judiciary” as courts, plus the tribunal offices listed in Schedule 14. POAC is not in Schedule 14, so its members are covered only if POAC counts as a “court”. We have not found that decided.",
+              "sources": [
+                {
+                  "id": "cra-s3",
+                  "locator": "s3(7), (7A)"
+                },
+                {
+                  "id": "cra-sch14"
+                }
+              ]
+            },
+            {
+              "text": "Once a case starts, there are checks on individual decisions, not on appointments: an application for a member to step aside where a fair-minded and informed observer would see a real possibility of bias, Article 6 through the Human Rights Act, and an appeal to the Court of Appeal on a point of law. You can object only to what you can see, and members’ terms and backgrounds are not published.",
+              "sources": [
+                {
+                  "id": "porter",
+                  "locator": "paras 102–103"
+                },
+                {
+                  "id": "findlay",
+                  "locator": "§73"
+                },
+                {
+                  "id": "tact-s6"
+                }
+              ],
+              "links": [
+                {
+                  "text": "fair-minded and informed observer",
+                  "url": "/research/judge-in-your-own-cause/"
+                }
+              ]
+            }
+          ],
+          "table": {
+            "caption": "The checks that exist, and their weak point",
+            "columns": [
+              "Check",
+              "What it does",
+              "Weak point"
+            ],
+            "rows": [
+              [
+                "Lord Chancellor’s oath to “defend the independence of the judiciary”",
+                "A promise",
+                "The person checking is the person appointing; nobody enforces it"
+              ],
+              [
+                "Section 3 duty on ministers",
+                "Bars seeking to influence decisions through special access",
+                "May not cover POAC; no enforcement mechanism"
+              ],
+              [
+                "HMCTS interview panel",
+                "Recommends candidates",
+                "Run by the minister’s own department"
+              ],
+              [
+                "Security vetting and good character",
+                "Tests trustworthiness to the state",
+                "Not a test of independence from it"
+              ],
+              [
+                "The chair’s own office",
+                "A High Court judge, selected through the Judicial Appointments Commission and not removable by a minister",
+                "The choice to put him on POAC was the Lord Chancellor’s"
+              ],
+              [
+                "Recusal, Article 6, appeal on a point of law",
+                "Case-by-case remedies",
+                "Work only after the event, on what the appellant can see"
+              ]
+            ]
+          }
         }
       ]
     },
@@ -993,11 +1285,14 @@
               ]
             },
             {
-              "text": "Not public, as far as we can find: members’ terms of appointment, the selection process, pay rates, any payments under paragraph 3(b), POAC’s sitting days and its annual cost. No written parliamentary question we found has asked about them.",
+              "text": "Not public, as far as we can find: members’ terms of appointment; whether the chairman receives anything beyond his judicial salary; whether the 2026 legal members are paid the published member fee; who chooses the panel for each appeal; whether a non-legal member sat in recent appeals; any payments under paragraph 3(b); POAC’s sitting days and its annual cost. The member’s daily fee is published. No written parliamentary question we found has asked about the rest.",
               "sources": [
                 {
                   "id": "tact-sch3",
                   "locator": "paras 1(3), 3"
+                },
+                {
+                  "id": "fees-2026"
                 }
               ]
             }
@@ -1009,7 +1304,7 @@
           "title": "Freedom of Information requests to send",
           "paragraphs": [
             {
-              "text": "Ministry of Justice: annual POAC expenditure; the pay rates and terms of appointment for the chairman and members; every payment under Schedule 3 paragraph 3(b); renewal and removal procedures.",
+              "text": "Ministry of Justice: annual POAC expenditure; the pay and terms of appointment for the chairman and members, including any chair’s allowance; how many members POAC has; who assigns members to each appeal; every payment under Schedule 3 paragraph 3(b); renewal and removal procedures.",
               "sources": []
             },
             {
@@ -1109,6 +1404,66 @@
       "type": "Legislation",
       "url": "https://www.legislation.gov.uk/ukpga/2005/4/section/3",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "cra-s2",
+      "title": "Constitutional Reform Act 2005, section 2 — Lord Chancellor to be qualified by experience",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2005/4/section/2",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "cra-s17",
+      "title": "Constitutional Reform Act 2005, section 17 — Lord Chancellor’s oath",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2005/4/section/17",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "hmcts-pack",
+      "title": "SIAC, POAC and PAAC non-legal member: information pack for candidates (2020 recruitment, closing 26 August 2020)",
+      "publisher": "HM Courts and Tribunals Service, published on judiciary.uk",
+      "type": "Recruitment information pack",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2020/07/SIAC-Information-Pack-4.doc",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "fees-2026",
+      "title": "Judicial daily sitting fees (effective 1 April 2026)",
+      "publisher": "Ministry of Justice, GOV.UK",
+      "type": "Official pay schedule",
+      "url": "https://assets.publishing.service.gov.uk/media/6a748cfd5a472b60f4ea6cec/judicial-fees-2026-2027.pdf",
+      "checked": "2026-12-11",
+      "date": "2026-04-01"
+    },
+    {
+      "id": "fees-retired-2026",
+      "title": "Judicial daily sitting fees for sitting in retirement posts (effective 1 April 2026)",
+      "publisher": "Ministry of Justice, GOV.UK",
+      "type": "Official pay schedule",
+      "url": "https://assets.publishing.service.gov.uk/media/6a748d175a472b60f4ea6ced/judicial-sitting-retirement-fees-2026-2027.pdf",
+      "checked": "2026-12-11",
+      "date": "2026-04-01"
+    },
+    {
+      "id": "salaries-2026",
+      "title": "Judicial salaries by salary group (effective 1 April 2026)",
+      "publisher": "Ministry of Justice, GOV.UK",
+      "type": "Official pay schedule",
+      "url": "https://assets.publishing.service.gov.uk/media/6a748cf8bde92a23046b248c/judicial-salaries-2026-2027.pdf",
+      "checked": "2026-12-11",
+      "date": "2026-04-01"
+    },
+    {
+      "id": "porter",
+      "title": "Porter v Magill [2001] UKHL 67, [2002] 2 AC 357, especially paragraphs 102–104",
+      "publisher": "House of Lords (publications.parliament.uk)",
+      "type": "Judgment (House of Lords)",
+      "url": "https://publications.parliament.uk/pa/ld200102/ldjudgmt/jd011213/magill-5.htm",
+      "checked": "2026-11-29",
+      "date": "2001-12-13"
     },
     {
       "id": "poac-rules",
