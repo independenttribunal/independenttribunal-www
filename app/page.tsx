@@ -60,8 +60,8 @@ export default function Home() {
     <SiteFrame path="/"><main id="main-content" className="home">
       <section className="home-hero">
         <div className="shell">
-          <p className="overline"><span /> Why this tribunal exists · Part of the <a href="https://planetarycouncil.org/">Planetary Council</a></p>
-          <h1>Fight the old system. <em>Build the new one.</em></h1>
+          <p className="overline"><span /> Part of the <a href="https://planetarycouncil.org/">Planetary Council</a></p>
+          <h1>Build a new system. <em>Help the old one collapse sooner.</em></h1>
           <p className="home-intro">The old system closed the door. Courts defer to ministers, Parliament can question but not block, and the Government says an inquiry is not necessary. Independent Tribunal still works inside it, with petitions, Freedom of Information requests and court records, because that is how evidence gets onto the record.</p>
           <p className="home-intro">The record is half the job. The other half is a better system: open, fast and built for the internet, where randomly selected people weigh the evidence.</p>
           <div className="home-actions">
@@ -95,8 +95,14 @@ export default function Home() {
           <a className="home-card" href="/research/hamas-deproscription/">
             <small>Case watch · Proscribed Organisations Appeal Commission</small>
             <strong>Hamas deproscription: the legal challenge</strong>
-            <span>Application to the Home Secretary in April 2025, refused in July 2025, now on appeal. The case, the law and the arguments on both sides.</span>
+            <span>Application to the Home Secretary in April 2025, refused in July 2025, now on appeal. The appellant&apos;s lawyers announce a POAC hearing on 15–16 December 2026 on the Home Secretary&apos;s application to strike the appeal out.</span>
           </a>
+          <div className="home-card home-card--poac">
+            <small>Structural critique · POAC</small>
+            <strong><a href="/research/poac-structural-dependence/">POAC: structural dependence, not independence</a></strong>
+            <span>The Lord Chancellor appoints and pays the body that reviews the Home Secretary&apos;s refusals. Win, and the Home Secretary still has to lay the order and both Houses still have to approve it. Who designed this?</span>
+            <span><a href="https://planetarycouncil.org/publications/hamas-deproscription.html" {...ext}>Planetary Council: Hamas deproscription, hearing details and FOI requests ↗</a></span>
+          </div>
         </div>
       </section>
 

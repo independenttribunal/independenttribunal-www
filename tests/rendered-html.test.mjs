@@ -33,7 +33,7 @@ test("server-renders the information hub homepage", async () => {
   assert.match(html, /Rajiv Menon KC/);
   assert.match(html, /href="\/research\/hamas-deproscription\/"/);
   assert.match(html, /Hamas deproscription/);
-  assert.match(html, /Fight the old system/);
+  assert.match(html, /Build a new system/);
   assert.ok(html.indexOf('id="focus-heading"') < html.indexOf('id="new-system"'));
   assert.match(html, /id="new-system"/);
   assert.match(html, /href="\/people\/"/);

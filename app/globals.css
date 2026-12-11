@@ -264,6 +264,7 @@ html { scrollbar-gutter: stable; }
 .home-focus { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr)); gap:16px; }
 .home-card { display:flex; flex-direction:column; gap:10px; padding:24px; background:#fff; border:1px solid var(--it-ink); border-radius:0; color:var(--it-ink); }
 .home-card--green { border-top:8px solid var(--it-accent); }
+.home-card--poac { border-top:8px solid var(--it-ink); }
 .home-card small, .home-weasel small { color:var(--it-muted); font:500 12px/1.5 var(--it-mono); letter-spacing:.04em; text-transform:uppercase; }
 .home-card strong { font-size:24px; line-height:1.12; font-weight:750; letter-spacing:-.02em; color:var(--it-ink); }
 .home-position { margin:-6px 0 18px; max-width:40rem; color:var(--it-ink); font-size:1.2rem; line-height:1.35; font-weight:700; letter-spacing:-.02em; }

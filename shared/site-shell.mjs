@@ -1,7 +1,7 @@
 // One escaped HTML renderer for React pages and build-time research pages.
 // Inputs are maintained site configuration, never article HTML or user input.
 const e = (value) => String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
-const brand = () => `<a class="global-brand" href="/" aria-label="Independent Tribunal home"><span class="global-seal" aria-hidden="true">IT</span><span>Independent Tribunal<small>The law, shown openly</small></span></a>`;
+const brand = () => `<a class="global-brand" href="/" aria-label="Independent Tribunal home"><span class="global-seal" aria-hidden="true">IT</span><span>Independent Tribunal</span></a>`;
 const normalize = (path) => path.replace(/\/+$/, "") || "/";
 
 export function renderSiteHeader({ navigation, path = "/" }) {
