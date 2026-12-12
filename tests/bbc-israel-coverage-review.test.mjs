@@ -18,7 +18,7 @@ test("BBC Israel coverage review: neutral, attributed, no position section, not 
   assert.doesNotMatch(blob, /BBC is complicit|BBC’s complicit/i);
   for (const name of ["Michael Prescott", "Majdal Shams", "Robbie Gibb", "Raffi Berg", "Owen Jones", "MintPress"]) assert.match(blob, new RegExp(name));
   assert.deepEqual(p.sections.map((s) => s.id), ["gb-news-reports", "leaked-memo", "staff-letter", "raffi-berg", "berg-v-jones", "bbc-review", "gaza-context", "commentary", "limits"]);
-  assert.ok(p.related.some((r) => r.id === "dispatches-britains-gaza-secrets-exposed"));
+  for (const r of ["dispatches-britains-gaza-secrets-exposed", "owen-jones", "darvo"]) assert.ok(p.related.some((x) => x.id === r), r);
 });
 
 test("BBC Israel coverage review: Berg v Jones is reported as an interim ruling on preliminary issues", async () => {
