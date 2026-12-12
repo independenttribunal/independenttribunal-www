@@ -112,3 +112,36 @@ test("Ivey: the casino's naivety is answered from the trial judgment", async () 
   const sources = new Map(p.sources.map((s) => [s.id, s]));
   assert.match(sources.get("ivey-trial").url, /^https:\/\/caselaw\.nationalarchives\.gov\.uk\/ewhc\/qb\/2014\/3394$/);
 });
+
+test("Robinson v Murphy is tied to the standard of proof, quoting the judgment and not calling it a finding of lying", async () => {
+  const p = await json(`data/profiles/${id}.json`);
+  const entry = p.sections.find((s) => s.id === "framework").entries.find((e) => e.id === "robinson-v-murphy");
+  const text = entry.paragraphs.map((x) => x.text).join(" ");
+  assert.match(text, /The judge did not find that Mr Robinson was lying/);
+  assert.match(text, /did not come across to me as an obviously evasive or dishonest witness/);
+  assert.match(text, /these reasonable doubts as to Mr Robinson’s liability for contempt/);
+  assert.match(text, /“beyond improbable” was part of a submission, not a finding/);
+  assert.match(text, /does not apply the civil standard, the balance of probabilities/);
+  assert.ok(entry.paragraphs.some((x) => x.links?.some((l) => l.url === "https://independenttribunal.org/research/robinson-v-murphy/")));
+  const html = await read(`public/research/${id}/index.html`);
+  assert.match(html, /href="https:\/\/independenttribunal\.org\/research\/robinson-v-murphy\/"[^>]*>Robinson v Murphy<\/a> page/);
+});
+
+test("both Freedom of Information requests about training materials are recorded with links and status", async () => {
+  const p = await json(`data/profiles/${id}.json`);
+  const section = p.sections.find((s) => s.id === "foi-requests");
+  assert.ok(section, "FOI section present");
+  assert.ok(p.sections.findIndex((s) => s.id === "foi-requests") < p.sections.findIndex((s) => s.id === "process"));
+  const rows = section.entries.find((e) => e.id === "foi-training-materials").table.rows;
+  assert.deepEqual(rows.map((r) => r[0]), ["Ministry of Justice", "Legal Services Board"]);
+  assert.ok(rows.every((r) => r[1] === "25 November 2026"));
+  assert.match(rows[0][2], /because you have not provided your full name/);
+  assert.match(rows[1][2], /20261125-01/);
+  const sources = new Map(p.sources.map((s) => [s.id, s]));
+  assert.equal(sources.get("foi-moj").url, "https://www.whatdotheyknow.com/request/training_materials_about_framewo");
+  assert.equal(sources.get("foi-lsb").url, "https://www.whatdotheyknow.com/request/training_materials_about_framewo_2");
+  const html = await read(`public/research/${id}/index.html`);
+  assert.match(html, /href="https:\/\/www\.whatdotheyknow\.com\/request\/training_materials_about_framewo"[^>]*>Ministry of Justice request on WhatDoTheyKnow<\/a>/);
+  assert.match(html, /href="https:\/\/www\.whatdotheyknow\.com\/request\/training_materials_about_framewo_2"[^>]*>Legal Services Board request on WhatDoTheyKnow<\/a>/);
+  assert.doesNotMatch(html, /Independent Tribunal view/);
+});
