@@ -1,0 +1,327 @@
+{
+  "id": "owen-jones",
+  "title": "Owen Jones",
+  "subtitle": "Placeholder profile. British journalist, columnist and author, and the libel claim brought against him by the BBC’s online Middle East editor, Raffi Berg.",
+  "disclaimer": "This page draws only on publicly available sources and media reporting.",
+  "summary": "Placeholder profile. Owen Jones is a British journalist, Guardian columnist and author of Chavs: The Demonisation of the Working Class and The Establishment. He has written about the BBC’s coverage of Israel and Gaza. In November 2025 Raffi Berg, the BBC’s Middle East editor for online news, sued him for libel over his December 2024 Drop Site News article “The BBC’s Civil War Over Gaza”. Berg denies the article’s claims. On 12 March 2026 the High Court decided preliminary issues, ruling that the article expressed an opinion whose basis was indicated. A full Independent Tribunal profile is in progress.",
+  "checked": "2026-12-12",
+  "jurisdiction": "UK · England and Wales",
+  "tags": [
+    "uk",
+    "journalism",
+    "bbc",
+    "libel",
+    "media",
+    "research"
+  ],
+  "scope": "A placeholder public-record profile of Owen Jones. It gives a short biography from published sources and a short account of the libel claim brought against him by Raffi Berg, including Berg’s denial and the court’s preliminary ruling. It does not decide whether the BBC’s coverage was biased, and it takes no position on the merits of the article or the claim.",
+  "status_note": "Placeholder, opened 12 December 2026. A full Independent Tribunal profile is in progress. The Court of Appeal’s civil appeals tracker listed an application for permission to appeal from the 12 March 2026 order as awaiting a decision on the papers, information correct as of 11 December 2026.",
+  "related": [
+    {
+      "id": "randy-fine",
+      "title": "Randy Fine"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "Work",
+      "value": "Guardian columnist and author",
+      "detail": "Chavs (2011) · The Establishment (2014)",
+      "target": "who"
+    },
+    {
+      "label": "Article",
+      "value": "“The BBC’s Civil War Over Gaza”",
+      "detail": "Drop Site News, 19 December 2024",
+      "target": "article"
+    },
+    {
+      "label": "Libel claim",
+      "value": "Brought by Raffi Berg, November 2025",
+      "detail": "Berg denies the article’s claims",
+      "target": "claim"
+    },
+    {
+      "label": "Preliminary ruling",
+      "value": "Opinion, 12 March 2026",
+      "detail": "High Court · Berg v Jones [2026] EWHC 564 (KB)",
+      "target": "ruling"
+    },
+    {
+      "label": "Status",
+      "value": "Placeholder",
+      "detail": "Full Independent Tribunal profile in progress",
+      "target": "placeholder-note"
+    }
+  ],
+  "sections": [
+    {
+      "id": "biography",
+      "title": "Who he is",
+      "intro": "A short biography from published sources.",
+      "entries": [
+        {
+          "id": "who",
+          "title": "Journalist, columnist and author",
+          "kind": "Biography, from published profiles",
+          "paragraphs": [
+            {
+              "text": "Owen Jones is a British journalist, columnist and author. The Guardian’s profile page describes him as a Guardian columnist and the author of Chavs: The Demonisation of the Working Class and The Establishment – And How They Get Away With It. He also publishes videos and commentary through his own channels, including a YouTube channel and a Substack newsletter.",
+              "sources": [
+                {
+                  "id": "guardian-profile",
+                  "locator": "Profile description"
+                },
+                {
+                  "id": "jones-substack",
+                  "locator": "Newsletter"
+                },
+                {
+                  "id": "jones-youtube",
+                  "locator": "Channel page"
+                }
+              ]
+            },
+            {
+              "text": "In the libel proceedings described below, the High Court described Jones as “a journalist and political activist”.",
+              "sources": [
+                {
+                  "id": "berg-v-jones",
+                  "locator": "Paragraph 2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "berg-claim",
+      "title": "The libel claim by Raffi Berg",
+      "intro": "The article, the claim, Berg’s position, and the court’s preliminary ruling, as recorded in the judgment and reported by the press.",
+      "entries": [
+        {
+          "id": "article",
+          "title": "19 December 2024: “The BBC’s Civil War Over Gaza”",
+          "kind": "Court record",
+          "date": "2024-12-19",
+          "paragraphs": [
+            {
+              "text": "The libel claim concerns an article first published on 19 December 2024 under the headline “The BBC’s Civil War Over Gaza” on the website Drop Site News. The judgment records that Jones’s position was that the five-paragraph introduction was written not by him but by Drop Site News’s founding editor, Nausicaa Renner, and that the judge found the answers to the preliminary issues would be the same without it.",
+              "sources": [
+                {
+                  "id": "berg-v-jones",
+                  "locator": "Paragraphs 2–3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "claim",
+          "title": "November 2025: Berg brings a libel claim",
+          "kind": "News reports",
+          "date": "2025-11-06",
+          "paragraphs": [
+            {
+              "text": "In November 2025 Raffi Berg, described in the judgment as Middle East Editor for online BBC News, brought a libel claim against Jones over the article. The New Arab reported that Berg took Jones to court in November 2025, and that Berg sought damages, an injunction to stop republication, and orders for the article to be removed from websites. Jewish News reported that Berg denies the claims in the article.",
+              "sources": [
+                {
+                  "id": "berg-v-jones",
+                  "locator": "Paragraph 2"
+                },
+                {
+                  "id": "newarab-ruling",
+                  "locator": "Claim brought in November 2025; remedies sought"
+                },
+                {
+                  "id": "jewishnews-ruling",
+                  "locator": "Berg denies the claims"
+                }
+              ]
+            },
+            {
+              "text": "Berg’s pleaded meaning was that the article portrayed him as “a rogue journalist and editor who deliberately disregards and breaches the duties of accuracy and impartiality that he knows are required of him”, with the purpose of presenting news reports falsely favourable to Israel. Jones contended that it meant he was “responsible for coverage of the Israel-Palestine conflict that appears to show bias in favour of Israel, in breach of the BBC’s own Editorial Guidelines.”",
+              "sources": [
+                {
+                  "id": "berg-v-jones",
+                  "locator": "Paragraphs 17–18"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ruling",
+          "title": "12 March 2026: the High Court rules on preliminary issues",
+          "kind": "Judgment",
+          "date": "2026-03-12",
+          "paragraphs": [
+            {
+              "text": "On 12 March 2026 Mrs Justice Steyn handed down judgment after a trial of preliminary issues on meaning and related questions, heard on 6 March 2026. She found that the article meant that Berg, “in his senior editorial role and as a writer, has consistently failed to meet the BBC’s editorial standards of impartiality and fairness by shaping coverage of the Israel-Palestine conflict so as to favour Israel”, including by promoting the Israeli government’s narratives and failing to humanise Palestinians killed or injured. She held that this meaning was defamatory at common law, that the statement complained of was a statement of opinion, and that it sufficiently indicated the basis of the opinion.",
+              "sources": [
+                {
+                  "id": "berg-v-jones",
+                  "locator": "Paragraphs 1, 32–34"
+                }
+              ]
+            },
+            {
+              "text": "The judge said the overall impression would not be that Berg was accused of distorting coverage “in a way that he knows is biased, imbalanced and in breach of the BBC’s editorial standards”, and that parts of the article conveyed the impression that his alleged lack of objectivity “may be subconscious”. The ruling decided preliminary issues only. It was not a trial of the claim, and it made no finding about whether the BBC’s coverage was biased.",
+              "sources": [
+                {
+                  "id": "berg-v-jones",
+                  "locator": "Paragraphs 1, 29"
+                },
+                {
+                  "id": "jewishnews-ruling",
+                  "locator": "“early-stage decision”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "responses",
+          "title": "Responses to the ruling",
+          "kind": "Statements as reported",
+          "date": "2026-03-12",
+          "paragraphs": [
+            {
+              "text": "Jones said in a statement: “I am delighted that the High Court has ruled in my favour on the key issues in the libel case brought by Raffi Berg.” He added that he stood by his journalism and, “if Mr Berg decides to continue the libel claim”, looked forward to defending his article in court.",
+              "sources": [
+                {
+                  "id": "jones-substack",
+                  "locator": "Statement of 12 March 2026"
+                }
+              ]
+            },
+            {
+              "text": "Jewish News reported that Mark Lewis, representing Berg, said after the decision: “The judgment is an interim finding rather than a final determination.”",
+              "sources": [
+                {
+                  "id": "jewishnews-ruling",
+                  "locator": "Closing paragraphs"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "appeal",
+          "title": "Later: an application for permission to appeal",
+          "kind": "Official court record",
+          "paragraphs": [
+            {
+              "text": "The Court of Appeal’s civil appeals case tracker lists case CA-2026-000858, “Berg v Jones”, as an application for permission to appeal “from the order of Mrs Justice Steyn DBE King’s Bench Division dated 12-Mar-2026”. Its status was “Awaiting a Judicial decision on the papers”, with the application referred to a Lord or Lady Justice on 4 November 2026. The tracker said the information was correct as of 11 December 2026. The public tracker entry does not say which party applied.",
+              "sources": [
+                {
+                  "id": "appeal-tracker",
+                  "locator": "Case details for CA-2026-000858"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "placeholder",
+      "title": "Placeholder: full profile in progress",
+      "entries": [
+        {
+          "id": "placeholder-note",
+          "title": "A full Independent Tribunal profile is in progress",
+          "kind": "Coverage limitation",
+          "paragraphs": [
+            {
+              "text": "This is a placeholder profile. A full Independent Tribunal profile of Owen Jones is in progress, including his reporting on the BBC’s coverage of Israel and Gaza and the libel claim brought against him by Raffi Berg.",
+              "sources": []
+            }
+          ]
+        }
+      ],
+      "intro": "What comes next."
+    },
+    {
+      "id": "limits",
+      "title": "Limits of this page",
+      "intro": "What this placeholder could not check.",
+      "entries": [
+        {
+          "id": "limits-note",
+          "title": "Limits of this placeholder",
+          "kind": "Coverage limitation",
+          "paragraphs": [
+            {
+              "text": "This is a selected public-record placeholder, not a complete biography. It reflects sources reviewed on 12 December 2026. The article itself has been read only as it is reproduced in the appendix to the judgment. No later court order, judgment or report establishing the final outcome of the claim, or identifying the party seeking permission to appeal, was found in this review. No person named here was contacted, and no right of reply was sought. Where someone has responded publicly, the response is reported. Reporting an allegation is not endorsing it, and nothing here supports any proscribed organisation. This page draws only on publicly available sources and media reporting.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "guardian-profile",
+      "title": "Owen Jones",
+      "publisher": "The Guardian, contributor profile",
+      "type": "Publisher profile",
+      "url": "https://www.theguardian.com/profile/owen-jones",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "berg-v-jones",
+      "title": "Raphael Berg v Owen Jones [2026] EWHC 564 (KB)",
+      "publisher": "High Court of Justice, King’s Bench Division (Mrs Justice Steyn DBE)",
+      "type": "Judgment",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2026/03/Berg-v-Jones-Judgment-004.pdf",
+      "date": "2026-03-12",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "newarab-ruling",
+      "title": "UK High Court rules in favour of Owen Jones in BBC libel case",
+      "publisher": "The New Arab",
+      "type": "News report",
+      "url": "https://www.newarab.com/news/uk-high-court-rules-favour-owen-jones-bbc-libel-case",
+      "date": "2026-03-12",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "jewishnews-ruling",
+      "title": "Owen Jones article alleging bias by BBC editor stated opinion, judge rules",
+      "publisher": "Jewish News",
+      "type": "News report",
+      "url": "https://www.jewishnews.co.uk/owen-jones-article-alleging-bias-by-bbc-editor-stated-opinion-judge-rules/",
+      "date": "2026-03-12",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "jones-substack",
+      "title": "Raffi Berg libel case judgment",
+      "publisher": "Owen Jones (Substack)",
+      "type": "Statement by a party",
+      "url": "https://www.owenjones.news/p/raffi-berg-libel-case-judgment",
+      "date": "2026-03-12",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "appeal-tracker",
+      "title": "Case tracker for civil appeals: CA-2026-000858, Berg v Jones",
+      "publisher": "HM Courts & Tribunals Service, Court of Appeal Civil Division",
+      "type": "Official record",
+      "url": "https://casetracker.justice.gov.uk/case/CA-2026-000858",
+      "checked": "2026-12-12"
+    },
+    {
+      "id": "jones-youtube",
+      "title": "Owen Jones YouTube channel (@OwenJonesTalks)",
+      "publisher": "YouTube",
+      "type": "Channel page",
+      "url": "https://www.youtube.com/@OwenJonesTalks",
+      "checked": "2026-12-12"
+    }
+  ]
+}
