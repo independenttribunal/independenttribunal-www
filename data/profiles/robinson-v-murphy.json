@@ -5,9 +5,9 @@
   "subtitle": "A verified falsehood is not, without more, a proven lie. The High Court dismissed a contempt application because knowledge of falsity was not proved to the criminal standard.",
   "summary": "In Robinson v Murphy [2024] EWHC 798 (KB), His Honour Judge Cawson KC, sitting as a judge of the High Court, dismissed an application to commit Darrell Robinson, a Fellow of CILEx and then senior partner of a personal injury firm, for contempt of court. Mr Robinson had signed two documents verified by statements of truth asserting that James Gibson had been a passenger in a taxi rear-ended in the Lake District on 16 November 2019. Dashcam footage showed Mr Gibson was not in the vehicle. Mr Gibson later admitted he had followed in another car and had made a false claim. It was common ground that both verified statements were false. The only contested issue was whether Mr Robinson knew they were untrue. The judge said the evidence caused him “real concern” and that the application disclosed a strong prima facie case, but he found alternative explanations that were at least reasonably credible, and held that knowledge was not proved so that he could be sure. Recklessness was not pursued, following Norman v Adler. The dismissal is not a finding that professional standards were met, and it is not a finding about recklessness or carelessness.",
   "scope": "England and Wales. This page is a study of the committal judgment in Robinson v Murphy [2024] EWHC 798 (KB), the civil-procedure rules on statements of truth, and the professional-regulation questions the judgment leaves open. The underlying personal injury claim was in the County Court at Manchester (claim no. G01MA072). The contempt application was determined in the King’s Bench Division by HHJ Cawson KC sitting as a High Court judge under CPR 81.3(8). Scotland and Northern Ireland have different procedure and professional regulation. This is not a finding of professional misconduct, and it is not legal advice.",
-  "status_note": "The judgment was read in full from the official text on the National Archives (Find Case Law) on 25 November 2026. Quotations are taken from it, including its spelling. The Civil Procedure Rules, Practice Direction 22, the CILEx Code of Conduct, CILEx Regulation’s sanctions guidance, and the Solicitors (Disciplinary Proceedings) Rules 2019 were checked the same day. We have not found a published CILEx Regulation or Solicitors Regulation Authority decision about Mr Robinson or The Rose Partnership Solicitors LLP, nor a published later ruling on the costs of the contempt application or an appeal. Companies House and the London Gazette show that the firm entered creditors’ voluntary liquidation on 5 March 2024; the public notices we have seen do not state a connection with these proceedings, and we do not infer one. Analytical labels and research questions are our commentary, not findings of the court. This is legal research and public education, not legal advice.",
+  "status_note": "The judgment was read in full from the official text on the National Archives (Find Case Law) on 25 November 2026. Quotations are taken from it, including its spelling. The Civil Procedure Rules, Practice Direction 22, the CILEx Code of Conduct, CILEx Regulation’s sanctions guidance, and the Solicitors (Disciplinary Proceedings) Rules 2019 were checked the same day. We have not found a published CILEx Regulation or Solicitors Regulation Authority decision about Mr Robinson or The Rose Partnership Solicitors LLP, nor a published later ruling on the costs of the contempt application or an appeal. Companies House and the London Gazette show that the firm entered creditors’ voluntary liquidation on 5 March 2024; the public notices we have seen do not state a connection with these proceedings, and we do not infer one. Analytical labels and research questions are our commentary, not findings of the court. This is legal research and public education, not legal advice. On 13 December 2026 we expanded the analysis of procedural gates, professional-character evidence, dynamic incentives and non-party access. The underlying evidence has not been obtained; the court enquiry is a draft only.",
   "jurisdiction": "England and Wales",
-  "checked": "2026-11-25",
+  "checked": "2026-12-13",
   "tags": [
     "uk",
     "contempt",
@@ -938,6 +938,476 @@
       ]
     },
     {
+      "id": "epistemic-gates",
+      "title": "Procedural epistemic gates: doubt about doubt?",
+      "intro": "Three different procedural questions, not three applications of the same test.",
+      "entries": [
+        {
+          "id": "three-gates",
+          "title": "Permission, no case to answer, final determination",
+          "kind": "Our analysis — not a judicial finding",
+          "paragraphs": [
+            {
+              "text": "Gate 1: on 7 June 2023 HHJ Sephton KC granted permission under CPR 81.3(5). Permission to proceed is not a determination of guilt. The allegations concern two particular verified statements, not a general inquiry into professional character.",
+              "sources": [
+                {
+                  "id": "judgment",
+                  "locator": "paras 2–4"
+                },
+                {
+                  "id": "cpr81-3"
+                }
+              ]
+            },
+            {
+              "text": "Gate 2: on 22 February 2024, after the applicant closed his evidence and before Robinson testified, counsel submitted that the case could not safely satisfy the criminal standard, in part because an alternative recklessness case had been advanced. Cawson rejected that submission in an oral judgment. Robinson then gave evidence and was extensively cross-examined. The separate oral reasons would be particularly valuable for a procedural audit.",
+              "sources": [
+                {
+                  "id": "judgment",
+                  "locator": "paras 7–12"
+                }
+              ]
+            },
+            {
+              "text": "Gate 3: following the resumed hearing on 4 April, Cawson issued his final determination on 12 April. The judge was the fact-finder, not a preliminary gatekeeper predicting a jury verdict. Civil contempt is generally adjudicated by a judge despite the potential for imprisonment. The applicant retained the burden; the respondent did not have to prove his innocence.",
+              "sources": [
+                {
+                  "id": "judgment",
+                  "locator": "paras 76–87, 142–147"
+                },
+                {
+                  "id": "cpr81"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "second-order-certainty",
+          "title": "Second-order certainty about first-order uncertainty",
+          "kind": "Our analysis — not a judicial finding",
+          "paragraphs": [
+            {
+              "text": "Objective falsity was common ground. The disputed mental state was knowledge at the moment of each statement. The court concluded that the evidence permitted a reasonably credible innocent explanation; it did not determine that explanation to be historically true. A strong prima facie case and ultimate failure to prove contempt are compatible.",
+              "sources": [
+                {
+                  "id": "judgment",
+                  "locator": "paras 14–15, 142–146"
+                }
+              ]
+            },
+            {
+              "text": "There is no logical regress of doubts. At the intermediate gate, the issue is evidential sufficiency to continue; at the final gate, actual satisfaction of the criminal standard. The judge's firm conclusion that alternatives remained reasonable is certainty about the limits of the evidence, not certainty that the respondent was innocent of all possible wrongdoing. These labels describe epistemology, not additional legal tests.",
+              "sources": [
+                {
+                  "id": "editorial"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "character-premium",
+      "title": "Professional status, character and evidential equality",
+      "intro": "A critical reading of paragraphs 85 and 113, distinguishing occupational status, actual history and the evidential record.",
+      "entries": [
+        {
+          "id": "no-suggestion",
+          "title": "The significance of ‘no suggestion’",
+          "kind": "Our analysis — not a judicial finding",
+          "paragraphs": [
+            {
+              "text": "Paragraph 113 describes the absence of any suggestion of a blemished professional career or previous bad character. This is a statement about the information before the court, not a certification that an exhaustive inquiry into historical complaints was carried out. The published reasons do not identify a regulator's complete record, a certificate of good standing, or independent character audit as the basis of this observation. Such material may exist in the underlying evidence; we have not inspected it.",
+              "sources": [
+                {
+                  "id": "judgment",
+                  "locator": "para 113"
+                }
+              ]
+            },
+            {
+              "text": "Distinguish five propositions: (1) no misconduct ever occurred; (2) a defined independent inquiry found none; (3) no adverse findings exist in the records examined; (4) no adverse evidence was presented; (5) no adverse allegation was raised. None of the weaker propositions logically entails the stronger ones. Conversely, the absence of comprehensive records does not justify assuming hidden wrongdoing. Unsubstantiated complaints are not findings.",
+              "sources": [
+                {
+                  "id": "editorial"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "precedent-audit",
+          "title": "The source and limits of professional improbability",
+          "kind": "Our analysis — not a judicial finding",
+          "paragraphs": [
+            {
+              "text": "At paragraphs 85 and 113 the judge expressly applies an occupational consideration, not merely individual demeanour: stronger evidence may be needed to establish dishonesty by inference against an experienced professional. The authorities cited are Three Rivers at paragraph 182 and Attorney General of Zambia at paragraphs 283–284 and 292. Three Rivers discusses inherent probability in the context of allegations against professionals and officials, qualified by the absence of an incentive. Zambia addresses careful evaluation of evidence supporting serious findings. Neither passage supplies a population study comparing rates of dishonesty by occupation.",
+              "sources": [
+                {
+                  "id": "judgment",
+                  "locator": "paras 85, 113"
+                },
+                {
+                  "id": "three-rivers",
+                  "locator": "para 182"
+                },
+                {
+                  "id": "zambia-meer",
+                  "locator": "paras 283–284, 292"
+                }
+              ]
+            },
+            {
+              "text": "These authorities do not create immunity, a different formal burden or a universal rule that lawyers' testimony is more credible. The critique is narrower: occupational membership may affect the assessment of inherent likelihood, and therefore the practical strength of evidence demanded. Legal precedent is not itself empirical calibration. The serious consequences of an adverse finding explain procedural caution, but severity of consequences is not evidence of what happened.",
+              "sources": [
+                {
+                  "id": "editorial"
+                }
+              ]
+            },
+            {
+              "text": "Professional skill can support accurate compliance, but it can also support persuasive advocacy and knowledge of procedure. Lawful advocacy is not deception, and a lawyer's duties prohibit misleading the court. Neither positive nor negative occupational stereotyping is a substitute for evidence about the particular person. The relevant comparison is between otherwise equivalent individuals with equivalent known histories, evidence and incentives.",
+              "sources": [
+                {
+                  "id": "editorial"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "regulatory-visibility",
+          "title": "Regulatory visibility is not a complete character record",
+          "kind": "Our analysis — not a judicial finding",
+          "paragraphs": [
+            {
+              "text": "Robinson was a Fellow of CILEx, so its regulatory framework is directly relevant. CILEx Regulation maintains a disciplinary directory and publication policy. The SRA separately warns that its public search does not represent an entire regulatory history; its guidance specifies different publication periods, including time-limited publication for some decisions. Removal from public view is not necessarily expungement, and an expired sanction is not proof that it never existed.",
+              "sources": [
+                {
+                  "id": "judgment",
+                  "locator": "para 18"
+                },
+                {
+                  "id": "cilex-records"
+                },
+                {
+                  "id": "cilex-publication"
+                },
+                {
+                  "id": "sra-publication"
+                },
+                {
+                  "id": "sra-publication-guidance"
+                }
+              ]
+            },
+            {
+              "text": "The SRA is not subject to FOIA according to its own transparency code, but accepts requests under that code. Public directories are not universal registers of all internal complaints, allegations, dismissed investigations, historical decisions or undiscovered misconduct. Privacy and fairness also matter: a public list of untested complaints could itself produce unjustified adverse inferences. The relevant research question is what verified material was available to the judge and what access rules apply, not whether any particular individual secretly has a complaint history.",
+              "sources": [
+                {
+                  "id": "sra-transparency"
+                },
+                {
+                  "id": "editorial"
+                }
+              ]
+            },
+            {
+              "text": "Proposed analytical terms: institutional credibility premium (evidential weight from institutional status); unverified character premium (weight from absence of adverse information without known scope of verification); regulatory visibility gap (difference between complete history and public record). These are research concepts, not findings of bias or established legal doctrines.",
+              "sources": [
+                {
+                  "id": "editorial"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "empirical-prior",
+          "title": "An empirical question, not a new burden of proof",
+          "kind": "Our analysis — not a judicial finding",
+          "paragraphs": [
+            {
+              "text": "A Bayesian analogy illustrates why prior assumptions matter: posterior odds equal prior odds multiplied by the likelihood ratio of the evidence. With an illustrative likelihood ratio of four, prior probabilities of 20%, 50% and 80% yield 50%, 80% and approximately 94.1%. These are invented examples, not estimates of lawyers' honesty or thresholds for reasonable doubt. A criminal-standard determination must not be reduced to arbitrary numerical cutoffs.",
+              "sources": [
+                {
+                  "id": "editorial"
+                }
+              ]
+            },
+            {
+              "text": "A defensible empirical study would need comparable conduct definitions, matched occupational groups, exposure opportunities, detection probabilities, selection effects and distinctions between allegations, verified findings and actual conduct. Regulatory findings alone are not a denominator for true dishonesty. No empirical validation is identified in the cited passages; this is not a claim that none exists anywhere.",
+              "sources": [
+                {
+                  "id": "editorial"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dynamic-incentives",
+      "title": "Dynamic incentive structure adjustment: a game-theoretic critique",
+      "intro": "Not a paradox: the same objective can imply different strategies after the state of a game changes. All concealment scenarios below are hypotheses, not findings about Robinson.",
+      "entries": [
+        {
+          "id": "time-dependent-payoffs",
+          "title": "Deterrence before misconduct; self-preservation after hypothetical misconduct",
+          "kind": "Our analysis — not a judicial finding",
+          "paragraphs": [
+            {
+              "text": "Paragraph 113 considers small gain and potentially severe professional and liberty costs. The applicant's counsel expressly countered that the perceived detection risk might have been small if the footage was not anticipated; the judge expressly took that into account. The criticism must acknowledge this rather than claim the judge ignored risk entirely.",
+              "sources": [
+                {
+                  "id": "judgment",
+                  "locator": "para 113"
+                }
+              ]
+            },
+            {
+              "text": "Before any hypothetical knowing falsehood, the expected return depends on benefit, subjective probability of detection and consequences. After a hypothetical falsehood, admission, correction, denial and other lawful responses have different expected costs. The reputational capital that deterred initial misconduct can then create an incentive to avoid an adverse finding. This is dynamic incentive structure adjustment, not a logical paradox. An objective of preserving livelihood may remain stable while the preferred strategy changes.",
+              "sources": [
+                {
+                  "id": "editorial"
+                }
+              ]
+            },
+            {
+              "text": "For a stylised model, let B be initial benefit, p perceived probability of detection and L loss if detected: a simplified initial expected payoff is B − pL. After discovery, compare the expected consequences of truthful admission and contested proceedings, including probability of an adverse finding, legal costs, mitigation, additional sanctions and moral obligations. The model does not establish which strategy is optimal without actual probabilities and payoffs. Admission may mitigate sanctions; continued dishonesty may aggravate them. Suspension was a possible risk, not an inevitable consequence established by this judgment.",
+              "sources": [
+                {
+                  "id": "editorial"
+                }
+              ]
+            },
+            {
+              "text": "Crucially, a strategic-entrenchment hypothesis presupposes an initial knowing falsehood, which is the very fact in dispute. An honest but mistaken person also has strong reasons to contest allegations and may genuinely resist disconfirming information. A model of incentives cannot bootstrap the disputed premise into proof of guilt. It is a counterweight to an inference from professional status, not affirmative proof of dishonesty.",
+              "sources": [
+                {
+                  "id": "editorial"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "information-states",
+          "title": "The insurer's information advantage and the two statements",
+          "kind": "Our analysis — not a judicial finding",
+          "paragraphs": [
+            {
+              "text": "The camera was a taxi passenger security camera, not strictly a forward-facing dashcam. Skyfire and/or First Central received the footage on 2 April 2020; Keoghs received it on 6 May. The existence of the footage was not disclosed to Robinson or his firm until August, and the early acquisition date was conceded in June 2023. The parties therefore did not have symmetrical information.",
+              "sources": [
+                {
+                  "id": "judgment",
+                  "locator": "para 45 and footnote 1"
+                }
+              ]
+            },
+            {
+              "text": "The June 5 enquiry challenged the occupant count and requested names and seats. On June 8 Robinson asked another passenger about seating; his representative provided an account placing Gibson in the rear row. The June 24 call generated two file notes with different emphases, including whether dishonesty was in contemplation. On July 13 Robinson signed the Part 18 response with a specific seating account. On August 20 the footage was supplied with the defence and counterclaim. Distinguish being challenged about the count from being shown the footage: the July statement was made after the former but before the latter.",
+              "sources": [
+                {
+                  "id": "judgment",
+                  "locator": "paras 52–64"
+                }
+              ]
+            },
+            {
+              "text": "A chronology-specific assessment should distinguish the original December 2019 claim notification, the April correspondence, the June questions and July verified response, and the August disclosure. Each creates different informational conditions and potential perceived consequences. The court had to evaluate knowledge at each charged statement; later behaviour is circumstantial evidence, not a direct recording of an earlier mental state.",
+              "sources": [
+                {
+                  "id": "judgment",
+                  "locator": "paras 13–17, 45–69"
+                }
+              ]
+            },
+            {
+              "text": "The applicant argued that the continued insistence was explicable by knowledge of the truth combined with ignorance of the insurer's footage. Robinson's case was reconstructed memory, trust in friends and mistaken belief. The judge identified reasonable alternatives and did not find knowledge proved. The reported angry call to Gibson after disclosure could be consistent with genuine discovery; a hypothetical strategic account might also explain outward behaviour, but that possibility is not proof of staging. Gibson and other supporting affidavit witnesses were not cross-examined, which the judge expressly considered.",
+              "sources": [
+                {
+                  "id": "judgment",
+                  "locator": "paras 88–102, 103–112, 142–146"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "testable-predictions",
+          "title": "How to distinguish competing accounts without assuming guilt",
+          "kind": "Our analysis — not a judicial finding",
+          "paragraphs": [
+            {
+              "text": "The useful evidential question is what contemporaneous records would distinguish honest reconstruction from deliberate fabrication: original instructions, communications before and after challenges, independent recollections, the provenance of photographs and medical histories, timing of corrections and any recorded expression of uncertainty. A specific seating account warrants attention to its origin, not automatic inference that specificity implies knowledge. Conversely a plausible explanation is not necessarily a demonstrated historical fact.",
+              "sources": [
+                {
+                  "id": "editorial"
+                }
+              ]
+            },
+            {
+              "text": "Avoid outcome bias: dismissal of the application proves neither strategic success in deception nor universal compliance. Avoid hindsight bias: the insurer's possession of footage cannot be imputed to Robinson before disclosure. Avoid treating professional loss as a one-directional proxy for honesty. The legal and game-theoretic questions are distinct: what is proved, and what competing incentives could explain the observations?",
+              "sources": [
+                {
+                  "id": "editorial"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evidence-access",
+      "title": "Evidence audit and open justice: obtaining the underlying material",
+      "intro": "The judgment is public; the complete evidence is not established to be publicly downloadable. No bundle, footage or transcript has been obtained for this update.",
+      "entries": [
+        {
+          "id": "bundle-status",
+          "title": "What exists, and what remains unknown",
+          "kind": "Our analysis — not a judicial finding",
+          "paragraphs": [
+            {
+              "text": "Paragraph 50 confirms a hearing bundle and identifies a letter omitted from it, referred to in counsel's chronology and supplied to the judge after the first hearing. Robinson was not cross-examined on that letter; the judge drew an inference about awareness of the April 14 correspondence. The published judgment does not specify whether the bundle was paper, electronic or hybrid, nor whether it is still retained. The underlying material and the judgment's account of it must not be conflated.",
+              "sources": [
+                {
+                  "id": "judgment",
+                  "locator": "paras 45–50"
+                }
+              ]
+            },
+            {
+              "text": "Paragraphs 2–4 identify Wilson's four affidavits (11 March and 27 June 2023), the June 14 schedule, Robinson's July 31 affidavit and affidavits from James Gibson, Paul Serle, Allan Gibson, Sophie Cobham and Lesley Varden. Paragraphs 7–12 identify oral evidence, the rejected no-case submission, a late affidavit application and written submissions. These are concrete retrieval targets.",
+              "sources": [
+                {
+                  "id": "judgment",
+                  "locator": "paras 2–12"
+                }
+              ]
+            },
+            {
+              "text": "Priority evidence: the bundle index and supplemental materials; both verified statements in full; the April correspondence including the omitted letter; the June 5 and 8 correspondence and June 8 WhatsApp exchange; both June 24 file notes; Part 18 request and response; original passenger-camera footage and exhibit metadata where held; the photographs and relevant medical-history passages (redacted where needed); the August disclosure correspondence and file notes; the two parties' skeleton arguments and chronology; and the permission order, final order and any consequential costs/appeal order. Request the documents actually deployed, not wholesale disclosure of private files.",
+              "sources": [
+                {
+                  "id": "judgment",
+                  "locator": "paras 2–12, 45–69, 147"
+                }
+              ]
+            },
+            {
+              "text": "Priority transcripts: the permission hearing on 7 June 2023 if recorded; the February 22 2024 oral ruling on no case to answer and oral evidence of Wilson and Robinson; the April 4 submissions; and any subsequent consequential hearing. The final written judgment already exists. Retention, recording availability, fees and restrictions must be confirmed by the court.",
+              "sources": [
+                {
+                  "id": "ex107"
+                },
+                {
+                  "id": "cpr39"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "access-route",
+          "title": "The legal route: CPR 5.4C, open justice and transcription",
+          "kind": "Our analysis — not a judicial finding",
+          "paragraphs": [
+            {
+              "text": "CPR 5.4C ordinarily provides non-party access to specified statements of case and public judgments/orders subject to conditions and restrictions. Other filed documents may require permission. In Cape v Dring the Supreme Court confirmed a broader common-law open justice jurisdiction: access to material placed before the court and referred to in a public hearing may be ordered where it advances open justice. A non-party must explain purpose; privacy, confidentiality, proportionality, practical burdens and retention matter. There is no automatic entitlement to the entire trial bundle or all disclosure.",
+              "sources": [
+                {
+                  "id": "dring",
+                  "locator": "paras 41–49"
+                },
+                {
+                  "id": "cpr5"
+                }
+              ]
+            },
+            {
+              "text": "A bundle is a compilation rather than necessarily a court record. Seek the index first, then identified material. If no longer held by the court, ask what procedure applies to seeking copies from parties. Video, personal data, medical information and third-party communications may require redaction, restricted inspection or refusal. Access does not automatically authorise republication. Do not approach witnesses for private records or infer misconduct from non-disclosure.",
+              "sources": [
+                {
+                  "id": "dring"
+                },
+                {
+                  "id": "editorial"
+                }
+              ]
+            },
+            {
+              "text": "Under CPR 39.9 and HMCTS guidance, use EX107 for transcripts of recorded hearings, subject to applicable permission and payment. For private hearings a non-party needs a court order. Ask the Manchester Civil Justice Centre about the correct court file and application route, including whether a formal application and fee are needed. This is an open-justice request rather than a general FOI demand for court evidence.",
+              "sources": [
+                {
+                  "id": "cpr39"
+                },
+                {
+                  "id": "ex107"
+                },
+                {
+                  "id": "manchester-court"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "draft-court-request",
+          "title": "Draft initial court enquiry — not yet sent",
+          "kind": "Our analysis — not a judicial finding",
+          "paragraphs": [
+            {
+              "text": "Subject: Non-party open justice enquiry — G01MA072 / [2024] EWHC 798 (KB). Dear Court Office, Independent Tribunal is conducting public legal research into the evidential reasoning and procedural safeguards in Robinson v Murphy. Please confirm whether the hearing bundle index, supplemental documents, permission order of 7 June 2023, final order of 12 April 2024 and any consequential orders are retained and accessible to a non-party, and whether the bundle was electronic, paper or hybrid. Please identify any access restrictions and the appropriate procedure and fees under CPR 5.4C and the open justice jurisdiction. We particularly seek documents actually relied on in the public hearings, including the schedule, affidavits, written submissions and chronology, the two verified statements, the correspondence and file notes concerning the occupant-count challenge and the camera exhibit, including the letter mentioned at paragraph 50. We are willing to accept proportionate redactions and staged access, starting with an index and orders.",
+              "sources": [
+                {
+                  "id": "editorial"
+                }
+              ]
+            },
+            {
+              "text": "Please also confirm recording availability for 7 June 2023, 22 February 2024 and 4 April 2024 and any consequential hearing, and whether separate EX107 requests are appropriate for the oral no-case ruling, evidence and submissions. Our purpose is to understand and accurately report the judicial reasoning, not to relitigate the case or assert misconduct not found by the court. Please advise whether a formal application is necessary. Yours faithfully, Independent Tribunal.",
+              "sources": [
+                {
+                  "id": "editorial"
+                },
+                {
+                  "id": "ex107"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "research-agenda",
+          "title": "Outstanding research questions",
+          "kind": "Our analysis — not a judicial finding",
+          "paragraphs": [
+            {
+              "text": "What evidence, if any, was submitted specifically to establish good character? Was it verified, and what was its temporal scope? What empirical basis exists for professional improbability? How does the law distinguish inherent probability from a heightened evidential burden? How should occupational expertise be considered when a person signs a verified statement? Can the oral ruling clarify the relationship between the abandoned recklessness case and the remaining knowledge allegation? What documents were available at each stage and what did the parties know when? These questions remain open pending further material.",
+              "sources": [
+                {
+                  "id": "editorial"
+                }
+              ]
+            },
+            {
+              "text": "Research status: the official published judgment and public legal/regulatory sources have been reviewed for this expansion. No independent bundle, exhibit, audio, transcript, regulatory case file or subsequent order was obtained, and no request has been sent. No assertion of undisclosed misconduct, deliberate concealment, inevitable suspension or a later regulatory outcome is made.",
+              "sources": [
+                {
+                  "id": "editorial"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "frameworks",
       "title": "Frameworks of truth",
       "intro": "This site’s study Frameworks of truth asks what a signed statement actually claims, and what a court has and has not found. Robinson v Murphy is a worked example. The labels below are our analysis, not a classification used by the judge.",
@@ -1425,6 +1895,94 @@
       "url": "https://caselaw.nationalarchives.gov.uk/ewhc/kb/2026/341",
       "checked": "2026-11-25",
       "date": "2026-02-18"
+    },
+    {
+      "id": "three-rivers",
+      "title": "Three Rivers v Bank of England [2001] UKHL 16",
+      "publisher": "BAILII",
+      "type": "Judgment",
+      "url": "https://www.bailii.org/uk/cases/UKHL/2001/16.html",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "zambia-meer",
+      "title": "Attorney General of Zambia v Meer Care & Desai [2008] EWCA Civ 1007",
+      "publisher": "BAILII",
+      "type": "Judgment",
+      "url": "https://www.bailii.org/ew/cases/EWCA/Civ/2008/1007.html",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "sra-publication",
+      "title": "SRA approach to publication",
+      "publisher": "SRA",
+      "type": "Regulatory policy",
+      "url": "https://www.sra.org.uk/consumers/solicitor-check/policy/",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "sra-publication-guidance",
+      "title": "Publishing regulatory and disciplinary decisions",
+      "publisher": "SRA",
+      "type": "Regulatory guidance",
+      "url": "https://www.sra.org.uk/solicitors/guidance/disciplinary-publishing-regulatory-disciplinary-decisions/",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "sra-transparency",
+      "title": "SRA transparency code",
+      "publisher": "SRA",
+      "type": "Regulatory policy",
+      "url": "https://www.sra.org.uk/sra/how-we-work/privacy-data-information/disclosure-policy/transparency/externalContentView/b843f041-ec81-4633-81a2-b0dc434e0e19?preview_generated=True",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "cilex-publication",
+      "title": "Publishing disciplinary decisions",
+      "publisher": "CILEx Regulation",
+      "type": "Regulatory policy",
+      "url": "https://cilexregulation.org.uk/publishing-decisions/",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "dring",
+      "title": "Cape Intermediate Holdings v Dring [2019] UKSC 38",
+      "publisher": "BAILII",
+      "type": "Judgment",
+      "url": "https://www.bailii.org/uk/cases/UKSC/2019/38.html",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "cpr5",
+      "title": "CPR Part 5: court documents",
+      "publisher": "Ministry of Justice",
+      "type": "Procedure",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part05",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "cpr39",
+      "title": "CPR Part 39: recording and transcription",
+      "publisher": "Ministry of Justice",
+      "type": "Procedure",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part39",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "ex107",
+      "title": "Request a transcript: EX107",
+      "publisher": "HMCTS",
+      "type": "Guidance",
+      "url": "https://www.gov.uk/government/publications/order-a-transcript-of-court-or-tribunal-proceedings-form-ex107",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "manchester-court",
+      "title": "Manchester Civil Justice Centre",
+      "publisher": "HMCTS",
+      "type": "Court contact",
+      "url": "https://www.find-court-tribunal.service.gov.uk/courts/manchester-civil-justice-centre-civil-and-family-courts",
+      "checked": "2026-12-13"
     }
   ]
 }
