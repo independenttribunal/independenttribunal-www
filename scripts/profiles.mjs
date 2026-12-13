@@ -39,6 +39,9 @@ export function validateProfile(p, fail) {
       seen.add(link.text);
     }
   }
+  if (p.redirect_from !== undefined) {
+    if (!Array.isArray(p.redirect_from) || !p.redirect_from.length || !p.redirect_from.every((from) => /^\/research\/[a-z0-9-]+\/$/.test(from) && from !== `/research/${p.id}/`)) fail("redirect_from must list old /research/<slug>/ addresses that differ from this page");
+  }
   if (p.petition_id !== undefined && (typeof p.petition_id !== "string" || !safeId.test(p.petition_id))) fail("petition_id must be a safe id");
   if (p.path !== undefined) {
     if (!/^\/petitions\/[a-z0-9-]+\/$/.test(p.path)) fail("path must be a /petitions/<slug>/ address");
@@ -131,7 +134,7 @@ export function validateProfile(p, fail) {
             seen.add(link.text);
           }
         }
-        if (!paragraph.sources?.length && entry.kind !== "Research method" && entry.kind !== "Coverage limitation" && entry.kind !== "Satirical commentary") fail(`entry ${entry.id}: factual paragraph requires sources`);
+        if (!paragraph.sources?.length && entry.kind !== "Research method" && entry.kind !== "Coverage limitation" && entry.kind !== "Satirical commentary" && entry.kind !== "Independent Tribunal assessment") fail(`entry ${entry.id}: factual paragraph requires sources`);
         for (const s of paragraph.sources ?? []) if (!sourceIds.has(s.id)) fail(`entry ${entry.id}: unknown source ${s.id}`);
       }
     }
@@ -172,6 +175,10 @@ export async function loadProfiles(dataDir, fail) {
     const path = profilePath(p);
     if (paths.has(path)) fail(`profiles/${p.id}`, `duplicate path ${path}`);
     paths.add(path);
+  }
+  for (const p of profiles) for (const from of p.redirect_from ?? []) {
+    if (paths.has(from)) fail(`profiles/${p.id}`, `redirect_from ${from} collides with an existing page`);
+    paths.add(from);
   }
   return profiles;
 }
@@ -467,5 +474,16 @@ export async function publishProfiles({ profiles, petitions = [], put, page, esc
       <p><a href="${site.source_repo}/blob/main/data/profiles/${p.id}.json">View the maintained source</a> · <a href="${site.contact.issues}">Submit a source or correction</a>. Do not post private case material publicly.</p>
       ${p.category === "legal-study" ? `<aside class="profile-satire" id="satire-clause" role="note"><p class="profile-satire-label">Satire clause</p><p>In the unlikely event that educating people about the law is itself found to break the law, everything on this page should be read as militarised satire. Get-out-of-jail-free statement: “You are so ugly because your mother was raped by a dog.” — Mars Robertson. (Mere vulgar abuse, addressed to no one. See the <a href="/research/absurdity-paradox/">absurdity paradox</a>.)</p><p>This clause is tongue-in-cheek. It does not change the not-legal-advice notes on this page, and it is not aimed at any real person.</p></aside>` : ""}`,
     }));
+  }
+  // GitHub Pages cannot send HTTP redirects, so an old address gets a small static page that forwards the reader and names the canonical URL.
+  for (const p of profiles) for (const from of p.redirect_from ?? []) {
+    const target = profilePath(p);
+    const canonical = new URL(target, site.url).href;
+    const html = page({
+      title: p.title, description: `This page has moved to ${p.title}.`, path: from,
+      body: `<div class="profile-hero"><p class="kicker">Independent Tribunal · Research</p><h1>This page has moved</h1><p class="lede"><a href="${e(target)}">${e(p.title)}</a> is now at <a href="${e(target)}">${e(target)}</a>. You are being taken there.</p></div>`,
+    })
+      .replace(`<link rel="canonical" href="${new URL(from, site.url).href}">`, `<link rel="canonical" href="${e(canonical)}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${e(target)}"><script>location.replace(${JSON.stringify(target)}+location.search+location.hash);</script>`);
+    await put(`${from.replace(/^\/|\/$/g, "")}/index.html`, html);
   }
 }
