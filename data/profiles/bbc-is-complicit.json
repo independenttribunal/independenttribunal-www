@@ -25,10 +25,10 @@
       "target": "assessment"
     },
     {
-      "label": "CfMM study",
-      "value": "33× per fatality",
-      "detail": "Centre for Media Monitoring: Israeli deaths given 33 times more coverage per fatality in BBC online articles, 7 Oct 2023 to 6 Oct 2024; the BBC questioned the method",
-      "target": "cfmm-finding"
+      "label": "Pompeo clip",
+      "value": "January 2026",
+      "detail": "“when the history books write this, they don’t write about the victims of Gaza”: commentary, not about the BBC",
+      "target": "pompeo-clip"
     },
     {
       "label": "Staff open letter",
@@ -123,6 +123,133 @@
                 {
                   "text": "entry on DARVO",
                   "url": "/research/darvo/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pompeo",
+      "title": "Mike Pompeo: “they don’t write about the victims of Gaza”",
+      "intro": "Published commentary by a public figure. It is not about the BBC and is not evidence about the BBC, its staff or its review.",
+      "entries": [
+        {
+          "id": "pompeo-clip",
+          "title": "Mike Pompeo: “they don’t write about the victims of Gaza”",
+          "kind": "Published video",
+          "date": "2026-01-14",
+          "video": {
+            "provider": "youtube",
+            "id": "9vA2e3RLAUM",
+            "title": "Former US Secretary of State Mike Pompeo says history should not be written about Gaza’s victims",
+            "url": "https://www.youtube.com/watch?v=9vA2e3RLAUM",
+            "channel": "Anadolu English",
+            "orientation": "portrait"
+          },
+          "paragraphs": [
+            {
+              "text": "The clip is a YouTube Short posted by Anadolu English on 14 January 2026, titled “Former US Secretary of State Mike Pompeo says history should not be written about Gaza’s victims”. The description says he was speaking at the MirYam Institute Israel Security Briefing. Mediaite reported the remarks on 13 January 2026.",
+              "sources": [
+                {
+                  "id": "pompeo-short"
+                },
+                {
+                  "id": "mediaite-pompeo"
+                }
+              ]
+            },
+            {
+              "text": "YouTube’s automatic English captions of the clip, checked against Mediaite’s transcript, record Pompeo saying: “we need to make sure that the story is told properly so that when the history books write this, they don’t write about the victims of Gaza, right?” He then said: “I should be a little more precise. There were victims in Gaza, right? It’s true. Um, there are civilian casualties in every war that’s ever been fought, but the victims were the people of the nation state of Israel. … The aggressor was the Iranian regime in the proxy of Hamas. And we need to make sure that the history books reflect that.” Mediaite reported that he received applause.",
+              "sources": [
+                {
+                  "id": "pompeo-short"
+                },
+                {
+                  "id": "mediaite-pompeo"
+                }
+              ]
+            },
+            {
+              "text": "This clip is included as commentary on how suffering in Gaza is described and remembered. The words are Mr Pompeo’s. The clip is embedded from YouTube and has not been downloaded or edited.",
+              "sources": [
+                {
+                  "id": "pompeo-short"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "independent-reporting",
+      "title": "Independent reporting",
+      "intro": "Primary independent pieces on the BBC’s Israel–Gaza coverage, linked here for readers who want to start with the outlets’ own work. Each is that outlet’s reporting, analysis or opinion, not a finding of the Independent Tribunal, and each is discussed with the BBC’s responses further down the page.",
+      "entries": [
+        {
+          "id": "ir-links",
+          "title": "The pieces",
+          "kind": "Research method",
+          "paragraphs": [
+            {
+              "text": "Double Down News, “Israel Lobby EXPOSED: What REALLY Happened at the BBC” (video presented by Richard Sanders, 25 November 2025). Double Down News commentary and opinion on the November 2025 resignations, the leaked memo and the dispute over Raffi Berg.",
+              "sources": [
+                {
+                  "id": "ddn-video"
+                }
+              ],
+              "links": [
+                {
+                  "text": "“Israel Lobby EXPOSED: What REALLY Happened at the BBC”",
+                  "url": "https://www.youtube.com/watch?v=2ROBqQGhHsE"
+                }
+              ]
+            },
+            {
+              "text": "MintPress News, “Raffi Berg: BBC Middle East Editor Exposed as CIA, Mossad Collaborator” (3 January 2025). MintPress News reporting and commentary on Berg’s earlier work at the Foreign Broadcast Information Service and his book on a Mossad operation; the article says it does not claim Berg is a plant.",
+              "sources": [
+                {
+                  "id": "mintpress-berg"
+                }
+              ],
+              "links": [
+                {
+                  "text": "“Raffi Berg: BBC Middle East Editor Exposed as CIA, Mossad Collaborator”",
+                  "url": "https://www.mintpressnews.com/bbc-israel-coverage-raffi-berg-cia-mossad-links/288909/"
+                }
+              ]
+            },
+            {
+              "text": "Drop Site News, “The BBC’s Civil War Over Gaza” (Owen Jones, 19 December 2024). Owen Jones’s investigation, based on interviews with 13 anonymous current and former BBC staff, about BBC online coverage of Gaza and Berg’s role. The Independent Tribunal’s page on Jones is at /research/owen-jones/.",
+              "sources": [
+                {
+                  "id": "dropsite-berg"
+                }
+              ],
+              "links": [
+                {
+                  "text": "“The BBC’s Civil War Over Gaza”",
+                  "url": "https://www.dropsitenews.com/p/bbc-civil-war-gaza-israel-biased-coverage"
+                },
+                {
+                  "text": "/research/owen-jones/",
+                  "url": "/research/owen-jones/"
+                }
+              ]
+            },
+            {
+              "text": "Centre for Media Monitoring, “BBC On Gaza-Israel: One Story, Double Standards” (16 June 2025). CfMM’s media-monitoring study of BBC output from 7 October 2023 to 6 October 2024, which concluded that the BBC was “systematically biased against Palestinians”; the BBC questioned its method.",
+              "sources": [
+                {
+                  "id": "cfmm-page"
+                }
+              ],
+              "links": [
+                {
+                  "text": "“BBC On Gaza-Israel: One Story, Double Standards”",
+                  "url": "https://cfmm.org.uk/resource/bbc-on-gaza-israel-one-story-double-standards/"
                 }
               ]
             }
@@ -1081,51 +1208,22 @@
       ]
     },
     {
-      "id": "commentary",
-      "title": "Commentary",
-      "intro": "Published commentary by public figures. It is not evidence about the BBC, its staff or its review.",
+      "id": "bbc-article-case-studies",
+      "title": "BBC coverage case studies",
+      "intro": "A place for future pages on specific BBC articles and broadcasts, and on how they were allegedly misleading in context. No case study has been published yet: this list is in progress. Each future case study will set out the BBC item, the criticism of it, the context and the BBC’s response, attributed to their sources.",
       "entries": [
         {
-          "id": "pompeo-clip",
-          "title": "Mike Pompeo: “they don’t write about the victims of Gaza”",
-          "kind": "Published video",
-          "date": "2026-01-14",
-          "video": {
-            "provider": "youtube",
-            "id": "9vA2e3RLAUM",
-            "title": "Former US Secretary of State Mike Pompeo says history should not be written about Gaza’s victims",
-            "url": "https://www.youtube.com/watch?v=9vA2e3RLAUM",
-            "channel": "Anadolu English",
-            "orientation": "portrait"
-          },
+          "id": "case-studies-list",
+          "title": "Case studies",
+          "kind": "Research method",
           "paragraphs": [
             {
-              "text": "The clip is a YouTube Short posted by Anadolu English on 14 January 2026, titled “Former US Secretary of State Mike Pompeo says history should not be written about Gaza’s victims”. The description says he was speaking at the MirYam Institute Israel Security Briefing. Mediaite reported the remarks on 13 January 2026.",
-              "sources": [
+              "text": "In progress. No specific BBC article has yet been examined as a case study, and none is listed here. The category hub is BBC coverage case studies.",
+              "sources": [],
+              "links": [
                 {
-                  "id": "pompeo-short"
-                },
-                {
-                  "id": "mediaite-pompeo"
-                }
-              ]
-            },
-            {
-              "text": "YouTube’s automatic English captions of the clip, checked against Mediaite’s transcript, record Pompeo saying: “we need to make sure that the story is told properly so that when the history books write this, they don’t write about the victims of Gaza, right?” He then said: “I should be a little more precise. There were victims in Gaza, right? It’s true. Um, there are civilian casualties in every war that’s ever been fought, but the victims were the people of the nation state of Israel. … The aggressor was the Iranian regime in the proxy of Hamas. And we need to make sure that the history books reflect that.” Mediaite reported that he received applause.",
-              "sources": [
-                {
-                  "id": "pompeo-short"
-                },
-                {
-                  "id": "mediaite-pompeo"
-                }
-              ]
-            },
-            {
-              "text": "This clip is included as commentary on how suffering in Gaza is described. The words are Mr Pompeo’s. The clip is embedded from YouTube and has not been downloaded or edited.",
-              "sources": [
-                {
-                  "id": "pompeo-short"
+                  "text": "BBC coverage case studies",
+                  "url": "/bbc-coverage-case-studies/"
                 }
               ]
             }
