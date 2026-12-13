@@ -14,8 +14,8 @@ test("BBC is complicit: headline, labelled opinion first, sourced record after, 
   assert.equal(p.pinned, undefined);
   assert.equal(p.disclaimer, "This page draws only on publicly available sources and media reporting.");
   assert.deepEqual(p.sections.map((s) => s.id), [
-    "assessment", "cfmm", "double-down-news", "raffi-berg", "berg-v-jones", "staff-letter",
-    "editorial-bias-2025", "leaked-memo", "gb-news-reports", "bbc-review", "gaza-context", "commentary", "limits", "satirical-commentary",
+    "assessment", "pompeo", "independent-reporting", "cfmm", "double-down-news", "raffi-berg", "berg-v-jones", "staff-letter",
+    "editorial-bias-2025", "leaked-memo", "gb-news-reports", "bbc-review", "gaza-context", "bbc-article-case-studies", "limits", "satirical-commentary",
   ]);
   const a = p.sections[0];
   assert.match(a.intro, /opinion/i);
@@ -35,7 +35,7 @@ test("BBC is complicit: headline, labelled opinion first, sourced record after, 
   assert.match(p.reader_notice, /The BBC rejects allegations of bias/);
   // the sourced sections hold only sourced paragraphs, apart from the limits note and the satire
   for (const s of p.sections.slice(1)) {
-    if (s.id === "limits" || s.id === "satirical-commentary") continue;
+    if (s.id === "limits" || s.id === "satirical-commentary" || s.id === "bbc-article-case-studies") continue;
     for (const e of s.entries) for (const para of e.paragraphs) assert.ok(para.sources.length, `${e.id} paragraph needs a source`);
   }
   assert.ok(!p.sections.some((s) => s.id === "it-position"));
@@ -64,9 +64,8 @@ test("BBC is complicit: CfMM figures are attributed, caveated and paired with th
   assert.match(cfmm, /counting words/);
   assert.match(cfmm, /Muslim Council of Britain/);
   assert.ok(p.sources.some((s) => s.url === "https://cfmm.org.uk/resource/bbc-on-gaza-israel-one-story-double-standards/"));
-  // the CfMM finding leads the sourced record
-  assert.equal(p.sections[1].id, "cfmm");
-  assert.equal(p.highlights[1].target, "cfmm-finding");
+  // the CfMM finding is the first study in the sourced record, after the Pompeo clip and the independent reporting links
+  assert.equal(p.sections[3].id, "cfmm");
 });
 
 test("BBC is complicit: Double Down News, then Berg clip and MintPress, then the rest; Berg v Jones is an interim ruling", async () => {
@@ -160,4 +159,55 @@ test("redirect_from is validated: only /research/<slug>/ addresses that do not c
     validateProfile({ ...p, redirect_from: bad }, (m) => e.push(m));
     assert.ok(e.some((m) => /redirect_from/.test(m)), JSON.stringify(bad));
   }
+});
+
+test("BBC is complicit: Pompeo clip sits right after the assessment, with the verified wording and its context", async () => {
+  const p = await json(`data/profiles/${id}.json`);
+  assert.equal(p.sections[1].id, "pompeo");
+  const sec = p.sections[1];
+  assert.match(sec.intro, /not evidence about the BBC/);
+  const e = sec.entries[0];
+  assert.equal(e.video.id, "9vA2e3RLAUM");
+  assert.equal(e.video.orientation, "portrait");
+  const text = e.paragraphs.map((x) => x.text).join(" ");
+  assert.match(text, /they don’t write about the victims of Gaza, right\?”/);
+  assert.match(text, /I should be a little more precise\. There were victims in Gaza/);
+  assert.match(text, /Anadolu English on 14 January 2026/);
+  assert.match(text, /MirYam Institute Israel Security Briefing/);
+  assert.match(text, /Mediaite reported the remarks on 13 January 2026/);
+  assert.ok(!p.sections.some((s) => s.id === "commentary"), "the old commentary section is gone");
+  const html = await read(`public/research/${id}/index.html`);
+  assert.match(html, /src="https:\/\/www\.youtube-nocookie\.com\/embed\/9vA2e3RLAUM"/);
+  assert.ok(html.indexOf('id="assessment"') < html.indexOf('id="pompeo-clip"'));
+  assert.ok(html.indexOf('id="pompeo-clip"') < html.indexOf('id="independent-reporting"'));
+});
+
+test("BBC is complicit: independent reporting box links the four primary pieces and the Owen Jones page", async () => {
+  const html = await read(`public/research/${id}/index.html`);
+  const box = html.slice(html.indexOf('id="independent-reporting"'), html.indexOf('id="cfmm"'));
+  for (const href of [
+    "https://www.youtube.com/watch?v=2ROBqQGhHsE",
+    "https://www.mintpressnews.com/bbc-israel-coverage-raffi-berg-cia-mossad-links/288909/",
+    "https://www.dropsitenews.com/p/bbc-civil-war-gaza-israel-biased-coverage",
+    "/research/owen-jones/",
+    "https://cfmm.org.uk/resource/bbc-on-gaza-israel-one-story-double-standards/",
+  ]) assert.ok(box.includes(`href="${href}"`), href);
+  assert.match(box, /not a finding of the Independent Tribunal/);
+  assert.match(box, /does not claim Berg is a plant/);
+});
+
+test("BBC coverage case studies: category exists, lists only the overview, and the BBC page says the list is in progress", async () => {
+  const c = await json("data/categories/bbc-coverage-case-studies.json");
+  assert.equal(c.path, "/bbc-coverage-case-studies/");
+  assert.equal(c.title, "BBC coverage case studies");
+  assert.match(c.intro, /in progress/);
+  assert.deepEqual(c.chapters.map((ch) => ch.href), ["/research/bbc-is-complicit/"]);
+  const hub = await read("public/bbc-coverage-case-studies/index.html");
+  assert.match(hub, /href="\/research\/bbc-is-complicit\/"/);
+  const p = await json(`data/profiles/${id}.json`);
+  const sec = p.sections.find((s) => s.id === "bbc-article-case-studies");
+  assert.match(JSON.stringify(sec), /in progress/);
+  const html = await read(`public/research/${id}/index.html`);
+  assert.match(html, /href="\/bbc-coverage-case-studies\/"/);
+  assert.equal(p.pinned, undefined);
 });

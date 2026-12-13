@@ -39,8 +39,9 @@ test("the Czech page attributes allegations and does not name the accused", asyn
 
 test("the dossiers point to the new study and carry dated, sourced updates", async () => {
   const filton = await json("public/data/research/filton6.json");
-  const u = filton.updates[0];
-  assert.equal(u.date, "2026-06-12");
+  // Newer updates are listed first, so find the sentencing update by its date.
+  const u = filton.updates.find((x) => x.date === "2026-06-12");
+  assert.ok(u, "sentencing update of 12 June 2026 is present");
   assert.ok(u.sources.some((s) => s.url.endsWith("R-v-Charlotte-Head-and-others-sentencing-remarks.pdf")));
   for (const page of ["filton6", "barclays5", "terrorist-connection"]) {
     const html = await read(`public/research/${page}/index.html`);
