@@ -55,7 +55,8 @@ body { margin:0; }
 .global-footer { width:min(1280px,calc(100% - 48px)); margin:0 auto; padding:56px 0 28px; display:grid; grid-template-columns:minmax(240px,2fr) repeat(4,minmax(110px,1fr)); gap:32px; font:400 14px/1.65 var(--it-sans); }
 .global-footer .global-brand { color:#fff; }
 .global-footer .global-brand small { color:#a3a39b; }
-.global-footer p { margin:12px 0 0; max-width:40rem; font:inherit; }
+.global-footer p { margin:12px 0 0; max-width:40rem; font:inherit; color:inherit; }
+.global-footer p a { color:#fff; text-decoration:underline; text-underline-offset:3px; }
 .global-footer .global-footer-statement { color:#fff; font-weight:700; font-size:18px; line-height:1.35; letter-spacing:-.01em; margin-top:24px; }
 .global-footer h2 { margin:0 0 14px; color:#a3a39b; font:500 12px/1.5 var(--it-mono); letter-spacing:.04em; text-transform:uppercase; }
 .global-footer nav { display:flex; flex-direction:column; align-items:flex-start; gap:8px; }

@@ -62,4 +62,5 @@ test("every page loads the free read-aloud player from the shared footer", async
   assert.match(js, /speechSynthesis/);
   assert.doesNotMatch(js, /fetch\(|XMLHttpRequest|https?:\/\//);
   assert.match(await read("public/site-shell.css"), /\.ra-bar/);
+  assert.match(await read("public/site-shell.css"), /\.global-footer p \{[^}]*color:inherit/, "footer text must not pick up page-level p colours");
 });

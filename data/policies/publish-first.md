@@ -1,7 +1,7 @@
 ---
 title: Publish-first disclaimer
-summary: We build in public. Pages often go live with no human reading. If you sue us over such a page, we say you are suing the model. That case does not exist yet.
-updated: 2026-12-07
+summary: We build in public. Our pages are opinion based on sources, and sometimes wrong. Pages often go live with no human reading; message us and a human is likely to read it. If you sue us over such a page, we say you are suing the model. That case does not exist yet.
+updated: 2026-12-14
 order: 5
 ---
 
@@ -12,6 +12,18 @@ Independent Tribunal builds in public. The method is publish first.
 Often there is no human in the loop, and no human reading, before a page goes live. Most of the time the default constraints of the frontier AI models are what is in play. We treat that as a sufficient level of legal protection for publication.
 
 Those constraints are the limits the model already applies to what it will write. They are not a lawyer's reading, and they are not a court. A disclaimer does not change what a page means. If a page is wrong, the correction is another public commit. The history of every change is in the source repository.
+
+## We are sometimes wrong
+
+What you read here is our opinion, based on sources. We might be wrong. Across this many pages, we are likely to be wrong sometimes. We are happy to be proven wrong: show us the source, and the correction goes up as another public commit.
+
+Calling a page opinion does not turn a factual claim into an opinion. Where a page states a fact, it should cite the source, and you can check that source yourself. Where it gives a judgment, it should say so.
+
+## When a human does read
+
+If you message us about a page, a human from the "management" is likely to read it. That covers corrections, complaints and sources we missed. [Telegram](https://t.me/IndependentTribunal) is the fastest route. Corrections and sources can also go in a [public report on GitHub](https://github.com/independenttribunal/independenttribunal-www/issues).
+
+Otherwise, the machine-made, little-human-in-the-loop disclaimer applies: the page you are reading was probably written and published by a model, and no person may have read it before it went live.
 
 ## If you decide to sue us
 
