@@ -1210,7 +1210,7 @@
     {
       "id": "bbc-article-case-studies",
       "title": "BBC coverage case studies",
-      "intro": "A place for future pages on specific BBC articles and broadcasts, and on how they were allegedly misleading in context. No case study has been published yet: this list is in progress. Each future case study will set out the BBC item, the criticism of it, the context and the BBC’s response, attributed to their sources.",
+      "intro": "Pages on specific BBC articles and broadcasts, and on how they were allegedly misleading in context. Each sets out the BBC item, the criticism of it, the context and the BBC’s response, attributed to their sources. The list is in progress.",
       "entries": [
         {
           "id": "case-studies-list",
@@ -1218,9 +1218,17 @@
           "kind": "Research method",
           "paragraphs": [
             {
-              "text": "In progress. No specific BBC article has yet been examined as a case study, and none is listed here. The category hub is BBC coverage case studies.",
+              "text": "Published so far: “The lonely death”: the BBC headline on Muhammad Bhar (July 2024), and “Killed in crush”: the BBC on 20 deaths at a GHF aid site (July 2025). More are in progress. The category hub is BBC coverage case studies.",
               "sources": [],
               "links": [
+                {
+                  "text": "“The lonely death”: the BBC headline on Muhammad Bhar",
+                  "url": "/research/bbc-muhammad-bhar-headline/"
+                },
+                {
+                  "text": "“Killed in crush”: the BBC on 20 deaths at a GHF aid site",
+                  "url": "/research/bbc-ghf-aid-site-crush/"
+                },
                 {
                   "text": "BBC coverage case studies",
                   "url": "/bbc-coverage-case-studies/"
@@ -1305,6 +1313,14 @@
     {
       "id": "yvette-cooper",
       "title": "Yvette Cooper"
+    },
+    {
+      "id": "bbc-muhammad-bhar-headline",
+      "title": "“The lonely death”: the BBC headline on Muhammad Bhar"
+    },
+    {
+      "id": "bbc-ghf-aid-site-crush",
+      "title": "“Killed in crush”: the BBC on 20 deaths at a GHF aid site"
     }
   ],
   "sources": [

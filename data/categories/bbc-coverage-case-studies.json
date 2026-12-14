@@ -3,13 +3,23 @@
   "path": "/bbc-coverage-case-studies/",
   "title": "BBC coverage case studies",
   "lede": "Specific BBC articles and broadcasts, and how they were allegedly misleading in context.",
-  "intro": "A category for future pages on individual BBC articles and broadcasts about Israel and Gaza, each examining the item, the criticism that it was misleading, the context and the BBC’s response. No case study has been published yet: the category is in progress. Until then, the only chapter is the overview page on the BBC’s Israel–Gaza coverage, which carries the assessment, the sourced record and the BBC’s responses. Nothing here is a finding about the BBC.",
-  "checked": "2026-12-13",
+  "intro": "Pages on individual BBC articles and broadcasts about Israel and Gaza, each examining the item, the criticism that it was misleading, the context and the BBC’s response. Each opens with the labelled opinion of Mars Robertson and the Independent Tribunal; everything after it is attributed to its source. The list is in progress and more case studies will be added. The overview page carries the wider assessment, the sourced record and the BBC’s responses. Nothing here is a finding about the BBC.",
+  "checked": "2026-12-14",
   "chapters": [
     {
       "title": "BBC is complicit: the overview page",
       "href": "/research/bbc-is-complicit/",
       "summary": "The labelled assessment of Mars Robertson and the Independent Tribunal, followed by the sourced record: the Centre for Media Monitoring study, independent reporting on the BBC’s coverage, the BBC journalists’ open letter, the 2025 bias allegations and the BBC’s responses. Case studies of individual BBC articles will be added as chapters when they are published."
+    },
+    {
+      "title": "“The lonely death”: the BBC headline on Muhammad Bhar",
+      "href": "/research/bbc-muhammad-bhar-headline/",
+      "summary": "July 2024. A man with Down’s syndrome and autism was bitten by an Israeli army dog and left alone by soldiers. The BBC’s first headline, as reported by Drop Site News, said none of that; after criticism it was changed to “attacked by IDF dog and left to die, mother tells BBC”."
+    },
+    {
+      "title": "“Killed in crush”: the BBC on 20 deaths at a GHF aid site",
+      "href": "/research/bbc-ghf-aid-site-crush/",
+      "summary": "July 2025. Twenty people died waiting for food at a Gaza Humanitarian Foundation site. The headline gave the GHF’s cause of death and called the site “US-backed”; the first sentence says “US- and Israel-backed”, and the hospital cited tear gas."
     }
   ]
 }

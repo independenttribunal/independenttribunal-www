@@ -196,18 +196,33 @@ test("BBC is complicit: independent reporting box links the four primary pieces 
   assert.match(box, /does not claim Berg is a plant/);
 });
 
-test("BBC coverage case studies: category exists, lists only the overview, and the BBC page says the list is in progress", async () => {
+test("BBC coverage case studies: category lists the overview and the published case studies, and says the list is in progress", async () => {
   const c = await json("data/categories/bbc-coverage-case-studies.json");
   assert.equal(c.path, "/bbc-coverage-case-studies/");
   assert.equal(c.title, "BBC coverage case studies");
   assert.match(c.intro, /in progress/);
-  assert.deepEqual(c.chapters.map((ch) => ch.href), ["/research/bbc-is-complicit/"]);
+  assert.deepEqual(c.chapters.map((ch) => ch.href), ["/research/bbc-is-complicit/", "/research/bbc-muhammad-bhar-headline/", "/research/bbc-ghf-aid-site-crush/"]);
   const hub = await read("public/bbc-coverage-case-studies/index.html");
   assert.match(hub, /href="\/research\/bbc-is-complicit\/"/);
+  assert.match(hub, /href="\/research\/bbc-muhammad-bhar-headline\/"/);
+  assert.match(hub, /href="\/research\/bbc-ghf-aid-site-crush\/"/);
   const p = await json(`data/profiles/${id}.json`);
   const sec = p.sections.find((s) => s.id === "bbc-article-case-studies");
   assert.match(JSON.stringify(sec), /in progress/);
   const html = await read(`public/research/${id}/index.html`);
   assert.match(html, /href="\/bbc-coverage-case-studies\/"/);
   assert.equal(p.pinned, undefined);
+});
+
+test("BBC case studies: opinion is labelled, headlines are attributed, sister-site links are disclosed", async () => {
+  for (const [slug, needle] of [["bbc-muhammad-bhar-headline", /The lonely death of Gaza man with Down’s syndrome/], ["bbc-ghf-aid-site-crush", /US- and Israel-backed/]]) {
+    const p = await json(`data/profiles/${slug}.json`);
+    assert.equal(p.sections[0].id, "assessment");
+    assert.match(p.reader_notice, /opinion of Mars Robertson and the Independent Tribunal/);
+    const html = await read(`public/research/${slug}/index.html`);
+    assert.match(html, needle);
+    assert.match(html, /warcrimes\.planetarycouncil\.org/);
+    assert.match(html, /War Crimes Safari is a project of the Planetary Council/);
+    assert.match(html, /href="\/bbc-coverage-case-studies\/"|href="\/research\/bbc-is-complicit\/"/);
+  }
 });
