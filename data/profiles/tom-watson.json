@@ -13,7 +13,7 @@
     "public-accountability"
   ],
   "scope": "Public-record research and preliminary legal analysis; not a judicial or parliamentary finding.",
-  "status_note": "Reviewed 16 December 2026. The supplied three screenshots were read. The Nerve’s published account and official legal sources were checked; image links are external and were not retrievable in this review.",
+  "status_note": "Reviewed 16 December 2026. The supplied screenshots were read and the three images published by The Nerve have been archived locally. The letter has not been independently authenticated.",
   "related": [
     {
       "id": "clive-lewis",
@@ -63,7 +63,7 @@
     {
       "id": "correspondence",
       "title": "The correspondence: 26 September 2026",
-      "intro": "The three-page letter is the central exhibit. Supplied screenshots were reviewed visually; The Nerve also published three images. The external image endpoints could not be independently retrieved during this review.",
+      "intro": "The three-page letter is the central exhibit. All three published document images are embedded below and stored in the Independent Tribunal repository, independently of the original image host.",
       "entries": [
         {
           "id": "letter-exhibit",
@@ -71,7 +71,7 @@
           "kind": "Documentary record",
           "paragraphs": [
             {
-              "text": "Page 1 sets out the appointment and leave arrangements. Page 2 responds to criticism, quantifies interventions and advances Palantir’s case. Page 3 closes with an invitation to discuss the issues and the signature. View page one, page two, page three or the complete published article.",
+              "text": "Page 1 sets out the appointment and leave arrangements. Page 2 responds to criticism, quantifies interventions and advances Palantir’s case. Page 3 closes with an invitation to discuss the issues and the signature. View the locally archived page one, page two, page three or the complete published article.",
               "sources": [
                 {
                   "id": "letter-one"
@@ -89,15 +89,15 @@
               "links": [
                 {
                   "text": "page one",
-                  "url": "https://media.beehiiv.com/cdn-cgi/image/fit%3Dscale-down%2Cquality%3D80%2Cformat%3Dauto%2Conerror%3Dredirect/uploads/asset/file/edd57c8a-5ae9-4958-b643-ba64f1959b94/TW_letter_1.jpg?t=1790697135"
+                  "url": "/images/palantir-letter-2026-09-26-page-1.jpg"
                 },
                 {
                   "text": "page two",
-                  "url": "https://media.beehiiv.com/cdn-cgi/image/fit%3Dscale-down%2Cquality%3D80%2Cformat%3Dauto%2Conerror%3Dredirect/uploads/asset/file/62256bd0-738a-4bc7-a4d1-04bd6540665f/TW_letter_2.jpg?t=1790697182"
+                  "url": "/images/palantir-letter-2026-09-26-page-2.jpg"
                 },
                 {
                   "text": "page three",
-                  "url": "https://media.beehiiv.com/cdn-cgi/image/fit%3Dscale-down%2Cquality%3D80%2Cformat%3Dauto%2Conerror%3Dredirect/uploads/asset/file/db4aef9d-de11-428d-aaf3-ffcae3cf16d4/TW_letter_3.jpg?t=1790697197"
+                  "url": "/images/palantir-letter-2026-09-26-page-3.jpg"
                 },
                 {
                   "text": "complete published article",
@@ -339,5 +339,34 @@
       "checked": "2026-12-16"
     }
   ],
-  "disclaimer": "Independent research, not a court or parliamentary determination. Allegations and interpretations are attributed; no criminal or regulatory breach is established."
+  "disclaimer": "Independent research, not a court or parliamentary determination. Allegations and interpretations are attributed; no criminal or regulatory breach is established.",
+  "artworks": [
+    {
+      "src": "/images/palantir-letter-2026-09-26-page-1.jpg",
+      "width": 1252,
+      "height": 1529,
+      "after_section": "correspondence",
+      "alt": "Page 1 of the letter from Tom Watson to Clive Lewis dated 26 September 2026. Appointment, parliamentary leave and reasons for writing.",
+      "caption": "Exhibit 1 of 3. Palantir letter dated 26 September 2026, reproduced by Carole Cadwalladr in The Nerve on 29 September 2026. Locally archived copy; reproduction is not forensic authentication.",
+      "transcript": "Letter from Palantir Technologies to Clive Lewis MP, 26 September 2026. Watson explains his new role, his leave of absence from the House of Lords and his stated restrictions on parliamentary participation."
+    },
+    {
+      "src": "/images/palantir-letter-2026-09-26-page-2.jpg",
+      "width": 1252,
+      "height": 1529,
+      "after_section": "correspondence",
+      "alt": "Page 2 of the letter from Tom Watson to Clive Lewis dated 26 September 2026. Responses to criticism of NHS, defence, Gaza and policing work.",
+      "caption": "Exhibit 2 of 3. Palantir letter dated 26 September 2026, reproduced by Carole Cadwalladr in The Nerve on 29 September 2026. Locally archived copy; reproduction is not forensic authentication.",
+      "transcript": "Watson disputes criticism of Palantir, counts almost 130 interventions since 2020 and around 50 in the preceding year, and discusses NHS, defence, Gaza and policing contracts."
+    },
+    {
+      "src": "/images/palantir-letter-2026-09-26-page-3.jpg",
+      "width": 1252,
+      "height": 1529,
+      "after_section": "correspondence",
+      "alt": "Page 3 of the letter from Tom Watson to Clive Lewis dated 26 September 2026. Closing remarks and Tom Watson's signature.",
+      "caption": "Exhibit 3 of 3. Palantir letter dated 26 September 2026, reproduced by Carole Cadwalladr in The Nerve on 29 September 2026. Locally archived copy; reproduction is not forensic authentication.",
+      "transcript": "Watson concludes by defending UK employment, disputing alleged inaccuracies and offering to meet. Signed Tom Watson, Senior Vice President, Palantir Technologies UK Limited."
+    }
+  ]
 }
