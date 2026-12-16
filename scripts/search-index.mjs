@@ -118,6 +118,7 @@ body{background:var(--it-paper);color:var(--it-ink);font:400 18px/1.65 var(--it-
 .error-actions a:first-child{background:var(--it-ink);color:var(--it-paper)}
 .error-actions a:hover{background:var(--it-mark);color:var(--it-ink)}
 .error-highlights{border-top:2px solid var(--it-ink);padding-top:18px}
+.error-related{margin-top:40px}
 .error-highlights h2{font-size:clamp(24px,3vw,34px);line-height:1.2;letter-spacing:-.025em;margin:0 0 20px}
 .error-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));list-style:none;margin:0;padding:0;gap:10px}
 .error-links li{display:flex;min-width:0}
@@ -133,11 +134,15 @@ ${renderSiteHeader({ navigation, path: "/404" })}
 <main id="main-content" class="error-page">
 <p class="error-kicker">404 · Page not found</p>
 <h1>The page is missing. <em>The record is not.</em></h1>
-<p>This address may have changed, or the page may not exist. Search the site or explore some of Independent Tribunal’s most memorable research.</p>
+<p>This address may have changed, or the page may not exist. Search the site or explore the cases and research that define what Independent Tribunal does.</p>
 <div class="error-actions"><a href="/">Back to home</a><a href="/research/">Browse all research</a></div>
 <section class="error-highlights" aria-labelledby="highlights-heading">
 <h2 id="highlights-heading">Highlights from Independent Tribunal</h2>
 <ul class="error-links">${links}</ul>
+</section>
+<section class="error-highlights error-related" aria-labelledby="related-heading">
+<h2 id="related-heading">Related projects</h2>
+<ul class="error-links"><li><a href="https://planetarycouncil.org/">Planetary Council<span aria-hidden="true">↗</span></a></li><li><a href="https://warcrimes.planetarycouncil.org/">War Crimes documentation<span aria-hidden="true">↗</span></a></li></ul>
 </section>
 </main>
 ${renderSiteFooter({ navigation, site })}
