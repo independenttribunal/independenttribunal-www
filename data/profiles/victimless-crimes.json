@@ -31,6 +31,10 @@
     {
       "id": "public-order",
       "title": "Public order and protest"
+    },
+    {
+      "id": "criminal-appeals-england-wales",
+      "title": "Criminal appeals in England and Wales: who can appeal, and is it only for errors of law?"
     }
   ],
   "highlights": [
@@ -82,6 +86,46 @@
                 {
                   "id": "mill",
                   "locator": "Abstract"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "harm-morals-public-wrongs",
+          "title": "Harm, morals and public wrongs",
+          "kind": "Theory",
+          "paragraphs": [
+            {
+              "text": "On Liberty (1859) states the principle now called the harm principle: the only purpose for which power can rightfully be exercised over any member of a civilised community, against his will, is to prevent harm to others. The book was published under John Stuart Mill’s name; Harriet Taylor Mill is now often treated as a co-author. The principle is a proposal about when coercion is justified, not a rule of English criminal law.",
+              "sources": [
+                {
+                  "id": "on-liberty",
+                  "locator": "Conception of harm"
+                }
+              ]
+            },
+            {
+              "text": "The Hart–Devlin debate asked whether the criminal law may enforce shared morality. It arose from the proposal to decriminalise homosexual acts in the Wolfenden report. Devlin, in The Enforcement of Morals (1965), argued that the law is a suitable instrument for enforcing morality; Hart, in Law, Liberty and Morality (1963), disagreed. For public order offences the debate matters because a justification based on public peace or shared standards does not depend on identifying an injured individual.",
+              "sources": [
+                {
+                  "id": "hart-devlin"
+                },
+                {
+                  "id": "hart",
+                  "locator": "Debates"
+                },
+                {
+                  "id": "devlin"
+                }
+              ]
+            },
+            {
+              "text": "Antony Duff, in The Realm of Criminal Law (2018), defends a modest legal moralism under which the criminal law is properly concerned only with “public” wrongs. Following Blackstone’s contrast, he describes crimes as breaches of duties owed to the whole community, rather than wrongs to individuals considered merely as individuals. On that account, the absence of a private complainant does not by itself show that no public wrong has occurred.",
+              "sources": [
+                {
+                  "id": "duff",
+                  "locator": "Introduction; criminal law and tort"
                 }
               ]
             }
@@ -255,6 +299,377 @@
       "intro": "Separate the physical possibility of a witness from the legal test that posits a witness. The scenarios below are deliberately invented to isolate that distinction."
     },
     {
+      "id": "readers",
+      "title": "How the law is read: three readers, several layers",
+      "intro": "A statute is read more than once, and not by the same reader each time. This section follows one sentence through four readings: by an ordinary person, by those who enforce it, by the courts, and by the ordinary person again, now reading the enforcement. Each reading is described from the sources; none of them has yet answered the impossibility question.",
+      "entries": [
+        {
+          "id": "ordinary-reader",
+          "title": "Layer one: the ordinary reader and the statutory words",
+          "kind": "Statute and judgment",
+          "paragraphs": [
+            {
+              "text": "The ordinary reader begins with the words. Section 1(1) of the Public Order Act 1986 asks whether the conduct of those involved, taken together, was “such as would cause a person of reasonable firmness present at the scene to fear for his personal safety”. Section 1(4) then adds: “No person of reasonable firmness need actually be, or be likely to be, present at the scene.” Sections 2(3) and 3(4) use the same words for violent disorder and affray. Read literally, “likely” concerns probability: a bystander who might have come along need not have been likely to do so. The word “impossible” does not appear.",
+              "sources": [
+                {
+                  "id": "poa",
+                  "locator": "ss 1(1), 1(4), 2(3), 3(4)"
+                }
+              ]
+            },
+            {
+              "text": "The courts have linked this kind of reading to the position of the citizen. In JR222 for Judicial Review [2024] UKSC 35, the Supreme Court quoted Lord Nicholls: “Citizens, with the assistance of their advisers, are intended to be able to understand parliamentary enactments, so that they can regulate their conduct accordingly. They should be able to rely upon what they read in an Act of Parliament.” The same judgment records that courts seek “the meaning of the words used in a statute in the light of their context and the purpose of the statutory provision”. The ordinary reader and the court therefore start from the same words, but the court reads them with context and purpose.",
+              "sources": [
+                {
+                  "id": "jr222",
+                  "locator": "paras 73–74"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "enforcer-reading",
+          "title": "Layer two: how enforcement reads the law",
+          "kind": "Official guidance",
+          "paragraphs": [
+            {
+              "text": "Prosecutors do not decide charges by reading the section alone. The CPS public order guidance, which incorporates the charging standard, says it gives guidance on the charge to be preferred “if the criteria set out in the Code for Crown Prosecutors are met”. The Code’s Full Code Test has two stages, evidential and public interest: prosecutors must be satisfied that there is sufficient evidence for a realistic prospect of conviction, and a case that fails the evidential stage “must not proceed, no matter how serious or sensitive it may be”. Enforcement therefore begins by predicting how a court would read the law.",
+              "sources": [
+                {
+                  "id": "cps",
+                  "locator": "Introduction"
+                },
+                {
+                  "id": "code",
+                  "locator": "paras 4.2, 4.6"
+                }
+              ]
+            },
+            {
+              "text": "On the bystander, the guidance states the test as an objective one: “had such a person been present and assuming that person to have been of reasonable firmness, would that person have been likely to have feared for their safety even if they were not directly targeted?” It also states that riot, violent disorder and affray “may be committed in a public or private place”. It does not discuss a scene that no bystander could have reached.",
+              "sources": [
+                {
+                  "id": "cps",
+                  "locator": "The Hypothetical Bystander Test; Riot; Violent disorder; Affray"
+                }
+              ]
+            },
+            {
+              "text": "The guidance also narrows the offences by reference to their purpose. It cites R v Sanchez [1996] Crim LR 572 for the proposition that it is the hypothetical bystander, rather than the victim, who must be put in fear, and records that the courts have said affray protects members of the public from fear of being caught up in violence not directed against them. For affray it notes that the offence “envisages at least three persons”: the person using or threatening violence, the person towards whom it is directed, and the person of reasonable firmness, who need not be, or be likely to be, present. The enforcer’s reading is therefore not a copy of the statutory sentence; it is the sentence plus decided cases plus charging policy.",
+              "sources": [
+                {
+                  "id": "cps",
+                  "locator": "Affray"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "court-reading",
+          "title": "Layer three: how the courts read the law",
+          "kind": "Judgment",
+          "paragraphs": [
+            {
+              "text": "In R v NW [2010] EWCA Crim 404 the Court of Appeal described the mischief behind the three offences as “public disorder, that is, conduct of a violent or threatening kind that would cause ordinary members of the public going about their lawful business to fear for their safety if they happened to come upon it”. The closing words describe the hypothetical bystander as someone who might come upon the scene. Whether they also imply that someone could have done so is a question the judgment does not address.",
+              "sources": [
+                {
+                  "id": "nw",
+                  "locator": "para 14"
+                },
+                {
+                  "id": "cps",
+                  "locator": "The Hypothetical Bystander Test"
+                }
+              ]
+            },
+            {
+              "text": "The courts have also held that the hypothetical bystander does not do all the work. As set out above, I and others v DPP requires a real person present towards whom violence or threats are directed in affray, and the CPS guidance on Leeson v DPP records that violence focused solely on the victim, incapable of causing a bystander to fear, does not make out the offence. JR222 adds that courts “should seek to avoid an interpretation that produces an absurd result”, with absurdity covering “unworkability, impracticality, inconvenience, anomaly or illogicality”. Whether applying the bystander test to a scene no bystander could reach would be absurd in that sense has not been decided in any judgment identified in this review.",
+              "sources": [
+                {
+                  "id": "i",
+                  "locator": "Judgment"
+                },
+                {
+                  "id": "cps",
+                  "locator": "Affray"
+                },
+                {
+                  "id": "jr222",
+                  "locator": "para 76"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reader-of-enforcement",
+          "title": "Layer four: how the ordinary person reads the enforcement",
+          "kind": "Analysis",
+          "paragraphs": [
+            {
+              "text": "The ordinary person rarely meets the statute first. Often they meet the law through enforcement instead: a report of an arrest or prosecution, or published guidance such as the CPS charging guidance. What they then read is not the law alone but someone’s reading of it, and they must work backwards to the words of the Act, sideways to the cases, and forwards to what a court might decide. Each step adds a layer: the words, the enforcer’s reading of the words, the court’s reading of the enforcer’s reading, and the public’s reading of all three.",
+              "sources": [
+                {
+                  "id": "cps",
+                  "locator": "Charging Practice; The Hypothetical Bystander Test"
+                },
+                {
+                  "id": "code",
+                  "locator": "para 4.2"
+                }
+              ]
+            },
+            {
+              "text": "There is a structural irony in this, visible in the materials themselves. The statute measures conduct against a hypothetical person of reasonable firmness. The question of how a law is understood is often framed by asking what a reasonable person would understand. Put together, the exercise becomes a hypothetical reasonable person interpreting a hypothetical bystander, where the bystander is a person of reasonable firmness and need not exist. The irony is a description of the structure, not a criticism adopted by any court.",
+              "sources": [
+                {
+                  "id": "poa",
+                  "locator": "ss 1(1), 1(4)"
+                },
+                {
+                  "id": "jr222",
+                  "locator": "para 74"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "layered-questions",
+          "title": "Questions the layers leave open",
+          "kind": "Research method",
+          "paragraphs": [
+            {
+              "text": "If the Act says a bystander need not be “likely” to be present, does that settle the case where a bystander was impossible, or only the case where a bystander was unlikely?",
+              "sources": []
+            },
+            {
+              "text": "If a court described the mischief as fear caused to ordinary people “if they happened to come upon” the conduct, does that description assume that coming upon it was possible?",
+              "sources": []
+            },
+            {
+              "text": "If the hypothetical bystander need not exist, what exactly is being measured: the danger to people, or the character of the violence?",
+              "sources": []
+            },
+            {
+              "text": "When a prosecutor predicts how a court would read a statute, and a court later reads the prosecutor’s decision, who is interpreting whom?",
+              "sources": []
+            },
+            {
+              "text": "How would an ordinary person, without advisers, know which of these readings governs their conduct, when Lord Nicholls said citizens should be able to rely on what they read in an Act of Parliament?",
+              "sources": []
+            },
+            {
+              "text": "If the only person who could possibly have witnessed the scene is the hypothetical bystander, was anyone present?",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "counterfactuals",
+      "title": "The logic of the hypothetical: counterfactuals and counterpossibles",
+      "intro": "The bystander test is written as a conditional: conduct “such as would cause” fear in a person “present at the scene”. Philosophers have studied conditionals whose “if” clause is false, and those whose “if” clause is impossible. Their conclusions are not rules of statutory interpretation, but they identify the question the paradox raises.",
+      "entries": [
+        {
+          "id": "which-facts-fixed",
+          "title": "Which facts stay fixed",
+          "kind": "Philosophy",
+          "paragraphs": [
+            {
+              "text": "Nelson Goodman, in Fact, Fiction, and Forecast (1955), treated counterfactual conditionals as a problem for ordinary logic and argued that evaluating one requires background conditions that are not merely compatible with the supposed change but “cotenable” with it: conditions that would still hold if the change occurred. Robert Stalnaker, in “A Theory of Conditionals” (1968), and David Lewis, in Counterfactuals (1973), developed possible-world accounts on which a counterfactual is assessed in the closest or most similar worlds in which its antecedent holds.",
+              "sources": [
+                {
+                  "id": "goodman",
+                  "locator": "ch 1, The Problem of Counterfactual Conditionals"
+                },
+                {
+                  "id": "counterfactuals",
+                  "locator": "Logic and semantics"
+                },
+                {
+                  "id": "williamson",
+                  "locator": "Introduction"
+                }
+              ]
+            },
+            {
+              "text": "Applied as an analogy, the bystander test asks what would happen if a person of reasonable firmness were present. If the scene is one that such a person could have entered, the question is an ordinary counterfactual. If the scene is stipulated to be one that no additional person could enter, supposing the person present requires changing the stipulation itself. The question then becomes which features of the scene stay fixed: the violence, the enclosure, both, or neither. The statute does not say.",
+              "sources": [
+                {
+                  "id": "poa",
+                  "locator": "ss 1(1), 1(4)"
+                },
+                {
+                  "id": "goodman",
+                  "locator": "cotenability"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "counterpossibles",
+          "title": "Counterpossibles",
+          "kind": "Philosophy",
+          "paragraphs": [
+            {
+              "text": "A counterpossible is a counterfactual conditional with an impossible antecedent. Timothy Williamson records that semantic orthodoxy, associated with Stalnaker and Lewis, treats all counterpossibles as true, and defends that view; on Lewis’s account a counterfactual is “vacuously true” if there are no worlds where its antecedent is true. Other theorists, including Daniel Nolan, have argued that some counterpossibles can be false.",
+              "sources": [
+                {
+                  "id": "williamson",
+                  "locator": "Abstract; orthodoxy"
+                },
+                {
+                  "id": "counterfactuals",
+                  "locator": "Logic and semantics"
+                }
+              ]
+            },
+            {
+              "text": "The contrast illustrates the difficulty without resolving it. On the vacuous reading, “if a person of reasonable firmness had been present, that person would have feared for their safety” would be true whenever presence was impossible, and so would the opposite conditional. A legal test that came out the same way whatever the violence was like would not distinguish serious disorder from anything else. There is no indication that courts read the statutory words in this philosophical sense, and the comparison is offered only to show why an impossible hypothesis needs care about what is held fixed.",
+              "sources": [
+                {
+                  "id": "williamson",
+                  "locator": "vacuous truth"
+                },
+                {
+                  "id": "poa",
+                  "locator": "ss 1–3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arguments",
+      "title": "Arguments, counterarguments and counter-counterarguments",
+      "intro": "The impossibility question can be set out as rounds of argument. Each round below distinguishes what the sources establish from what is argued. None of the rounds is a holding.",
+      "entries": [
+        {
+          "id": "impossible-presence",
+          "title": "A hypothetical bystander where presence was impossible",
+          "kind": "Argument",
+          "paragraphs": [
+            {
+              "text": "Argument. If a bystander’s presence was impossible, no bystander was exposed to danger by the conduct, even if a person at whom violence was directed was present. On this view, using a hypothetical bystander’s fear in place of any possible exposure measures the character of the conduct without measuring risk to anyone. The argument is normative: it concerns what should justify liability, not what the statute says.",
+              "sources": [
+                {
+                  "id": "poa",
+                  "locator": "ss 1–3"
+                }
+              ]
+            },
+            {
+              "text": "Counterargument. Parliament expressly provided that no person of reasonable firmness need actually be, or be likely to be, present at the scene, and the offences may be committed in a private place. The natural reading is that the bystander is an objective yardstick for the seriousness of the violence, chosen so that liability does not turn on whether anyone happened to be nearby or on any witness’s temperament.",
+              "sources": [
+                {
+                  "id": "poa",
+                  "locator": "ss 1(4), 2(3), 3(4)"
+                },
+                {
+                  "id": "cps",
+                  "locator": "Riot; The Hypothetical Bystander Test"
+                }
+              ]
+            },
+            {
+              "text": "Counter-counterargument. “Not likely” and “impossible” are different claims: a low probability is not a physical impossibility, and the statute refers only to the former. Other elements also remain. In affray, I and others v DPP requires a real person present towards whom the violence or threat is directed. These points limit the reach of the counterargument, but they do not establish that impossibility is a defence.",
+              "sources": [
+                {
+                  "id": "poa",
+                  "locator": "s 3"
+                },
+                {
+                  "id": "i",
+                  "locator": "Judgment"
+                },
+                {
+                  "id": "cps",
+                  "locator": "Affray"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "victimless-label",
+          "title": "Calling an inaccessible scene a victimless crime",
+          "kind": "Argument",
+          "paragraphs": [
+            {
+              "text": "Argument. Where no observer could be present and nobody was injured, describing the conduct as criminal can seem to describe a wrong without a wronged person, which is the sense in which the label “victimless” is often used.",
+              "sources": [
+                {
+                  "id": "poa",
+                  "locator": "ss 1–8"
+                }
+              ]
+            },
+            {
+              "text": "Counterargument. A person threatened or subjected to unlawful violence is a target even if nobody else is there, and the CPS guidance records that other charges protect persons at whom violence is aimed. The offences compared on this page also differ: Hamilton requires at least two people actually present and capable of seeing the act; section 5 requires conduct within the hearing or sight of a person likely to be caused harassment, alarm or distress, with a defence under section 5(3)(a); and section 1(2) of the Criminal Attempts Act 1981 permits liability for an attempt “even though the facts are such that the commission of the offence is impossible”. The law already treats absence, non-receipt and impossibility differently in different offences.",
+              "sources": [
+                {
+                  "id": "cps",
+                  "locator": "Affray"
+                },
+                {
+                  "id": "hamilton",
+                  "locator": "para 34"
+                },
+                {
+                  "id": "poa",
+                  "locator": "s 5(1), (3)"
+                },
+                {
+                  "id": "attempt",
+                  "locator": "s 1(2)"
+                }
+              ]
+            },
+            {
+              "text": "Counter-counterargument. These distinctions show that “victimless” is an imprecise label, as the opening section of this page explains. They do not answer the narrower question of how a hypothetical test applies when the hypothesis describes something that could not have happened.",
+              "sources": [
+                {
+                  "id": "hamilton",
+                  "locator": "para 34"
+                },
+                {
+                  "id": "poa",
+                  "locator": "s 5"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "weak-spots",
+          "title": "Weak spots in the paradox",
+          "kind": "Analysis",
+          "paragraphs": [
+            {
+              "text": "Complete physical impossibility is an idealisation. Most real places can be entered, overlooked or recorded, so whether any observer could have been present would be a question of fact in the particular case. Conduct in an inaccessible place may also be an independent offence, such as assault or criminal damage, which does not depend on any bystander. The paradox is a conceptual and reform critique; it is not a recognised defence.",
+              "sources": [
+                {
+                  "id": "poa",
+                  "locator": "ss 1–8"
+                },
+                {
+                  "id": "cps",
+                  "locator": "Additional Charge and Offence Selection"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "reform",
       "title": "The case for and against a realistic risk requirement",
       "entries": [
@@ -312,6 +727,176 @@
         }
       ],
       "intro": "The absence of statutory ambiguity does not settle the policy question. A clear law can still be tested against its purpose, proportionality and substantive justification."
+    },
+    {
+      "id": "plain-english",
+      "title": "In plain English",
+      "intro": "The same points, stated without technical vocabulary. This is a restatement of the sources above, not a separate legal test.",
+      "entries": [
+        {
+          "id": "plain-restatement",
+          "title": "A plain-English restatement",
+          "kind": "Analysis",
+          "paragraphs": [
+            {
+              "text": "Do not hurt people, threaten people or damage property. If someone is attacked or threatened in private, the absence of witnesses does not make it lawful, and other offences may apply.",
+              "sources": [
+                {
+                  "id": "poa",
+                  "locator": "ss 1–8"
+                },
+                {
+                  "id": "i",
+                  "locator": "Judgment"
+                }
+              ]
+            },
+            {
+              "text": "For riot, violent disorder and affray, the law asks how frightening the violence was, using an imaginary steady bystander as the measure. The bystander does not need to be real, or even likely to turn up. That makes the test about the nature of the conduct rather than about who happened to be watching.",
+              "sources": [
+                {
+                  "id": "poa",
+                  "locator": "ss 1(4), 2(3), 3(4)"
+                },
+                {
+                  "id": "cps",
+                  "locator": "The Hypothetical Bystander Test"
+                }
+              ]
+            },
+            {
+              "text": "The open question is the extreme case: if nobody could possibly have been there, is the imaginary bystander still measuring something that could have happened to a real person? If the answer is no, the test starts to look less like a measure of what happened in the world and more like an invented scene used to judge a real one. That is a question about justification. It is not, on the sources reviewed, a defence.",
+              "sources": [
+                {
+                  "id": "poa",
+                  "locator": "ss 1–3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "routes",
+      "title": "How the question could reach a court or Parliament",
+      "intro": "A research question does not decide itself. The routes below are the ordinary ways in which a point of criminal law is clarified or changed in England and Wales. Each depends on its own conditions, and none can be started by a public petition alone.",
+      "entries": [
+        {
+          "id": "ag-reference",
+          "title": "An Attorney General’s reference on a point of law",
+          "kind": "Statute",
+          "paragraphs": [
+            {
+              "text": "Where a person tried on indictment has been acquitted, section 36 of the Criminal Justice Act 1972 allows the Attorney General to refer to the Court of Appeal “a point of law which has arisen in the case”, and the court gives its opinion. The section states that a reference “shall not affect the trial in relation to which the reference is made or any acquittal in that trial”. It clarifies the law for future cases. It requires an actual trial on indictment and an acquittal, and cannot be invoked to obtain an opinion on an invented scenario.",
+              "sources": [
+                {
+                  "id": "cja36",
+                  "locator": "s 36(1), (7)"
+                }
+              ]
+            },
+            {
+              "text": "Under the Law Officers Act 1997, “Any function of the Attorney General may be exercised by the Solicitor General.” A reference could therefore be made by either Law Officer. The point could arise only if a real case turned on the issue, for example a trial on indictment in which the possibility of a bystander being present was disputed and the defendant was acquitted.",
+              "sources": [
+                {
+                  "id": "law-officers",
+                  "locator": "s 1(1)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "appeals-review",
+          "title": "Appeals, case stated and judicial review",
+          "kind": "Statute",
+          "paragraphs": [
+            {
+              "text": "A person convicted on indictment may appeal to the Court of Appeal, which “shall allow an appeal against conviction if they think that the conviction is unsafe”. A party to proceedings in a magistrates’ court may question the decision on the ground that it is wrong in law or in excess of jurisdiction by asking for a case to be stated for the opinion of the High Court; a similar route exists from the Crown Court, except for decisions relating to trial on indictment.",
+              "sources": [
+                {
+                  "id": "caa2",
+                  "locator": "s 2(1)"
+                },
+                {
+                  "id": "mca111",
+                  "locator": "s 111(1)"
+                },
+                {
+                  "id": "sca28",
+                  "locator": "s 28(1)–(2)"
+                }
+              ]
+            },
+            {
+              "text": "Judicial review in the High Court is governed by section 31 of the Senior Courts Act 1981. Section 29(3) limits the High Court’s supervisory powers over the Crown Court to its jurisdiction “other than its jurisdiction in matters relating to trial on indictment”. These routes can test how an existing offence was applied in a real case. They do not allow a court to remove clear statutory words because a different rule might be preferred; the court’s task is to ascertain the meaning of the words Parliament used.",
+              "sources": [
+                {
+                  "id": "sca29",
+                  "locator": "s 29(3)"
+                },
+                {
+                  "id": "jr222",
+                  "locator": "para 74"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reform-guidance",
+          "title": "Law reform and prosecution guidance",
+          "kind": "Official sources",
+          "paragraphs": [
+            {
+              "text": "The Law Commission describes itself as an independent body that keeps the law of England and Wales under review and makes recommendations for development and reform, including where the law is too complex or out of date. A recommendation does not change the law by itself; legislation is for Parliament. JR222 notes that Law Commission reports may be used as external aids to interpretation, but play a secondary role.",
+              "sources": [
+                {
+                  "id": "lawcom",
+                  "locator": "What we do"
+                },
+                {
+                  "id": "jr222",
+                  "locator": "para 77"
+                }
+              ]
+            },
+            {
+              "text": "CPS guidance can explain how prosecutors select charges and apply the Code for Crown Prosecutors, but it is guidance, not statute. The public order guidance was updated on 29 September 2026. No passage addressing a scene that no bystander could reach has been identified in it.",
+              "sources": [
+                {
+                  "id": "cps",
+                  "locator": "Updated 29 Sep 2026"
+                },
+                {
+                  "id": "code",
+                  "locator": "para 4.2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "satirical-commentary",
+      "title": "Satirical commentary",
+      "intro": "A light commentary on the structure of the hypothetical bystander test. It is satire, not evidence and not a statement of law.",
+      "after_sources": true,
+      "entries": [
+        {
+          "id": "standing-invitation",
+          "title": "The bystander who could not attend",
+          "kind": "Satirical commentary",
+          "paragraphs": [
+            {
+              "text": "The person of reasonable firmness is invited to every scene, including those to which nobody could be admitted. The invitation does not say that attendance is required, or even likely. It says only that, had the guest been present, the guest would have been frightened. The guest has never declined, never attended, and never been asked whether the room was locked.",
+              "sources": []
+            }
+          ]
+        }
+      ]
     }
   ],
   "sources": [
@@ -370,6 +955,151 @@
       "type": "Academic commentary",
       "url": "https://academic.oup.com/book/5436/chapter-abstract/148302965",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "on-liberty",
+      "title": "On Liberty (1859)",
+      "publisher": "Wikipedia",
+      "type": "Encyclopaedia entry",
+      "url": "https://en.wikipedia.org/wiki/On_Liberty",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "hart-devlin",
+      "title": "Hart–Devlin debate",
+      "publisher": "Wikipedia",
+      "type": "Encyclopaedia entry",
+      "url": "https://en.wikipedia.org/wiki/Hart%E2%80%93Devlin_debate",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "hart",
+      "title": "H. L. A. Hart (Law, Liberty and Morality, 1963)",
+      "publisher": "Wikipedia",
+      "type": "Encyclopaedia entry",
+      "url": "https://en.wikipedia.org/wiki/H._L._A._Hart",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "devlin",
+      "title": "Patrick Devlin, Baron Devlin (The Enforcement of Morals, 1965)",
+      "publisher": "Wikipedia",
+      "type": "Encyclopaedia entry",
+      "url": "https://en.wikipedia.org/wiki/Patrick_Devlin,_Baron_Devlin",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "duff",
+      "title": "The Realm of Criminal Law (2018)",
+      "publisher": "Oxford University Press (DOI record)",
+      "type": "Book record",
+      "url": "https://doi.org/10.1093/oso/9780199570195.001.0001",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "jr222",
+      "title": "In the matter of an application by JR222 for Judicial Review (Northern Ireland) [2024] UKSC 35",
+      "publisher": "The National Archives, Find Case Law",
+      "type": "Judgment (Supreme Court)",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2024/35",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nw",
+      "title": "R v NW [2010] EWCA Crim 404",
+      "publisher": "The National Archives, Find Case Law",
+      "type": "Judgment (Court of Appeal)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/crim/2010/404",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "code",
+      "title": "The Code for Crown Prosecutors",
+      "publisher": "Crown Prosecution Service",
+      "type": "Official guidance",
+      "url": "https://www.cps.gov.uk/publication/code-crown-prosecutors",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "counterfactuals",
+      "title": "Counterfactual conditional",
+      "publisher": "Wikipedia",
+      "type": "Encyclopaedia entry",
+      "url": "https://en.wikipedia.org/wiki/Counterfactual_conditional",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "goodman",
+      "title": "Nelson Goodman, Fact, Fiction, and Forecast (1955)",
+      "publisher": "Internet Archive",
+      "type": "Book (full text)",
+      "url": "https://archive.org/stream/fact-fiction-and-forecast/fact-fiction-and-forecast_djvu.txt",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "williamson",
+      "title": "Timothy Williamson, Counterpossibles in Semantics and Metaphysics",
+      "publisher": "Argumenta",
+      "type": "Academic paper",
+      "url": "https://www.argumenta.org/wp-content/uploads/2017/06/2-Argumenta-22-Timothy-Williamson-Counterpossibles-in-Semantics-and-Metaphysics.pdf",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "cja36",
+      "title": "Criminal Justice Act 1972, section 36: reference to the Court of Appeal of a point of law following acquittal on indictment",
+      "publisher": "legislation.gov.uk",
+      "type": "Statute",
+      "url": "https://www.legislation.gov.uk/ukpga/1972/71/section/36",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "law-officers",
+      "title": "Law Officers Act 1997, section 1",
+      "publisher": "legislation.gov.uk",
+      "type": "Statute",
+      "url": "https://www.legislation.gov.uk/ukpga/1997/60/section/1",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "caa2",
+      "title": "Criminal Appeal Act 1968, section 2",
+      "publisher": "legislation.gov.uk",
+      "type": "Statute",
+      "url": "https://www.legislation.gov.uk/ukpga/1968/19/section/2",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "mca111",
+      "title": "Magistrates’ Courts Act 1980, section 111: statement of case by magistrates’ court",
+      "publisher": "legislation.gov.uk",
+      "type": "Statute",
+      "url": "https://www.legislation.gov.uk/ukpga/1980/43/section/111",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "sca28",
+      "title": "Senior Courts Act 1981, section 28: appeals from Crown Court and inferior courts by case stated",
+      "publisher": "legislation.gov.uk",
+      "type": "Statute",
+      "url": "https://www.legislation.gov.uk/ukpga/1981/54/section/28",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "sca29",
+      "title": "Senior Courts Act 1981, section 29",
+      "publisher": "legislation.gov.uk",
+      "type": "Statute",
+      "url": "https://www.legislation.gov.uk/ukpga/1981/54/section/29",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "lawcom",
+      "title": "About us",
+      "publisher": "Law Commission of England and Wales",
+      "type": "Official page",
+      "url": "https://www.lawcom.gov.uk/about-us/",
+      "checked": "2026-12-16"
     }
-  ]
+  ],
+  "disclaimer": "This page draws only on publicly available sources and media reporting."
 }
