@@ -165,3 +165,20 @@ html.ss-open, html.ss-open body { overscroll-behavior:none; }
   .ss-hit { padding:14px 10px; }
 }
 @media print { .global-search,.ss-dialog { display:none; } mark.ss-mark { background:none; } }
+
+/* In-content links (December 2026): a link colour plus the red underline, so links read as clickable.
+   Cards, buttons, chips, kickers and the header/footer menus keep their own styling. */
+main a:where(:not([class], .kicker a, .tags a, .profile-status a, .research-nav a, .pa-related a, .home-start a, .error-actions a, .error-links a, .tribunal-links a, .about-closing > a, .kleros-statement > a, a:has(> img:only-child))) {
+  color:var(--it-accent-ink);
+  text-decoration-line:underline;
+  text-decoration-color:var(--it-accent);
+  text-underline-offset:3px;
+}
+main a:where(:not([class], .kicker a, .tags a, .profile-status a, .research-nav a, .pa-related a, .home-start a, .error-actions a, .error-links a, .tribunal-links a, .about-closing > a, .kleros-statement > a, a:has(> img:only-child))):hover {
+  color:var(--it-accent-ink);
+  text-decoration-thickness:2.5px;
+}
+main a:where(:not([class], .kicker a, .tags a, .profile-status a, .research-nav a, .pa-related a, .home-start a, .error-actions a, .error-links a, .tribunal-links a, .about-closing > a, .kleros-statement > a)):focus-visible {
+  outline:2px solid var(--it-focus);
+  outline-offset:3px;
+}

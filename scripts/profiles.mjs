@@ -448,7 +448,9 @@ export async function publishProfiles({ profiles, petitions = [], put, page, esc
         .profile-related h2 { margin-top:0; }
         .profile-related ul { margin:.4rem 0 0; padding:0; list-style:none; }
         .profile-related li { margin:0; border-bottom:1px solid var(--line); }
-        .profile-related a { display:block; padding:.7rem 0; text-decoration:none; }
+        .profile-related a { display:block; padding:.7rem 0; color:var(--it-accent-ink); font-weight:550; text-decoration:underline; text-decoration-color:var(--it-accent); text-decoration-thickness:1.5px; text-underline-offset:3px; }
+        .profile-related a:hover { color:var(--it-ink); text-decoration-thickness:2.5px; }
+        .profile-related a:focus-visible { outline:3px solid var(--it-focus); outline-offset:2px; }
         .profile-satire { margin:2.4rem 0 0; padding:1.1rem 1.2rem; border:1px dashed var(--muted); }
         .profile-satire-label { margin:0 0 .6rem; font:700 12px/1.5 var(--it-sans); letter-spacing:.06em; text-transform:uppercase; }
         .profile-satire p { margin:0 0 .7rem; }
