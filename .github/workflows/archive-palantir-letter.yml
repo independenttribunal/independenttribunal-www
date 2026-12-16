@@ -1,0 +1,39 @@
+name: Archive Palantir letter exhibits
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/archive-palantir-letter.yml'
+      - 'scripts/archive-palantir-letter.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: archive-palantir-letter
+  cancel-in-progress: false
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Retrieve and validate documentary exhibits
+        run: python3 scripts/archive-palantir-letter.py
+      - name: Commit locally hosted exhibits
+        run: |
+          git add public/images/palantir-letter-2026-09-26-page-*.jpg data/profiles/clive-lewis.json data/profiles/tom-watson.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Archive three pages of Palantir letter and embed in both dossiers"
+          git push origin HEAD:main
+      - name: Publish archived evidence
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref main
