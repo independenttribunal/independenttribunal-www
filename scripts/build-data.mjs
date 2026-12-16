@@ -510,7 +510,7 @@ ${ogImageType(image) ? `<meta property="og:image:type" content="${ogImageType(im
   h3 { font: 700 1.15rem/1.3 var(--it-sans); letter-spacing: -.008em; color: var(--it-ink); margin: 2rem 0 .45rem; }
   .lede { color: var(--it-ink-2); font-size: 1.2rem; line-height: 1.55; }
   .meta { font: 400 12.5px/1.6 var(--it-mono); color: var(--it-muted); }
-  .meta a { text-decoration-color: var(--it-line); }
+  .meta a { text-decoration-color: var(--it-accent); }
   li { margin: .4rem 0; }
   li::marker { color: var(--it-accent); }
   code { font: .88em var(--it-mono); background: var(--it-paper-2); padding: .08em .3em; }
