@@ -87,7 +87,8 @@
             }
           ]
         }
-      ]
+      ],
+      "intro": "The word victimless conceals several different legal questions. Start by identifying the interest protected by each offence and the facts that the prosecution must establish."
     },
     {
       "id": "public-order",
@@ -143,7 +144,8 @@
             }
           ]
         }
-      ]
+      ],
+      "intro": "The Public Order Act uses an objective counterfactual. Examine what it assumes about a bystander, what must actually happen, and what the hypothetical person is asked to assess."
     },
     {
       "id": "comparisons",
@@ -206,7 +208,8 @@
             }
           ]
         }
-      ]
+      ],
+      "intro": "Some offences turn on actual presence or transmission; others can punish culpable conduct even when a harmful result is impossible. The differences are material."
     },
     {
       "id": "thought-experiment",
@@ -248,7 +251,8 @@
             }
           ]
         }
-      ]
+      ],
+      "intro": "Separate the physical possibility of a witness from the legal test that posits a witness. The cases below are deliberately invented to isolate that distinction."
     },
     {
       "id": "reform",
@@ -290,8 +294,24 @@
               ]
             }
           ]
+        },
+        {
+          "id": "substantive-wrongdoing",
+          "title": "A proposed principle of substantive wrongdoing",
+          "kind": "Commentary",
+          "paragraphs": [
+            {
+              "text": "The proposed starting point for criminalisation is that something substantively wrong must have happened: actual harm, a realistic and unjustifiable risk, a culpable attempt to cause harm, an infringement of rights, or another independently identifiable public wrong. It is not enough, as a justification for criminalising conduct, to say that the conduct is prohibited. A hypothetical observer is a yardstick, not evidence that an actual person was exposed to danger.",
+              "sources": []
+            },
+            {
+              "text": "This is a normative proposal, not a description of an existing universal defence or an assertion that harm must be completed before prosecution. A clear statute may still deserve reform on common-sense and proportionality grounds. The question for lawmakers is whether the conduct warrants criminal punishment, including when the stipulated observer could not possibly have been present. The question for a court applying existing law is different: whether the statutory elements and applicable defences are satisfied.",
+              "sources": []
+            }
+          ]
         }
-      ]
+      ],
+      "intro": "The absence of statutory ambiguity does not settle the policy question. A clear law can still be tested against its purpose, proportionality and substantive justification."
     }
   ],
   "sources": [
