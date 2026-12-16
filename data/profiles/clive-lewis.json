@@ -1,0 +1,343 @@
+{
+  "id": "clive-lewis",
+  "title": "Clive Lewis MP",
+  "subtitle": "Parliamentary scrutiny of Palantir and the reported implicit threat",
+  "summary": "Lewis is the recipient of the letter and a parliamentary critic of Palantir. The Nerve reports that he publicly discussed the letter at a Labour conference fringe event organised by The Citizens on 28 September 2026. The question is whether corporate correspondence could improperly inhibit his parliamentary work.",
+  "checked": "2026-12-16",
+  "jurisdiction": "United Kingdom · Westminster · England and Wales",
+  "tags": [
+    "parliament",
+    "palantir",
+    "parliamentary-privilege",
+    "corporate-lobbying",
+    "public-accountability"
+  ],
+  "scope": "Public-record research and preliminary legal analysis; not a judicial or parliamentary finding.",
+  "status_note": "Reviewed 16 December 2026. The supplied three screenshots were read. The Nerve’s published account and official legal sources were checked; image links are external and were not retrievable in this review.",
+  "related": [
+    {
+      "id": "tom-watson",
+      "title": "Tom Watson"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "Letter",
+      "value": "26 September 2026",
+      "detail": "Three pages, signed in corporate capacity",
+      "target": "letter-exhibit"
+    },
+    {
+      "label": "Legal question",
+      "value": "Contempt of Parliament",
+      "detail": "No finding of contempt or criminal offence",
+      "target": "privilege-test"
+    }
+  ],
+  "sections": [
+    {
+      "id": "profile",
+      "title": "Public role and context",
+      "intro": "The person’s role in the correspondence.",
+      "entries": [
+        {
+          "id": "public-role",
+          "title": "Public record",
+          "kind": "Public record",
+          "paragraphs": [
+            {
+              "text": "Lewis is the recipient of the letter and a parliamentary critic of Palantir. The Nerve reports that he publicly discussed the letter at a Labour conference fringe event organised by The Citizens on 28 September 2026. The question is whether corporate correspondence could improperly inhibit his parliamentary work.",
+              "sources": [
+                {
+                  "id": "lewis-parliament"
+                },
+                {
+                  "id": "nerve"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "correspondence",
+      "title": "The correspondence: 26 September 2026",
+      "intro": "The three-page letter is the central exhibit. Supplied screenshots were reviewed visually; The Nerve also published three images. The external image endpoints could not be independently retrieved during this review.",
+      "entries": [
+        {
+          "id": "letter-exhibit",
+          "title": "Read all three pages",
+          "kind": "Documentary record",
+          "paragraphs": [
+            {
+              "text": "Page 1 sets out the appointment and leave arrangements. Page 2 responds to criticism, quantifies interventions and advances Palantir’s case. Page 3 closes with an invitation to discuss the issues and the signature. View page one, page two, page three or the complete published article.",
+              "sources": [
+                {
+                  "id": "letter-one"
+                },
+                {
+                  "id": "letter-two"
+                },
+                {
+                  "id": "letter-three"
+                },
+                {
+                  "id": "nerve"
+                }
+              ],
+              "links": [
+                {
+                  "text": "page one",
+                  "url": "https://media.beehiiv.com/cdn-cgi/image/fit%3Dscale-down%2Cquality%3D80%2Cformat%3Dauto%2Conerror%3Dredirect/uploads/asset/file/edd57c8a-5ae9-4958-b643-ba64f1959b94/TW_letter_1.jpg?t=1790697135"
+                },
+                {
+                  "text": "page two",
+                  "url": "https://media.beehiiv.com/cdn-cgi/image/fit%3Dscale-down%2Cquality%3D80%2Cformat%3Dauto%2Conerror%3Dredirect/uploads/asset/file/62256bd0-738a-4bc7-a4d1-04bd6540665f/TW_letter_2.jpg?t=1790697182"
+                },
+                {
+                  "text": "page three",
+                  "url": "https://media.beehiiv.com/cdn-cgi/image/fit%3Dscale-down%2Cquality%3D80%2Cformat%3Dauto%2Conerror%3Dredirect/uploads/asset/file/db4aef9d-de11-428d-aaf3-ffcae3cf16d4/TW_letter_3.jpg?t=1790697197"
+                },
+                {
+                  "text": "complete published article",
+                  "url": "https://www.thenerve.news/p/clive-lewis-tom-watson-palentir-letter-labour-conference-citizens-event"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "competing-accounts",
+          "title": "What the parties say",
+          "kind": "Documentary record",
+          "paragraphs": [
+            {
+              "text": "Watson counts almost 130 interventions since 2020 and approximately 50 in the preceding year, including parliamentary and public statements. He disputes Lewis’s criticism of the NHS, defence, Gaza and policing work; he says his company is a processor rather than controller of NHS data and denies supplying the reported Lavender or Gospel targeting systems. These are claims in the letter, not independently audited findings.",
+              "sources": [
+                {
+                  "id": "letter-one"
+                },
+                {
+                  "id": "letter-two"
+                }
+              ]
+            },
+            {
+              "text": "Lewis interpreted the correspondence as an implicit threat, as reported by The Nerve on 29 September. The letter itself does not say that his card is marked or explicitly threaten litigation, withdrawal of investment or other sanctions. Counting public statements does not establish covert surveillance or access to medical records.",
+              "sources": [
+                {
+                  "id": "nerve"
+                },
+                {
+                  "id": "letter-two"
+                },
+                {
+                  "id": "letter-three"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "legal-analysis",
+      "title": "Legal analysis: intimidation, menaces and parliamentary privilege",
+      "intro": "The issue is not whether a corporate reply is unwelcome, but whether the evidence satisfies a legal or parliamentary threshold.",
+      "entries": [
+        {
+          "id": "privilege-test",
+          "title": "Contempt of Parliament",
+          "kind": "Independent Tribunal assessment",
+          "paragraphs": [
+            {
+              "text": "Erskine May recognises that threats intended to influence parliamentary conduct can amount to contempt, including conditional threats to withdraw investment and threats of litigation aimed at stopping an issue being raised in the House. The reference to Commons speeches, questions and motions makes the parliamentary nexus relevant here. But the letter specifies no adverse consequence conditional on Lewis continuing his scrutiny. An invitation to meet and substantive rebuttals support a competing interpretation of lawful advocacy. The record warrants examination, not a finding of contempt.",
+              "sources": [
+                {
+                  "id": "may"
+                },
+                {
+                  "id": "letter-two"
+                },
+                {
+                  "id": "letter-three"
+                }
+              ]
+            },
+            {
+              "text": "Lewis could raise a matter of privilege with the Speaker under the Commons procedure. The Speaker’s decision on precedence is not itself a finding of contempt; the House may refer the matter for investigation. The Independent Tribunal has no parliamentary adjudicative authority.",
+              "sources": [
+                {
+                  "id": "privilege"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "criminal-test",
+          "title": "Blackmail and harassment",
+          "kind": "Independent Tribunal assessment",
+          "paragraphs": [
+            {
+              "text": "Section 21 of the Theft Act 1968 requires an unwarranted demand with menaces made with a view to gain or intent to cause loss; gain and loss relate to money or other property under section 34. Menaces can be implicit, but a demand, menace and relevant intent are not established on this record. The Protection from Harassment Act 1997 normally requires a course of conduct on at least two occasions in relation to one person, and knowledge or constructive knowledge that it amounts to harassment. One letter is insufficient to establish that course. No explicit threat of violence appears.",
+              "sources": [
+                {
+                  "id": "blackmail"
+                },
+                {
+                  "id": "harassment"
+                },
+                {
+                  "id": "letter-two"
+                },
+                {
+                  "id": "letter-three"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "leave-test",
+          "title": "Leave of absence and conflicts",
+          "kind": "Independent Tribunal assessment",
+          "paragraphs": [
+            {
+              "text": "Paragraphs 2, 4 and 5 of the Lords Code distinguish parliamentary from private activities and generally exclude members on leave, with exceptions including specified conduct on the parliamentary estate and enforcement for alleged breaches. Paragraph 17 prohibits certain paid parliamentary advocacy and services where applicable. Watson says he surrendered his pass and will not participate in proceedings. The letter alone does not establish misuse of parliamentary facilities, a prohibited payment or a breach. Informal political influence may persist despite formal separation; this is a governance question rather than proof of misconduct.",
+              "sources": [
+                {
+                  "id": "lords-code"
+                },
+                {
+                  "id": "letter-one"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "open-questions",
+      "title": "Questions for further investigation",
+      "intro": "Evidence needed to distinguish ordinary public affairs work from improper interference.",
+      "entries": [
+        {
+          "id": "evidence-needed",
+          "title": "Outstanding questions",
+          "kind": "Research method",
+          "paragraphs": [
+            {
+              "text": "What sources and methods produced the intervention counts? Were they limited to public records? Who commissioned and approved the letter? Were any non-public records used? Were other messages sent, or consequences suggested? What was the precise date and scope of the leave arrangement? Were parliamentary privileges or facilities used? Has a matter of privilege been raised? Seek documentary evidence and responses from both parties before drawing firmer conclusions.",
+              "sources": []
+            }
+          ]
+        },
+        {
+          "id": "right-of-reply",
+          "title": "Right of reply and limitations",
+          "kind": "Coverage limitation",
+          "paragraphs": [
+            {
+              "text": "No independent forensic authentication of the letter, audit of Palantir’s operational claims or comprehensive search for subsequent parliamentary proceedings was completed. No new responses were solicited. Both parties’ published positions are represented; further evidence or corrections should be considered. No finding of wrongdoing is made.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nerve",
+      "title": "Clive Lewis reveals Tom Watson letter, 29 September 2026",
+      "publisher": "The Nerve / Carole Cadwalladr",
+      "type": "Reporting and reproduced correspondence",
+      "url": "https://www.thenerve.news/p/clive-lewis-tom-watson-palentir-letter-labour-conference-citizens-event",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "lewis-parliament",
+      "title": "Clive Lewis parliamentary career",
+      "publisher": "UK Parliament",
+      "type": "Official record",
+      "url": "https://members.parliament.uk/member/4500/career",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "watson-parliament",
+      "title": "Lord Watson of Wyre Forest parliamentary career",
+      "publisher": "UK Parliament",
+      "type": "Official record",
+      "url": "https://members.parliament.uk/member/1463/career",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "may",
+      "title": "Molestation, reflections and intimidation",
+      "publisher": "Erskine May / UK Parliament",
+      "type": "Parliamentary authority",
+      "url": "https://erskinemay.parliament.uk/section/15356/molestation-reflections-and-intimidation",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "lords-code",
+      "title": "Code of Conduct, paragraphs 2, 4, 5 and 17",
+      "publisher": "UK Parliament",
+      "type": "Official rules",
+      "url": "https://www.parliament.uk/mps-lords-and-offices/standards-and-financial-interests/house-of-lords-commissioner-for-standards-/code-of-conduct-for-the-house-of-lords/code-of-conduct-for-members-of-the-house-of-lords/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "blackmail",
+      "title": "Theft Act 1968, section 21",
+      "publisher": "UK legislation",
+      "type": "Statute",
+      "url": "https://www.legislation.gov.uk/ukpga/1968/60/section/21",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "harassment",
+      "title": "Protection from Harassment Act 1997",
+      "publisher": "UK legislation",
+      "type": "Statute",
+      "url": "https://www.legislation.gov.uk/ukpga/1997/40",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "privilege",
+      "title": "Raising a matter of privilege",
+      "publisher": "UK Parliament",
+      "type": "Official procedure",
+      "url": "https://guidetoprocedure.parliament.uk/articles/UeX7b4Cs",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "letter-one",
+      "title": "Letter dated 26 September 2026 — page 1",
+      "publisher": "Palantir / reproduced by The Nerve",
+      "type": "Document image",
+      "url": "https://media.beehiiv.com/cdn-cgi/image/fit%3Dscale-down%2Cquality%3D80%2Cformat%3Dauto%2Conerror%3Dredirect/uploads/asset/file/edd57c8a-5ae9-4958-b643-ba64f1959b94/TW_letter_1.jpg?t=1790697135",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "letter-two",
+      "title": "Letter — page 2",
+      "publisher": "Palantir / reproduced by The Nerve",
+      "type": "Document image",
+      "url": "https://media.beehiiv.com/cdn-cgi/image/fit%3Dscale-down%2Cquality%3D80%2Cformat%3Dauto%2Conerror%3Dredirect/uploads/asset/file/62256bd0-738a-4bc7-a4d1-04bd6540665f/TW_letter_2.jpg?t=1790697182",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "letter-three",
+      "title": "Letter — page 3",
+      "publisher": "Palantir / reproduced by The Nerve",
+      "type": "Document image",
+      "url": "https://media.beehiiv.com/cdn-cgi/image/fit%3Dscale-down%2Cquality%3D80%2Cformat%3Dauto%2Conerror%3Dredirect/uploads/asset/file/db4aef9d-de11-428d-aaf3-ffcae3cf16d4/TW_letter_3.jpg?t=1790697197",
+      "checked": "2026-12-16"
+    }
+  ],
+  "disclaimer": "Independent research, not a court or parliamentary determination. Allegations and interpretations are attributed; no criminal or regulatory breach is established."
+}
