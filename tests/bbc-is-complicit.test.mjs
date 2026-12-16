@@ -191,6 +191,7 @@ test("BBC is complicit: independent reporting box links the four primary pieces 
     "https://www.dropsitenews.com/p/bbc-civil-war-gaza-israel-biased-coverage",
     "/research/owen-jones/",
     "https://cfmm.org.uk/resource/bbc-on-gaza-israel-one-story-double-standards/",
+    "https://institute.aljazeera.net/en/ajr/article/3250",
   ]) assert.ok(box.includes(`href="${href}"`), href);
   assert.match(box, /not a finding of the Independent Tribunal/);
   assert.match(box, /does not claim Berg is a plant/);
@@ -225,4 +226,16 @@ test("BBC case studies: opinion is labelled, headlines are attributed, sister-si
     assert.match(html, /War Crimes Safari is a project of the Planetary Council/);
     assert.match(html, /href="\/bbc-coverage-case-studies\/"|href="\/research\/bbc-is-complicit\/"/);
   }
+});
+
+test("BBC is complicit: Al Jazeera Journalism Review letter report is linked and attributed", async () => {
+  const p = await json(`data/profiles/${id}.json`);
+  const src = p.sources.find((s) => s.id === "ajr-staff-letter");
+  assert.equal(src.url, "https://institute.aljazeera.net/en/ajr/article/3250");
+  assert.equal(src.date, "2025-07-02");
+  const box = JSON.stringify(p.sections.find((s) => s.id === "independent-reporting"));
+  assert.match(box, /Al Jazeera Journalism Review’s account of the July 2025 open letter/);
+  assert.match(box, /carries no BBC response/);
+  assert.equal(p.pinned, undefined);
+  assert.doesNotMatch(JSON.stringify(p), /\bthe Tribunal\b/);
 });
