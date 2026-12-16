@@ -14,7 +14,7 @@ test("Randy Fine profile quotes his Gaza statements, attributes labels, and does
   assert.equal(p.id, id);
   assert.equal(p.category, undefined);
   assert.equal(p.title, "Randy Fine");
-  assert.equal(p.checked, "2026-11-14");
+  assert.equal(p.checked, "2026-12-16");
   assert.match(p.subtitle, /Public statements about Gaza, in his own words/);
   assert.match(p.summary, /not a finding that any crime has been committed/);
   assert.match(p.scope, /not a verdict and not a court/);
@@ -206,4 +206,50 @@ test("Randy Fine profile quotes his Gaza statements, attributes labels, and does
   const satireFile = await stat(new URL("../public/images/ultra-own-goals-satire.webp", import.meta.url));
   assert.ok(satireFile.size > 20_000 && satireFile.size < 400_000);
   assert.ok(html.includes('src="/images/ultra-own-goals-satire.webp"'));
+});
+
+test("Randy Fine: attributed Bilzerian reasons open the page, and the 2026 and 2021 posts are sourced", async () => {
+  const p = await json("data/profiles/randy-fine.json");
+  validateProfile(p, (message) => assert.fail(message));
+  assert.equal(p.sections[0].id, "reasons-bilzerian");
+  assert.equal(p.sections[0].title, "Reasons why supporting Bilzerian in primaries");
+  assert.match(p.sections[0].intro, /view of Mars Robertson and the Independent Tribunal/);
+  assert.match(p.sections[0].intro, /not an official endorsement/);
+  const reasons = JSON.stringify(p.sections[0]);
+  assert.match(reasons, /\/research\/dan-bilzerian\//);
+  assert.match(reasons, /including the controversies reported about him/);
+  assert.match(reasons, /18 August 2026 Republican primary/);
+  assert.match(reasons, /the choice between dogs and Muslims is not a difficult one/);
+  assert.match(reasons, /Quite well, actually! Thanks for the pic!/);
+  assert.doesNotMatch(reasons, /vote for/i);
+  assert.equal(p.disclaimer, "This page draws only on publicly available sources and media reporting.");
+
+  const sources = new Map(p.sources.map((s) => [s.id, s]));
+  assert.equal(sources.get("x-dogs-muslims").url, "https://x.com/RepFine/status/2023161539897720931");
+  const entries = new Map(p.sections.flatMap((s) => s.entries).map((e) => [e.id, e]));
+  const dogs = entries.get("dogs-and-muslims").paragraphs.map((x) => x.text).join(" ");
+  assert.match(dogs, /Nerdeen Kiswani/);
+  assert.match(dogs, /satire/);
+  assert.match(dogs, /Not at all/);
+  const thanks = entries.get("thanks-for-the-pic").paragraphs.map((x) => x.text).join(" ");
+  assert.match(thanks, /fake picture/);
+
+  const crop = (p.artworks ?? []).find((image) => image.src === "/images/randy-fine-thanks-for-pic-2021-text.webp");
+  assert.equal(crop.after_entry, "thanks-for-the-pic");
+  assert.match(crop.content_warning, /dead infant/);
+  assert.match(crop.caption, /cropped/);
+  const dogsImage = (p.artworks ?? []).find((image) => image.src === "/images/randy-fine-dogs-muslims-2026.webp");
+  assert.equal(dogsImage.after_entry, "dogs-and-muslims");
+  for (const src of [crop.src, dogsImage.src]) await stat(new URL(`../public${src}`, import.meta.url));
+
+  const html = await read("dist/client/research/randy-fine/index.html");
+  const reasonsAt = html.indexOf('id="reasons-bilzerian"');
+  assert.ok(reasonsAt > 0);
+  assert.ok(reasonsAt < html.indexOf('id="the-person"'));
+  assert.match(html, /Reasons why supporting Bilzerian in primaries/);
+  assert.match(html, /href="\/research\/dan-bilzerian\/"/);
+  assert.match(html, /src="\/images\/randy-fine-dogs-muslims-2026\.webp"/);
+  assert.match(html, /src="\/images\/randy-fine-thanks-for-pic-2021-text\.webp"/);
+  assert.match(html, /This page draws only on publicly available sources and media reporting\./);
+  assert.doesNotMatch(html.replace(/Independent Tribunal/g, ""), /\bTribunal\b/);
 });
