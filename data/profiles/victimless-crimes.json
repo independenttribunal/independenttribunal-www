@@ -1,0 +1,355 @@
+{
+  "id": "victimless-crimes",
+  "category": "legal-study",
+  "title": "Victimless crimes and the hypothetical observer impossibility paradox",
+  "subtitle": "No actual observer. No possible observer. Does the law distinguish between them?",
+  "summary": "English criminal law sometimes punishes conduct without requiring an actual victim, injury or audience. Riot, violent disorder and affray expressly dispense with a likely bystander; other offences require actual people or exposure. This study separates the statutory counterfactual from real-world risk and asks when factual impossibility should matter. The proposed paradox is a research question, not a recognised defence.",
+  "scope": "England and Wales. Comparative legal analysis and invented thought experiments; not advice on any individual prosecution.",
+  "status_note": "Statutory texts, CPS guidance and cited judgments reviewed on 16 December 2026. No judgment resolving the exact physically impossible bystander thought experiment has been identified in this review. Reform proposals are commentary.",
+  "jurisdiction": "England and Wales",
+  "checked": "2026-12-16",
+  "tags": [
+    "uk",
+    "public-order",
+    "victimless-crimes",
+    "legal-certainty",
+    "freedom-of-expression"
+  ],
+  "related": [
+    {
+      "id": "regulated-riots",
+      "title": "Regulated riots and the hypothetical person of reasonable firmness"
+    },
+    {
+      "id": "hypothetical-offended-person",
+      "title": "The hypothetical offended person"
+    },
+    {
+      "id": "hypothetical-reader",
+      "title": "The hypothetical reader, the hypothetical society and the real judge"
+    },
+    {
+      "id": "public-order",
+      "title": "Public order and protest"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "Public order",
+      "value": "No likely bystander",
+      "detail": "Riot, violent disorder and affray",
+      "target": "statutory-test"
+    },
+    {
+      "label": "Public decency",
+      "value": "Two actual people",
+      "detail": "Hamilton requires people capable of witnessing the act",
+      "target": "actual-presence"
+    },
+    {
+      "label": "Research question",
+      "value": "Zero exposure",
+      "detail": "Distinguish a legal yardstick from evidence of actual risk",
+      "target": "paradox"
+    }
+  ],
+  "sections": [
+    {
+      "id": "definitions",
+      "title": "What does victimless mean?",
+      "entries": [
+        {
+          "id": "taxonomy",
+          "title": "Four different propositions",
+          "kind": "Analysis",
+          "paragraphs": [
+            {
+              "text": "An offence may require no identifiable victim, no completed injury, no actual observer, or no realistic exposure to danger. These propositions are not interchangeable. A person can be threatened without suffering injury; a public wrong can exist without an individual complainant. The absence of an observer does not establish the absence of a victim.",
+              "sources": [
+                {
+                  "id": "poa",
+                  "locator": "ss 1–8"
+                },
+                {
+                  "id": "cps",
+                  "locator": "Affray"
+                }
+              ]
+            },
+            {
+              "text": "The harm principle associated with John Stuart Mill is a starting point for the debate over criminalising conduct that does not harm others. Prevention of harm, collective interests and enforcement of morals are distinct justifications; the label victimless does not settle which is present.",
+              "sources": [
+                {
+                  "id": "mill",
+                  "locator": "Abstract"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "public-order",
+      "title": "The statutory counterfactual",
+      "entries": [
+        {
+          "id": "statutory-test",
+          "title": "Riot, violent disorder and affray",
+          "kind": "Statute",
+          "paragraphs": [
+            {
+              "text": "Sections 1(4), 2(3) and 3(4) dispense with an actual or likely person of reasonable firmness at the scene. The offences can occur in private. Riot requires twelve or more participants using or threatening unlawful violence for a common purpose; violent disorder requires three or more; affray can be committed by one person against another. Maximum sentences on indictment are ten, five and three years respectively.",
+              "sources": [
+                {
+                  "id": "poa",
+                  "locator": "ss 1–3"
+                }
+              ]
+            },
+            {
+              "text": "Riot requires the defendant to use unlawful violence; the mental elements in section 6 and the definition of violence in section 8 also matter. Riot and violent disorder can involve violence towards property. Affray requires violence or a threat towards another person.",
+              "sources": [
+                {
+                  "id": "poa",
+                  "locator": "ss 1, 3, 6, 8"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "limits",
+          "title": "A hypothetical bystander is not a hypothetical target",
+          "kind": "Judgment and guidance",
+          "paragraphs": [
+            {
+              "text": "In I and others v DPP the House of Lords held that affray requires a real person present towards whom the violence or threat is directed. The hypothetical bystander does not supply that missing element.",
+              "sources": [
+                {
+                  "id": "i",
+                  "locator": "Judgment"
+                }
+              ]
+            },
+            {
+              "text": "The CPS guidance cites Leeson v DPP [2010] EWHC 994 (Admin): proving unlawful violence alone is insufficient. The relevant question is whether the hypothetical bystander would fear for their own safety, not merely for the target. Context therefore remains relevant even though actual bystander presence is unnecessary.",
+              "sources": [
+                {
+                  "id": "cps",
+                  "locator": "Affray; hypothetical bystander"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "comparisons",
+      "title": "Where impossibility changes the result",
+      "entries": [
+        {
+          "id": "actual-presence",
+          "title": "Outraging public decency and section 5",
+          "kind": "Judgment and statute",
+          "paragraphs": [
+            {
+              "text": "Hamilton distinguishes actual observation from actual presence: the common-law public element requires at least two people actually present and capable of seeing the act, even if they do not see it. A merely imagined audience cannot satisfy that element.",
+              "sources": [
+                {
+                  "id": "hamilton",
+                  "locator": "para 34"
+                }
+              ]
+            },
+            {
+              "text": "Section 5 of the Public Order Act requires conduct within the hearing or sight of a person likely to be caused harassment, alarm or distress. Section 5(3)(a) also provides a defence based on absence of reason to believe such a person was within hearing or sight. Actual distress is not necessary.",
+              "sources": [
+                {
+                  "id": "poa",
+                  "locator": "s 5(1), (3)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "communications",
+          "title": "No receipt versus no sending",
+          "kind": "Judgment",
+          "paragraphs": [
+            {
+              "text": "In Collins, the House of Lords held that liability for grossly offensive messages under section 127(1)(a) of the Communications Act 2003 does not depend on receipt or the recipient taking offence. That does not remove the requirement to send or cause sending of a qualifying message over a public electronic communications network.",
+              "sources": [
+                {
+                  "id": "collins",
+                  "locator": "para 8"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "impossible-attempt",
+          "title": "Impossible attempts",
+          "kind": "Statute",
+          "paragraphs": [
+            {
+              "text": "Section 1 of the Criminal Attempts Act 1981 allows liability despite factual impossibility, where the applicable offence is intended and conduct is more than merely preparatory. A person trying to steal from an empty pocket illustrates the distinction between intended harm and accomplished harm. The provision is not a general power to punish innocent conduct.",
+              "sources": [
+                {
+                  "id": "attempt",
+                  "locator": "s 1(1)–(4)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thought-experiment",
+      "title": "The hypothetical observer impossibility paradox",
+      "entries": [
+        {
+          "id": "paradox",
+          "title": "Three worlds",
+          "kind": "Research method",
+          "paragraphs": [
+            {
+              "text": "Imagine identical otherwise qualifying disorder in three settings: an occupied public space; an empty space where bystanders could arrive; and a stipulated enclosed scene in which no additional person could physically be present during the conduct. The last setting is an analytical idealisation, not a reported case. Assume no actual personal injury, but do not assume that all other elements of any offence are satisfied.",
+              "sources": []
+            },
+            {
+              "text": "The first world contains actual observers, the second possible observers, and the third neither. In the third, an observer can still be introduced into an imaginary counterfactual by changing the stipulated facts. Does the statute authorise that change, and if so how much of the context must remain fixed? The express removal of actual or likely presence strongly supports an abstract standard rather than a realistic exposure requirement; it does not itself establish how a court would resolve every physically impossible scene.",
+              "sources": [
+                {
+                  "id": "poa",
+                  "locator": "ss 1(4), 2(3), 3(4)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "logic",
+          "title": "No contradiction, but a normative tension",
+          "kind": "Analysis",
+          "paragraphs": [
+            {
+              "text": "The propositions 'no observer could be present' and 'if an observer were present, that observer would fear for their safety' can coexist as a factual claim and a stipulated legal counterfactual. The latter does not establish that anyone actually was endangered. An impossible antecedent requires particular care about which facts are held fixed. The research label is not a recognised legal doctrine.",
+              "sources": [
+                {
+                  "id": "poa",
+                  "locator": "ss 1–3"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reform",
+      "title": "The case for and against a realistic risk requirement",
+      "entries": [
+        {
+          "id": "balance",
+          "title": "Prevention versus proportionality",
+          "kind": "Commentary",
+          "paragraphs": [
+            {
+              "text": "The strongest case for the existing rule is that identical culpable violence should not become lawful merely because an observer happens to be absent. The standard can capture the seriousness of collective violence without depending on a witness's temperament. The counterargument is that unavoidable absence differs from accidental absence: if the protected interest is public safety, the state should explain what harm or risk remains when exposure is impossible.",
+              "sources": [
+                {
+                  "id": "poa",
+                  "locator": "ss 1–3"
+                },
+                {
+                  "id": "mill",
+                  "locator": "Abstract"
+                }
+              ]
+            },
+            {
+              "text": "A proposed reform would require courts or legislators to distinguish actual harm, realistic risk, intended but impossible harm and purely abstract standards. Where a statute deliberately punishes the last category, its independent protected interest should be stated clearly. Consider whether impossibility should affect liability, charging discretion or sentence; these are separate decisions. Such a reform would not immunise assault, property damage or other offences that are independently proved.",
+              "sources": [
+                {
+                  "id": "poa",
+                  "locator": "ss 1–8"
+                },
+                {
+                  "id": "cps",
+                  "locator": "Charging standard"
+                },
+                {
+                  "id": "attempt",
+                  "locator": "s 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "poa",
+      "title": "Public Order Act 1986",
+      "publisher": "legislation.gov.uk",
+      "type": "Statute",
+      "url": "https://www.legislation.gov.uk/ukpga/1986/64",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "cps",
+      "title": "Public order offences incorporating the charging standard",
+      "publisher": "Crown Prosecution Service",
+      "type": "Official guidance",
+      "url": "https://www.cps.gov.uk/prosecution-guidance/public-order-offences-incorporating-charging-standard",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "i",
+      "title": "I and others v DPP [2001] UKHL 10",
+      "publisher": "BAILII",
+      "type": "Judgment (House of Lords)",
+      "url": "https://www.bailii.org/uk/cases/UKHL/2001/10.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "hamilton",
+      "title": "R v Hamilton [2007] EWCA Crim 2062",
+      "publisher": "BAILII",
+      "type": "Judgment (Court of Appeal)",
+      "url": "https://www.bailii.org/ew/cases/EWCA/Crim/2007/2062.html",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "collins",
+      "title": "DPP v Collins [2006] UKHL 40",
+      "publisher": "UK Parliament",
+      "type": "Judgment (House of Lords)",
+      "url": "https://publications.parliament.uk/pa/ld200506/ldjudgmt/jd060719/collin-1.htm",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "attempt",
+      "title": "Criminal Attempts Act 1981, section 1",
+      "publisher": "legislation.gov.uk",
+      "type": "Statute",
+      "url": "https://www.legislation.gov.uk/ukpga/1981/47/section/1",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "mill",
+      "title": "Mill’s On Liberty and the Modern Harm to Others Principle",
+      "publisher": "Oxford Academic",
+      "type": "Academic commentary",
+      "url": "https://academic.oup.com/book/5436/chapter-abstract/148302965",
+      "checked": "2026-12-16"
+    }
+  ]
+}
