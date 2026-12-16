@@ -13,7 +13,7 @@
     "public-accountability"
   ],
   "scope": "Public-record research and preliminary legal analysis; not a judicial or parliamentary finding.",
-  "status_note": "Reviewed 16 December 2026. The supplied screenshots were read and the three images published by The Nerve have been archived locally. The letter has not been independently authenticated.",
+  "status_note": "Reviewed 16 December 2026. The supplied screenshots were read and the three images published by The Nerve have been archived locally. The letter has not been independently authenticated. Public-record expansion: 12 individually located written questions, one Commons debate, two signed motions and a claim-by-claim evidence register; the claimed 130 interventions are not independently reconstructed.",
   "related": [
     {
       "id": "clive-lewis",
@@ -134,6 +134,399 @@
                 },
                 {
                   "id": "letter-three"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "parliamentary-public-record",
+      "title": "Public record: parliamentary scrutiny of Palantir",
+      "intro": "Initial index of individually located records. The 130 interventions claimed by Watson have not been reproduced: his count also includes interviews, opinion pieces and social media. A question is not proof of its premise; follow each official link for the answer, including any interest declarations. Records after 26 September 2026 cannot form part of the earlier count.",
+      "entries": [
+        {
+          "id": "questions-before-letter",
+          "title": "Written questions before the letter (10 located)",
+          "kind": "Public record",
+          "paragraphs": [
+            {
+              "text": "2023-02-17 · UIN 147344 · Health and Social Care — Contract performance. Official question and ministerial answer.",
+              "sources": [
+                {
+                  "id": "pq-147344"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Official question and ministerial answer",
+                  "url": "https://questions-statements.parliament.uk/written-questions/detail/2023-02-17/147344"
+                }
+              ]
+            },
+            {
+              "text": "2025-03-13 · UIN 38057 · Health and Social Care — Abolition of NHS England and contract impact. Official question and ministerial answer.",
+              "sources": [
+                {
+                  "id": "pq-38057"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Official question and ministerial answer",
+                  "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-03-13/38057"
+                }
+              ]
+            },
+            {
+              "text": "2025-06-18 · UIN 60886 · Home Office — Discussions about law enforcement technology. Official question and ministerial answer.",
+              "sources": [
+                {
+                  "id": "pq-60886"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Official question and ministerial answer",
+                  "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-06-18/60886"
+                }
+              ]
+            },
+            {
+              "text": "2025-06-18 · UIN 60887 · Home Office — Bedfordshire Police pilot consultation. Official question and ministerial answer.",
+              "sources": [
+                {
+                  "id": "pq-60887"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Official question and ministerial answer",
+                  "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-06-18/60887"
+                }
+              ]
+            },
+            {
+              "text": "2026-02-05 · UIN 111173 · Defence — Contacts with Lord Mandelson. Official question and ministerial answer.",
+              "sources": [
+                {
+                  "id": "pq-111173"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Official question and ministerial answer",
+                  "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-05/111173"
+                }
+              ]
+            },
+            {
+              "text": "2026-02-05 · UIN 111174 · Health and Social Care — Contacts with Lord Mandelson. Official question and ministerial answer.",
+              "sources": [
+                {
+                  "id": "pq-111174"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Official question and ministerial answer",
+                  "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-05/111174"
+                }
+              ]
+            },
+            {
+              "text": "2026-02-05 · UIN 111175 · Home Office — Contacts with Lord Mandelson. Official question and ministerial answer.",
+              "sources": [
+                {
+                  "id": "pq-111175"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Official question and ministerial answer",
+                  "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-05/111175"
+                }
+              ]
+            },
+            {
+              "text": "2026-02-05 · UIN 111176 · Science, Innovation and Technology — Contacts with Lord Mandelson. Official question and ministerial answer.",
+              "sources": [
+                {
+                  "id": "pq-111176"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Official question and ministerial answer",
+                  "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-05/111176"
+                }
+              ]
+            },
+            {
+              "text": "2026-05-13 · UIN 222 · Health and Social Care — Advice on contract performance and March 2027 break clause. Official question and ministerial answer.",
+              "sources": [
+                {
+                  "id": "pq-222"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Official question and ministerial answer",
+                  "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-05-13/222"
+                }
+              ]
+            },
+            {
+              "text": "2026-06-09 · UIN 8110 · Health and Social Care — Identifiable patient data access and disclosure to ministers. Official question and ministerial answer.",
+              "sources": [
+                {
+                  "id": "pq-8110"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Official question and ministerial answer",
+                  "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-09/8110"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "questions-after-letter",
+          "title": "Written questions after the letter (2 located)",
+          "kind": "Public record",
+          "paragraphs": [
+            {
+              "text": "2026-11-17 · UIN 44199 · Foreign, Commonwealth and Development Office — Foreign procurement exclusions and national security. Official question and ministerial answer.",
+              "sources": [
+                {
+                  "id": "pq-44199"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Official question and ministerial answer",
+                  "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44199"
+                }
+              ]
+            },
+            {
+              "text": "2026-11-19 · UIN 44885 · Health and Social Care — Publication of NHS agreement. Official question and ministerial answer.",
+              "sources": [
+                {
+                  "id": "pq-44885"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Official question and ministerial answer",
+                  "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/44885"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "debates-motions",
+          "title": "Debates and signed motions",
+          "kind": "Public record",
+          "paragraphs": [
+            {
+              "text": "10 February 2026: Lewis questioned the Ministry of Defence contract and contacts involving Peter Mandelson in the Commons debate.",
+              "sources": [
+                {
+                  "id": "hansard-feb"
+                }
+              ]
+            },
+            {
+              "text": "16 July 2026: Lewis signed Palantir and the NHS (No. 2). 12 October 2026: Lewis signed the motion concerning Coventry City Council's contract. These are signed parliamentary motions, not written questions.",
+              "sources": [
+                {
+                  "id": "edm-nhs"
+                },
+                {
+                  "id": "edm-coventry"
+                }
+              ]
+            },
+            {
+              "text": "Search the official question index and complete member register for further records. This is a seed register, not an exhaustive search of all years or media.",
+              "sources": [
+                {
+                  "id": "pq-search"
+                },
+                {
+                  "id": "pq-all"
+                }
+              ],
+              "links": [
+                {
+                  "text": "official question index",
+                  "url": "https://questions-statements.parliament.uk/written-questions?MemberId=4500&SearchTerm=Palantir"
+                },
+                {
+                  "text": "complete member register",
+                  "url": "https://members.parliament.uk/member/4500/writtenquestions"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "claims-evidence-register",
+      "title": "Watson’s letter: claim-by-claim evidence and open questions",
+      "intro": "Each material claim is indexed against available evidence or marked as requiring records. Official announcements, company statements, independent audits and allegations are different evidential categories. The review date is 16 December 2026.",
+      "entries": [
+        {
+          "id": "nhs-claims",
+          "title": "NHS: adoption, outcomes, costs and data access",
+          "kind": "Independent Tribunal assessment",
+          "paragraphs": [
+            {
+              "text": "Watson reports 170 organisations signed up, 142 live and 137 reporting benefits; 117,000 additional operations, 14% fewer discharge delays and 5.8% improvement in timely cancer diagnosis. NHS England's benefits reporting is the starting point. A November Guardian investigation found 29 trusts listed as benefiting reported limited or no use; Medact also raised adoption concerns. The precise denominators, counterfactuals and attribution of outcomes to Palantir remain to be established.",
+              "sources": [
+                {
+                  "id": "letter-two"
+                },
+                {
+                  "id": "nhs-benefits"
+                },
+                {
+                  "id": "guardian-uptake"
+                },
+                {
+                  "id": "medact-audit"
+                }
+              ]
+            },
+            {
+              "text": "The National Audit Office's December 2026 audit reports some benefits but a forecast cost of £570m by March 2029 versus £163m originally forecast by that point. The Commons Library briefing describes the procurement and wider debate. These postdate the letter and are not evidence of what Watson knew in September.",
+              "sources": [
+                {
+                  "id": "nao-fdp"
+                },
+                {
+                  "id": "nao-release"
+                },
+                {
+                  "id": "commons-fdp"
+                }
+              ]
+            },
+            {
+              "text": "Watson describes the company as a processor and access as logged and auditable. Processor status does not itself establish that individual access permissions are proportionate. Reuters reported concerns about access to identifiable data in May; Lewis asked about administrative access in June. Inspect the contract, data protection impact assessments, role permissions and audit logs. Neither the reporting nor the question alone proves unlawful processing.",
+              "sources": [
+                {
+                  "id": "letter-two"
+                },
+                {
+                  "id": "contract-fdp"
+                },
+                {
+                  "id": "reuters-data"
+                },
+                {
+                  "id": "pq-8110"
+                }
+              ]
+            },
+            {
+              "text": "The claimed green programme rating also requires the dated assessment and rating methodology; no underlying rating document was located in this review.",
+              "sources": [
+                {
+                  "id": "letter-two"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "defence-claims",
+          "title": "Defence: investment, jobs and military savings",
+          "kind": "Independent Tribunal assessment",
+          "paragraphs": [
+            {
+              "text": "The MOD announcement confirms prospective investment of up to £1.5bn, up to 350 jobs and the strategic partnership; the February debate records the contract and scrutiny. These are commitments or forecasts, not proof that the sums have been invested or jobs created. Watson's claim of 6% increased ship availability and £156m efficiency savings requires underlying Navy performance and finance records. NATO and Ukraine support, and World Food Programme humanitarian work, require separate project evidence and outcome measures; not independently substantiated here.",
+              "sources": [
+                {
+                  "id": "letter-two"
+                },
+                {
+                  "id": "mod-partnership"
+                },
+                {
+                  "id": "hansard-feb"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gaza-claims",
+          "title": "Gaza: company denial and documented Israeli defence partnership",
+          "kind": "Independent Tribunal assessment",
+          "paragraphs": [
+            {
+              "text": "Watson denies supplying Lavender or Gospel. Palantir's SEC filings record a 2024 strategic partnership with the Israeli Ministry of Defence to support the war effort and separately dispute allegations regarding named targeting systems. The UN Special Rapporteur's report A/HRC/59/23 raises serious allegations concerning Palantir's military support. It is an expert report, not a judgment establishing criminal liability. Denial of supplying two systems does not establish the absence of other military support; nor does the partnership alone establish participation in unlawful attacks. Relevant missing evidence includes contractual scope, deployment, end-use controls and legal assessments.",
+              "sources": [
+                {
+                  "id": "letter-two"
+                },
+                {
+                  "id": "sec-israel"
+                },
+                {
+                  "id": "sec-response"
+                },
+                {
+                  "id": "un-report"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "police-claims",
+          "title": "Policing: operational claims and procurement",
+          "kind": "Independent Tribunal assessment",
+          "paragraphs": [
+            {
+              "text": "The letter claims Bedfordshire identified around 1,000 women whose partners had a domestic violence history, reduced Clare's Law checks from an hour to ten minutes, and assisted a £700,000 theft prosecution. It also claims Met internal corruption investigations, phone analysis reduced from 48 hours to two and analyst productivity gains. Lewis's questions 60886 and 60887 establish parliamentary scrutiny; they do not verify these metrics. Obtain police evaluations, definitions, time periods, court references, procurement notices and audit records. Watson's denial of predictive policing and assertion that only lawfully held data is analysed require scrutiny of actual uses, access rules and legal basis.",
+              "sources": [
+                {
+                  "id": "letter-two"
+                },
+                {
+                  "id": "pq-60886"
+                },
+                {
+                  "id": "pq-60887"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "employment-claims",
+          "title": "Workforce and intervention count",
+          "kind": "Independent Tribunal assessment",
+          "paragraphs": [
+            {
+              "text": "Watson reports nearly 1,000 UK staff, mean age under 30 and about one fifth of global staff based in the UK. These figures require dated workforce disclosures. His count of almost 130 interventions, around 50 in the last year, requires the itemised register, period boundaries and counting method; this page begins a separate public-record index.",
+              "sources": [
+                {
+                  "id": "letter-two"
+                },
+                {
+                  "id": "letter-three"
+                },
+                {
+                  "id": "pq-all"
                 }
               ]
             }
@@ -336,6 +729,238 @@
       "publisher": "Palantir / reproduced by The Nerve",
       "type": "Document image",
       "url": "https://media.beehiiv.com/cdn-cgi/image/fit%3Dscale-down%2Cquality%3D80%2Cformat%3Dauto%2Conerror%3Dredirect/uploads/asset/file/db4aef9d-de11-428d-aaf3-ffcae3cf16d4/TW_letter_3.jpg?t=1790697197",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "pq-147344",
+      "title": "Written question 147344: Contract performance",
+      "publisher": "UK Parliament",
+      "type": "Written question and answer",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2023-02-17/147344",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "pq-38057",
+      "title": "Written question 38057: Abolition of NHS England and contract impact",
+      "publisher": "UK Parliament",
+      "type": "Written question and answer",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-03-13/38057",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "pq-60886",
+      "title": "Written question 60886: Discussions about law enforcement technology",
+      "publisher": "UK Parliament",
+      "type": "Written question and answer",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-06-18/60886",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "pq-60887",
+      "title": "Written question 60887: Bedfordshire Police pilot consultation",
+      "publisher": "UK Parliament",
+      "type": "Written question and answer",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2025-06-18/60887",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "pq-111173",
+      "title": "Written question 111173: Contacts with Lord Mandelson",
+      "publisher": "UK Parliament",
+      "type": "Written question and answer",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-05/111173",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "pq-111174",
+      "title": "Written question 111174: Contacts with Lord Mandelson",
+      "publisher": "UK Parliament",
+      "type": "Written question and answer",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-05/111174",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "pq-111175",
+      "title": "Written question 111175: Contacts with Lord Mandelson",
+      "publisher": "UK Parliament",
+      "type": "Written question and answer",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-05/111175",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "pq-111176",
+      "title": "Written question 111176: Contacts with Lord Mandelson",
+      "publisher": "UK Parliament",
+      "type": "Written question and answer",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-02-05/111176",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "pq-222",
+      "title": "Written question 222: Advice on contract performance and March 2027 break clause",
+      "publisher": "UK Parliament",
+      "type": "Written question and answer",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-05-13/222",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "pq-8110",
+      "title": "Written question 8110: Identifiable patient data access and disclosure to ministers",
+      "publisher": "UK Parliament",
+      "type": "Written question and answer",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-06-09/8110",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "pq-44199",
+      "title": "Written question 44199: Foreign procurement exclusions and national security",
+      "publisher": "UK Parliament",
+      "type": "Written question and answer",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-17/44199",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "pq-44885",
+      "title": "Written question 44885: Publication of NHS agreement",
+      "publisher": "UK Parliament",
+      "type": "Written question and answer",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-19/44885",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "pq-search",
+      "title": "Search Lewis's written questions",
+      "publisher": "UK Parliament",
+      "type": "Search index",
+      "url": "https://questions-statements.parliament.uk/written-questions?MemberId=4500&SearchTerm=Palantir",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "pq-all",
+      "title": "All written questions submitted by Clive Lewis",
+      "publisher": "UK Parliament",
+      "type": "Member register",
+      "url": "https://members.parliament.uk/member/4500/writtenquestions",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "hansard-feb",
+      "title": "Ministry of Defence: Palantir Contracts, 10 February 2026",
+      "publisher": "UK Parliament",
+      "type": "Hansard",
+      "url": "https://hansard.parliament.uk/commons/2026-02-10/debates/FECED111-4FA8-4343-BFAF-18D6C13808D0/MinistryOfDefencePalantirContracts",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "edm-nhs",
+      "title": "Palantir and the NHS (No. 2)",
+      "publisher": "UK Parliament",
+      "type": "Early day motion",
+      "url": "https://edm.parliament.uk/early-day-motion/66243",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "edm-coventry",
+      "title": "Coventry City Council contract with Palantir Technologies",
+      "publisher": "UK Parliament",
+      "type": "Early day motion",
+      "url": "https://edm.parliament.uk/early-day-motion/66565/coventry-city-council-contract-with-palantir-technologies",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nhs-benefits",
+      "title": "FDP uptake and benefits",
+      "publisher": "NHS England",
+      "type": "Official performance reporting",
+      "url": "https://www.england.nhs.uk/digitaltechnology/nhs-federated-data-platform/impact/fdp-uptake-and-benefits/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nao-fdp",
+      "title": "Digital patient records and NHS productivity, 11 December 2026",
+      "publisher": "National Audit Office",
+      "type": "Independent audit",
+      "url": "https://www.nao.org.uk/reports/digital-patient-records-and-nhs-productivity/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "nao-release",
+      "title": "NHS makes progress on integrating digital patient records, but barriers remain",
+      "publisher": "National Audit Office",
+      "type": "Audit press release",
+      "url": "https://www.nao.org.uk/press-releases/nhs-makes-progress-on-integrating-digital-patient-records-but-barriers-remain/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "commons-fdp",
+      "title": "What's happening with the NHS Federated Data Platform?",
+      "publisher": "House of Commons Library",
+      "type": "Research briefing",
+      "url": "https://commonslibrary.parliament.uk/research-briefings/CBP-12264/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "guardian-uptake",
+      "title": "Palantir AI tech unused or little used by 29 NHS trusts said to be benefiting from it, 2 November 2026",
+      "publisher": "The Guardian",
+      "type": "Investigation and company response",
+      "url": "https://www.theguardian.com/technology/2026/nov/02/palantir-unused-nhs-hospital-trusts",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "medact-audit",
+      "title": "Audit of Palantir's FDP (2026)",
+      "publisher": "Medact",
+      "type": "Civil society research",
+      "url": "https://www.medact.org/2026/resources/audit-palantir-fdp-2026/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "contract-fdp",
+      "title": "Federated Data Platform contract notice",
+      "publisher": "Contracts Finder",
+      "type": "Procurement record",
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/0f8a65b5-23a2-4294-abb1-a7fd8efb3ad0",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "reuters-data",
+      "title": "NHS contractor access to patient data, 11 May 2026",
+      "publisher": "Reuters",
+      "type": "Reporting of Financial Times investigation",
+      "url": "https://www.reuters.com/world/uk/britains-nhs-grant-palantir-contractors-unlimited-access-patient-data-ft-reports-2026-05-11/",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "mod-partnership",
+      "title": "New strategic partnership to unlock billions and boost military AI and innovation",
+      "publisher": "Ministry of Defence",
+      "type": "Government announcement",
+      "url": "https://www.gov.uk/government/news/new-strategic-partnership-to-unlock-billions-and-boost-military-ai-and-innovation",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "sec-israel",
+      "title": "Palantir annual report FY 2024",
+      "publisher": "Palantir / SEC",
+      "type": "Company regulatory filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165525000059/fy2024palantirarsa.htm",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "sec-response",
+      "title": "Palantir 2026 proxy statement",
+      "publisher": "Palantir / SEC",
+      "type": "Company regulatory filing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000019/pltr-20260423.htm",
+      "checked": "2026-12-16"
+    },
+    {
+      "id": "un-report",
+      "title": "From economy of occupation to economy of genocide, A/HRC/59/23",
+      "publisher": "UN Special Rapporteur",
+      "type": "Expert report, not a court judgment",
+      "url": "https://digitallibrary.un.org/record/4088356",
       "checked": "2026-12-16"
     }
   ],
