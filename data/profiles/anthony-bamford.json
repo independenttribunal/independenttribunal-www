@@ -1,0 +1,241 @@
+{
+  "id": "anthony-bamford",
+  "title": "Anthony Bamford (Lord Bamford)",
+  "subtitle": "JCB executive chairman, major Conservative donor, five recorded chamber debates and 2024 retirement",
+  "disclaimer": "This page draws only on publicly available sources and media reporting.",
+  "summary": "Anthony Bamford, executive chairman of the construction equipment manufacturer JCB and a long-standing major donor to the Conservative Party and Brexit campaigns, was created Lord Bamford on 3 October 2013 on David Cameron’s nomination. Over more than ten years as a Conservative life peer, Parliament’s Contribution Summary records five chamber debates in which he spoke or asked questions, the last in September 2021. In October 2023 the Guardian reported that HM Revenue and Customs was conducting a civil tax investigation into Anthony and Mark Bamford over offshore trusts owning the JCB business empire. Lord Bamford retired from the House of Lords on 1 March 2024; JCB said he was honoured to have served and wished to continue his work as full-time executive chairman and on hydrogen fuel.",
+  "summary_links": [
+    {
+      "text": "House of Lords",
+      "url": "/house-of-lords/"
+    }
+  ],
+  "scope": "Public-record biography of Anthony Paul Bamford, Lord Bamford DL: his 2013 peerage, JCB’s political donations, his recorded House of Lords contributions, reporting on an HMRC civil tax inquiry, his March 2024 retirement, and JCB’s public statement. This page is not a finding of tax impropriety or breach of parliamentary rules.",
+  "status_note": "Reviewed 17 December 2026 against the UK Parliament Members API, BBC News (8 April 2024) and the Guardian (25 January 2019 and 22 October 2023). No published final outcome of the reported HMRC civil inquiry has been located in the sources reviewed here.",
+  "jurisdiction": "United Kingdom",
+  "checked": "2026-12-17",
+  "tags": [
+    "house-of-lords",
+    "peerage",
+    "donors",
+    "retirement",
+    "tax"
+  ],
+  "related": [
+    {
+      "id": "michael-spencer",
+      "title": "Michael Spencer (Lord Spencer of Alresford)"
+    },
+    {
+      "id": "peter-cruddas",
+      "title": "Peter Cruddas: the peerage HOLAC would not support"
+    },
+    {
+      "id": "cash-for-honours-inquiry",
+      "title": "Cash for Honours, 2006–07: the inquiry, the law and why lying to police is not perjury"
+    },
+    {
+      "id": "house-of-lords-appointments-commission",
+      "title": "The House of Lords Appointments Commission"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "Peerage created",
+      "value": "3 October 2013",
+      "detail": "Lord Bamford DL (Conservative life peer)",
+      "target": "peerage-and-donations"
+    },
+    {
+      "label": "Lords status",
+      "value": "Retired",
+      "detail": "Retired from the House of Lords on 1 March 2024",
+      "target": "retirement-and-responses"
+    },
+    {
+      "label": "Chamber record",
+      "value": "5 debates",
+      "detail": "2014–2021; last recorded contribution 13 Sept 2021",
+      "target": "peerage-and-donations"
+    },
+    {
+      "label": "HMRC inquiry",
+      "value": "Reported Oct 2023",
+      "detail": "Civil inquiry into offshore trusts (Guardian report)",
+      "target": "tax-inquiry-reporting"
+    }
+  ],
+  "sections": [
+    {
+      "id": "peerage-and-donations",
+      "title": "Peerage, political donations and chamber record",
+      "intro": "2013 appointment, JCB’s long-standing Conservative Party support, and spoken contributions in the Lords.",
+      "entries": [
+        {
+          "id": "bamford-peerage-and-contributions",
+          "title": "Appointment (2013) and five recorded chamber debates",
+          "kind": "Parliamentary record",
+          "date": "2013-10-03",
+          "paragraphs": [
+            {
+              "text": "Anthony Bamford, executive chairman of Staffordshire-based machinery manufacturer JCB, entered the House of Lords as The Lord Bamford DL on 3 October 2013 as a Conservative life peer, nominated by Prime Minister David Cameron.",
+              "sources": [
+                {
+                  "id": "parliament-bamford"
+                },
+                {
+                  "id": "bbc-bamford-retires-2024"
+                }
+              ]
+            },
+            {
+              "text": "Parliament’s Contribution Summary records five debates in which Lord Bamford spoke or asked questions during his decade-long membership: the Queen’s Speech (10 June 2014), Manufacturing (3 July 2014), Brexit (27 October 2016), the Hydrogen Sector (30 November 2020) and Transport: Hydrogen (13 September 2021).",
+              "sources": [
+                {
+                  "id": "parliament-bamford-contribs"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bamford-donations",
+          "title": "Political donations and Conservative Party links",
+          "kind": "Party funding",
+          "date": "2019-01-25",
+          "paragraphs": [
+            {
+              "text": "Lord Bamford and JCB have been among the Conservative Party’s largest corporate and individual donors over multiple electoral cycles, as well as prominent financial backers of Brexit campaigns. In January 2019 the Guardian also reported disclosures showing JCB had paid Boris Johnson £10,000 for a speech and retained former Brexit Secretary David Davis on £60,000 a year as an external adviser.",
+              "sources": [
+                {
+                  "id": "guardian-bamford-2019"
+                },
+                {
+                  "id": "ec-jcb-donation"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tax-inquiry-reporting",
+      "title": "Reported HMRC civil tax inquiry",
+      "intro": "October 2023 Guardian reporting on an HM Revenue and Customs inquiry.",
+      "entries": [
+        {
+          "id": "bamford-hmrc-2023",
+          "title": "Guardian report on HMRC investigation into offshore trusts",
+          "kind": "Investigative reporting",
+          "date": "2023-10-22",
+          "paragraphs": [
+            {
+              "text": "On 22 October 2023 the Guardian reported that HM Revenue and Customs had been conducting a civil investigation for three years into Anthony Bamford and his brother Mark, examining offshore trusts and companies owning the JCB business empire over two decades, and reported that they could face a settlement bill exceeding £500m.",
+              "sources": [
+                {
+                  "id": "guardian-bamford-tax-2023"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "retirement-and-responses",
+      "title": "2024 retirement, responses and limits",
+      "intro": "Retirement from the House of Lords on 1 March 2024 and JCB’s public statement.",
+      "entries": [
+        {
+          "id": "bamford-retirement",
+          "title": "Retirement from the House of Lords (1 March 2024)",
+          "kind": "Parliamentary record and response",
+          "date": "2024-03-01",
+          "paragraphs": [
+            {
+              "text": "According to the UK Parliament Members register and BBC News reporting on 8 April 2024, Lord Bamford retired from the House of Lords with effect from 1 March 2024. He is no longer a sitting member of the chamber.",
+              "sources": [
+                {
+                  "id": "parliament-bamford"
+                },
+                {
+                  "id": "bbc-bamford-retires-2024"
+                }
+              ]
+            },
+            {
+              "text": "A JCB spokesperson told BBC News that Lord Bamford was “honoured to have had the opportunity to serve in the House of Lords”, noting that at age 78 he remained full-time executive chairman of JCB, “a £5.7bn British-based family business”, and had devoted significant time to promoting hydrogen as a zero-carbon fuel.",
+              "sources": [
+                {
+                  "id": "bbc-bamford-retires-2024"
+                }
+              ]
+            },
+            {
+              "text": "Limits: HMRC does not confirm or comment on individual taxpayer investigations, and no official HMRC statement or final settlement figure has been published in the sources reviewed here.",
+              "sources": [
+                {
+                  "id": "guardian-bamford-tax-2023"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "parliament-bamford",
+      "title": "Lord Bamford — Parliamentary career and status (Member ID 4305)",
+      "publisher": "UK Parliament",
+      "type": "official",
+      "url": "https://members.parliament.uk/member/4305/career",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "parliament-bamford-contribs",
+      "title": "Lord Bamford — Spoken contributions summary (Members API)",
+      "publisher": "UK Parliament",
+      "type": "official",
+      "url": "https://members-api.parliament.uk/api/Members/4305/ContributionSummary",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "bbc-bamford-retires-2024",
+      "title": "Lord Bamford retires from the House of Lords",
+      "publisher": "BBC News",
+      "type": "reporting",
+      "date": "2024-04-08",
+      "url": "https://www.bbc.co.uk/news/articles/c6pm216r700o",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "guardian-bamford-tax-2023",
+      "title": "Tory donors from JCB empire could face £500m bill to settle tax inquiry",
+      "publisher": "The Guardian",
+      "type": "reporting",
+      "date": "2023-10-22",
+      "url": "https://www.theguardian.com/politics/2023/oct/22/tory-donors-anthony-mark-bamford-jcb-empire-could-face-500m-bill-to-settle-tax-inquiry",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "guardian-bamford-2019",
+      "title": "Who is the Brexit-supporting Lord Bamford of JCB fame?",
+      "publisher": "The Guardian",
+      "type": "reporting",
+      "date": "2019-01-25",
+      "url": "https://www.theguardian.com/business/2019/jan/25/brexit-supporting-lord-bamford-of-jcb-fame-boris-johnson-david-davis",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "ec-jcb-donation",
+      "title": "Electoral Commission donations register — JCB entry (C0583421)",
+      "publisher": "The Electoral Commission",
+      "type": "official",
+      "url": "https://search.electoralcommission.org.uk/Donations/C0583421",
+      "checked": "2026-12-17"
+    }
+  ]
+}

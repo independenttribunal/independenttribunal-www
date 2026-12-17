@@ -1,0 +1,211 @@
+{
+  "id": "charlotte-owen",
+  "title": "Charlotte Owen (Baroness Owen of Alderley Edge)",
+  "subtitle": "Boris Johnson’s 2023 resignation honours, youngest life peer in UK history, and parliamentary activity",
+  "disclaimer": "This page draws only on publicly available sources and media reporting.",
+  "summary": "Charlotte Owen, a former parliamentary assistant and Downing Street special adviser to Boris Johnson, was nominated for a Conservative life peerage in Mr Johnson’s June 2023 resignation honours list aged 29 and was introduced to the House of Lords as Baroness Owen of Alderley Edge on 24 July 2023 aged 30, becoming the youngest life peer in UK history. Opposition parties and some former officials questioned whether her relatively brief and junior career justified a lifetime legislative seat. Allies of Mr Johnson, including Sir James Duddridge, defended her as vital to the Downing Street operation. Unlike several peers criticised for low participation, Baroness Owen has been an active contributor in the chamber, with 49 recorded debate contributions through December 2026.",
+  "summary_links": [
+    {
+      "text": "House of Lords",
+      "url": "/house-of-lords/"
+    }
+  ],
+  "scope": "Public-record biography of Charlotte Kathryn Tranter Owen, Baroness Owen of Alderley Edge: her nomination in Boris Johnson’s 2023 resignation honours, her prior political roles, the vetting and public criticism of her appointment, defences by allies, and her subsequent House of Lords contribution record. This page does not speculate on private motives or confidential vetting files.",
+  "status_note": "Reviewed 17 December 2026 against the UK Parliament Members API, BBC News (24 July 2023) and the Guardian (18 June 2023). Confidential advice of the House of Lords Appointments Commission on individual nominees is not published.",
+  "jurisdiction": "United Kingdom",
+  "checked": "2026-12-17",
+  "tags": [
+    "house-of-lords",
+    "peerage",
+    "resignation-honours",
+    "holac"
+  ],
+  "related": [
+    {
+      "id": "house-of-lords-appointments-commission",
+      "title": "The House of Lords Appointments Commission"
+    },
+    {
+      "id": "jo-johnson",
+      "title": "Jo Johnson (Lord Johnson of Marylebone)"
+    },
+    {
+      "id": "peter-cruddas",
+      "title": "Peter Cruddas: the peerage HOLAC would not support"
+    },
+    {
+      "id": "michelle-mone",
+      "title": "Michelle Mone (Baroness Mone)"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "Peerage created",
+      "value": "12 July 2023",
+      "detail": "Introduced 24 July 2023; Conservative life peer",
+      "target": "nomination-and-criticism"
+    },
+    {
+      "label": "Age at appointment",
+      "value": "29 / 30",
+      "detail": "29 when nominated (June 2023); 30 at introduction",
+      "target": "nomination-and-criticism"
+    },
+    {
+      "label": "Lords status",
+      "value": "Current member",
+      "detail": "Active Conservative peer as of December 2026",
+      "target": "parliamentary-activity"
+    },
+    {
+      "label": "Chamber record",
+      "value": "49 debates",
+      "detail": "Active speaker; latest recorded contribution 17 Dec 2026",
+      "target": "parliamentary-activity"
+    }
+  ],
+  "sections": [
+    {
+      "id": "nomination-and-criticism",
+      "title": "Resignation honours nomination and criticism",
+      "intro": "Prior career, age at nomination and introduction, HOLAC vetting context, and public debate.",
+      "entries": [
+        {
+          "id": "owen-career-and-peerage",
+          "title": "Prior roles and creation as youngest life peer",
+          "kind": "Parliamentary record",
+          "date": "2023-07-12",
+          "paragraphs": [
+            {
+              "text": "According to BBC News reporting citing her LinkedIn profile, Charlotte Owen began her political career as an intern in George Osborne’s constituency office, later interned for Boris Johnson when he was Foreign Secretary, and worked as a parliamentary assistant to Conservative MPs Alok Sharma and Sir Jake Berry before joining 10 Downing Street as a special adviser in 2021.",
+              "sources": [
+                {
+                  "id": "bbc-owen-2023"
+                }
+              ]
+            },
+            {
+              "text": "She was named in Boris Johnson’s resignation honours list in June 2023 at the age of 29. Her peerage as The Baroness Owen of Alderley Edge took effect on 12 July 2023, and she was introduced to the House of Lords on 24 July 2023 at the age of 30, becoming the youngest life peer in UK history.",
+              "sources": [
+                {
+                  "id": "parliament-owen"
+                },
+                {
+                  "id": "bbc-owen-2023"
+                },
+                {
+                  "id": "guardian-owen-2023"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "owen-criticism-and-vetting",
+          "title": "Criticism of the nomination and HOLAC context",
+          "kind": "Public debate",
+          "date": "2023-06-18",
+          "paragraphs": [
+            {
+              "text": "Opposition parties criticised Mr Johnson’s resignation honours list as rewarding political allies and ‘cronies’. On 18 June 2023 the Guardian reported Whitehall concern over the nomination, including claims that Ms Owen had initially entered Downing Street’s political office as maternity cover. The Guardian noted that while the House of Lords Appointments Commission (HOLAC) had rejected eight of Mr Johnson’s proposed peerages, Ms Owen was among the seven who passed vetting — reflecting HOLAC’s remit, which checks propriety rather than political suitability for party-political nominees.",
+              "sources": [
+                {
+                  "id": "guardian-owen-2023"
+                },
+                {
+                  "id": "bbc-owen-2023"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "parliamentary-activity",
+      "title": "Parliamentary activity and responses",
+      "intro": "Defences of her appointment and her subsequent participation in the House of Lords.",
+      "entries": [
+        {
+          "id": "owen-defences",
+          "title": "Defences by former colleagues",
+          "kind": "Response",
+          "date": "2023-07-24",
+          "paragraphs": [
+            {
+              "text": "Sir James Duddridge, who served as Boris Johnson’s parliamentary private secretary, told BBC Radio 4’s Profile programme that Baroness Owen had been “vital to the No 10 operation”, saying she “linked the prime minister with the whole of the parliamentary party” and briefed him before meetings.",
+              "sources": [
+                {
+                  "id": "bbc-owen-2023"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "owen-record",
+          "title": "Active chamber record through December 2026",
+          "kind": "Parliamentary record",
+          "date": "2026-12-17",
+          "paragraphs": [
+            {
+              "text": "Parliament’s Contribution Summary records 49 debates in which Baroness Owen has spoken or asked questions in the House of Lords, including regular contributions during 2026 on artificial intelligence, children’s social media use, the Health Bill and IVF treatment, with her most recent recorded contribution on 17 December 2026.",
+              "sources": [
+                {
+                  "id": "parliament-owen-contribs"
+                }
+              ]
+            },
+            {
+              "text": "Limits: HOLAC does not publish its vetting files, and no public statement from Baroness Owen addressing the ‘maternity cover’ claim specifically was located in the sources reviewed here. Her active chamber participation is documented independently of the controversy over her original nomination.",
+              "sources": [
+                {
+                  "id": "parliament-owen-contribs"
+                },
+                {
+                  "id": "guardian-owen-2023"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "parliament-owen",
+      "title": "Baroness Owen of Alderley Edge — Parliamentary career and status (Member ID 4990)",
+      "publisher": "UK Parliament",
+      "type": "official",
+      "url": "https://members.parliament.uk/member/4990/career",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "parliament-owen-contribs",
+      "title": "Baroness Owen of Alderley Edge — Spoken contributions summary (Members API)",
+      "publisher": "UK Parliament",
+      "type": "official",
+      "url": "https://members-api.parliament.uk/api/Members/4990/ContributionSummary",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "bbc-owen-2023",
+      "title": "Charlotte Owen: Ex-Boris Johnson adviser joins Lords as youngest peer",
+      "publisher": "BBC News",
+      "type": "reporting",
+      "date": "2023-07-24",
+      "url": "https://www.bbc.com/news/uk-politics-66292492",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "guardian-owen-2023",
+      "title": "Honours row grows after claim Charlotte Owen ‘worked as maternity cover’",
+      "publisher": "The Guardian",
+      "type": "reporting",
+      "date": "2023-06-18",
+      "url": "https://www.theguardian.com/politics/2023/jun/18/honours-row-grows-after-claim-charlotte-owen-worked-as-maternity-cover",
+      "checked": "2026-12-17"
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "id": "michelle-mone",
+  "title": "Michelle Mone (Baroness Mone)",
+  "subtitle": "PPE Medpro contracts, the £122m High Court judgment, liquidators’ recovery claim and ongoing leave of absence",
+  "disclaimer": "This page draws only on publicly available sources and media reporting.",
+  "summary": "Michelle Mone, created Baroness Mone in September 2015 on David Cameron’s nomination, has been on a leave of absence from the House of Lords since 6 December 2022 and sits as a non-affiliated peer. In October 2025 the High Court ordered PPE Medpro — a company led by her husband Doug Barrowman that she had referred to the government’s pandemic ‘VIP lane’ — to repay £122m for 25 million sterile surgical gowns that failed to comply with contractual sterility requirements. PPE Medpro entered liquidation in December 2025 with under £1m in assets, and in June 2026 its joint liquidators launched a claim against six individuals, including Baroness Mone and Mr Barrowman, to recover funds. Both have denied wrongdoing and said they were made scapegoats.",
+  "summary_links": [
+    {
+      "text": "House of Lords",
+      "url": "/house-of-lords/"
+    }
+  ],
+  "scope": "Public-record biography of Michelle Georgina Mone, Baroness Mone OBE: her 2015 peerage, parliamentary record, the PPE Medpro contracts, the 2025 High Court judgment, the 2026 liquidation recovery claim, the National Crime Agency investigation, Lords standards proceedings, and her responses. This page is not a criminal or parliamentary finding.",
+  "status_note": "Reviewed 17 December 2026 against the UK Parliament Members API, the Judiciary judgment page for Secretary of State for Health and Social Care v PPE Medpro Limited (1 October 2025), and BBC and Guardian reporting through June 2026. The National Crime Agency investigation and the House of Lords Commissioner for Standards inquiry have not concluded in published final decisions; pleadings in the June 2026 liquidators’ claim have not been inspected directly.",
+  "jurisdiction": "United Kingdom",
+  "checked": "2026-12-17",
+  "tags": [
+    "house-of-lords",
+    "peerage",
+    "procurement",
+    "covid-19",
+    "standards"
+  ],
+  "related": [
+    {
+      "id": "house-of-lords-appointments-commission",
+      "title": "The House of Lords Appointments Commission"
+    },
+    {
+      "id": "peter-cruddas",
+      "title": "Peter Cruddas: the peerage HOLAC would not support"
+    },
+    {
+      "id": "ian-botham",
+      "title": "Ian Botham (Lord Botham)"
+    },
+    {
+      "id": "charlotte-owen",
+      "title": "Charlotte Owen (Baroness Owen of Alderley Edge)"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "Peerage created",
+      "value": "30 September 2015",
+      "detail": "Baroness Mone OBE (Life peer)",
+      "target": "peerage-and-record"
+    },
+    {
+      "label": "Lords status",
+      "value": "Leave of absence",
+      "detail": "Non-affiliated; leave since 6 December 2022",
+      "target": "peerage-and-record"
+    },
+    {
+      "label": "High Court ruling",
+      "value": "£122m ordered",
+      "detail": "DHSC v PPE Medpro, 1 October 2025",
+      "target": "high-court-and-liquidation"
+    },
+    {
+      "label": "Chamber record",
+      "value": "5 debates",
+      "detail": "Last recorded chamber contribution: 10 March 2020",
+      "target": "peerage-and-record"
+    }
+  ],
+  "sections": [
+    {
+      "id": "peerage-and-record",
+      "title": "Peerage and parliamentary record",
+      "intro": "Appointment, party status, recorded chamber contributions and leave of absence.",
+      "entries": [
+        {
+          "id": "mone-appointment",
+          "title": "Appointment and chamber activity",
+          "kind": "Parliamentary record",
+          "date": "2015-09-30",
+          "paragraphs": [
+            {
+              "text": "According to the UK Parliament Members register, Michelle Mone entered the House of Lords as The Baroness Mone OBE on 30 September 2015 as a Conservative life peer, nominated by Prime Minister David Cameron.",
+              "sources": [
+                {
+                  "id": "parliament-mone"
+                },
+                {
+                  "id": "bbc-leave-2022"
+                }
+              ]
+            },
+            {
+              "text": "Parliament’s Contribution Summary records five chamber debates in which Baroness Mone spoke or asked a question between March 2016 and 10 March 2020. BBC News reported in December 2022 that she had not spoken in a debate since March 2020 and had not voted since April 2022.",
+              "sources": [
+                {
+                  "id": "parliament-mone-contribs"
+                },
+                {
+                  "id": "bbc-leave-2022"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mone-leave",
+          "title": "Leave of absence and non-affiliated status",
+          "kind": "Parliamentary status",
+          "date": "2022-12-06",
+          "paragraphs": [
+            {
+              "text": "On 6 December 2022 Baroness Mone began a formal leave of absence from the House of Lords, during which a peer cannot attend sittings, vote or claim parliamentary allowances. Her spokesperson said she was taking leave “to clear her name” against allegations “unjustly levelled against her”.",
+              "sources": [
+                {
+                  "id": "parliament-mone"
+                },
+                {
+                  "id": "bbc-leave-2022"
+                }
+              ]
+            },
+            {
+              "text": "As of 17 December 2026, Parliament’s register lists Baroness Mone as a non-affiliated member whose status remains Leave of Absence (inactive since 6 December 2022).",
+              "sources": [
+                {
+                  "id": "parliament-mone"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ppe-medpro-and-admissions",
+      "title": "PPE Medpro contracts and the 2023 BBC interview",
+      "intro": "Referral to the pandemic ‘VIP lane’, contracts worth over £200m, and the couple’s December 2023 admission.",
+      "entries": [
+        {
+          "id": "mone-vip-lane",
+          "title": "Referral to the VIP lane and contract awards",
+          "kind": "Public procurement",
+          "date": "2020-06-01",
+          "paragraphs": [
+            {
+              "text": "During the Covid-19 pandemic in 2020, PPE Medpro — a consortium led by Baroness Mone’s husband, the Isle of Man-based businessman Doug Barrowman — was awarded government contracts worth more than £200m to supply personal protective equipment through the government’s high-priority ‘VIP lane’. In November 2021 the government disclosed that Baroness Mone was the “source of referral” for PPE Medpro.",
+              "sources": [
+                {
+                  "id": "bbc-kuenssberg-2023"
+                },
+                {
+                  "id": "bbc-sued-2026"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mone-bbc-admission",
+          "title": "December 2023 admission on BBC Sunday with Laura Kuenssberg",
+          "kind": "Broadcast interview",
+          "date": "2023-12-17",
+          "paragraphs": [
+            {
+              "text": "After denying a connection to PPE Medpro for more than three years, Baroness Mone and Mr Barrowman acknowledged in a BBC interview broadcast on 17 December 2023 that she and her children stood to benefit from roughly £60m in profits from the contracts. Baroness Mone said: “I’m sorry for not saying straight out: Yes, I am involved.”",
+              "sources": [
+                {
+                  "id": "bbc-kuenssberg-2023"
+                }
+              ]
+            },
+            {
+              "text": "In the same interview, Baroness Mone maintained that she and Mr Barrowman had done nothing unlawful: “I don’t honestly see there is a case to answer. I can’t see what we have done wrong.”",
+              "sources": [
+                {
+                  "id": "bbc-kuenssberg-2023"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "high-court-and-liquidation",
+      "title": "High Court judgment, liquidation and ongoing inquiries",
+      "intro": "The October 2025 Commercial Court ruling, the June 2026 liquidators’ claim, and parallel investigations.",
+      "entries": [
+        {
+          "id": "mone-high-court",
+          "title": "DHSC v PPE Medpro Limited: £122m judgment",
+          "kind": "High Court judgment",
+          "date": "2025-10-01",
+          "paragraphs": [
+            {
+              "text": "On 1 October 2025, following a 12-day trial in the Commercial Court, Mrs Justice Cockerill DBE ruled in favour of the Secretary of State for Health and Social Care against PPE Medpro Limited. The court ordered PPE Medpro to repay the full £122m paid under a June 2020 contract for 25 million sterile surgical gowns, finding that the company had not complied with legal and regulatory requirements to ensure the gowns were certified and validated as sterile.",
+              "sources": [
+                {
+                  "id": "judiciary-ppe-medpro-2025"
+                },
+                {
+                  "id": "guardian-ppe-2025"
+                }
+              ]
+            },
+            {
+              "text": "According to the Guardian, the DHSC noted that an application to put PPE Medpro into administration had been made on 30 September 2025, the day before judgment, and that the company’s accounts showed funds of less than £1m. In a statement, PPE Medpro said Baroness Mone and Mr Barrowman had been made “scapegoats” for the previous government’s pandemic spending.",
+              "sources": [
+                {
+                  "id": "guardian-ppe-2025"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mone-liquidators-2026",
+          "title": "Liquidation and June 2026 recovery claim",
+          "kind": "Civil proceedings",
+          "date": "2026-06-24",
+          "paragraphs": [
+            {
+              "text": "PPE Medpro entered liquidation in December 2025. On 24 June 2026 BBC News reported that the joint liquidators, Interpath Advisory, had launched legal proceedings against six individuals and five companies linked to PPE Medpro — including Baroness Mone and Mr Barrowman — seeking to recover funds owed to the government.",
+              "sources": [
+                {
+                  "id": "bbc-sued-2026"
+                }
+              ]
+            },
+            {
+              "text": "Separate from the civil litigation, the National Crime Agency has conducted a criminal investigation into suspected fraud and bribery linked to PPE Medpro, and the House of Lords Commissioner for Standards opened an inquiry into whether Baroness Mone breached the Code of Conduct by failing to register an interest. No criminal charges or final standards ruling had been published as of the date this page was reviewed.",
+              "sources": [
+                {
+                  "id": "bbc-kuenssberg-2023"
+                },
+                {
+                  "id": "bbc-sued-2026"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Limits of this record",
+      "intro": "What this page establishes and what remains unresolved.",
+      "entries": [
+        {
+          "id": "mone-limits",
+          "title": "Scope and unresolved proceedings",
+          "kind": "Limits",
+          "paragraphs": [
+            {
+              "text": "The October 2025 High Court judgment was a civil breach-of-contract ruling against PPE Medpro Limited, a corporate entity, not a criminal conviction of Baroness Mone or Mr Barrowman. The June 2026 liquidators’ recovery claim, any ongoing NCA investigation, and the House of Lords standards process remain unresolved in the public record reviewed here. Both Baroness Mone and Mr Barrowman deny criminal or civil wrongdoing.",
+              "sources": [
+                {
+                  "id": "judiciary-ppe-medpro-2025"
+                },
+                {
+                  "id": "bbc-sued-2026"
+                },
+                {
+                  "id": "bbc-kuenssberg-2023"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "parliament-mone",
+      "title": "Baroness Mone — Parliamentary career and status (Member ID 4544)",
+      "publisher": "UK Parliament",
+      "type": "official",
+      "url": "https://members.parliament.uk/member/4544/career",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "parliament-mone-contribs",
+      "title": "Baroness Mone — Spoken contributions summary (Members API)",
+      "publisher": "UK Parliament",
+      "type": "official",
+      "url": "https://members-api.parliament.uk/api/Members/4544/ContributionSummary",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "judiciary-ppe-medpro-2025",
+      "title": "Secretary of State for Health and Social Care -v- PPE Medpro",
+      "publisher": "Courts and Tribunals Judiciary",
+      "type": "judgment",
+      "date": "2025-10-01",
+      "url": "https://www.judiciary.uk/judgments/secretary-of-state-for-health-and-social-care-v-ppe-medpro/",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "guardian-ppe-2025",
+      "title": "UK government wins £122m pandemic case against Michelle Mone-linked firm over faulty PPE",
+      "publisher": "The Guardian",
+      "type": "reporting",
+      "date": "2025-10-01",
+      "url": "https://www.theguardian.com/world/2025/oct/01/uk-government-wins-122m-pandemic-case-against-michelle-mone-linked-firm-over-faulty-ppe",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "bbc-sued-2026",
+      "title": "Baroness Mone among individuals sued to recover PPE Medpro millions",
+      "publisher": "BBC News",
+      "type": "reporting",
+      "date": "2026-06-24",
+      "url": "https://www.bbc.com/news/articles/c7vy1y7myn5o",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "bbc-kuenssberg-2023",
+      "title": "Michelle Mone admits she stands to benefit from £60m PPE profit",
+      "publisher": "BBC News",
+      "type": "reporting",
+      "date": "2023-12-17",
+      "url": "https://www.bbc.co.uk/news/uk-politics-67736860",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "bbc-leave-2022",
+      "title": "Conservative peer Michelle Mone to take leave of absence from Lords",
+      "publisher": "BBC News",
+      "type": "reporting",
+      "date": "2022-12-07",
+      "url": "https://www.bbc.co.uk/news/uk-politics-63871448",
+      "checked": "2026-12-17"
+    }
+  ]
+}

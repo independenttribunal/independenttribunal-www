@@ -1,0 +1,201 @@
+{
+  "id": "jeffrey-archer",
+  "title": "Jeffrey Archer (Lord Archer of Weston-Super-Mare)",
+  "subtitle": "2001 perjury and perverting the course of justice convictions, retention of his Lords seat, and 2024 retirement",
+  "disclaimer": "This page draws only on publicly available sources and media reporting.",
+  "summary": "Former MP, Conservative Party deputy chairman and novelist Jeffrey Archer was created Lord Archer of Weston-Super-Mare on 27 July 1992 on John Major’s nomination. In July 2001 he was convicted at the Old Bailey of perjury and perverting the course of justice arising from his 1987 libel action against the Daily Star and sentenced to four years’ imprisonment, serving two years before release on parole. Having been expelled from the Conservative Party, he retained his seat in the House of Lords as a non-affiliated peer because an Act of Parliament was required to remove a peerage and the House of Lords Reform Act 2014 did not apply retroactively to pre-2014 convictions. Lord Archer retired voluntarily from the House of Lords on 4 July 2024.",
+  "summary_links": [
+    {
+      "text": "House of Lords",
+      "url": "/house-of-lords/"
+    }
+  ],
+  "scope": "Public-record biography of Jeffrey Howard Archer, Lord Archer of Weston-Super-Mare: his 1992 peerage, his 2001 Old Bailey convictions for perjury and perverting the course of justice, the statutory rules that allowed him to retain his Lords membership, and his voluntary retirement in July 2024.",
+  "status_note": "Reviewed 17 December 2026 against the UK Parliament Members API, House of Lords Hansard (10 July 2024), the House of Lords Reform Act 2014 and the Guardian (20 July 2001). Parliament’s modern Contribution Summary API shows zero recent debates and does not index all historical 1990s interventions.",
+  "jurisdiction": "United Kingdom",
+  "checked": "2026-12-17",
+  "tags": [
+    "house-of-lords",
+    "peerage",
+    "perjury",
+    "convictions",
+    "retirement"
+  ],
+  "related": [
+    {
+      "id": "conrad-black",
+      "title": "Conrad Black (Lord Black of Crossharbour)"
+    },
+    {
+      "id": "defamation-game-theory",
+      "title": "The game theory of suing for defamation"
+    },
+    {
+      "id": "house-of-lords-appointments-commission",
+      "title": "The House of Lords Appointments Commission"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "Peerage created",
+      "value": "27 July 1992",
+      "detail": "Lord Archer of Weston-Super-Mare (Life peer)",
+      "target": "peerage-and-conviction"
+    },
+    {
+      "label": "Old Bailey conviction",
+      "value": "July 2001",
+      "detail": "Perjury & perverting course of justice; 4-year sentence",
+      "target": "peerage-and-conviction"
+    },
+    {
+      "label": "Party status",
+      "value": "Non-affiliated",
+      "detail": "Expelled from Conservative Party prior to trial",
+      "target": "lords-retention-and-retirement"
+    },
+    {
+      "label": "Lords status",
+      "value": "Retired",
+      "detail": "Voluntarily retired 4 July 2024 (s. 1 Lords Reform Act 2014)",
+      "target": "lords-retention-and-retirement"
+    }
+  ],
+  "sections": [
+    {
+      "id": "peerage-and-conviction",
+      "title": "Peerage and 2001 Old Bailey convictions",
+      "intro": "1992 creation by John Major, expulsion from the Conservative Party, and conviction for perjury and perverting the course of justice.",
+      "entries": [
+        {
+          "id": "archer-1992-and-2001",
+          "title": "1992 peerage and 2001 perjury conviction",
+          "kind": "Court and parliamentary record",
+          "date": "2001-07-19",
+          "paragraphs": [
+            {
+              "text": "Jeffrey Archer, a former Conservative MP and deputy chairman of the Conservative Party, entered the House of Lords as The Lord Archer of Weston-Super-Mare on 27 July 1992, nominated by Prime Minister John Major.",
+              "sources": [
+                {
+                  "id": "parliament-archer"
+                },
+                {
+                  "id": "guardian-archer-2001"
+                }
+              ]
+            },
+            {
+              "text": "In July 2001, following a trial at the Old Bailey arising from false testimony and fabricated evidence in his 1987 libel action against the Daily Star, Lord Archer was convicted of perjury and perverting the course of justice and sentenced to four years’ imprisonment. He had already been expelled from the Conservative Party in 2000.",
+              "sources": [
+                {
+                  "id": "guardian-archer-2001"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lords-retention-and-retirement",
+      "title": "Retention of Lords seat, responses and 2024 retirement",
+      "intro": "Why a prison sentence did not remove his peerage, his legal defence, and his voluntary retirement in July 2024.",
+      "entries": [
+        {
+          "id": "archer-seat-retention",
+          "title": "Why conviction did not end his Lords membership",
+          "kind": "Constitutional law",
+          "date": "2014-05-14",
+          "paragraphs": [
+            {
+              "text": "As the Guardian reported immediately after his sentencing in July 2001, while MPs sentenced to more than a year in prison were automatically disqualified from the House of Commons, an Act of Parliament was required to revoke a peerage. Labour MP Andrew Mackinlay tabled a Commons motion calling for legislation to disqualify peers imprisoned for serious criminal offences.",
+              "sources": [
+                {
+                  "id": "guardian-archer-2001"
+                }
+              ]
+            },
+            {
+              "text": "Parliament later enacted section 3 of the House of Lords Reform Act 2014, which removes peers sentenced to more than one year’s imprisonment. However, that provision applied only prospectively from May 2014 and did not retroactively remove peers convicted before its enactment. Lord Archer therefore remained a non-affiliated member of the House of Lords for more than two decades after his conviction.",
+              "sources": [
+                {
+                  "id": "lords-reform-act-2014"
+                },
+                {
+                  "id": "parliament-archer"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "archer-retirement-2024",
+          "title": "Voluntary retirement (4 July 2024) and limits",
+          "kind": "Hansard announcement",
+          "date": "2024-07-04",
+          "paragraphs": [
+            {
+              "text": "On 10 July 2024 the Lord Speaker announced in the House of Lords that Lord Archer of Weston-Super-Mare had retired from the House pursuant to section 1 of the House of Lords Reform Act 2014, with effect from 4 July 2024. As with other retired life peers, retirement ends membership of the House without removing the life peerage title.",
+              "sources": [
+                {
+                  "id": "hansard-2024-07-10"
+                },
+                {
+                  "id": "parliament-archer"
+                }
+              ]
+            },
+            {
+              "text": "Responses and limits: Lord Archer denied the charges at trial and appealed his conviction unsuccessfully; after his release on parole he did not return to the Conservative benches and ultimately retired voluntarily in July 2024. Parliament’s modern Contribution Summary API shows zero recent contributions and does not cover all historical 1990s chamber debates.",
+              "sources": [
+                {
+                  "id": "parliament-archer"
+                },
+                {
+                  "id": "guardian-archer-2001"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "parliament-archer",
+      "title": "Lord Archer of Weston-Super-Mare — Parliamentary career and status (Member ID 1612)",
+      "publisher": "UK Parliament",
+      "type": "official",
+      "url": "https://members.parliament.uk/member/1612/career",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hansard-2024-07-10",
+      "title": "Retirements of Members and Cessation of Membership — House of Lords Hansard, Vol. 839",
+      "publisher": "UK Parliament (Hansard)",
+      "type": "official",
+      "date": "2024-07-10",
+      "url": "https://hansard.parliament.uk/Lords/2024-07-10/debates/90FAD71D-F0C5-43AF-9CE2-A65F2485B3BF/RetirementsOfMembersAndCessationOfMembership",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "lords-reform-act-2014",
+      "title": "House of Lords Reform Act 2014, Section 3 (Conviction of serious offence)",
+      "publisher": "legislation.gov.uk",
+      "type": "statute",
+      "date": "2014-05-14",
+      "url": "https://www.legislation.gov.uk/ukpga/2014/24/section/3",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "guardian-archer-2001",
+      "title": "Disgraced Archer may lose peerage",
+      "publisher": "The Guardian",
+      "type": "reporting",
+      "date": "2001-07-20",
+      "url": "https://www.theguardian.com/uk/2001/jul/20/archer.politics2",
+      "checked": "2026-12-17"
+    }
+  ]
+}
