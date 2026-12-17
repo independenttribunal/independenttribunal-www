@@ -11,7 +11,7 @@ const json = async (p) => JSON.parse(await read(p));
 test("forensics validates all quoted excerpts against their physical PDF pages", async () => {
   const r = await loadForensics(fileURLToPath(new URL("data", root)));
   assert.equal(r.changes.length, 9);
-  assert.deepEqual(r.versions.map((v) => v.pages), [10,11]);
+  assert.deepEqual(r.versions.map((v) => v.pages), [10,11,12]);
   assert.equal(r.changes.find((c) => c.id === "c08").kind, "timing language");
   assert.match(r.unchanged_passages.find((p) => p.id === "continuous-onboarding").text, /at any time/);
   assert.match(r.unchanged_passages.find((p) => p.id === "notification").text, /notified via email/);
@@ -33,14 +33,14 @@ test("forensic page shows supporting evidence and both archive links before the 
   const html = await read("public/forensics/sovereign-ai/index.html");
   assert.match(html, /<h1>Sovereign AI<\/h1>/);
   assert.ok(html.indexOf("supporting evidence") < html.indexOf('<h1>'));
-  for (const url of [r.links.foi, r.links.letter, ...r.versions.flatMap((v) => [v.url, v.archive_url])]) {
+  for (const url of [r.links.foi, r.links.letter, ...r.versions.flatMap((v) => [v.url, v.archive_url]).filter(Boolean)]) {
     assert.ok(html.includes(`href="${url}" target="_blank" rel="noopener noreferrer"`), url);
     assert.ok(html.indexOf(`href="${url}"`) < html.indexOf('id="comparison"'));
   }
   const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]);
   assert.equal(new Set(ids).size, ids.length);
   for (const m of html.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.includes(m[1]), m[1]);
-  assert.equal((html.match(/class="forensic-change"/g) ?? []).length, 9);
+  assert.equal((html.match(/class="forensic-change"/g) ?? []).length, r.changes.length + r.december.changes.length);
 });
 
 test("public forensics is limited to source metadata and highlighted differences", async () => {
@@ -50,7 +50,7 @@ test("public forensics is limited to source metadata and highlighted differences
   for (const id of ["retained-wording", "notification", "foi-context", "follow-up", "method"]) assert.ok(!html.includes('id="'+id+'"'));
   assert.match(html, /metadata, not publication dates/);
   assert.match(html, /PDF author metadata \(masked\)/);
-  assert.deepEqual(r.versions.map(v=>v.author_masked), ["R********", "j********"]);
+  assert.deepEqual(r.versions.map(v=>v.author_masked), ["R********", "j********", "j********"]);
   for (const v of r.versions) assert.ok(html.includes("<td>"+v.author_masked+"</td>"));
   assert.match(html, /<mark>/);
   assert.match(html, /darker = exact words changed/);
@@ -120,6 +120,22 @@ test("forensics is discoverable from navigation, homepage data, sitemap and AI e
   assert.equal(tile.kind, "forensics");
   for (const file of ["public/forensics/index.html", "public/sitemap.xml", "public/llms.txt", "public/llms-full.txt"]) assert.ok((await read(file)).includes(forensicPath), file);
   const dataset = (await json("public/data/index.json")).datasets.find((d) => d.id === "sovereign-ai-forensics");
-  assert.equal(dataset.count, 9);
+  assert.equal(dataset.count, 19);
   assert.equal(dataset.page, `https://independenttribunal.org${forensicPath}`);
+});
+
+test("successive comparisons preserve old anchors and link December excerpts to the correct files", async () => {
+  const html = await read("public/forensics/sovereign-ai/index.html");
+  const r = await json("public/data/forensics/sovereign-ai.json");
+  assert.match(html, /Update 1 <span>Original → September/);
+  assert.match(html, /Update 2 <span>September → December/);
+  assert.match(html, /id="comparison"/);
+  assert.match(html, /Funding discrepancy · not a change between the PDFs/);
+  assert.match(html, /first publication date was not verified/);
+  for (const c of r.december.changes) {
+    const article = html.split('id="'+c.id+'"')[1].split("</article>")[0];
+    assert.ok(article.includes("guidance-v2.pdf#page="+c.pages[0]));
+    assert.ok(article.includes("guidance-v3.pdf#page="+c.pages[1]));
+    assert.ok(!article.includes("guidance-v1.pdf"));
+  }
 });
