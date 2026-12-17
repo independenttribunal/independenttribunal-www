@@ -1,0 +1,224 @@
+{
+  "id": "conrad-black",
+  "title": "Conrad Black (Lord Black of Crossharbour)",
+  "subtitle": "2007 US fraud and obstruction convictions, 2019 presidential pardon, and cessation of Lords membership in July 2024",
+  "disclaimer": "This page draws only on publicly available sources and media reporting.",
+  "summary": "Former newspaper proprietor Conrad Black was created Lord Black of Crossharbour on 30 October 2001. In 2007 he was convicted in a US federal court of fraud and obstruction of justice and initially sentenced to 78 months in prison; after the US Supreme Court narrowed the statute and several counts were overturned, his sentence was reduced and he served nearly three and a half years in a Florida prison before release and deportation to Canada. Because the House of Lords Reform Act 2014 did not apply retroactively to earlier convictions, he retained his Lords membership until 9 July 2024, when he ceased to be a member by virtue of non-attendance under section 2 of that Act. In May 2019 US President Donald Trump granted him a full pardon; Lord Black has consistently maintained his innocence.",
+  "summary_links": [
+    {
+      "text": "House of Lords",
+      "url": "/house-of-lords/"
+    }
+  ],
+  "scope": "Public-record biography of Conrad Moffat Black, Lord Black of Crossharbour: his 2001 peerage, his 2007 US convictions and appeal, his 2019 US presidential pardon, why he retained his Lords seat under UK statute until July 2024, his cessation of membership for non-attendance, and his own statements.",
+  "status_note": "Reviewed 17 December 2026 against the UK Parliament Members API, House of Lords Hansard (10 July 2024), the House of Lords Reform Act 2014, CBC News and AP News (May 2019). Parliament’s modern Contribution Summary API shows zero recent contributions and does not index all historical debates from the early 2000s.",
+  "jurisdiction": "United Kingdom · United States · Canada",
+  "checked": "2026-12-17",
+  "tags": [
+    "house-of-lords",
+    "peerage",
+    "convictions",
+    "non-attendance"
+  ],
+  "related": [
+    {
+      "id": "jeffrey-archer",
+      "title": "Jeffrey Archer (Lord Archer of Weston-Super-Mare)"
+    },
+    {
+      "id": "evgeny-lebedev-peerage-and-media-ownership",
+      "title": "Evgeny Lebedev, the peerage and the free press"
+    },
+    {
+      "id": "house-of-lords-appointments-commission",
+      "title": "The House of Lords Appointments Commission"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "Peerage created",
+      "value": "30 October 2001",
+      "detail": "Lord Black of Crossharbour (Life peer)",
+      "target": "peerage-and-conviction"
+    },
+    {
+      "label": "US conviction",
+      "value": "2007",
+      "detail": "Fraud & obstruction; served ~3.5 years after appeal",
+      "target": "peerage-and-conviction"
+    },
+    {
+      "label": "US pardon",
+      "value": "15 May 2019",
+      "detail": "Full presidential pardon from Donald Trump",
+      "target": "pardon-and-defences"
+    },
+    {
+      "label": "Lords status",
+      "value": "Membership ceased",
+      "detail": "9 July 2024 (Non-attendance, s. 2 Lords Reform Act 2014)",
+      "target": "lords-membership-2024"
+    }
+  ],
+  "sections": [
+    {
+      "id": "peerage-and-conviction",
+      "title": "Peerage and 2007 US federal convictions",
+      "intro": "2001 creation as a life peer, the Hollinger International fraud trial, and subsequent US Supreme Court appeal.",
+      "entries": [
+        {
+          "id": "black-peerage-and-trial",
+          "title": "2001 life peerage and 2007 Chicago convictions",
+          "kind": "Court and parliamentary record",
+          "date": "2007-07-13",
+          "paragraphs": [
+            {
+              "text": "Conrad Black, the former chairman of Hollinger International (which published the Daily Telegraph and Chicago Sun-Times), entered the House of Lords as The Lord Black of Crossharbour on 30 October 2001, having renounced his Canadian citizenship to accept the British peerage.",
+              "sources": [
+                {
+                  "id": "parliament-black"
+                }
+              ]
+            },
+            {
+              "text": "In 2007 a US federal jury in Chicago convicted him of fraud and obstruction of justice, and he was initially sentenced to 78 months in federal prison. After the US Supreme Court struck down part of the honest-services fraud theory underlying several of his initial counts, his sentence was reduced and he served nearly three and a half years in a Florida prison before being released and deported to Canada.",
+              "sources": [
+                {
+                  "id": "cbc-pardon-2019"
+                },
+                {
+                  "id": "ap-pardon-2019"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pardon-and-defences",
+      "title": "2019 presidential pardon and Lord Black’s defence",
+      "intro": "Donald Trump’s May 2019 pardon and Conrad Black’s consistent denial of wrongdoing.",
+      "entries": [
+        {
+          "id": "black-trump-pardon",
+          "title": "Full presidential pardon (15 May 2019)",
+          "kind": "Executive pardon and response",
+          "date": "2019-05-15",
+          "paragraphs": [
+            {
+              "text": "On 15 May 2019 US President Donald Trump granted Conrad Black a full presidential pardon. A White House statement praised his “tremendous contributions to business, as well as to political and historical thought” and noted character endorsements from figures including Henry Kissinger, Elton John, Rush Limbaugh and William F. Buckley Jr. AP News noted that Mr Black had praised Mr Trump in columns and authored a supportive political biography.",
+              "sources": [
+                {
+                  "id": "cbc-pardon-2019"
+                },
+                {
+                  "id": "ap-pardon-2019"
+                }
+              ]
+            },
+            {
+              "text": "Following the pardon, Mr Black reiterated his long-standing denial of the original charges, calling his legal ordeal “nonsense” and stating: “there was never a word of truth to any of it. And now it is over.”",
+              "sources": [
+                {
+                  "id": "cbc-pardon-2019"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lords-membership-2024",
+      "title": "Statutory retention of seat and cessation in July 2024",
+      "intro": "Why his 2007 conviction did not automatically remove him, and how his membership ended under the 2014 Act.",
+      "entries": [
+        {
+          "id": "black-cessation-2024",
+          "title": "Cessation of membership for non-attendance (9 July 2024)",
+          "kind": "Hansard announcement",
+          "date": "2024-07-09",
+          "paragraphs": [
+            {
+              "text": "Section 3 of the House of Lords Reform Act 2014 disqualifies any peer sentenced to imprisonment for more than one year, but that provision took effect in May 2014 and did not apply retroactively to convictions predating the Act. Lord Black therefore remained a non-affiliated member of the House of Lords (spending extended periods on leave of absence) after his conviction and release.",
+              "sources": [
+                {
+                  "id": "lords-reform-act-2014"
+                },
+                {
+                  "id": "parliament-black"
+                }
+              ]
+            },
+            {
+              "text": "On 10 July 2024 the Lord Speaker (Lord McFall of Alcluith) announced in the chamber that Lord Black of Crossharbour had ceased to be a Member of the House on 9 July 2024 pursuant to section 2 of the House of Lords Reform Act 2014, by virtue of non-attendance throughout the previous parliamentary session. Under UK peerage law, ceasing to be a sitting member of the House does not strip a life peer of their title.",
+              "sources": [
+                {
+                  "id": "hansard-2024-07-10"
+                },
+                {
+                  "id": "parliament-black"
+                }
+              ]
+            },
+            {
+              "text": "Limits: Parliament’s modern Contribution Summary API shows zero recent contributions for Lord Black; it does not provide a complete archive of all early-2000s chamber interventions prior to his conviction.",
+              "sources": [
+                {
+                  "id": "parliament-black"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "parliament-black",
+      "title": "Lord Black of Crossharbour — Parliamentary career and status (Member ID 2182)",
+      "publisher": "UK Parliament",
+      "type": "official",
+      "url": "https://members.parliament.uk/member/2182/career",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "hansard-2024-07-10",
+      "title": "Retirements of Members and Cessation of Membership — House of Lords Hansard, Vol. 839",
+      "publisher": "UK Parliament (Hansard)",
+      "type": "official",
+      "date": "2024-07-10",
+      "url": "https://hansard.parliament.uk/Lords/2024-07-10/debates/90FAD71D-F0C5-43AF-9CE2-A65F2485B3BF/RetirementsOfMembersAndCessationOfMembership",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "lords-reform-act-2014",
+      "title": "House of Lords Reform Act 2014, Section 3 (Conviction of serious offence)",
+      "publisher": "legislation.gov.uk",
+      "type": "statute",
+      "date": "2014-05-14",
+      "url": "https://www.legislation.gov.uk/ukpga/2014/24/section/3",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "cbc-pardon-2019",
+      "title": "Trump grants full pardon to former media baron Conrad Black",
+      "publisher": "CBC News",
+      "type": "reporting",
+      "date": "2019-05-15",
+      "url": "https://www.cbc.ca/news/world/conrad-black-pardon-trump-1.5137985",
+      "checked": "2026-12-17"
+    },
+    {
+      "id": "ap-pardon-2019",
+      "title": "‘I won’t forget’: Trump pardons supportive ex-media mogul",
+      "publisher": "Associated Press",
+      "type": "reporting",
+      "date": "2019-05-16",
+      "url": "https://apnews.com/celebrity-united-states-government-92e3b4467045474c834beedd131b473b",
+      "checked": "2026-12-17"
+    }
+  ]
+}

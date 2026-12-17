@@ -1,0 +1,110 @@
+{
+  "id": "house-of-lords",
+  "path": "/house-of-lords/",
+  "title": "House of Lords",
+  "lede": "Appointments, vetting, political donations, attendance records and individual peer biographies.",
+  "intro": "Public-record research on the UK House of Lords: how peerages are vetted and awarded, how the statutory rules on attendance and criminal convictions operate, and sourced biographies of individual life peers. This page draws only on publicly available sources and media reporting. Every chapter below links to an individually sourced page carrying its own primary records, responses and limits.",
+  "checked": "2026-12-17",
+  "parts": [
+    {
+      "id": "institutions",
+      "title": "Institutions, vetting and patronage law",
+      "text": "How the House of Lords Appointments Commission vets nominations and how criminal law governs honours and political donations."
+    },
+    {
+      "id": "peers",
+      "title": "Individual peer biographies",
+      "text": "Sourced public-record biographies of sitting, on-leave and former life peers, covering appointments, parliamentary records, controversies, responses and current status."
+    }
+  ],
+  "chapters": [
+    {
+      "part": "institutions",
+      "title": "The House of Lords Appointments Commission",
+      "href": "/research/house-of-lords-appointments-commission/",
+      "summary": "How HOLAC vets political and crossbench nominees for propriety, why its advice is non-binding on the Prime Minister, and how the system works in practice."
+    },
+    {
+      "part": "institutions",
+      "title": "Cash for Honours, 2006–07: the inquiry, the law and why lying to police is not perjury",
+      "href": "/research/cash-for-honours-inquiry/",
+      "summary": "The 2006–07 police investigation into loans and peerage nominations, the Honours (Prevention of Abuses) Act 1925, and why no charges were brought."
+    },
+    {
+      "part": "peers",
+      "title": "Peter Cruddas: the peerage HOLAC would not support",
+      "href": "/research/peter-cruddas/",
+      "summary": "The December 2020 peerage nomination where Boris Johnson publicly set aside HOLAC’s advice for the first time, alongside the Sunday Times libel judgments and donations record."
+    },
+    {
+      "part": "peers",
+      "title": "Evgeny Lebedev, the peerage and the free press",
+      "href": "/research/evgeny-lebedev-peerage-and-media-ownership/",
+      "summary": "The 2020 crossbench peerage of media proprietor Evgeny Lebedev, vetting questions, security reporting and his House of Lords record."
+    },
+    {
+      "part": "peers",
+      "title": "Tom Watson (Lord Watson of Wyre Forest)",
+      "href": "/research/tom-watson/",
+      "summary": "The former Labour deputy leader’s parliamentary leave of absence arrangements and his corporate advocacy as a Palantir UK senior vice-president."
+    },
+    {
+      "part": "peers",
+      "title": "Michelle Mone (Baroness Mone)",
+      "href": "/research/michelle-mone/",
+      "summary": "2015 life peer on leave of absence since December 2022; PPE Medpro’s VIP-lane contracts, the October 2025 £122m High Court judgment and the June 2026 liquidators’ recovery claim."
+    },
+    {
+      "part": "peers",
+      "title": "Ian Botham (Lord Botham)",
+      "href": "/research/ian-botham/",
+      "summary": "2020 crossbench peer and former UK Trade Envoy to Australia; 1.12% Lords attendance over 2022–2025 (seven of 625 sittings) and two recorded chamber contributions."
+    },
+    {
+      "part": "peers",
+      "title": "Charlotte Owen (Baroness Owen of Alderley Edge)",
+      "href": "/research/charlotte-owen/",
+      "summary": "Nominated aged 29 in Boris Johnson’s 2023 resignation honours and introduced aged 30 as the youngest life peer in UK history; criticism of the nomination and her active chamber record."
+    },
+    {
+      "part": "peers",
+      "title": "Jo Johnson (Lord Johnson of Marylebone)",
+      "href": "/research/jo-johnson/",
+      "summary": "Former MP and Universities Minister nominated for a life peerage in July 2020 by his brother, Prime Minister Boris Johnson; nepotism criticism, defences and active Lords record."
+    },
+    {
+      "part": "peers",
+      "title": "Michael Spencer (Lord Spencer of Alresford)",
+      "href": "/research/michael-spencer/",
+      "summary": "Former Conservative Party treasurer and major donor; 2013 ICAP Europe Libor fine, reported 2016 HOLAC veto, 2020 peerage and one recorded chamber debate."
+    },
+    {
+      "part": "peers",
+      "title": "Anthony Bamford (Lord Bamford)",
+      "href": "/research/anthony-bamford/",
+      "summary": "JCB executive chairman and major Conservative donor; five recorded chamber debates between 2014 and 2021, reporting on an HMRC civil tax inquiry, and retirement on 1 March 2024."
+    },
+    {
+      "part": "peers",
+      "title": "Conrad Black (Lord Black of Crossharbour)",
+      "href": "/research/conrad-black/",
+      "summary": "2001 life peer convicted of fraud and obstruction in the US in 2007 and pardoned by Donald Trump in 2019; ceased to be a Lords member on 9 July 2024 for non-attendance."
+    },
+    {
+      "part": "peers",
+      "title": "Jeffrey Archer (Lord Archer of Weston-Super-Mare)",
+      "href": "/research/jeffrey-archer/",
+      "summary": "1992 life peer convicted of perjury and perverting the course of justice in 2001; retained his non-affiliated seat until retiring voluntarily on 4 July 2024."
+    }
+  ],
+  "related": [
+    {
+      "label": "Frameworks of truth",
+      "href": "/research/frameworks-of-truth/"
+    },
+    {
+      "label": "Hansard and the disputed record",
+      "href": "/research/hansard-record/"
+    }
+  ]
+}
