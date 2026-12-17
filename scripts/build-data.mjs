@@ -365,7 +365,7 @@ await put("data/index.json", {
   source_repo: site.source_repo,
   how_to_cite: "Cite the primary source each entry links to (sources[].url), and this site as the compiler.",
   datasets: [
-    { id: "sovereign-ai-forensics", url: abs("/data/forensics/sovereign-ai.json"), page: abs(forensicPath), count: forensics.changes.length, description: "Nine grouped wording edits between two guidance PDFs, byte-verified sources and archive copies, limits and draft FOI questions. Not findings of wrongdoing." },
+    { id: "sovereign-ai-forensics", url: abs("/data/forensics/sovereign-ai.json"), page: abs(forensicPath), count: forensics.changes.length + forensics.december.changes.length, description: "Two successive comparisons across three procurement guidance PDFs, with source excerpts, metadata and file hashes." },
     { id: "palestine-action", url: abs("/data/collections/palestine-action.json"), page: abs(palestineActionTile.href), count: palestineAction.cases.length, description: "One chronological collection of case and campaign records, integrated source accounts, targeted corrections and explicit data-quality limitations. Includes actions before 7 October 2023. Not a verified list of convictions." },
     { id: "commentary", url: abs("/data/commentary.json"), page: abs("/research/"), count: commentary.length, description: "Labelled commentary, with anecdote provenance, dated figures, primary sources and explicit unknowns." },
     { id: "profiles", url: abs("/data/profiles.json"), page: abs("/research/"), count: profiles.length, description: "Selected public-record profiles and legal studies, with paragraph-level sources and explicit coverage limits; not a judges database." },
@@ -729,7 +729,7 @@ Read any \`updates\` before the historical \`body_html\` or \`body_text\`: these
 
 ## Data
 
-- [Sovereign AI document comparison](${abs("/data/forensics/sovereign-ai.json")}): supporting evidence with two PDF versions, nine grouped text edits, file metadata, hashes and source/archive links.
+- [Sovereign AI document comparison](${abs("/data/forensics/sovereign-ai.json")}): supporting evidence across three PDF versions, with two successive comparisons, file metadata, hashes and source/archive links.
 - [Commentary](${abs("/data/commentary.json")}): ${commentary.length === 1 ? "1 essay" : `${commentary.length} essays`} and research notes. Preserve satire labels, anecdote provenance, dated scopes and null (unknown) values; these are not findings of wrongdoing or medical assessments.
 - [Data index](${abs("/data/index.json")}): every dataset, with counts and coverage
 - [Public-record profiles](${abs("/data/profiles.json")}): ${profiles.length} selected profiles with paragraph-level sources resolved inline
@@ -751,7 +751,7 @@ ${tribunalsOut.map((t) => `- [${t.name}](${t.url}): ${plain(t.summary)}`).join("
 ## Pages
 
 - [forensics](${abs("/forensics/")}): document comparisons and reproducible evidence trails
-- [Sovereign AI](${abs(forensicPath)}): supporting evidence — document differences and metadata; reviewed ${forensics.checked}
+- [Sovereign AI](${abs(forensicPath)}): supporting evidence — document differences and metadata; reviewed ${forensics.december.checked}
 ${commentaryOut.map((p) => `- [${p.title}](${p.url}): ${p.genre}; ${p.summary}`).join("\n")}
 - [Research library](${abs("/research/")}): Independent Tribunal’s research dossiers and public-record profiles
 - [People & public records](${abs("/people/")}): Individual profiles, proceedings, responses and source checks

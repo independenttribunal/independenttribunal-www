@@ -2,7 +2,7 @@
   "id": "sovereign-ai",
   "title": "Sovereign AI",
   "subtitle": "what changed in the procurement guidance?",
-  "summary": "Supporting evidence: nine wording changes between two versions of the Sovereign AI procurement guidance, with source files, metadata and archives.",
+  "summary": "Compare three preserved versions of the Sovereign AI procurement guidance, with highlighted changes, source files and verification records.",
   "checked": "2026-10-19",
   "scope": "Supporting evidence for a Freedom of Information request and a proposed follow-up. This page compares two published guidance files; it does not establish a breach of law, deliberate concealment or a failure to notify suppliers. The follow-up questions below are a draft, not a submitted request.",
   "provenance": "Based on two supplied PDFs and a draft comparison prepared on 18 October 2026. Text was independently extracted with Poppler, compared and checked against the PDFs. The original files have not been altered.",
@@ -14,7 +14,8 @@
   },
   "versions": [
     {"id":"v1","author_masked":"R********","file":"guidance-v1.pdf","text_file":"guidance-v1.txt","pages":10,"bytes":419608,"created":"2026-08-28T17:14:25+01:00","sha256":"d06481138bc8c040008bf15925fc0defbf68bb3a127ceaee4235de20fec57cab","url":"https://cdn.prod.website-files.com/699b76e1c0f6def91adc6c77/6a91bbc9a127f0cbf855eab5_Competition%20Guidance%20SovAI%20Procurement%20.pdf","archive_url":"https://web.archive.org/web/20260908235326/https://cdn.prod.website-files.com/699b76e1c0f6def91adc6c77/6a91bbc9a127f0cbf855eab5_Competition%20Guidance%20SovAI%20Procurement%20.pdf","archive_timestamp":"2026-09-08T23:53:26Z","verification":"Local PDF, live URL download and supplied Wayback snapshot payload have identical SHA-256 hashes; checked 2026-10-19."},
-    {"id":"v2","author_masked":"j********","file":"guidance-v2.pdf","text_file":"guidance-v2.txt","pages":11,"bytes":317337,"created":"2026-09-20T20:01:17+01:00","sha256":"3085f011a7ca6aa37627798e9cb68381e705abc8751d68f0d22b14461ce33442","url":"https://cdn.prod.website-files.com/699b76e1c0f6def91adc6c77/6a91bbc9a127f0cbf855eab5_88997fa64b36e2a85d673c6ccfb5c1eb_Competition%20Guidance%20SovAI%20Procurement%20.pdf","archive_url":"https://web.archive.org/web/20261012125328/https://cdn.prod.website-files.com/699b76e1c0f6def91adc6c77/6a91bbc9a127f0cbf855eab5_88997fa64b36e2a85d673c6ccfb5c1eb_Competition%20Guidance%20SovAI%20Procurement%20.pdf","archive_timestamp":"2026-10-12T12:53:28Z","verification":"Local PDF, live URL download and supplied Wayback snapshot payload have identical SHA-256 hashes; checked 2026-10-19."}
+    {"id":"v2","author_masked":"j********","file":"guidance-v2.pdf","text_file":"guidance-v2.txt","pages":11,"bytes":317337,"created":"2026-09-20T20:01:17+01:00","sha256":"3085f011a7ca6aa37627798e9cb68381e705abc8751d68f0d22b14461ce33442","url":"https://cdn.prod.website-files.com/699b76e1c0f6def91adc6c77/6a91bbc9a127f0cbf855eab5_88997fa64b36e2a85d673c6ccfb5c1eb_Competition%20Guidance%20SovAI%20Procurement%20.pdf","archive_url":"https://web.archive.org/web/20261012125328/https://cdn.prod.website-files.com/699b76e1c0f6def91adc6c77/6a91bbc9a127f0cbf855eab5_88997fa64b36e2a85d673c6ccfb5c1eb_Competition%20Guidance%20SovAI%20Procurement%20.pdf","archive_timestamp":"2026-10-12T12:53:28Z","verification":"Local PDF, live URL download and supplied Wayback snapshot payload have identical SHA-256 hashes; checked 2026-10-19."},
+    {"id":"v3","author_masked":"j********","file":"guidance-v3.pdf","text_file":"guidance-v3.txt","pages":12,"bytes":365293,"created":"2026-12-04T17:10:31Z","label_date":"4 December 2026","sha256":"70f7609632ba7d04f56e3a01e0b1dc2dd012f50c708f7d6d9ec40cd48a89255a","url":"https://cdn.prod.website-files.com/699b76e1c0f6def91adc6c77/6af75d7fd8994eb0e9a94a37_de26ae1bc393ad9e739aa892d68f7a80_Competition%20Guidance%20SovAI%20Procurement.pdf","archive_url":null,"archive_timestamp":null,"verification":"Downloaded from the link on the official programme page and hashed on 16 December 2026. First publication date and archive capture not verified."}
   ],
   "findings": [
     {"title":"full applications move to defined windows","text":"V1 allows approved suppliers to submit a Full Application at any time for the next assessment batch. V2 ties submission to Competition Dates, adds opening dates and repeats the window restriction in Stage 2. This establishes a wording change, not when the portal actually changed.","changes":["c01","c02","c06"]},
@@ -61,5 +62,148 @@
     "The PDF creation timestamps are metadata, not proof of when wording was written, approved or published. V2’s timestamp is later than its listed first opening date; that fact alone does not prove a retrospective rule change. The archive captures provide dated access points, not necessarily the earliest publication.",
     "The requester’s observation about announcements is attributed, not independently proved. Historical social posts, webpage publication logs, supplier emails, the live application portal and any private correspondence were not audited. No inference of deliberate concealment is made.",
     "AI assisted the initial comparison and this review. Agreement between models is not verification. The linked PDFs, exact excerpts, hashes and recorded-information questions allow readers to check the evidence themselves."
-  ]
+  ],
+  "december": {
+    "checked": "2026-12-16",
+    "sources": {
+      "programme": "https://www.sovereignai.gov.uk/offer-beyond-investment",
+      "announcement": "https://www.gov.uk/government/news/british-ai-to-strengthen-defence-and-cut-government-costs",
+      "budget": "https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html"
+    },
+    "changes": [
+      {
+        "id": "dec-01",
+        "title": "two-month cadence no longer stated",
+        "kind": "submission timing",
+        "pages": [
+          2,
+          2
+        ],
+        "before": "Proposals are assessed in competition batches every two months.",
+        "after": "Proposals are assessed in Competition Batches.",
+        "note": "The full-application window rule remains; the explicit cadence is gone."
+      },
+      {
+        "id": "dec-02",
+        "title": "Batch 2 opens later and closes in January",
+        "kind": "submission timing",
+        "pages": [
+          2,
+          2
+        ],
+        "before": "Opens 14 November 2026",
+        "after": "Opens 7 December 2026",
+        "note": "The deadline moved from 31 December to 22 January at 17:00 GMT. The named outcome date of 29 January became an estimate of about one month after the deadline."
+      },
+      {
+        "id": "dec-03",
+        "title": "Batch 3 dates removed",
+        "kind": "submission timing",
+        "pages": [
+          2,
+          2
+        ],
+        "before": "Opens 30 January 2027",
+        "after": "Further information on subsequent batches will be available soon.",
+        "note": "September gave a 26 February deadline and a 31 March outcome date. December gives no replacement dates; it does not say the batch is cancelled."
+      },
+      {
+        "id": "dec-04",
+        "title": "EOI advice moves from before closing to before opening",
+        "kind": "supplier onboarding",
+        "pages": [
+          4,
+          4
+        ],
+        "before": "two weeks before the any competition deadline they are intending to apply to",
+        "after": "two weeks before the upcoming Competition Batch commences",
+        "note": "Suppliers may still join the approved list at any time. The two-week lead time is advice, not a new absolute cutoff."
+      },
+      {
+        "id": "dec-05",
+        "title": "basic eligibility separated from written questions",
+        "kind": "supplier onboarding",
+        "pages": [
+          4,
+          5
+        ],
+        "before": "What we check:",
+        "after": "There are three written questions which we will assess and mark as either pass or fail.",
+        "note": "December separates the yes/no eligibility checks (p. 4) from the scored-as-pass/fail written questions (p. 5). The lead-applicant 50% minimum and subcontracting ceiling remain."
+      },
+      {
+        "id": "dec-06",
+        "title": "supplier briefings added after qualification",
+        "kind": "supplier onboarding",
+        "pages": [
+          5,
+          5
+        ],
+        "before": null,
+        "after": "If approved for the Approved Supplier List, you will be invited to attend a supplier briefing session hosted by the Sovereign AI Fund.",
+        "note": "The briefings cover how to prepare for future competitions."
+      },
+      {
+        "id": "dec-07",
+        "title": "AI-assisted checks disclosed; decisions stay human",
+        "kind": "assessment",
+        "pages": [
+          5,
+          6
+        ],
+        "before": null,
+        "after": "We may use AI-assisted tools to support parts of our assessment",
+        "note": "The PDF says the tools flag points to consider; they do not score, recommend or decide (p. 6)."
+      },
+      {
+        "id": "dec-08",
+        "title": "written assessment roles reassigned",
+        "kind": "assessment",
+        "pages": [
+          6,
+          6
+        ],
+        "before": "The Sovereign AI Fund, alongside the relevant government challenge-owner will assess the following:",
+        "after": "The Sovereign AI Fund will assess the following:",
+        "note": "Challenge Departments assess written impact, technical approach and delivery; the Fund assesses value for money. The written threshold remains 4/5 on each criterion."
+      },
+      {
+        "id": "dec-09",
+        "title": "20-minute impact pitch added",
+        "kind": "assessment",
+        "pages": [
+          6,
+          7
+        ],
+        "before": null,
+        "after": "will be invited to a 20-minute pitch.",
+        "note": "Each written criterion must score at least 4/5 to reach the virtual pitch."
+      },
+      {
+        "id": "dec-10",
+        "title": "pitch score now gates the final decision",
+        "kind": "assessment",
+        "pages": [
+          6,
+          7
+        ],
+        "before": "Proposals that meet the Stage 2 assessment thresholds will move to the final decision stage.",
+        "after": "Proposals scoring 4 or above on Impact (pitch) will progress to the final decision stage.",
+        "note": "The Investment Committee still scores strategic fit and social value and makes final award decisions, subject to further approvals (v3 p. 8)."
+      }
+    ],
+    "notification": {
+      "pages": [10, 11],
+      "excerpt": "will be notified via email",
+      "note": "Both PDFs say changes will be posted and approved suppliers notified by email. The wording does not establish that a notification was sent."
+    },
+    "funding": {
+      "pages": [
+        1,
+        1
+      ],
+      "excerpt": "Up to £100 million is allocated across the lifetime of the",
+      "note": "Both PDFs state up to £100 million across the scheme’s lifetime. The official programme page and 2 December announcement give £180 million; the Budget adds £80 million. The public record reviewed here does not explain why the December PDF still gives the lower figure."
+    }
+  }
 }
