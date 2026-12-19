@@ -2,23 +2,91 @@
   "id": "sean-middlebrough",
   "title": "Sean Middlebrough",
   "subtitle": "The Filton proceedings, his account, and the public record",
-  "summary": "A sourced profile of Sean “Shibby” Middlebrough. Read the later court reporting alongside his earlier account, without confusing different Filton defendants or trials.",
-  "checked": "2026-10-19",
+  "summary": "Sean “Shibby” Middlebrough on prison, bail and living in hiding. Three interviews, the reported Filton verdict and what we mean by supporting him.",
+  "checked": "2026-12-19",
   "jurisdiction": "England and Wales",
-  "tags": ["uk", "palestine-action", "filton", "protest", "courts", "research"],
+  "tags": [
+    "uk",
+    "palestine-action",
+    "filton",
+    "protest",
+    "courts",
+    "research"
+  ],
   "scope": "This page separates reported court outcomes, prosecution allegations and Middlebrough’s own statements. It is a selected public-record profile, not a complete criminal record or an entry in a judges database.",
   "status_note": "Latest outcome located in this review: the BBC’s report of 14 September 2026. The older November 2025 account is not a current case-status update. No later sentence, appeal outcome or custody status is established here.",
-  "related": [{"id": "terrorist-connection-add-on", "title": "Terrorist connection add-on"}],
+  "related": [
+    {
+      "id": "terrorist-connection-add-on",
+      "title": "Terrorist connection add-on"
+    }
+  ],
   "research_links": [
-    {"id": "palestine-action", "title": "Palestine Action research collection"},
-    {"id": "filton6", "title": "Filton6 and the wider proceedings"},
-    {"id": "terrorist-connection", "title": "Section 69 in Parliament: the 2021 Hansard record"},
-    {"id": "hunger-strikes", "title": "The hunger strikes"}
+    {
+      "id": "palestine-action",
+      "title": "Palestine Action research collection"
+    },
+    {
+      "id": "filton6",
+      "title": "Filton6 and the wider proceedings"
+    },
+    {
+      "id": "terrorist-connection",
+      "title": "Section 69 in Parliament: the 2021 Hansard record"
+    },
+    {
+      "id": "hunger-strikes",
+      "title": "The hunger strikes"
+    }
   ],
   "highlights": [
-    {"label": "Later court reporting", "value": "Conviction reported", "detail": "BBC · 14 September 2026", "target": "reported-outcome"},
-    {"label": "His earlier account", "value": "November 2025", "detail": "Electronic Intifada · attributed statement", "target": "his-account"},
-    {"label": "Wider Filton coverage", "value": "Real Media", "detail": "Third trial · different defendants", "target": "filton-reporting"}
+    {
+      "label": "Later court reporting",
+      "value": "Conviction reported",
+      "detail": "BBC · 14 September 2026",
+      "target": "reported-outcome"
+    },
+    {
+      "label": "In his own words",
+      "value": "Three interviews",
+      "detail": "November 2025 to February 2026",
+      "target": "interviews"
+    },
+    {
+      "label": "Wider Filton coverage",
+      "value": "Real Media",
+      "detail": "Third trial · different defendants",
+      "target": "filton-reporting"
+    }
+  ],
+  "artworks": [
+    {
+      "src": "/images/sean-perception.webp",
+      "width": 1024,
+      "height": 1024,
+      "after_entry": "solidarity",
+      "alt": "Lightning divides two crowds holding signs that read Hero and Traitor.",
+      "caption": "Two judgements of the same person. Editorial artwork.",
+      "transcript": "HERO. TRAITOR. Perception is reality."
+    },
+    {
+      "src": "/images/sean-smcf.webp",
+      "width": 1254,
+      "height": 1254,
+      "after_section": "what-we-mean",
+      "alt": "Neon owl above the scales of justice and the initials SMCF.",
+      "caption": "Editorial artwork. The poster spells the surname “Middleborough”. Sean uses “Middlebrough”. The foundation name is part of the artwork. This page makes no claim of charitable registration and solicits no donations.",
+      "transcript": "SMCF. Sean Middleborough Charity Foundation. Because compliance with evil genocidal state is complicity in genocide. Supporting those affected by institutional gaslighting of the UK state. SM."
+    },
+    {
+      "src": "/images/frozen-chicken-prohibition.webp",
+      "width": 1122,
+      "height": 1402,
+      "after_entry": "chicken",
+      "alt": "A packet of frozen chicken beside a Hamas proscription file and scales of justice.",
+      "caption": "Department of Public Information and Inadequate Satire · Two different legal and moral questions, one logical distinction.",
+      "transcript": "Department of Public Information and Inadequate Satire. Information · Awareness · Satire. Opposition to prohibition is not endorsement of the prohibited. Frozen chicken. No sex. 29 September 2026: sexual touching of a living or dead animal is criminalised. Crime and Policing Act 2026, s. 114 · England and Wales. Questioning a prohibition ≠ endorsing the practice. Hamas proscription. Resistance in the name. Crossed swords in the logo. “I wasn’t expecting a chess club.” – Mars Robertson. Questioning proscription ≠ supporting Hamas. Same logical distinction. Different legal and moral questions. Defending a principle is not endorsing a practice."
+    }
   ],
   "sections": [
     {
@@ -27,16 +95,45 @@
       "intro": "The publication date and the date of a reported event are different. This is court reporting, not a judgment reproduced by Independent Tribunal.",
       "entries": [
         {
-          "id": "reported-outcome", "title": "Criminal damage · conviction reported in his absence", "kind": "BBC court reporting", "date": "2026-09-14",
+          "id": "reported-outcome",
+          "title": "Criminal damage · conviction reported in his absence",
+          "kind": "BBC court reporting",
+          "date": "2026-09-14",
           "paragraphs": [
-            {"text": "Dominic Casciani reported that an Old Bailey jury convicted Middlebrough of criminal damage in August 2026, in his absence. The prosecution alleged an organising role in the August 2024 Elbit break-in. Other counts remained unresolved; Middlebrough denied the outstanding violent-disorder allegation. A retrial was provisionally listed for June 2028.", "sources": [{"id": "bbc", "locator": "Conviction and outstanding charges"}]},
-            {"text": "The BBC reported that Judge Patrick Field KC lifted the restriction on reporting the conviction on 14 September. The delay concerned a separate prosecution over an alleged protest plan at Boris Johnson’s 2022 wedding party. That proceeding had been postponed indefinitely for legal reasons, according to the report.", "sources": [{"id": "bbc", "locator": "Reporting restriction"}]}
+            {
+              "text": "Dominic Casciani reported that an Old Bailey jury convicted Middlebrough of criminal damage in August 2026, in his absence. The prosecution alleged an organising role in the August 2024 Elbit break-in. Other counts remained unresolved; Middlebrough denied the outstanding violent-disorder allegation. A retrial was provisionally listed for June 2028.",
+              "sources": [
+                {
+                  "id": "bbc",
+                  "locator": "Conviction and outstanding charges"
+                }
+              ]
+            },
+            {
+              "text": "The BBC reported that Judge Patrick Field KC lifted the restriction on reporting the conviction on 14 September. The delay concerned a separate prosecution over an alleged protest plan at Boris Johnson’s 2022 wedding party. That proceeding had been postponed indefinitely for legal reasons, according to the report.",
+              "sources": [
+                {
+                  "id": "bbc",
+                  "locator": "Reporting restriction"
+                }
+              ]
+            }
           ]
         },
         {
-          "id": "absence-report", "title": "Temporary bail and failure to return", "kind": "Dated reporting, not a live whereabouts claim",
+          "id": "absence-report",
+          "title": "Temporary bail and failure to return",
+          "kind": "Dated reporting, not a live whereabouts claim",
           "paragraphs": [
-            {"text": "The BBC described temporary bail granted on 20 October 2025, a required return to HMP Wandsworth on 24 October, and a subsequent arrest warrant. It reported him absent as of September 2026. This page does not establish his present location.", "sources": [{"id": "bbc", "locator": "Disappearance after bail decision"}]}
+            {
+              "text": "The BBC described temporary bail granted on 20 October 2025, a required return to HMP Wandsworth on 24 October, and a subsequent arrest warrant. It reported him absent as of September 2026. This page does not establish his present location.",
+              "sources": [
+                {
+                  "id": "bbc",
+                  "locator": "Disappearance after bail decision"
+                }
+              ]
+            }
           ]
         }
       ]
@@ -47,11 +144,193 @@
       "intro": "A person’s explanation is part of the record. Publishing it with attribution does not make it a legal finding or establish a defence.",
       "entries": [
         {
-          "id": "november-statement", "title": "10 November 2025 · Electronic Intifada", "kind": "Reported personal statement", "date": "2025-11-10",
+          "id": "november-statement",
+          "title": "10 November 2025 · Electronic Intifada",
+          "kind": "Reported personal statement",
+          "date": "2025-11-10",
           "paragraphs": [
-            {"text": "Abubaker Abed’s report identifies Middlebrough as a Liverpool activist known as Shibby and publishes his explanation for not returning after temporary bail for his brother’s wedding. He rejected the terrorism label and described his position using the words “prisoner of war”. That is his political self-description, not a legal status established by this review.", "sources": [{"id": "ei", "locator": "Opening account and statement"}]},
-            {"text": "He described prolonged pre-trial detention, sharing a small cell and spending up to 23 hours a day locked inside. The article also reports earlier cases in which charges were dropped. These are attributed accounts; no prison inspection findings or underlying disposal orders have been obtained for this page.", "sources": [{"id": "ei", "locator": "Grim conditions; earlier proceedings"}]},
-            {"text": "The article predates the later conviction report. Its description of an anticipated April 2026 trial must therefore be read as a plan reported in November 2025, not today’s timetable.", "sources": [{"id": "ei", "locator": "Trial date as then reported"}]}
+            {
+              "text": "Abubaker Abed’s report identifies Middlebrough as a Liverpool activist known as Shibby and publishes his explanation for not returning after temporary bail for his brother’s wedding. He rejected the terrorism label and described his position using the words “prisoner of war”. That is his political self-description, not a legal status established by this review.",
+              "sources": [
+                {
+                  "id": "ei",
+                  "locator": "Opening account and statement"
+                }
+              ]
+            },
+            {
+              "text": "He described prolonged pre-trial detention, sharing a small cell and spending up to 23 hours a day locked inside. The article also reports earlier cases in which charges were dropped. These are attributed accounts; no prison inspection findings or underlying disposal orders have been obtained for this page.",
+              "sources": [
+                {
+                  "id": "ei",
+                  "locator": "Grim conditions; earlier proceedings"
+                }
+              ]
+            },
+            {
+              "text": "The article predates the later conviction report. Its description of an anticipated April 2026 trial must therefore be read as a plan reported in November 2025, not today’s timetable.",
+              "sources": [
+                {
+                  "id": "ei",
+                  "locator": "Trial date as then reported"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "interviews",
+      "title": "Three interviews after the wedding",
+      "intro": "What did freedom mean to someone who had left prison and could no longer live openly? Middlebrough answered that question in his own words. These interviews predate the reported verdict.",
+      "entries": [
+        {
+          "id": "interview-novara",
+          "title": "Novara Live",
+          "date": "2025-11-13",
+          "kind": "Video interview",
+          "paragraphs": [
+            {
+              "text": "Three days after The Electronic Intifada published his statement, Middlebrough appeared on Novara Live. NoJusticeMTG and Steven Methven presented the programme. The video gives viewers a chance to hear him speak for himself.",
+              "sources": [
+                {
+                  "id": "novara"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "interview-walsh",
+          "title": "Calla Walsh asked about freedom",
+          "date": "2025-12-11",
+          "kind": "Written interview",
+          "paragraphs": [
+            {
+              "text": "“I’m not free,” Middlebrough told Walsh. He described watching the sun rise and set again and seeing the moon and stars for the first time in over eleven months. He could feel the weather on his skin again. He was still living in hiding.",
+              "sources": [
+                {
+                  "id": "walsh"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "interview-frfi",
+          "title": "A podcast from prison",
+          "date": "2026-02-06",
+          "kind": "Interview",
+          "paragraphs": [
+            {
+              "text": "In an interview with Fight Racism! Fight Imperialism!, Middlebrough said he started a podcast in prison to tell listeners about everyday life for the Filton defendants on remand. He said the prison later banned it. We have not seen the prison’s decision.",
+              "sources": [
+                {
+                  "id": "frfi"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-we-mean",
+      "title": "Who do we support?",
+      "intro": "Independent Tribunal editorial position · 19 December 2026",
+      "entries": [
+        {
+          "id": "solidarity",
+          "kind": "Independent Tribunal assessment",
+          "title": "We support Sean Middlebrough",
+          "paragraphs": [
+            {
+              "text": "We support Palestine Action prisoners. That includes people who have absconded while on bail. We support the lawyers who represent them.",
+              "sources": []
+            },
+            {
+              "text": "We mean that Sean deserves humane treatment, a fair hearing and access to a lawyer. Our support for him as a person survives his decision to abscond. We are not asking anyone to breach bail.",
+              "sources": []
+            },
+            {
+              "text": "We clearly, explicitly, unambiguously and decisively do not support Palestine Action. We mean that literally.",
+              "sources": []
+            }
+          ]
+        },
+        {
+          "id": "disclaimer-paradox",
+          "title": "The disclaimer paradox",
+          "kind": "Independent Tribunal assessment",
+          "paragraphs": [
+            {
+              "text": "One reader sees a hero. Another sees a traitor. Both read the same sentence. What happens when we add four adverbs to make our meaning unmistakable and a reader takes the fourth as proof we must be joking? That is what we mean by peak moral inversion.",
+              "sources": []
+            },
+            {
+              "text": "Palestine Action is proscribed in the UK. Section 12(1) covers inviting support for a proscribed organisation, where the invitation goes beyond asking for money or other property alone. Section 12(1A) covers expressing a supportive opinion or belief while reckless as to whether it will encourage someone addressed to support the organisation.",
+              "sources": [
+                {
+                  "id": "list"
+                },
+                {
+                  "id": "section-12"
+                }
+              ]
+            },
+            {
+              "text": "Our intended meaning matters. A disclaimer cannot settle how the whole page reads, and a reader’s suspicion alone cannot establish the elements of an offence. Our speech offences research examines the gap between what someone says and what others hear.",
+              "sources": [
+                {
+                  "id": "section-12"
+                }
+              ],
+              "links": [
+                {
+                  "text": "speech offences research",
+                  "url": "/research/speech-offences/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chicken",
+          "kind": "Satirical commentary",
+          "title": "The frozen chicken paradox (not really a paradox)",
+          "paragraphs": [
+            {
+              "text": "“The frozen chicken cannot consent. It should therefore be exempt.” That’s our satirical campaign slogan. If I question whether the law should cover a frozen chicken, what have you learned about what I want to do with one?",
+              "sources": []
+            },
+            {
+              "text": "You know what I think about the law. You still have no idea what I’m making for dinner.",
+              "sources": []
+            },
+            {
+              "text": "The law in England and Wales changed on 29 September 2026. Section 114 replaced section 69 of the Sexual Offences Act 2003. It covers intentional touching of a living or dead animal where the person knows or is reckless about what they are touching and the touching meets the statutory test for being sexual. Consent plays no part in that test. The frozen chicken is our hypothetical example.",
+              "sources": [
+                {
+                  "id": "animal-law",
+                  "locator": "Section 114(2) and commencement note I2"
+                }
+              ]
+            },
+            {
+              "text": "We advocate Hamas deproscription. We do not support Hamas. The comparison concerns one inference only. Opposing a prohibition does not, by itself, tell you whether someone endorses what it prohibits.",
+              "sources": [
+                {
+                  "id": "list"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Hamas deproscription",
+                  "url": "/research/hamas-deproscription/"
+                }
+              ]
+            }
           ]
         }
       ]
@@ -62,10 +341,29 @@
       "intro": "Featured ongoing court reporting for the wider proceedings. Keep each defendant, charge and trial separate.",
       "entries": [
         {
-          "id": "third-trial", "title": "The third Filton trial", "kind": "Real Media court reporting", "date": "2026-10-18",
+          "id": "third-trial",
+          "title": "The third Filton trial",
+          "kind": "Real Media court reporting",
+          "date": "2026-10-18",
           "paragraphs": [
-            {"text": "Real Media’s page, dated 18 October 2026, provides continuing coverage from Woolwich Crown Court, credited to Betty Dempsey and note-takers. It follows five defendants before HH Judge Lees. Middlebrough is not one of the five defendants identified in that report: it is wider Filton context, not a report of his own trial.", "sources": [{"id": "real-media", "locator": "Introduction and defendants"}]},
-            {"text": "The coverage follows prosecution evidence, cross-examination, video material and challenges to digital and cell-site evidence. Read allegations and challenges as competing courtroom positions, not as conclusions reached by the jury. The version reviewed here reports ongoing proceedings rather than a final verdict.", "sources": [{"id": "real-media", "locator": "Weeks 2–3"}]}
+            {
+              "text": "Real Media’s page, dated 18 October 2026, provides continuing coverage from Woolwich Crown Court, credited to Betty Dempsey and note-takers. It follows five defendants before HH Judge Lees. Middlebrough is not one of the five defendants identified in that report: it is wider Filton context, not a report of his own trial.",
+              "sources": [
+                {
+                  "id": "real-media",
+                  "locator": "Introduction and defendants"
+                }
+              ]
+            },
+            {
+              "text": "The coverage follows prosecution evidence, cross-examination, video material and challenges to digital and cell-site evidence. Read allegations and challenges as competing courtroom positions, not as conclusions reached by the jury. The version reviewed here reports ongoing proceedings rather than a final verdict.",
+              "sources": [
+                {
+                  "id": "real-media",
+                  "locator": "Weeks 2–3"
+                }
+              ]
+            }
           ]
         }
       ]
@@ -76,24 +374,121 @@
       "intro": "Independent Tribunal research notes: preserve uncertainty instead of filling gaps with a plausible story.",
       "entries": [
         {
-          "id": "date-discrepancy", "title": "The bail chronology is not identical across sources", "kind": "Source comparison",
+          "id": "date-discrepancy",
+          "title": "The bail chronology is not identical across sources",
+          "kind": "Source comparison",
           "paragraphs": [
-            {"text": "Electronic Intifada describes a four-day release starting on 23 October; the BBC gives a 20 October bail decision and 24 October return deadline. We have not reconciled these accounts against the bail order.", "sources": [{"id": "ei", "locator": "Opening chronology"}, {"id": "bbc", "locator": "Bail chronology"}]}
+            {
+              "text": "Electronic Intifada describes a four-day release starting on 23 October; the BBC gives a 20 October bail decision and 24 October return deadline. We have not reconciled these accounts against the bail order.",
+              "sources": [
+                {
+                  "id": "ei",
+                  "locator": "Opening chronology"
+                },
+                {
+                  "id": "bbc",
+                  "locator": "Bail chronology"
+                }
+              ]
+            }
           ]
         },
         {
-          "id": "coverage-limits", "title": "Documents not obtained in this review", "kind": "Coverage limitation",
+          "id": "coverage-limits",
+          "title": "Documents not obtained in this review",
+          "kind": "Coverage limitation",
           "paragraphs": [
-            {"text": "No sealed conviction record, sentencing remarks for Middlebrough, bail order, reporting-restriction order or subsequent appeal decision was obtained. The reported result is attributed to the BBC rather than presented as our inspection of a court file. No sentence should be inferred from another defendant’s case.", "sources": []},
-            {"text": "This profile does not identify a present location, reconstruct routes of travel, or assess how he avoided custody. Its purpose is to document the proceedings and scrutinise the sources. The broader collection separately addresses proscription and terrorism-related sentencing; neither should be silently substituted for the offence reported here.", "sources": []}
+            {
+              "text": "No sealed conviction record, sentencing remarks for Middlebrough, bail order, reporting-restriction order or subsequent appeal decision was obtained. The reported result is attributed to the BBC rather than presented as our inspection of a court file. No sentence should be inferred from another defendant’s case.",
+              "sources": []
+            },
+            {
+              "text": "This profile does not identify a present location, reconstruct routes of travel, or assess how he avoided custody. Its purpose is to document the proceedings and scrutinise the sources. The broader collection separately addresses proscription and terrorism-related sentencing; neither should be silently substituted for the offence reported here.",
+              "sources": []
+            }
           ]
         }
       ]
     }
   ],
   "sources": [
-    {"id": "bbc", "title": "Key convicted Palestine Action member on the run", "publisher": "BBC News · Dominic Casciani", "type": "Court reporting", "date": "2026-09-14", "checked": "2026-10-19", "url": "https://www.bbc.co.uk/news/articles/cxly50gm0npmo"},
-    {"id": "ei", "title": "Exclusive: Absconded activist refuses to be “prisoner of war”", "publisher": "The Electronic Intifada · Abubaker Abed", "type": "Reporting and attributed personal statement", "date": "2025-11-10", "checked": "2026-10-19", "url": "https://electronicintifada.net/content/exclusive-absconded-activist-refuses-be-prisoner-war/51056"},
-    {"id": "real-media", "title": "The Third Filton Trial", "publisher": "Real Media · Betty Dempsey and note-takers", "type": "Ongoing court reporting · wider proceedings", "date": "2026-10-18", "checked": "2026-10-19", "url": "https://realmedia.press/third-filton-trial/"}
+    {
+      "id": "novara",
+      "title": "Absconded Palestine Action Prisoner Speaks Out in Exclusive Novara Media Interview",
+      "publisher": "Novara Live",
+      "type": "Video interview",
+      "url": "https://novaramedia.com/2025/11/13/absconded-palestine-action-prisoner-speaks-out-in-exclusive-novara-media-interview/",
+      "checked": "2026-12-19",
+      "date": "2025-11-13"
+    },
+    {
+      "id": "walsh",
+      "title": "Interview from Underground with Liberated Filton 24 Prisoner Sean “Shibby” Middlebrough",
+      "publisher": "Calla Walsh",
+      "type": "Written interview",
+      "url": "https://calla.substack.com/p/shibby-interview",
+      "checked": "2026-12-19",
+      "date": "2025-12-11"
+    },
+    {
+      "id": "frfi",
+      "title": "Interview with Shibby",
+      "publisher": "Fight Racism! Fight Imperialism!",
+      "type": "Interview",
+      "url": "https://revolutionarycommunist.org/britain/police-prisons/interview-with-shibby/",
+      "checked": "2026-12-19",
+      "date": "2026-02-06"
+    },
+    {
+      "id": "section-12",
+      "title": "Terrorism Act 2000, section 12",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/11/section/12",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "list",
+      "title": "Proscribed terrorist groups or organisations",
+      "publisher": "Home Office",
+      "type": "Official list",
+      "url": "https://www.gov.uk/government/publications/proscribed-terror-groups-or-organisations--2/proscribed-terrorist-groups-or-organisations-accessible-version",
+      "checked": "2026-12-19"
+    },
+    {
+      "id": "bbc",
+      "title": "Key convicted Palestine Action member on the run",
+      "publisher": "BBC News · Dominic Casciani",
+      "type": "Court reporting",
+      "date": "2026-09-14",
+      "checked": "2026-10-19",
+      "url": "https://www.bbc.co.uk/news/articles/cxly50gm0npmo"
+    },
+    {
+      "id": "ei",
+      "title": "Exclusive: Absconded activist refuses to be “prisoner of war”",
+      "publisher": "The Electronic Intifada · Abubaker Abed",
+      "type": "Reporting and attributed personal statement",
+      "date": "2025-11-10",
+      "checked": "2026-10-19",
+      "url": "https://electronicintifada.net/content/exclusive-absconded-activist-refuses-be-prisoner-war/51056"
+    },
+    {
+      "id": "real-media",
+      "title": "The Third Filton Trial",
+      "publisher": "Real Media · Betty Dempsey and note-takers",
+      "type": "Ongoing court reporting · wider proceedings",
+      "date": "2026-10-18",
+      "checked": "2026-10-19",
+      "url": "https://realmedia.press/third-filton-trial/"
+    },
+    {
+      "id": "animal-law",
+      "type": "Legislation",
+      "title": "Crime and Policing Act 2026, section 114",
+      "publisher": "legislation.gov.uk",
+      "checked": "2026-12-19",
+      "url": "https://www.legislation.gov.uk/ukpga/2026/20/section/114"
+    }
   ]
 }
