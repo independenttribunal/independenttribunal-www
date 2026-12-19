@@ -124,7 +124,7 @@ test("Middlebrough profile distinguishes later reporting, personal statements an
   const errors = [];
   validateProfile(p, (error) => errors.push(error));
   assert.deepEqual(errors, []);
-  assert.equal(p.checked, "2026-10-19");
+  assert.equal(p.checked, "2026-12-19");
   assert.equal(p.sections[0].id, "later-reporting");
   const text = JSON.stringify(p);
   assert.match(text, /convicted Middlebrough of criminal damage in August 2026, in his absence/);
@@ -136,14 +136,18 @@ test("Middlebrough profile distinguishes later reporting, personal statements an
   const html = await read("public/research/sean-middlebrough/index.html");
   assert.match(html, /<h1>Sean Middlebrough<\/h1>/);
   const firstCitations = [...new Set([...html.matchAll(/aria-label="Source (\d+):/g)].map((m) => Number(m[1])))];
-  assert.deepEqual(firstCitations, [1, 2, 3]);
+  assert.deepEqual(firstCitations, [1, 2, 3, 4, 5, 6, 7, 8, 9]);
+  assert.deepEqual(p.sections.find((s) => s.id === "interviews").entries.map((e) => e.id), ["interview-novara", "interview-walsh", "interview-frfi"]);
+  assert.equal(p.artworks.length, 3);
+  for (const art of p.artworks) assert.ok(html.includes(art.src), art.src);
+  assert.match(html, /The frozen chicken paradox \(not really a paradox\)/);
   for (const s of p.sources) assert.ok(html.includes(`href="${s.url}" target="_blank" rel="noopener noreferrer"`));
   for (const link of p.research_links) assert.ok(html.includes(`href="/research/${link.id}/"`));
   for (const file of ["public/research/index.html", "public/research/filton6/index.html", "public/research/palestine-action/index.html", "public/sitemap.xml", "public/llms.txt", "public/llms-full.txt"]) {
     assert.ok((await read(file)).includes("/research/sean-middlebrough/"), file);
   }
   const exported = await json("public/data/profiles/sean-middlebrough.json");
-  assert.equal(exported.sources.length, 3);
+  assert.equal(exported.sources.length, 9);
   for (const section of exported.sections) for (const entry of section.entries) for (const para of entry.paragraphs) for (const ref of para.sources) assert.ok(ref.url && ref.publisher && ref.type);
 });
 
