@@ -9,10 +9,10 @@
     "statistics",
     "accountability"
   ],
-  "summary": "Who checks the statistics regulator? We started with a tempting headline about 3.3 cases per person. Then we checked our own arithmetic.",
+  "summary": "OSR investigated 167 cases in 2025/26. We counted the pages in its published regulatory reviews and checked what changed after it intervened.",
   "jurisdiction": "United Kingdom · Public accountability",
-  "scope": "Making reality independently verifiable. Our first audit checks a claim about the UK’s Office for Statistics Regulation (OSR).",
-  "status_note": "The division works. The result tells us very little about how busy the investigators were.",
+  "scope": "Our first audit looks at the UK’s Office for Statistics Regulation (OSR) in 2025/26. How much of its work can a reader verify?",
+  "status_note": "A ten-page explanation cut to one clear page would score 90% worse on a page count. The reader might call that a 90% improvement.",
   "highlights": [
     {
       "label": "Casework investigated",
@@ -21,16 +21,16 @@
       "target": "numerator"
     },
     {
-      "label": "Whole team",
-      "value": "Around 50",
-      "detail": "People across OSR in 2025/26",
-      "target": "denominator"
+      "label": "Cases per staff member",
+      "value": "≈ 3.3",
+      "detail": "167 cases ÷ around 50 people",
+      "target": "division"
     },
     {
-      "label": "Rough ratio",
-      "value": "≈ 3.3",
-      "detail": "Cases per staff member across the office",
-      "target": "division"
+      "label": "PDF pages per staff member",
+      "value": "≈ 5.2",
+      "detail": "258 pages across 17 review PDFs",
+      "target": "page-count"
     }
   ],
   "sections": [
@@ -46,6 +46,14 @@
           "paragraphs": [
             {
               "text": "OSR investigated 167 pieces of casework in 2025/26, down from 219 the previous year. Members of the public raised about half of the 167 cases.",
+              "sources": [
+                {
+                  "id": "cases"
+                }
+              ]
+            },
+            {
+              "text": "Of the 167 cases, 19 received a public response (11.4%), 111 a private response and 34 no response. Three were still open on 28 May 2026. OSR says most cases without a response came from its own monitoring. A missing public letter tells us little about the time spent on a case.",
               "sources": [
                 {
                   "id": "cases"
@@ -97,6 +105,342 @@
               ]
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "paperwork",
+      "title": "How many pages did they publish?",
+      "intro": "We used the annual report’s list of 22 reviews. These are separate from the 167 casework investigations. One review can cover a whole statistical series.",
+      "entries": [
+        {
+          "id": "page-count",
+          "title": "258 pages across 17 PDFs",
+          "kind": "Our count",
+          "paragraphs": [
+            {
+              "text": "We found public reports for all 22 reviews. We counted every PDF page, including covers and appendices, once per report. For five reviews we found web editions without a report PDF on the publication page. We left those page counts unknown.",
+              "sources": [
+                {
+                  "id": "inventory"
+                }
+              ]
+            },
+            {
+              "text": "The 17 PDFs amount to 258 ÷ 50 = 5.16, or roughly 5.2 pages per staff member. That figure covers this selection of review PDFs only. It excludes letters, guidance, research, other publications and the annual reports themselves. The full list below links to the sources in table order.",
+              "sources": [
+                {
+                  "id": "team"
+                },
+                {
+                  "id": "inventory"
+                }
+              ]
+            }
+          ],
+          "table": {
+            "caption": "Regulatory reviews, April 2025 to March 2026",
+            "columns": [
+              "Category",
+              "Reports",
+              "PDFs counted",
+              "Pages"
+            ],
+            "rows": [
+              [
+                "In-depth assessments",
+                "8",
+                "8",
+                "170"
+              ],
+              [
+                "Other compliance reviews",
+                "14",
+                "9",
+                "88"
+              ],
+              [
+                "Total",
+                "22",
+                "17",
+                "258"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "incentives",
+          "title": "How to double output overnight",
+          "kind": "RACCOON commentary",
+          "paragraphs": [
+            {
+              "text": "Print each report at twice the length. Congratulations. The office has doubled its score without finding a single extra error. A page target rewards repetition and penalises an editor who saves the reader time.",
+              "sources": [
+                {
+                  "id": "inventory"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "impact",
+      "title": "What changed?",
+      "intro": "Start with the result someone outside the regulator could see. These examples illustrate different outcomes and cannot establish a success rate.",
+      "entries": [
+        {
+          "id": "london",
+          "title": "London tourism figures became public",
+          "kind": "Casework",
+          "paragraphs": [
+            {
+              "text": "A newspaper cited City Hall’s analysis of US visitors to London. OSR says that after it contacted the Greater London Authority, the authority published the underlying analysis. Readers could then check the claim themselves.",
+              "sources": [
+                {
+                  "id": "outcomes"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "housing",
+          "title": "A 6% difference looked like a twofold gap",
+          "kind": "Casework",
+          "paragraphs": [
+            {
+              "text": "A Conservative Party chart made 221,409 additional homes look like roughly twice 208,600. The actual fall was 5.8%. OSR challenged the shortened vertical axis. The party left the chart unchanged, but BBC Verify published a chart with the full scale alongside OSR’s view.",
+              "sources": [
+                {
+                  "id": "outcomes"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "wealth",
+          "title": "A survey lost its accreditation",
+          "kind": "Regulatory review",
+          "paragraphs": [
+            {
+              "text": "Falling response rates raised concerns about the reliability of wealth estimates. OSR backed the Office for National Statistics’ request to suspend accreditation for statistics from the Wealth and Assets Survey. That decision gives readers a reason to be cautious about the estimates, regardless of the report’s 16-page length.",
+              "sources": [
+                {
+                  "id": "review-2"
+                },
+                {
+                  "id": "inventory"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ledger",
+      "title": "Check the page count",
+      "collapsed": true,
+      "intro": "Each row corresponds to a source below its table. “Web” means that no PDF page count was included.",
+      "entries": [
+        {
+          "id": "list-0",
+          "title": "Assessments",
+          "kind": "Source check",
+          "paragraphs": [
+            {
+              "text": "Sources in row order.",
+              "sources": [
+                {
+                  "id": "review-0"
+                },
+                {
+                  "id": "review-1"
+                },
+                {
+                  "id": "review-2"
+                },
+                {
+                  "id": "review-3"
+                },
+                {
+                  "id": "review-4"
+                },
+                {
+                  "id": "review-5"
+                },
+                {
+                  "id": "review-6"
+                },
+                {
+                  "id": "review-7"
+                }
+              ]
+            }
+          ],
+          "table": {
+            "caption": "Assessments · 2025/26",
+            "columns": [
+              "Subject",
+              "PDF pages"
+            ],
+            "rows": [
+              [
+                "UK trade",
+                "28"
+              ],
+              [
+                "2021 Census, England and Wales, phase 3",
+                "25"
+              ],
+              [
+                "Wealth and Assets Survey",
+                "16"
+              ],
+              [
+                "Cancer waiting times in England",
+                "16"
+              ],
+              [
+                "Public transport in Northern Ireland",
+                "13"
+              ],
+              [
+                "NHS workforce in Scotland",
+                "15"
+              ],
+              [
+                "Education and apprenticeships in Wales",
+                "30"
+              ],
+              [
+                "Domestic abuse estimates, England and Wales",
+                "27"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "list-8",
+          "title": "Other compliance reviews",
+          "kind": "Source check",
+          "paragraphs": [
+            {
+              "text": "Sources in row order.",
+              "sources": [
+                {
+                  "id": "review-8"
+                },
+                {
+                  "id": "review-9"
+                },
+                {
+                  "id": "review-10"
+                },
+                {
+                  "id": "review-11"
+                },
+                {
+                  "id": "review-12"
+                },
+                {
+                  "id": "review-13"
+                },
+                {
+                  "id": "review-14"
+                },
+                {
+                  "id": "review-15"
+                },
+                {
+                  "id": "review-16"
+                },
+                {
+                  "id": "review-17"
+                },
+                {
+                  "id": "review-18"
+                },
+                {
+                  "id": "review-19"
+                },
+                {
+                  "id": "review-20"
+                },
+                {
+                  "id": "review-21"
+                }
+              ]
+            }
+          ],
+          "table": {
+            "caption": "Other compliance reviews · 2025/26",
+            "columns": [
+              "Subject",
+              "PDF pages"
+            ],
+            "rows": [
+              [
+                "Maternity, births and breastfeeding in Wales",
+                "Web"
+              ],
+              [
+                "Coroners’ statistics",
+                "Web"
+              ],
+              [
+                "Consumer prices (CPI and CPIH)",
+                "8"
+              ],
+              [
+                "Hospital waiting times in Scotland",
+                "Web"
+              ],
+              [
+                "Family spending",
+                "15"
+              ],
+              [
+                "Seasonality in quarterly GDP",
+                "Web"
+              ],
+              [
+                "NHS England referral to treatment",
+                "7"
+              ],
+              [
+                "Gambling Survey for Great Britain",
+                "14"
+              ],
+              [
+                "Building safety remediation",
+                "7"
+              ],
+              [
+                "Northern Ireland tourism",
+                "Web"
+              ],
+              [
+                "Illustrative tax changes",
+                "6"
+              ],
+              [
+                "Justice Data Lab",
+                "17"
+              ],
+              [
+                "Cyber Security Breaches Survey",
+                "6"
+              ],
+              [
+                "Additional housing need in Wales",
+                "8"
+              ]
+            ]
+          }
         }
       ]
     },
@@ -196,6 +540,229 @@
       "type": "Official publication",
       "publisher": "Office for Statistics Regulation",
       "checked": "2026-12-20"
+    },
+    {
+      "id": "review-0",
+      "title": "UK trade · PDF",
+      "publisher": "Office for Statistics Regulation",
+      "type": "Official report",
+      "url": "https://osr.statisticsauthority.gov.uk/wp-content/uploads/sites/3/2025/05/ONS_UK_trade_statistics_review.pdf",
+      "checked": "2026-12-20",
+      "date": "2025-05-20"
+    },
+    {
+      "id": "review-1",
+      "title": "2021 Census, England and Wales, phase 3 · PDF",
+      "publisher": "Office for Statistics Regulation",
+      "type": "Official report",
+      "url": "https://osr.statisticsauthority.gov.uk/wp-content/uploads/sites/3/2025/06/Assessment_Report_ONS_Census_P3-1.pdf",
+      "checked": "2026-12-20",
+      "date": "2025-06-12"
+    },
+    {
+      "id": "review-2",
+      "title": "Wealth and Assets Survey · PDF",
+      "publisher": "Office for Statistics Regulation",
+      "type": "Official report",
+      "url": "https://osr.statisticsauthority.gov.uk/wp-content/uploads/sites/3/2025/06/Review_Report_ONS_Wealth_and_Assets_Survey_statistics-1.pdf",
+      "checked": "2026-12-20",
+      "date": "2025-06-13"
+    },
+    {
+      "id": "review-3",
+      "title": "Cancer waiting times in England · PDF",
+      "publisher": "Office for Statistics Regulation",
+      "type": "Official report",
+      "url": "https://osr.statisticsauthority.gov.uk/wp-content/uploads/sites/3/2025/06/Assessment_Report_NHSE_CWT_statistics.pdf",
+      "checked": "2026-12-20",
+      "date": "2025-06-19"
+    },
+    {
+      "id": "review-4",
+      "title": "Public transport in Northern Ireland · PDF",
+      "publisher": "Office for Statistics Regulation",
+      "type": "Official report",
+      "url": "https://osr.statisticsauthority.gov.uk/wp-content/uploads/sites/3/2025/06/Assessment_report_Public_Transport_Statistics_NI.pdf",
+      "checked": "2026-12-20",
+      "date": "2025-06-30"
+    },
+    {
+      "id": "review-5",
+      "title": "NHS workforce in Scotland · PDF",
+      "publisher": "Office for Statistics Regulation",
+      "type": "Official report",
+      "url": "https://osr.statisticsauthority.gov.uk/wp-content/uploads/sites/3/2025/10/Compliance_review_of_statistics_about_the_NHS_workforce_in_Scotland.pdf",
+      "checked": "2026-12-20",
+      "date": "2025-10-23"
+    },
+    {
+      "id": "review-6",
+      "title": "Education and apprenticeships in Wales · PDF",
+      "publisher": "Office for Statistics Regulation",
+      "type": "Official report",
+      "url": "https://osr.statisticsauthority.gov.uk/wp-content/uploads/sites/3/2026/03/Assessment_report_Medr_statistics.pdf",
+      "checked": "2026-12-20",
+      "date": "2026-03-24"
+    },
+    {
+      "id": "review-7",
+      "title": "Domestic abuse estimates, England and Wales · PDF",
+      "publisher": "Office for Statistics Regulation",
+      "type": "Official report",
+      "url": "https://osr.statisticsauthority.gov.uk/wp-content/uploads/sites/3/2026/10/Compliance_review_of_CSEW_domestic_abuse_estimates_report.pdf",
+      "checked": "2026-12-20",
+      "date": "2025-10-21"
+    },
+    {
+      "id": "review-8",
+      "title": "Maternity, births and breastfeeding in Wales · Web edition",
+      "publisher": "Office for Statistics Regulation",
+      "type": "Official report",
+      "url": "https://osr.statisticsauthority.gov.uk/publications/compliance-review-of-maternity-and-births-statistics-and-breastfeeding-statistics/",
+      "checked": "2026-12-20",
+      "date": "2025-07-28"
+    },
+    {
+      "id": "review-9",
+      "title": "Coroners’ statistics · Web edition",
+      "publisher": "Office for Statistics Regulation",
+      "type": "Official report",
+      "url": "https://osr.statisticsauthority.gov.uk/publications/compliance-review-of-coroners-statistics/",
+      "checked": "2026-12-20",
+      "date": "2025-08-18"
+    },
+    {
+      "id": "review-10",
+      "title": "Consumer prices (CPI and CPIH) · PDF",
+      "publisher": "Office for Statistics Regulation",
+      "type": "Official report",
+      "url": "https://osr.statisticsauthority.gov.uk/wp-content/uploads/sites/3/2025/09/Compliance_review_CPI-CPIH_Final.pdf",
+      "checked": "2026-12-20",
+      "date": "2025-09-04"
+    },
+    {
+      "id": "review-11",
+      "title": "Hospital waiting times in Scotland · Web edition",
+      "publisher": "Office for Statistics Regulation",
+      "type": "Official report",
+      "url": "https://osr.statisticsauthority.gov.uk/publications/compliance-review-of-inpatient-day-case-and-outpatient-stage-of-treatment-waiting-times-produced-by-public-health-scotland/",
+      "checked": "2026-12-20",
+      "date": "2026-01-27"
+    },
+    {
+      "id": "review-12",
+      "title": "Family spending · PDF",
+      "publisher": "Office for Statistics Regulation",
+      "type": "Official report",
+      "url": "https://osr.statisticsauthority.gov.uk/wp-content/uploads/sites/3/2026/02/Review_Report_ONS_Family_Spending_statistics-2.pdf",
+      "checked": "2026-12-20",
+      "date": "2026-02-10"
+    },
+    {
+      "id": "review-13",
+      "title": "Seasonality in quarterly GDP · Web edition",
+      "publisher": "Office for Statistics Regulation",
+      "type": "Official report",
+      "url": "https://osr.statisticsauthority.gov.uk/publications/compliance-review-of-treatment-of-seasonality-in-quarterly-gdp-statistics/",
+      "checked": "2026-12-20",
+      "date": "2026-03-17"
+    },
+    {
+      "id": "review-14",
+      "title": "NHS England referral to treatment · PDF",
+      "publisher": "Office for Statistics Regulation",
+      "type": "Official report",
+      "url": "https://osr.statisticsauthority.gov.uk/wp-content/uploads/sites/3/2026/03/NHSE_referral_to_treatment_rtt_compliance_review_report.pdf",
+      "checked": "2026-12-20",
+      "date": "2026-03-19"
+    },
+    {
+      "id": "review-15",
+      "title": "Gambling Survey for Great Britain · PDF",
+      "publisher": "Office for Statistics Regulation",
+      "type": "Official report",
+      "url": "https://osr.statisticsauthority.gov.uk/wp-content/uploads/sites/3/2025/05/Review-of-the-Gambling-Survey-for-Great-Britain.pdf",
+      "checked": "2026-12-20",
+      "date": "2025-05-22"
+    },
+    {
+      "id": "review-16",
+      "title": "Building safety remediation · PDF",
+      "publisher": "Office for Statistics Regulation",
+      "type": "Official report",
+      "url": "https://osr.statisticsauthority.gov.uk/wp-content/uploads/sites/3/2025/09/Compliance_review_of_Building_Safety_Remediation_monthly_data_release.pdf",
+      "checked": "2026-12-20",
+      "date": "2025-09-03"
+    },
+    {
+      "id": "review-17",
+      "title": "Northern Ireland tourism · Web edition",
+      "publisher": "Office for Statistics Regulation",
+      "type": "Official report",
+      "url": "https://osr.statisticsauthority.gov.uk/publications/compliance-review-of-northern-ireland-tourism-statistics/",
+      "checked": "2026-12-20",
+      "date": "2025-10-28"
+    },
+    {
+      "id": "review-18",
+      "title": "Illustrative tax changes · PDF",
+      "publisher": "Office for Statistics Regulation",
+      "type": "Official report",
+      "url": "https://osr.statisticsauthority.gov.uk/wp-content/uploads/sites/3/2025/12/Review_of_compliance_with_the_Code_of_Practice_for_Statistics_Direct_effects_of_illustrative_tax_changes_bulletin.pdf",
+      "checked": "2026-12-20",
+      "date": "2025-12-03"
+    },
+    {
+      "id": "review-19",
+      "title": "Justice Data Lab · PDF",
+      "publisher": "Office for Statistics Regulation",
+      "type": "Official report",
+      "url": "https://osr.statisticsauthority.gov.uk/wp-content/uploads/sites/3/2025/12/Justice_Data_Lab_statistics_compliance_review.pdf",
+      "checked": "2026-12-20",
+      "date": "2025-12-11"
+    },
+    {
+      "id": "review-20",
+      "title": "Cyber Security Breaches Survey · PDF",
+      "publisher": "Office for Statistics Regulation",
+      "type": "Official report",
+      "url": "https://osr.statisticsauthority.gov.uk/wp-content/uploads/sites/3/2026/03/Compliance_review_of_statistics_from_the_Cyber_Security_Breaches_Survey.pdf",
+      "checked": "2026-12-20",
+      "date": "2026-03-20"
+    },
+    {
+      "id": "review-21",
+      "title": "Additional housing need in Wales · PDF",
+      "publisher": "Office for Statistics Regulation",
+      "type": "Official report",
+      "url": "https://osr.statisticsauthority.gov.uk/wp-content/uploads/sites/3/2026/03/Estimates_additional_housing_need_overview.pdf",
+      "checked": "2026-12-20",
+      "date": "2026-03-31"
+    },
+    {
+      "id": "inventory",
+      "title": "OSR publications in 2025/26 · List of assessments and compliance reviews",
+      "publisher": "Office for Statistics Regulation",
+      "type": "Official report",
+      "url": "https://osr.statisticsauthority.gov.uk/publications/office-for-statistics-regulation-annual-report-2025-26/pages/7/",
+      "checked": "2026-12-20",
+      "date": "2026-07-09"
+    },
+    {
+      "id": "outcomes",
+      "title": "Annual review of casework · Examples of interventions",
+      "publisher": "Office for Statistics Regulation",
+      "type": "Official report",
+      "url": "https://osr.statisticsauthority.gov.uk/publications/annual-review-of-casework-2025-26/pages/4/",
+      "checked": "2026-12-20",
+      "date": "2026-06-24"
     }
-  ]
+  ],
+  "evidence_image": {
+    "src": "/images/raccoon.webp",
+    "width": 1254,
+    "height": 1254,
+    "alt": "Foxy, a raccoon and White Rabbit examine prints of the Twin Towers at a desk covered with photographs.",
+    "caption": "RACCOON · Making reality independently verifiable. Illustration supplied by the editor."
+  }
 }
