@@ -136,7 +136,7 @@ test("Middlebrough profile distinguishes later reporting, personal statements an
   const html = await read("public/research/sean-middlebrough/index.html");
   assert.match(html, /<h1>Sean Middlebrough<\/h1>/);
   const firstCitations = [...new Set([...html.matchAll(/aria-label="Source (\d+):/g)].map((m) => Number(m[1])))];
-  assert.deepEqual(firstCitations, [1, 2, 3, 4, 5, 6, 7, 8, 9]);
+  assert.deepEqual(firstCitations, Array.from({ length: 20 }, (_, i) => i + 1));
   assert.deepEqual(p.sections.find((s) => s.id === "interviews").entries.map((e) => e.id), ["interview-novara", "interview-walsh", "interview-frfi"]);
   assert.equal(p.artworks.length, 3);
   for (const art of p.artworks) assert.ok(html.includes(art.src), art.src);
@@ -147,8 +147,44 @@ test("Middlebrough profile distinguishes later reporting, personal statements an
     assert.ok((await read(file)).includes("/research/sean-middlebrough/"), file);
   }
   const exported = await json("public/data/profiles/sean-middlebrough.json");
-  assert.equal(exported.sources.length, 9);
+  assert.equal(exported.sources.length, 20);
   for (const section of exported.sections) for (const entry of section.entries) for (const para of entry.paragraphs) for (const ref of para.sources) assert.ok(ref.url && ref.publisher && ref.type);
+});
+
+test("Middlebrough profile records the trial in absence, representation and the standard directions", async () => {
+  const p = await json("data/profiles/sean-middlebrough.json");
+  const section = p.sections.find((s) => s.id === "trial-in-absence");
+  assert.ok(section, "trial-in-absence section");
+  assert.equal(p.sections.indexOf(section), p.sections.findIndex((s) => s.id === "later-reporting") + 1);
+  assert.deepEqual(section.entries.map((e) => e.id), ["absence-timeline", "verdict-majority", "representation", "absence-law", "not-told-why"]);
+  const text = JSON.stringify(section);
+  for (const phrase of [
+    "surrender to HMP Wandsworth on 24 October 2025",
+    "opened on 22 June 2026",
+    "majority of nine to one",
+    "no verdicts on the seven co-defendants",
+    "In Sean’s barrister’s closing speech",
+    "do not mention representation",
+    "14 September 2026 hearing",
+    "with the utmost care and caution",
+    "the trial will be fair despite the defendant’s absence",
+    "instructions are not deemed to be withdrawn",
+    "fails without reasonable cause to surrender to custody",
+    "absence itself adds nothing to the prosecution case",
+    "D’s absence is not evidence against D",
+    "was not told why he was not in the dock",
+    "has not seen the trial transcript",
+  ]) assert.ok(text.includes(phrase), phrase);
+  assert.doesNotMatch(text, /seven to one|seven-to-one/);
+  for (const id of ["bbc-aug", "telegraph", "pa-echo", "lbc", "mee", "ftf25-closing", "jones", "crpr-25-2", "bar-absconding", "bail-s6", "compendium"]) {
+    assert.ok(p.sources.some((s) => s.id === id), id);
+  }
+  const html = await read("public/research/sean-middlebrough/index.html");
+  assert.match(html, /id="trial-in-absence"/);
+  assert.match(html, /id="not-told-why"/);
+  assert.match(html, /The frozen chicken paradox \(not really a paradox\)/);
+  assert.ok(html.includes("/images/sean-smcf.webp"));
+  assert.ok(!p.pinned);
 });
 
 test("Hallam profile keeps sourced outcomes separate from mentions and biography", async () => {
