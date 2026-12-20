@@ -1,0 +1,201 @@
+{
+  "id": "raccoon",
+  "title": "RACCOON",
+  "subtitle": "Reality Audit Community for Corroboration, Objective Observation and Neutrality",
+  "category": "legal-study",
+  "checked": "2026-12-20",
+  "tags": [
+    "uk",
+    "statistics",
+    "accountability"
+  ],
+  "summary": "Who checks the statistics regulator? We started with a tempting headline about 3.3 cases per person. Then we checked our own arithmetic.",
+  "jurisdiction": "United Kingdom · Public accountability",
+  "scope": "Making reality independently verifiable. Our first audit checks a claim about the UK’s Office for Statistics Regulation (OSR).",
+  "status_note": "The division works. The result tells us very little about how busy the investigators were.",
+  "highlights": [
+    {
+      "label": "Casework investigated",
+      "value": "167",
+      "detail": "2025/26",
+      "target": "numerator"
+    },
+    {
+      "label": "Whole team",
+      "value": "Around 50",
+      "detail": "People across OSR in 2025/26",
+      "target": "denominator"
+    },
+    {
+      "label": "Rough ratio",
+      "value": "≈ 3.3",
+      "detail": "Cases per staff member across the office",
+      "target": "division"
+    }
+  ],
+  "sections": [
+    {
+      "id": "first-audit",
+      "title": "167 investigations. Around 50 people. Busy year?",
+      "intro": "Our first candidate for statistical scrutiny was our own headline.",
+      "entries": [
+        {
+          "id": "numerator",
+          "title": "What did the regulator count?",
+          "kind": "Public record",
+          "paragraphs": [
+            {
+              "text": "OSR investigated 167 pieces of casework in 2025/26, down from 219 the previous year. Members of the public raised about half of the 167 cases.",
+              "sources": [
+                {
+                  "id": "cases"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "denominator",
+          "title": "Who did we count?",
+          "kind": "Source check",
+          "paragraphs": [
+            {
+              "text": "OSR describes its 2025/26 team as “around 50 people”. We initially reached for 52. That figure comes from the 2026/27 business plan and measures full-time equivalents across the office, including leadership and support roles.",
+              "sources": [
+                {
+                  "id": "team"
+                },
+                {
+                  "id": "plan"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "division",
+          "title": "167 ÷ 50 = 3.34",
+          "kind": "Our calculation",
+          "paragraphs": [
+            {
+              "text": "Since the staff count is approximate, call it roughly 3.3 cases per staff member across the organisation. To estimate an investigator’s workload, we would need to know how much staff time went into casework and how demanding the cases were.",
+              "sources": [
+                {
+                  "id": "team"
+                },
+                {
+                  "id": "cases"
+                }
+              ]
+            },
+            {
+              "text": "The same year, OSR published 22 compliance reviews, including eight in-depth assessments. Counting only casework leaves that work out while counting everyone who did it.",
+              "sources": [
+                {
+                  "id": "report"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oversight",
+      "title": "Who checks the checker?",
+      "intro": "Follow the reporting line, then look at who sits in the room.",
+      "entries": [
+        {
+          "id": "committee",
+          "title": "One authority, two roles",
+          "kind": "Governance",
+          "paragraphs": [
+            {
+              "text": "The UK Statistics Authority oversees both the Office for National Statistics, which produces statistics, and OSR, which regulates them. OSR’s Director General reports directly to the Authority’s chair. Its Regulation Committee oversees OSR’s work without statistical producers in attendance.",
+              "sources": [
+                {
+                  "id": "governance"
+                },
+                {
+                  "id": "structure"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "question",
+          "title": "The question we would put to OSR",
+          "kind": "Open question",
+          "paragraphs": [
+            {
+              "text": "How many full-time equivalent staff worked on casework during 2025/26, and how did the time spent vary between a straightforward enquiry and a complex investigation? Those figures would help us interpret the 167.",
+              "sources": [
+                {
+                  "id": "cases"
+                },
+                {
+                  "id": "team"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "cases",
+      "title": "Annual review of casework 2025/26 · Casework volumes",
+      "url": "https://osr.statisticsauthority.gov.uk/publications/annual-review-of-casework-2025-26/pages/3/",
+      "type": "Official publication",
+      "publisher": "Office for Statistics Regulation",
+      "checked": "2026-12-20",
+      "date": "2026-06-24"
+    },
+    {
+      "id": "team",
+      "title": "Annual report 2025/26 · Our team",
+      "url": "https://osr.statisticsauthority.gov.uk/publications/office-for-statistics-regulation-annual-report-2025-26/pages/5/",
+      "type": "Official publication",
+      "publisher": "Office for Statistics Regulation",
+      "checked": "2026-12-20",
+      "date": "2026-07-09"
+    },
+    {
+      "id": "plan",
+      "title": "Annual business plan 2026/27 · Staffing",
+      "url": "https://osr.statisticsauthority.gov.uk/publications/office-for-statistics-regulation-annual-business-plan-2026-27/",
+      "type": "Official publication",
+      "publisher": "Office for Statistics Regulation",
+      "checked": "2026-12-20",
+      "date": "2026-02-04"
+    },
+    {
+      "id": "report",
+      "title": "Annual report 2025/26 · Overview",
+      "url": "https://osr.statisticsauthority.gov.uk/publications/office-for-statistics-regulation-annual-report-2025-26/",
+      "type": "Official publication",
+      "publisher": "Office for Statistics Regulation",
+      "checked": "2026-12-20",
+      "date": "2026-07-09"
+    },
+    {
+      "id": "governance",
+      "title": "Our governance",
+      "url": "https://osr.statisticsauthority.gov.uk/who-we-are/our-governance/",
+      "type": "Official publication",
+      "publisher": "Office for Statistics Regulation",
+      "checked": "2026-12-20"
+    },
+    {
+      "id": "structure",
+      "title": "Guide to the UK statistical system · Governance",
+      "url": "https://osr.statisticsauthority.gov.uk/guidance/the-office-for-statistics-regulations-guide-to-the-uk-statistical-system/9/",
+      "type": "Official publication",
+      "publisher": "Office for Statistics Regulation",
+      "checked": "2026-12-20"
+    }
+  ]
+}
