@@ -44,6 +44,10 @@ export function validateCategory(c, targets, fail) {
     const image = c.image;
     if (!imageOk(image) || !image.caption?.trim()) fail(where, "category image requires a local image path, alt text, caption and positive integer dimensions");
   }
+  for (const image of c.satire ?? []) {
+    if (!imageOk(image) || !image.caption?.startsWith("Satire.") || !image.transcript?.trim()) fail(where, "satire requires a local image, alt text, dimensions, a caption that starts with “Satire.” and a transcript");
+    if (image.link && (!image.link.text?.trim() || !/^https:\/\/[^\s"<>]+$/.test(image.link.url ?? ""))) fail(where, "satire link requires text and an https URL");
+  }
   if (c.lead) {
     const lead = c.lead;
     if (!lead.kicker?.trim() || !lead.title?.trim() || !lead.text?.trim()) fail(where, "lead requires a kicker, title and text");
@@ -73,16 +77,18 @@ export function categoryText(c, abs) {
     `## ${c.title} — ${c.lede}\nURL: ${abs(c.path)}\nReviewed: ${c.checked}\n${c.intro}${c.position ? `\n\nPosition: ${c.position.text}` : ""}${c.lead ? `\n\nLead: ${c.lead.title} <${abs(c.lead.href)}>\n${c.lead.text}\nInstagram: ${c.lead.instagram}\nPetition: ${c.lead.petition}` : ""}`,
     ...(c.parts ?? []).map((part) => `Part: ${part.title}\n${part.text}`),
     ...c.chapters.map((ch, i) => `${i + 1}. ${ch.title} <${abs(ch.href)}>\n${ch.summary}${(ch.links ?? []).map((l) => `\n   - ${l.label} <${PETITION_URL.test(l.href) ? l.href : abs(l.href)}>`).join("")}`),
+    ...(c.satire ?? []).map((image) => `${image.caption}\n${image.link ? `${image.link.text} <${image.link.url}>\n` : ""}Text of the image: ${image.transcript}`),
   ].join("\n\n");
 }
 
 export async function publishCategory({ category: c, put, page, escapeHtml: e }) {
   const image = c.image;
-  const figure = (image) => `<figure class="category-evidence"><a href="${e(image.src)}" target="_blank" rel="noopener noreferrer" aria-label="Open image at full size (opens in a new tab)"><img src="${e(image.src)}" alt="${e(image.alt)}" width="${image.width}" height="${image.height}"></a><figcaption>${e(image.caption)}</figcaption></figure>`;
+  const figure = (image) => `<figure class="category-evidence"><a href="${e(image.src)}" target="_blank" rel="noopener noreferrer" aria-label="Open image at full size (opens in a new tab)"><img src="${e(image.src)}" alt="${e(image.alt)}" width="${image.width}" height="${image.height}"></a><figcaption>${e(image.caption)}${image.link ? ` <a href="${e(image.link.url)}" target="_blank" rel="noopener noreferrer">${e(image.link.text)} ↗</a>` : ""}</figcaption>${image.transcript ? `<details class="category-transcript"><summary>Read the image text</summary><p>${e(image.transcript)}</p></details>` : ""}</figure>`;
   const imageHtml = image ? figure(image) : "";
   const lead = c.lead;
   const positionHtml = c.position ? `<aside class="category-position" id="position"><p class="kicker">${e(c.position.kicker)}</p><p>${e(c.position.text)}</p></aside>` : "";
   const leadHtml = lead ? `<section class="category-letter" id="letter"><p class="kicker">${e(lead.kicker)}</p><h2><a href="${e(lead.href)}">${e(lead.title)} →</a></h2><div class="category-letter-pages">${lead.figures.map(figure).join("")}</div><p>${e(lead.text)}</p><ul class="chapter-links"><li><a href="${e(lead.instagram)}"${ext(lead.instagram)}>Instagram post</a></li><li><a href="${e(lead.petition)}"${ext(lead.petition)}>Parliament petition</a></li><li><a href="${e(lead.href)}">The letter, transcribed, with the Government reply</a></li></ul></section>` : "";
+  const satireHtml = c.satire?.length ? `<section class="category-satire" id="satire"><h2>Satire</h2><div class="category-letter-pages">${c.satire.map(figure).join("")}</div></section>` : "";
   const chapterHtml = (ch) => `<li><h3><a href="${e(ch.href)}">${e(ch.title)} →</a></h3><p>${e(ch.summary)}</p>${ch.links?.length ? `<ul class="chapter-links">${ch.links.map((l) => `<li><a href="${e(l.href)}"${ext(l.href)}>${e(l.label)}</a></li>`).join("")}</ul>` : ""}</li>`;
   const chaptersHtml = c.parts?.length
     ? c.parts.map((part) => `<section class="category-part" id="${e(part.id)}"><h2>${e(part.title)}</h2><p>${e(part.text)}</p><ol class="chapter-list">${c.chapters.filter((ch) => ch.part === part.id).map(chapterHtml).join("")}</ol></section>`).join("")
@@ -112,6 +118,9 @@ export async function publishCategory({ category: c, put, page, escapeHtml: e })
       .category-letter-pages { display:grid; grid-template-columns:1fr 1fr; gap:.8rem; margin:.2rem 0 1rem; }
       .category-letter-pages .category-evidence { margin:0; }
       .category-letter-pages img { width:100%; height:auto; background:var(--it-paper-2); }
+      .category-letter-pages { align-items:start; }
+      .category-transcript { margin-top:.5rem; font-size:.9rem; }
+      .category-transcript summary { cursor:pointer; }
       .category-part { margin-top:2.2rem; }
       .category-part > h2 { margin:0 0 .35rem; font-size:1.7rem; letter-spacing:-.02em; }
       @media(max-width:700px) { .category-letter-pages { grid-template-columns:1fr; } .chapter-list > li { padding-left:2.8rem; } }
@@ -119,6 +128,7 @@ export async function publishCategory({ category: c, put, page, escapeHtml: e })
     ${positionHtml}${leadHtml}
     <p class="kicker">Independent Tribunal · Research category</p><h1>${e(c.title)}</h1><p class="lede">${e(c.lede)}</p>${imageHtml}<p>${e(c.intro)}</p>
     ${chaptersHtml}
+    ${satireHtml}
     ${c.related?.length ? `<h2>Related</h2><ul>${c.related.map((l) => `<li><a href="${e(l.href)}">${e(l.label)}</a></li>`).join("")}</ul>` : ""}
     <p><a href="/research/">All research</a></p>`,
   }));

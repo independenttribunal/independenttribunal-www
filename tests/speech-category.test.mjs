@@ -184,3 +184,23 @@ test("the live register keeps Sarah Wilkinson's case to the reportable particula
   const pa = await read("data/collections/palestine-action/imports/cases.json");
   assert.doesNotMatch(pa, /terrorism connection at sentence/);
 });
+
+test("the Collins chapter, the category and the Stephen Gray page carry the satire, labelled and linked", async () => {
+  const tentacles = 'src="/images/tentaculous-judgment-satire.webp"';
+  const joke = 'src="/images/offence-posting-a-joke-satire.webp"';
+  const specimen = 'href="https://artbenchmark.org/specimens/035/"';
+  const collins = await read("public/research/grossly-offensive/index.html");
+  const category = await read("public/speech-offences/index.html");
+  const gray = await read("public/research/stephen-gray/index.html");
+  for (const html of [collins, category]) assert.ok(html.includes(tentacles));
+  for (const html of [collins, category, gray]) {
+    assert.ok(html.includes(joke) && html.includes(specimen));
+    assert.match(html, /<figcaption>Satire\. The hearing, the date and the penalty are invented/);
+  }
+  assert.ok(collins.includes('id="stephen-gray-bacon"') && collins.includes('href="/research/stephen-gray/"'));
+  assert.ok(category.includes('href="/research/stephen-gray/#cleese-post"'));
+  // The poster quotes the judgment, so its words must match the page's own quotation.
+  const p = await json("data/profiles/grossly-offensive.json");
+  const quote = p.artworks[0].transcript.match(/“(There can be no yardstick[^”]+)”/)[1];
+  assert.ok(JSON.stringify(p.sections).includes(quote));
+});

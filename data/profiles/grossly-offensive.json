@@ -428,6 +428,51 @@
           ]
         },
         {
+          "id": "stephen-gray-bacon",
+          "title": "Stephen Gray: the bacon post, and John Cleese’s reply",
+          "kind": "Press reporting of a Crown Court appeal ruling, and a social media post",
+          "date": "2026-12-21",
+          "paragraphs": [
+            {
+              "text": "Stephen Gray, a retired police officer, reposted this message on Facebook: “Fun facts about Bacon! People who eat bacon have a lower chance of marrying a nine-year-old!” He was convicted and fined £350. On 21 December 2026, at Teesside Crown Court, Recorder Bryan Cox KC and two magistrates dismissed his appeal and agreed that the post was “grossly offensive”.",
+              "sources": [
+                {
+                  "id": "ne-ruling",
+                  "locator": "the post, fine and ruling"
+                },
+                {
+                  "id": "bbc-ruling",
+                  "locator": "ruling"
+                }
+              ]
+            },
+            {
+              "text": "Mr Gray argued that it was a political statement, protected by Article 10. The recorder disagreed. He said the post “lumps together those of the Islamic faith” and that its obvious purpose was “to engender prejudice, to encourage generalisation, and thus mislead”. The ruling is known from court reports; we have not seen a written judgment.",
+              "sources": [
+                {
+                  "id": "ne-ruling",
+                  "locator": "Article 10 argument and reasons"
+                }
+              ]
+            },
+            {
+              "text": "That afternoon the comedian John Cleese posted on X that it was “a very good joke”, retold it, added another about Muslim women, and wrote: “Come and arrest me, please”. We found no report of any police or prosecution response to his post by 22 December 2026. The full record is on the Stephen Gray page.",
+              "sources": [
+                {
+                  "id": "cleese-x",
+                  "locator": "post text"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Stephen Gray page",
+                  "url": "/research/stephen-gray/"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "id": "absurdity-lesson",
           "title": "What the joke cases teach",
           "kind": "Our commentary",
@@ -818,6 +863,33 @@
   ],
   "sources": [
     {
+      "id": "ne-ruling",
+      "title": "Darlington ex-policeman loses appeal over ‘offensive’ Islam post",
+      "publisher": "The Northern Echo (Tom Wilkinson)",
+      "type": "Press Association court report of the appeal ruling",
+      "url": "https://www.thenorthernecho.co.uk/news/26835939.darlington-ex-policeman-loses-appeal-offensive-islam-post/",
+      "date": "2026-12-21",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "bbc-ruling",
+      "title": "Ex-policeman loses offensive Islam post appeal",
+      "publisher": "BBC News",
+      "type": "Court report of the appeal ruling (image credited to Press Association)",
+      "url": "https://www.bbc.co.uk/news/articles/c68jjl2ngve0o",
+      "date": "2026-12-21",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "cleese-x",
+      "title": "John Cleese on X: “It was a very good joke…”",
+      "publisher": "John Cleese on X (@JohnCleese)",
+      "type": "Social media post quoting Rupert Lowe MP",
+      "url": "https://x.com/JohnCleese/status/2135056759467196770",
+      "date": "2026-12-21",
+      "checked": "2026-12-22"
+    },
+    {
       "id": "collins",
       "title": "DPP v Collins [2006] UKHL 40",
       "publisher": "House of Lords",
@@ -911,6 +983,30 @@
       "url": "https://www.itv.com/news/tyne-tees/2026-07-29/councillor-charged-with-posting-grossly-offensive-comment-on-social-media",
       "date": "2026-07-29",
       "checked": "2026-11-11"
+    }
+  ],
+  "artworks": [
+    {
+      "src": "/images/tentaculous-judgment-satire.webp",
+      "width": 1055,
+      "height": 1491,
+      "alt": "Satirical poster headed “Tentaculous Judgment”. A red octopus in a judge’s wig and ermine-trimmed robes sits behind a bench marked DPP v Collins [2006] UKHL 40. Each of six tentacles ends in a spiral galaxy labelled with one adjective from the judgment. A white rabbit and a pink flamingo in spectacles comment below.",
+      "caption": "Satire. The quotation is real: it is the first sentence of the test in DPP v Collins, paragraph 9, and the six labelled adjectives come from the same paragraph. The octopus is not a portrait of any judge.",
+      "transcript": "Tentaculous Judgment. Every adjective sparks a new multiverse. “There can be no yardstick of gross offensiveness otherwise than by the application of reasonably enlightened, but not perfectionist, contemporary standards to the particular message sent in its particular context.” Lord Bingham, DPP v Collins [2006] UKHL 40, paragraph 9. The tentacles: open, just, multi-racial, enlightened, perfectionist, contemporary. What we know: Nobody has to receive the message. Nobody has to feel offended. (§8) What we don’t know: Whose standards count when society falls short of its ideals? Rabbit: “Open society. Two-tier policing?” Flamingo: “How is perfectionism a dimension of enlightenment? It’s hardly a quality I’d look for. It’s my go-to answer when they ask about my greatest weakness at a job interview.” Department of Sufficiently Inadequate Satire.",
+      "after_entry": "the-standard"
+    },
+    {
+      "src": "/images/offence-posting-a-joke-satire.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": "Satirical cartoon of a live broadcast from a courtroom. An elderly man lies in a hospital bed, surrounded by medical staff. A flamingo in a judge’s wig sits on the bench, and a flamingo surgeon holds giant garden shears to two cartoon testicles on the bed curtain. The banner reads: Offence: posting a joke. Penalty: chop his balls off.",
+      "caption": "Satire. The hearing, the date and the penalty are invented, and the man in the bed is not a portrait of anyone. The real penalty in the Stephen Gray case was a £350 fine, plus costs.",
+      "link": {
+        "text": "Specimen №35 at Art Benchmark",
+        "url": "https://artbenchmark.org/specimens/035/"
+      },
+      "transcript": "Live. Flamingo judge: “The appeal hearing is scheduled for November 2028.” Flamingo surgeon: “We will chop off your balls first.” Offence: posting a joke. Penalty: chop his balls off. Department of Sufficiently Inadequate Satire.",
+      "after_entry": "stephen-gray-bacon"
     }
   ]
 }

@@ -160,6 +160,7 @@ export function validateProfile(p, fail) {
     if (image.after_section && image.after_entry) fail("artwork should use after_section or after_entry, not both");
     if (!afterSection && !afterEntry) fail("artwork placement requires an existing section or entry");
     if (!image.transcript?.trim()) fail("artwork requires a text transcript");
+    if (image.link && (!image.link.text?.trim() || !/^https:\/\/[^\s"<>]+$/.test(image.link.url ?? ""))) fail("artwork link requires text and an https URL");
     if (image.content_warning !== undefined && !String(image.content_warning).trim()) fail("artwork content_warning must be nonempty when set");
   }
 }
@@ -196,7 +197,7 @@ export function profileText(p) {
     ...(p.petition ? [`Petition: ${p.petition.title}\nWhat the petition asks the UK Government or Parliament to do: ${p.petition.action}\nMore information about the petition: ${p.petition.details}\nStatus: ${p.petition.status}\nSign the petition: ${p.petition.signUrl ?? "link pending (not yet added to this site)"}`] : []),
     `## ${p.title} — ${p.subtitle}\nURL: ${p.url}\nSource review: ${p.checked}${p.archived ? "\nArchived: not listed on the homepage. Listed at /research/archive/." : ""}\n${p.scope}\n${p.status_note}`,
     ...(p.evidence_image ? [`Image: ${p.evidence_image.src}\n${p.evidence_image.alt}\n${p.evidence_image.caption}`] : []),
-    ...(p.artworks ?? []).map((image) => `Artwork after ${image.after_entry || image.after_section}: ${image.src}\n${image.alt}\n${image.caption}\n${image.content_warning ? `Content warning: ${image.content_warning}\n` : ""}Text equivalent: ${image.transcript}`),
+    ...(p.artworks ?? []).map((image) => `Artwork after ${image.after_entry || image.after_section}: ${image.src}\n${image.alt}\n${image.caption}\n${image.link ? `${image.link.text} <${image.link.url}>\n` : ""}${image.content_warning ? `Content warning: ${image.content_warning}\n` : ""}Text equivalent: ${image.transcript}`),
     ...p.highlights.map((h) => `${h.label}: ${h.value}. ${h.detail}.`),
     ...p.sections.map((section) => `### ${section.group && section.title !== section.group.title ? `${section.group.title} · ` : ""}${section.title}\n${section.intro}\n` + section.entries.map((entry) =>
       `#### ${entry.title}\n${entry.kind}${entry.date ? ` · ${entry.date}` : ""}${entry.citation ? ` · ${entry.citation}` : ""}\n` + (entry.video ? `Video: ${entry.video.title}${entry.video.channel ? ` · ${entry.video.channel}` : ""} <${entry.video.url}>\n` : "") + (entry.tweet ? `Post: ${entry.tweet.title} <${entry.tweet.url}>\n` : "") + (entry.table ? `${entry.table.caption}\n${entry.table.rows.map((row) => row.map((cell, i) => `${entry.table.columns[i]}: ${cell}`).join(" · ")).join("\n")}\n\n` : "") + entry.paragraphs.map((para) => `${para.withheld ? "[Marked “This part is not published”. It is published: in law, words are published once a reader sees them.] " : ""}${para.embargo ? "[Not published until the case ends. This describes what is held back; the material itself is not on this site.] " : ""}${para.quote ? "> " : ""}${para.text}${para.evidence ? `\nEvidence level: ${EVIDENCE_LEVELS[para.evidence].label}. ${EVIDENCE_LEVELS[para.evidence].note}` : ""}${para.links?.length ? "\n" + para.links.map((link) => `Link: ${link.text} <${link.url}>`).join("\n") : ""}\n${para.sources.map((ref) => {
@@ -243,7 +244,7 @@ export async function publishProfiles({ profiles, petitions = [], put, page, esc
       const media = image.content_warning
         ? `<p class="profile-content-warning-label">Content warning</p><details class="profile-content-warning"><summary>${e(image.content_warning)}</summary>${img}</details>`
         : img;
-      return `<figure class="profile-evidence${image.content_warning ? " profile-sensitive" : ""}">${media}<figcaption>${e(image.caption)}</figcaption><details class="profile-transcript"><summary>Read the image text</summary><p>${e(image.transcript)}</p></details></figure>`;
+      return `<figure class="profile-evidence${image.content_warning ? " profile-sensitive" : ""}">${media}<figcaption>${e(image.caption)}${image.link ? ` <a href="${e(image.link.url)}" target="_blank" rel="noopener noreferrer">${e(image.link.text)} ↗</a>` : ""}</figcaption><details class="profile-transcript"><summary>Read the image text</summary><p>${e(image.transcript)}</p></details></figure>`;
     };
     const evidenceImage = p.evidence_image ? `<figure class="profile-evidence"><a href="${e(p.evidence_image.src)}" target="_blank" rel="noopener noreferrer" aria-label="Open image at full size (opens in a new tab)"><img src="${e(p.evidence_image.src)}" alt="${e(p.evidence_image.alt)}" width="${p.evidence_image.width}" height="${p.evidence_image.height}"></a><figcaption>${e(p.evidence_image.caption)}</figcaption></figure>` : "";
     const paragraphHtml = (para) => {
