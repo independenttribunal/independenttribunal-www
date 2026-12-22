@@ -1000,8 +1000,8 @@
     },
     {
       "id": "responses",
-      "title": "Responses",
-      "intro": "The Free Speech Union’s reaction, and what was not found.",
+      "title": "Responses and public reaction",
+      "intro": "The Free Speech Union’s reaction, official responses, and a widely shared post by John Cleese after the ruling.",
       "entries": [
         {
           "id": "fsu-response",
@@ -1056,6 +1056,129 @@
               ]
             }
           ]
+        },
+        {
+          "id": "cleese-post",
+          "title": "John Cleese on X, 21 December 2026",
+          "kind": "Social media post",
+          "date": "2026-12-21",
+          "paragraphs": [
+            {
+              "text": "At 4:56 pm GMT on Monday 21 December 2026, a few hours after the appeal ruling, the comedian John Cleese posted on X, quoting a post that Rupert Lowe MP had published at 4:09 pm GMT the same day. Mr Lowe’s post criticised the dismissal of Mr Gray’s appeal and said: “He made a joke about bacon on Facebook and he’s now got a criminal conviction.”",
+              "sources": [
+                {
+                  "id": "cleese-x",
+                  "locator": "timestamp and quoted post"
+                },
+                {
+                  "id": "lowe-x",
+                  "locator": "text"
+                }
+              ]
+            },
+            {
+              "text": "“It was a very good joke”",
+              "sources": [
+                {
+                  "id": "cleese-x",
+                  "locator": "post text"
+                }
+              ],
+              "quote": true
+            },
+            {
+              "text": "“It went roughly like this”",
+              "sources": [
+                {
+                  "id": "cleese-x",
+                  "locator": "post text"
+                }
+              ],
+              "quote": true
+            },
+            {
+              "text": "“If you eat bacon, you are unlikely to marry a nine-year old”",
+              "sources": [
+                {
+                  "id": "cleese-x",
+                  "locator": "post text"
+                }
+              ],
+              "quote": true
+            },
+            {
+              "text": "“I'll add one for luck”",
+              "sources": [
+                {
+                  "id": "cleese-x",
+                  "locator": "post text"
+                }
+              ],
+              "quote": true
+            },
+            {
+              "text": "“Why don't  Muslim women smoke marijuana ?”",
+              "sources": [
+                {
+                  "id": "cleese-x",
+                  "locator": "post text"
+                }
+              ],
+              "quote": true
+            },
+            {
+              "text": "“Because they don't like getting stoned !”",
+              "sources": [
+                {
+                  "id": "cleese-x",
+                  "locator": "post text"
+                }
+              ],
+              "quote": true
+            },
+            {
+              "text": "“Come and arrest me, please”",
+              "sources": [
+                {
+                  "id": "cleese-x",
+                  "locator": "post text"
+                }
+              ],
+              "quote": true
+            },
+            {
+              "text": "“The court case will be very entertaining !”",
+              "sources": [
+                {
+                  "id": "cleese-x",
+                  "locator": "post text"
+                }
+              ],
+              "quote": true
+            },
+            {
+              "text": "The lines are quoted as posted, including the double space before “Muslim” and the spaces before the question and exclamation marks. The post contained no image or video.",
+              "sources": [
+                {
+                  "id": "cleese-x",
+                  "locator": "post text"
+                }
+              ]
+            },
+            {
+              "text": "The news.com.au homepage, read on 22 December 2026, carried an item headed “‘Come arrest me’: Row erupts over joke”, with the summary: “John Cleese has joined a furious backlash in the United Kingdom after a former police officer’s court appeal got thrown out.” The linked article was not read for this page.",
+              "sources": [
+                {
+                  "id": "newscorp-home",
+                  "locator": "homepage item"
+                }
+              ]
+            }
+          ],
+          "tweet": {
+            "url": "https://x.com/JohnCleese/status/2135056759467196770",
+            "title": "John Cleese on X, 21 December 2026: “It was a very good joke”"
+          }
         }
       ]
     },
@@ -1133,6 +1256,14 @@
             },
             {
               "text": "No statement from the Crown Prosecution Service, Durham Constabulary or a community organisation about the appeal ruling was found in this review. No report read says whether any further appeal would be by case stated.",
+              "sources": []
+            },
+            {
+              "text": "The text of John Cleese’s post and of the Rupert Lowe MP post it quotes was read from the posts themselves. The article linked from the news.com.au homepage item about Mr Cleese’s post was not read, and the review of news coverage of that post was limited to the sources listed.",
+              "sources": []
+            },
+            {
+              "text": "No report of any police or Crown Prosecution Service action or response concerning Mr Cleese’s post of 21 December 2026 was found in this review.",
               "sources": []
             },
             {
@@ -1285,6 +1416,33 @@
       "type": "Post by the organisation supporting the defendant",
       "url": "https://x.com/SpeechUnion/status/2134995048102007281",
       "date": "2026-12-21",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "cleese-x",
+      "title": "John Cleese on X: “It was a very good joke…”",
+      "publisher": "John Cleese on X (@JohnCleese)",
+      "type": "Social media post quoting Rupert Lowe MP",
+      "url": "https://x.com/JohnCleese/status/2135056759467196770",
+      "date": "2026-12-21",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "lowe-x",
+      "title": "Rupert Lowe MP on X: “A retired police officer with nearly 30 years’ service… has failed in his bid to overturn his conviction”",
+      "publisher": "Rupert Lowe MP on X (@RupertLowe10)",
+      "type": "Social media post by a Member of Parliament",
+      "url": "https://x.com/RupertLowe10/status/2135045028925911533",
+      "date": "2026-12-21",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "newscorp-home",
+      "title": "‘Come arrest me’: Row erupts over joke (homepage item)",
+      "publisher": "news.com.au",
+      "type": "News website homepage item linking to coverage",
+      "url": "https://www.news.com.au/",
+      "date": "2026-12-22",
       "checked": "2026-12-22"
     }
   ]
