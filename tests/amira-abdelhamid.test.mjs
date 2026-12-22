@@ -28,6 +28,12 @@ test("the Amira Abdelhamid page quotes her posts from the IPSO ruling in single 
   assert.ok(quotes("post-10-october").every((q) => q.includes("I support the Palestinian resistance in ALL its forms")));
   assert.ok(quotes("her-reply-to-jc")[0].includes("Any statement or imputation published by you and/or the Jewish Chronicle that I endorse terrorism would be false and seriously defamatory."));
   for (const id of ["post-7-october", "post-10-october", "other-posts", "her-reply-to-jc"]) for (const q of quotes(id)) assert.ok(!q.includes("\n"), id);
+  // The quoted posts, as reproduced in IPSO ruling 21943-23, open the page, before the timeline.
+  assert.equal(p.sections[0].id, "the-posts");
+  assert.deepEqual(p.sections[0].entries.map((x) => x.id).slice(0, 2), ["post-7-october", "post-10-october"]);
+  for (const e of p.sections[0].entries) for (const x of e.paragraphs) assert.ok(x.sources.length && x.sources.every((s) => s.id === "ipso" || s.id === "mee-2024" || s.id === "newarab"), e.id);
+  const html0 = await read("public/research/" + slug + "/index.html");
+  assert.ok(html0.indexOf('id="the-posts"') > 0 && html0.indexOf('id="the-posts"') < html0.indexOf('id="timeline"'));
 });
 
 test("the Amira Abdelhamid page records the arrest, the dropped case, the IPSO findings and the settlement as the sources give them", async () => {

@@ -94,120 +94,6 @@
   ],
   "sections": [
     {
-      "id": "timeline",
-      "title": "Timeline, as far as it is reported",
-      "intro": "Dates are given only where a source gives them. Several steps are dated only approximately.",
-      "entries": [
-        {
-          "id": "timeline-table",
-          "title": "Reported events",
-          "kind": "IPSO ruling, newspaper article and news reports",
-          "table": {
-            "caption": "Timeline of the reported events, with the source and its limits",
-            "columns": [
-              "When",
-              "What is reported",
-              "Source and limits"
-            ],
-            "rows": [
-              [
-                "7 October 2023",
-                "Reply on X to a post by European Commission president Ursula von der Leyen condemning the Hamas attack.",
-                "IPSO ruling 21943-23, paras 3 and 37."
-              ],
-              [
-                "10 October 2023",
-                "Post saying “I support the Palestinian resistance in ALL its forms”.",
-                "IPSO ruling, paras 4 and 40. The ruling quotes the opening words of this post in two different forms."
-              ],
-              [
-                "13 October 2023",
-                "The Jewish Chronicle emails her for comment, asking whether she regarded the killing of Israeli civilians “as justified”.",
-                "IPSO ruling, para 10."
-              ],
-              [
-                "Mid-October 2023",
-                "In a meeting, the university says she is suspended and referred to Prevent.",
-                "Middle East Eye, 15 August 2024. No exact date."
-              ],
-              [
-                "16 October 2023",
-                "She replies to the newspaper by email marked “Strictly Confidential & Not for Publication”.",
-                "IPSO ruling, para 11."
-              ],
-              [
-                "19 and 20 October 2023",
-                "The Jewish Chronicle publishes “Academics claim Hamas atrocities are part of ‘legitimate struggle’ against Israel”, online on 19 October and in print on 20 October, with a statement from a Portsmouth University spokesman.",
-                "IPSO ruling, paras 1 and 8; the article."
-              ],
-              [
-                "About two months after the suspension",
-                "Counter-terrorism police raid her home and arrest her. The European Legal Support Center says the arrest came six weeks after the suspension, at 5am.",
-                "Middle East Eye, 15 August 2024; The New Arab, 12 December 2026; ELSC on LinkedIn, December 2026. No exact date in any source read."
-              ],
-              [
-                "About seven months after the arrest",
-                "Bail, repeatedly extended.",
-                "Middle East Eye, 21 December 2026. No end date given."
-              ],
-              [
-                "8 January 2024",
-                "IPSO receives her complaint against The Jewish Chronicle.",
-                "IPSO ruling."
-              ],
-              [
-                "13 May 2024",
-                "IPSO concludes the complaint; the ruling is published on 30 May 2024.",
-                "IPSO ruling."
-              ],
-              [
-                "Summer 2024",
-                "A university cancels an interview for a permanent academic post 24 hours before it was due.",
-                "Middle East Eye, 21 December 2026; The New Arab names the University of Liverpool."
-              ],
-              [
-                "August 2024",
-                "The Crown Prosecution Service drops the case.",
-                "Middle East Eye, 15 August 2024; The New Arab."
-              ],
-              [
-                "Late 2024",
-                "She approaches Acas about a dispute with the university.",
-                "Middle East Eye, 21 December 2026; The New Arab."
-              ],
-              [
-                "Late spring to early summer 2026",
-                "Confidential mediated settlement with the University of Portsmouth, for an undisclosed amount.",
-                "Middle East Eye, 21 December 2026; The New Arab, 12 December 2026."
-              ]
-            ]
-          },
-          "paragraphs": [
-            {
-              "text": "The table follows the sources named in it. Where they differ, as on the interval between the suspension and the arrest, both accounts are given.",
-              "sources": [
-                {
-                  "id": "ipso"
-                },
-                {
-                  "id": "mee-2024"
-                },
-                {
-                  "id": "mee-2026"
-                },
-                {
-                  "id": "newarab"
-                },
-                {
-                  "id": "elsc-linkedin"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "the-posts",
       "title": "The posts",
       "intro": "The IPSO ruling quotes her posts as The Jewish Chronicle reported them, and quotes them again in its findings.",
@@ -415,6 +301,120 @@
                 {
                   "id": "newarab",
                   "locator": "denial"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "timeline",
+      "title": "Timeline, as far as it is reported",
+      "intro": "Dates are given only where a source gives them. Several steps are dated only approximately.",
+      "entries": [
+        {
+          "id": "timeline-table",
+          "title": "Reported events",
+          "kind": "IPSO ruling, newspaper article and news reports",
+          "table": {
+            "caption": "Timeline of the reported events, with the source and its limits",
+            "columns": [
+              "When",
+              "What is reported",
+              "Source and limits"
+            ],
+            "rows": [
+              [
+                "7 October 2023",
+                "Reply on X to a post by European Commission president Ursula von der Leyen condemning the Hamas attack.",
+                "IPSO ruling 21943-23, paras 3 and 37."
+              ],
+              [
+                "10 October 2023",
+                "Post saying “I support the Palestinian resistance in ALL its forms”.",
+                "IPSO ruling, paras 4 and 40. The ruling quotes the opening words of this post in two different forms."
+              ],
+              [
+                "13 October 2023",
+                "The Jewish Chronicle emails her for comment, asking whether she regarded the killing of Israeli civilians “as justified”.",
+                "IPSO ruling, para 10."
+              ],
+              [
+                "Mid-October 2023",
+                "In a meeting, the university says she is suspended and referred to Prevent.",
+                "Middle East Eye, 15 August 2024. No exact date."
+              ],
+              [
+                "16 October 2023",
+                "She replies to the newspaper by email marked “Strictly Confidential & Not for Publication”.",
+                "IPSO ruling, para 11."
+              ],
+              [
+                "19 and 20 October 2023",
+                "The Jewish Chronicle publishes “Academics claim Hamas atrocities are part of ‘legitimate struggle’ against Israel”, online on 19 October and in print on 20 October, with a statement from a Portsmouth University spokesman.",
+                "IPSO ruling, paras 1 and 8; the article."
+              ],
+              [
+                "About two months after the suspension",
+                "Counter-terrorism police raid her home and arrest her. The European Legal Support Center says the arrest came six weeks after the suspension, at 5am.",
+                "Middle East Eye, 15 August 2024; The New Arab, 12 December 2026; ELSC on LinkedIn, December 2026. No exact date in any source read."
+              ],
+              [
+                "About seven months after the arrest",
+                "Bail, repeatedly extended.",
+                "Middle East Eye, 21 December 2026. No end date given."
+              ],
+              [
+                "8 January 2024",
+                "IPSO receives her complaint against The Jewish Chronicle.",
+                "IPSO ruling."
+              ],
+              [
+                "13 May 2024",
+                "IPSO concludes the complaint; the ruling is published on 30 May 2024.",
+                "IPSO ruling."
+              ],
+              [
+                "Summer 2024",
+                "A university cancels an interview for a permanent academic post 24 hours before it was due.",
+                "Middle East Eye, 21 December 2026; The New Arab names the University of Liverpool."
+              ],
+              [
+                "August 2024",
+                "The Crown Prosecution Service drops the case.",
+                "Middle East Eye, 15 August 2024; The New Arab."
+              ],
+              [
+                "Late 2024",
+                "She approaches Acas about a dispute with the university.",
+                "Middle East Eye, 21 December 2026; The New Arab."
+              ],
+              [
+                "Late spring to early summer 2026",
+                "Confidential mediated settlement with the University of Portsmouth, for an undisclosed amount.",
+                "Middle East Eye, 21 December 2026; The New Arab, 12 December 2026."
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "The table follows the sources named in it. Where they differ, as on the interval between the suspension and the arrest, both accounts are given.",
+              "sources": [
+                {
+                  "id": "ipso"
+                },
+                {
+                  "id": "mee-2024"
+                },
+                {
+                  "id": "mee-2026"
+                },
+                {
+                  "id": "newarab"
+                },
+                {
+                  "id": "elsc-linkedin"
                 }
               ]
             }
