@@ -4,7 +4,7 @@
   "subtitle": "Twenty people died waiting for food at a site run by the US- and Israel-backed Gaza Humanitarian Foundation. The BBC headline called it a crush at a “US-backed” site. A BBC coverage case study.",
   "disclaimer": "This page draws only on publicly available sources and media reporting.",
   "reader_notice": "The assessment at the top is the opinion of Mars Robertson and the Independent Tribunal. It is not a finding of any court or regulator. Everything after it is attributed to its source.",
-  "summary": "On 16 July 2025 at least 20 Palestinians died at a Gaza Humanitarian Foundation (GHF) food distribution site in southern Gaza. The BBC’s headline was “At least 20 killed in crush at US-backed GHF aid site in Gaza”. The cause in the headline, a crush, is the GHF’s account; the GHF blamed people “armed and affiliated with Hamas”. Nasser hospital told the BBC that the 21 bodies it received died of suffocation from tear gas inhalation and the crush, and the Gaza authorities accused the GHF’s security contractors of closing the gates and firing tear gas and live rounds, which the GHF denied. The BBC article reports all of this, and the UN’s count of killings near GHF sites, in its body. The headline calls the GHF “US-backed”; the article’s first sentence calls it “US- and Israel-backed”.",
+  "summary": "On 16 July 2025 at least 20 Palestinians died at a Gaza Humanitarian Foundation (GHF) food distribution site in southern Gaza. The BBC’s headline was “At least 20 killed in crush at US-backed GHF aid site in Gaza”. The headline gives the one cause that the GHF and Nasser hospital agreed on, a crush. It leaves out the rest: the GHF blamed people “armed and affiliated with Hamas”; the hospital told the BBC that the 21 bodies it received died of suffocation from tear gas inhalation and the crush; and the Gaza authorities accused the GHF’s security contractors of closing the gates and firing tear gas and live rounds, which the GHF denied. The BBC article reports all of this, and the UN’s count of killings near GHF sites, in its body. The headline calls the GHF “US-backed”; the article’s first sentence calls it “US- and Israel-backed”.",
   "checked": "2026-12-14",
   "jurisdiction": "United Kingdom (BBC editorial standards and media coverage)",
   "tags": [
@@ -34,7 +34,7 @@
     {
       "label": "Headline cause",
       "value": "“crush”",
-      "detail": "The GHF’s account; the hospital cited tear gas, the Gaza authorities tear gas and live rounds",
+      "detail": "The one cause the GHF and the hospital agreed on; the hospital added tear gas, which the GHF denies",
       "target": "headline-vs-body"
     },
     {
@@ -72,7 +72,7 @@
               "sources": []
             },
             {
-              "text": "His view is that this harms ordinary people in the UK: when the national broadcaster leads with the account of the organisation that ran the site, there is no common ground left, and that affects everyone in the UK. He calls that the BBC’s genocidal complicity. This is opinion; see the overview page for what it does and does not claim.",
+              "text": "His view is that this harms ordinary people in the UK: when the national broadcaster tells it as a crush in which no one did anything, there is no common ground left, and that affects everyone in the UK. He calls that the BBC’s genocidal complicity. This is opinion; see the overview page for what it does and does not claim.",
               "sources": [],
               "links": [
                 {
@@ -82,7 +82,7 @@
               ]
             },
             {
-              "text": "What the record below supports, on its own: the headline gives the cause of death as the GHF gave it, and describes the GHF as “US-backed” when the BBC’s own first sentence says “US- and Israel-backed”. The competing accounts, and the context of near-daily killings near GHF sites, are in the article, below the headline.",
+              "text": "What the record below supports, on its own: the headline gives only the cause the GHF and the hospital agreed on, a crush, and describes the GHF as “US-backed” when the BBC’s own first sentence says “US- and Israel-backed”. The competing accounts, and the context of near-daily killings near GHF sites, are in the article, below the headline.",
               "sources": []
             }
           ]
@@ -110,7 +110,7 @@
               "evidence": "checked"
             },
             {
-              "text": "The GHF’s account: 19 people were trampled to death and one was stabbed “amid a chaotic and dangerous surge”, which it believed people “armed and affiliated with Hamas” fomented. Its spokesperson said: “At no point was tear gas deployed, nor were shots fired into the crowd. Limited use of pepper spray was deployed, only to safeguard against additional loss of life.” The BBC notes that it was the first time the GHF had confirmed deaths at one of its sites.",
+              "text": "The GHF’s account: 19 people were trampled to death and one was stabbed “amid a chaotic and dangerous surge”, which it said it believed people “armed and affiliated with Hamas” had fomented. Its spokesperson said: “At no point was tear gas deployed, nor were shots fired into the crowd. Limited use of pepper spray was deployed, only to safeguard against additional loss of life.” The BBC notes that it was the first time the GHF had confirmed deaths at one of its sites.",
               "sources": [
                 {
                   "id": "bbc-ghf",
@@ -154,7 +154,7 @@
           "kind": "Independent Tribunal assessment",
           "paragraphs": [
             {
-              "text": "The cause. “Killed in crush” is the GHF’s account. The hospital’s account in the same article adds tear gas, and the Gaza authorities’ account adds the contractors closing the gates and firing. A headline such as “At least 20 die at GHF aid site; hospital cites tear gas, GHF blames Hamas” would have carried both.",
+              "text": "The cause. A crush is the one cause the GHF and the hospital agreed on, and the article’s first sentence attributes it to both. The headline stops there. It leaves out the hospital’s tear gas, which the GHF denies, the Gaza authorities’ account of contractors closing the gates and firing, and the GHF’s claim that Hamas agitators caused it. A headline such as “At least 20 die at GHF aid site; hospital cites tear gas, GHF blames Hamas” would have carried both accounts.",
               "sources": [
                 {
                   "id": "bbc-ghf",
@@ -172,11 +172,15 @@
               ]
             },
             {
-              "text": "Who acted. In “killed in crush” no one acts: not the contractors at the gates, not the GHF, not the Israeli military that, according to the GHF’s counsel quoted by Human Rights Watch, chose and built the sites. That is the same pattern Drop Site News and others criticised in the BBC’s headline on Muhammad Bhar.",
+              "text": "Who acted. In “killed in crush” no one acts: not the contractors at the gates, not the GHF, not the Israeli military that, according to the GHF’s counsel quoted by Human Rights Watch, chose and built the sites. That is the same pattern that Drop Site News criticised in the BBC’s headline on Muhammad Bhar.",
               "sources": [
                 {
                   "id": "hrw",
                   "locator": "site selection"
+                },
+                {
+                  "id": "dropsite",
+                  "locator": "the Bhar story"
                 }
               ],
               "links": [
@@ -187,11 +191,15 @@
               ]
             },
             {
-              "text": "In fairness to the BBC: the competing accounts and the context are all in the article, it says plainly that witnesses blame Israeli forces for most of the shootings, and other BBC reports, such as a security contractor telling the BBC he saw colleagues fire on hungry Palestinians, put those allegations in the headline. The criticism here is of this headline, not of every BBC report on GHF sites.",
+              "text": "In fairness to the BBC: the competing accounts and the context are all in the article, it says plainly that witnesses blame Israeli forces for most of the shootings, and other BBC reports carried those allegations in their headlines, such as “Gaza aid contractor tells BBC he saw colleagues fire on hungry Palestinians” (3 July 2025). The criticism here is of this headline, not of every BBC report on GHF sites.",
               "sources": [
                 {
                   "id": "bbc-ghf",
-                  "locator": "related BBC reports linked in the article"
+                  "locator": "opening and context"
+                },
+                {
+                  "id": "bbc-contractor",
+                  "locator": ""
                 }
               ]
             }
@@ -220,7 +228,7 @@
               "evidence": "supported"
             },
             {
-              "text": "Its overall conclusion, which is its own: Israeli forces at the GHF sites “have routinely opened fire on starving Palestinian civilians in acts that amount to serious violations of international law and war crimes”. It cites the UN’s count of at least 859 Palestinians killed while trying to get aid at GHF sites between 27 May and 31 July 2025, most by the Israeli military. The GHF’s counsel told Human Rights Watch that the Israeli military selected and built the four sites. The Israeli military says it fired on people it saw as a threat, or fired warning shots.",
+              "text": "Its own overall conclusion: Israeli forces at the GHF sites “have routinely opened fire on starving Palestinian civilians in acts that amount to serious violations of international law and war crimes”. It cites the UN’s count of at least 859 Palestinians killed while trying to get aid at GHF sites between 27 May and 31 July 2025, most by the Israeli military. The GHF’s counsel told Human Rights Watch that the Israeli military selected and built the four sites. The Israeli military says it fired on people it saw as a threat, or fired warning shots.",
               "sources": [
                 {
                   "id": "hrw",
@@ -237,7 +245,7 @@
           "kind": "Compiled incident record",
           "paragraphs": [
             {
-              "text": "The War Crimes Safari entry collects 17 sources on the killings near GHF sites, including the UN human rights office’s count of 994 of 1,760 people killed while seeking food by mid-August 2025 near GHF sites, Haaretz’s June 2025 report of soldiers saying they were ordered to fire on unarmed crowds, which the Israeli military denied, and two former security contractors’ accounts. Full entry: War Crimes Safari: killings at GHF aid sites.",
+              "text": "The War Crimes Safari entry collects 17 sources on the killings near GHF sites, including the UN human rights office’s count that, of 1,760 Palestinians killed while seeking food between 27 May and mid-August 2025, 994 were killed near GHF sites, Haaretz’s June 2025 report of soldiers saying they were ordered to fire on unarmed crowds, which the Israeli military denied, and two former security contractors’ accounts. Full entry: War Crimes Safari: killings at GHF aid sites.",
               "sources": [
                 {
                   "id": "wcs-ghf",
@@ -293,7 +301,7 @@
           "kind": "Coverage limitation",
           "paragraphs": [
             {
-              "text": "This page draws only on publicly available sources and media reporting. The assessment and the comparison are the opinion of Mars Robertson and the Independent Tribunal. How the 20 people died is disputed and has not been established by any investigation found: the GHF, Nasser hospital, the Gaza authorities and witnesses give different accounts. Human Rights Watch’s figures are the UN’s, as it cites them. No right of reply was sought; positions are taken from the public record, as cited.",
+              "text": "This page draws only on publicly available sources and media reporting. The assessment and the comparison are the opinion of Mars Robertson and the Independent Tribunal. How the 20 people died is disputed and has not been established by any investigation found for this page: the GHF, Nasser hospital, the Gaza authorities and witnesses give different accounts. Human Rights Watch’s figures are the UN’s, as it cites them. No right of reply was sought; positions are taken from the public record, as cited.",
               "sources": []
             }
           ]
@@ -318,6 +326,24 @@
       "type": "Human rights report",
       "url": "https://www.hrw.org/news/2025/08/01/gaza-israeli-killings-of-palestinians-seeking-food-are-war-crimes",
       "date": "2025-08-01",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "bbc-contractor",
+      "title": "Gaza aid contractor tells BBC he saw colleagues fire on hungry Palestinians",
+      "publisher": "BBC News (Lucy Williamson)",
+      "type": "News report",
+      "url": "https://www.bbc.co.uk/news/articles/cnvmry71q5yo",
+      "date": "2025-07-03",
+      "checked": "2026-12-14"
+    },
+    {
+      "id": "dropsite",
+      "title": "Inside the BBC’s civil war over Gaza",
+      "publisher": "Drop Site News (Owen Jones)",
+      "type": "Investigative reporting",
+      "url": "https://www.dropsitenews.com/p/bbc-civil-war-gaza-israel-biased-coverage",
+      "date": "2024-12-19",
       "checked": "2026-12-14"
     },
     {
