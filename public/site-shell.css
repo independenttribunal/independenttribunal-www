@@ -50,6 +50,9 @@ body { margin:0; }
 .global-skip { position:absolute; top:8px; left:16px; transform:translateY(-200%); padding:12px 18px; z-index:100; background:var(--it-ink); color:#fff; }
 .global-skip:focus { transform:none; }
 
+/* Long web addresses and file hashes wrap instead of widening the page on a phone. */
+main :is(p,li,dd,dt,blockquote,figcaption,cite,summary):not(table *) { overflow-wrap:anywhere; }
+
 /* Footer: an ink slab. */
 .global-footer-surface { background:var(--it-ink); color:#c9c9c2; margin-top:72px; }
 .global-footer { width:min(1280px,calc(100% - 48px)); margin:0 auto; padding:56px 0 28px; display:grid; grid-template-columns:minmax(240px,2fr) repeat(4,minmax(110px,1fr)); gap:32px; font:400 14px/1.65 var(--it-sans); }
