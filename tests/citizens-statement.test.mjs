@@ -78,7 +78,7 @@ test("the citizen’s statement is a formal statement of concern, not a finding,
   const html = await read(`public/research/${id}/index.html`);
   assert.match(html, /A citizen’s statement of concern/);
   assert.ok(html.includes('src="/images/cressida-dick-palantir-shocking-appalling.webp"'));
-  assert.ok(html.includes('property="og:image" content="https://independenttribunal.org/images/cressida-dick-palantir-shocking-appalling.webp"'));
+  assert.ok(html.includes('property="og:image" content="https://independenttribunal.org/og/research-citizens-statement-of-concern.jpg"'));
   assert.match(html, /thebureauinvestigates\.com\/stories\/2026-11-10\/revealed-palantir-employing-cressida-dick-as-paid-adviser/);
   assert.match(html, /Shocking and appalling is not a standard of governance/);
   assert.match(html, /not a court with coercive or judicial powers/);

@@ -115,9 +115,9 @@ test("who is watching the watchdogs: sourced facts, questions not allegations, T
   assert.ok(html.includes('src="/images/cressida-dick-palantir-adviser.webp"'));
   assert.ok(html.includes('src="/images/independent-tribunal-campaign-poster.webp"'));
   assert.ok(html.includes('loading="lazy"'));
-  assert.ok(html.includes('property="og:image" content="https://independenttribunal.org/images/cressida-dick-palantir-adviser.webp"'));
+  assert.ok(html.includes('property="og:image" content="https://independenttribunal.org/og/research-who-is-watching-the-watchdogs.jpg"'));
   assert.ok(html.includes('name="twitter:card" content="summary_large_image"'));
-  assert.ok(html.includes('name="twitter:image" content="https://independenttribunal.org/images/cressida-dick-palantir-adviser.webp"'));
+  assert.ok(html.includes('name="twitter:image" content="https://independenttribunal.org/og/research-who-is-watching-the-watchdogs.jpg"'));
   await readFile(new URL("../public/images/cressida-dick-palantir-adviser.webp", import.meta.url));
   await readFile(new URL("../public/images/independent-tribunal-campaign-poster.webp", import.meta.url));
 

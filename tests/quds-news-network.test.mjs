@@ -84,7 +84,7 @@ test("QNN page: the live hero, meta tags and listing cards lead with the opening
   assert.doesNotMatch(desc[1], labelRe);
   const og = html.match(/<meta property="og:description" content="([^"]+)">/);
   if (og) {
-    assert.equal(og[1], desc[1]);
+    assert.ok(og[1].startsWith(desc[1].replace(/…$/, "")), "both descriptions open the same way");
     assert.doesNotMatch(og[1], labelRe);
   }
 

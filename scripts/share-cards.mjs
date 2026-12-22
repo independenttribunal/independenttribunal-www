@@ -3,7 +3,7 @@
 // three facts from the page's own data. Nothing here is written by hand: change
 // the page's data and the card follows.
 //
-// Pages with their own landscape artwork keep it. A square or portrait image is
+// Pages with their own landscape JPEG keep it. A square or portrait image is
 // set beside the title instead of being cropped by the platform.
 //
 // Rendered cards are cached in public/og by a hash of their content.
@@ -16,7 +16,6 @@ import { fileURLToPath } from "node:url";
 
 export const CARD_WIDTH = 1200;
 export const CARD_HEIGHT = 630;
-const TEMPLATE_VERSION = 1;
 const here = dirname(fileURLToPath(import.meta.url));
 // The public docket palette (DESIGN.md, public/site-shell.css).
 const C = { paper: "#ffffff", ink: "#0d0d0d", ink2: "#2b2b28", muted: "#5e5e58", line: "#d6d6cf", accent: "#d92d16", mark: "#ffe94a", slabMuted: "#c9c9c2" };
@@ -104,9 +103,9 @@ export function shareCards({ publicDir, abs }) {
       takeaway: drawable(clip(card.takeaway ?? description, facts.length ? 175 : 260)),
       facts,
       stamp: drawable(card.stamp ?? (date ? `Checked ${day(date)}` : "Every claim links to its source")),
-      picture: ratio >= 1.6 ? { src: image.src, full: true } : ratio >= 0.6 && ratio <= 1.35 ? { src: image.src } : null,
+      picture: ratio >= 0.6 && ratio <= 1.35 ? { src: image.src } : null,
     };
-    const alt = spec.picture?.full ? image.alt : [`${spec.kicker}: ${spec.title}.`, spec.takeaway, ...spec.facts.map((f) => `${f.label}: ${f.value}.`), spec.picture ? image.alt : ""].filter(Boolean).join(" ");
+    const alt = [`${spec.kicker}: ${spec.title}.`, spec.takeaway, ...spec.facts.map((f) => `${f.label}: ${f.value}.`), spec.picture ? image.alt : ""].filter(Boolean).join(" ");
     const share = { src, alt: clip(alt, 420), width: CARD_WIDTH, height: CARD_HEIGHT, type: "image/jpeg" };
     jobs.set(slug, { spec, share });
     return share;
@@ -125,7 +124,6 @@ export function shareCards({ publicDir, abs }) {
       ["Heavy", "SchibstedGrotesk-Heavy-ext.ttf"], ["Medium", "SchibstedGrotesk-Medium-ext.ttf"], ["Mono", "IBMPlexMono-Medium-ext.ttf"],
     ].map(([name, file], i) => font(i < 3 ? name : `${name}Ext`, file)));
     return async (spec) => {
-      if (spec.picture?.full) return sharp(pictureFile(spec.picture.src)).resize(CARD_WIDTH, CARD_HEIGHT, { fit: "contain", background: C.paper }).flatten({ background: C.paper }).jpeg({ quality: 84, mozjpeg: true }).toBuffer();
       let picture = null;
       if (spec.picture) {
         const { data, info } = await sharp(pictureFile(spec.picture.src)).resize({ width: 1000, height: 1136, fit: "inside", withoutEnlargement: true }).flatten({ background: C.paper }).jpeg({ quality: 90 }).toBuffer({ resolveWithObject: true });
@@ -145,12 +143,13 @@ export function shareCards({ publicDir, abs }) {
     const manifestPath = join(dir, "cards.json");
     const before = await readFile(manifestPath, "utf8").then(JSON.parse).catch(() => ({ cards: {} }));
     const cards = {};
+    const template = createHash("sha256").update(await readFile(fileURLToPath(import.meta.url))).digest("hex");
     let draw = null;
     let drawn = 0;
     for (const [slug, job] of [...jobs].sort(([a], [b]) => a.localeCompare(b))) {
       if (job.own) { cards[slug] = { image: abs(job.own) }; continue; }
       const picture = job.spec.picture ? createHash("sha256").update(await readFile(pictureFile(job.spec.picture.src))).digest("hex") : "";
-      const hash = createHash("sha256").update(JSON.stringify([TEMPLATE_VERSION, job.spec, picture])).digest("hex").slice(0, 16);
+      const hash = createHash("sha256").update(JSON.stringify([template, job.spec, picture])).digest("hex").slice(0, 16);
       const file = join(dir, `${slug}.jpg`);
       const cached = before.cards?.[slug]?.hash === hash && (await stat(file).catch(() => null))?.size > 0;
       if (!cached) {

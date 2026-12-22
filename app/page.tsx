@@ -1,7 +1,25 @@
 import tileData from "../public/data/tiles.json";
 import homeData from "../data/home-sections.json";
 import foiData from "../data/foi-requests.json";
+import site from "../data/site.json";
 import { SiteFrame } from "./site-frame";
+
+// Tells search engines and AI agents who publishes the site.
+const structuredData = JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization", "@id": `${site.url}/#organization`, name: site.name, url: `${site.url}/`,
+      description: site.summary, logo: `${site.url}/favicon.svg`, image: `${site.url}/og/home.jpg`,
+      sameAs: [site.contact.x, site.contact.telegram, site.source_repo],
+    },
+    {
+      "@type": "WebSite", "@id": `${site.url}/#website`, name: site.name, url: `${site.url}/`,
+      description: site.summary, inLanguage: "en-GB", license: site.license.url,
+      publisher: { "@id": `${site.url}/#organization` },
+    },
+  ],
+}).replace(/</g, "\\u003c");
 
 // The homepage lists every tile once. Featured tiles go in "Start here".
 // The rest are grouped by data/home-sections.json; tiles not named in a
@@ -58,6 +76,7 @@ const ext = { target: "_blank", rel: "noopener noreferrer" } as const;
 export default function Home() {
   return (
     <SiteFrame path="/"><main id="main-content" className="home">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: structuredData }} />
       <section className="home-hero">
         <div className="shell">
           <p className="overline"><span /> Part of the <a href="https://planetarycouncil.org/">Planetary Council</a></p>

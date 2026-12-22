@@ -216,6 +216,7 @@ const cardFor = (p) => ({
   kicker: p.card?.kicker ?? (p.path || p.petition_id ? "Petition" : p.category === "legal-study" ? "Legal study" : "Public record"),
   ...(p.card?.title ? { title: p.card.title } : {}),
   takeaway: p.card?.takeaway,
+  ...(p.updated && p.updated !== p.checked ? { stamp: `Updated ${longDate(p.updated)}` } : {}),
   facts: p.card?.facts ? p.card.facts.map((i) => p.highlights[i]) : p.highlights,
 });
 

@@ -60,7 +60,7 @@ test("the UK complicity category links only to pages and anchors that exist", as
   assert.match(html, /116,987/);
   const main = html.slice(html.indexOf("<main"));
   assert.ok(main.indexOf('id="letter"') < main.indexOf("independent-tribunal-campaign-poster"));
-  assert.ok(html.includes('property="og:image" content="https://independenttribunal.org/images/independent-tribunal-campaign-poster.webp"'));
+  assert.ok(html.includes('property="og:image" content="https://independenttribunal.org/og/uk-complicity.jpg"'));
   assert.ok(html.includes('name="twitter:card" content="summary_large_image"'));
   assert.ok(html.includes('rel="canonical" href="https://independenttribunal.org/uk-complicity/"'));
   await readFile(new URL("../public/images/independent-tribunal-campaign-poster.webp", import.meta.url));

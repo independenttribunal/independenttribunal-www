@@ -64,7 +64,7 @@ test("the CPS determination poster appears after the optional improvement and is
   assert.ok(bytes.length > 10000);
   const html = await read(`public/research/${id}/index.html`);
   assert.ok(html.includes('src="/images/cps-binding-preliminary-determination.webp"'));
-  assert.ok(html.includes('property="og:image" content="https://independenttribunal.org/images/cps-binding-preliminary-determination.webp"'));
+  assert.ok(html.includes('property="og:image" content="https://independenttribunal.org/og/research-private-prosecution-staying-in-control.jpg"'));
   const cpsIdx = html.indexOf('id="cps-first-hearing"');
   const imgIdx = html.indexOf('src="/images/cps-binding-preliminary-determination.webp"');
   const researchIdx = html.indexOf('id="research"');

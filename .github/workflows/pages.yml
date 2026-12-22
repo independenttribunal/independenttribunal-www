@@ -32,6 +32,9 @@ jobs:
         run: |
           test -s dist/client/index.html
           test -s dist/client/site-shell.css
+          test -s dist/client/og/home.jpg
+          test -s dist/client/og/about.jpg
+          node --test tests/share-and-metadata.test.mjs
           test -s dist/client/about.html
           test -s dist/client/llms.txt
           test -s dist/client/search-index.json

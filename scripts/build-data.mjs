@@ -551,7 +551,7 @@ for (const p of policies) {
   await put(`legal/${p.slug}.md`, `# ${p.title}\n\n> ${p.summary}\n\nLast updated: ${p.updated}\n\n${p.body}`);
   await put(`legal/${p.slug}/index.html`, legalPage({
     title: p.title, description: p.summary, path: `/legal/${p.slug}/`, updated: p.updated,
-    seo: { type: "Article", markdown: `/legal/${p.slug}.md` }, card: { kicker: "Our rules" },
+    seo: { type: "Article", markdown: `/legal/${p.slug}.md` }, card: { kicker: "Our rules", stamp: `Updated ${p.updated}` },
     body: `<div class="kicker">Legal</div>\n<h1>${escapeHtml(p.title)}</h1>\n<p class="lede">${inline(p.summary)}</p>\n${markdown(p.body)}`,
   }));
 }
@@ -796,15 +796,6 @@ const full = [
 ].join("");
 await put("llms-full.txt", full);
 
-// A Markdown copy of each content page, next to its HTML, for agents and anyone who prefers plain text.
-const mirror = (path, title, date, text) => put(`${path.replace(/^\//, "")}index.md`, `# ${title}\n\n- Canonical page: ${abs(path)}\n- Publisher: ${site.name}\n- Sources last checked: ${date}\n- Licence for our own text: ${site.license.name}. Cite the primary sources for facts.\n\n${text.trim()}\n`);
-for (const p of profilesOut) await mirror(profilePath(p), p.title, p.updated ?? p.checked, profileText(p));
-for (const n of nuancesOut) await mirror(`/nuances/${n.id}/`, plain(n.title), n.checked, nuanceText(n));
-for (const t of tribunalsOut) await mirror(`/independent-tribunals/${t.id}/`, t.name, t.checked, tribunalText(t));
-for (const r of researchOut) await mirror(`/research/${r.id}/`, r.title, dossierDate(r), dossierText(r));
-for (const p of commentaryOut) await mirror(`/research/${p.id}/`, p.title, p.checked, commentaryText(p));
-for (const t of timelines) await mirror(t.path, t.title, newest(references.map((r) => r.checked)), timelineText(t));
-
 // lastmod is the date a page's sources were last checked or its text last updated, never the build date.
 const profileDate = (p) => p.updated ?? p.checked;
 const lastmod = new Map([
@@ -824,6 +815,15 @@ for (const index of ["/research/", "/nuances/", "/independent-tribunals/", "/leg
 lastmod.set("/people/", newest(profiles.filter((p) => p.category !== "legal-study" && !p.petition_id && !p.path).map(profileDate)));
 lastmod.set("/", newest([...lastmod.values()]));
 for (const path of ["/about", "/research/archive/", newSystemPath]) lastmod.set(path, undefined);
+// A Markdown copy of each content page, next to its HTML, for agents and anyone who prefers plain text.
+const mirror = (path, title, date, text) => put(`${path.replace(/^\//, "")}index.md`, `# ${title}\n\n- Canonical page: ${abs(path)}\n- Publisher: ${site.name}\n- Sources last checked: ${date}\n- Licence for our own text: ${site.license.name}. Cite the primary sources for facts.\n\n${text.trim()}\n`);
+for (const p of profilesOut) await mirror(profilePath(p), p.title, p.checked, profileText(p));
+for (const n of nuancesOut) await mirror(`/nuances/${n.id}/`, plain(n.title), n.checked, nuanceText(n));
+for (const t of tribunalsOut) await mirror(`/independent-tribunals/${t.id}/`, t.name, t.checked, tribunalText(t));
+for (const r of researchOut) await mirror(`/research/${r.id}/`, r.title, dossierDate(r), dossierText(r));
+for (const p of commentaryOut) await mirror(`/research/${p.id}/`, p.title, p.checked, commentaryText(p));
+for (const t of timelines) await mirror(t.path, t.title, lastmod.get(t.path), timelineText(t));
+
 await put("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${[...lastmod].map(([path, date]) => `  <url><loc>${abs(path)}</loc>${date ? `<lastmod>${date}</lastmod>` : ""}</url>`).join("\n")}

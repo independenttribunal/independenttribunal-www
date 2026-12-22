@@ -53,6 +53,13 @@ The site builds in public. `policies/publish-first.md` is the disclaimer, and th
 
 The supplied artwork in `public/images/mental-health-uk/` is reproduced unchanged. Keep its satire and non-NHS-affiliation labels immediately alongside it, including in accessible text. Do not turn the headline into a clinical claim, anecdotes into a prevalence estimate, a benefit entitlement into evidence of misconduct, or institutional headcounts into the cost of administering PIP. The NHS mark is not ours and does not imply endorsement.
 
+### Share cards, dates and search
+
+- `card` (optional, on profiles and nuances) sets what the share preview says: `takeaway` (one finding, up to about 175 characters, true on its own without the page), `facts` (positions in `highlights`, up to three), and `kicker` or `title` if the defaults do not work. The takeaway is also the page's search description. Write the finding, not a description of the page, and keep a denial or an open appeal in the sentence that needs it.
+- `updated` (optional, on profiles) is the day the page last changed, when only part of it was checked again. `checked` stays the day all the sources were checked. The sitemap uses these dates, never the build date.
+
+Each content page also has a Markdown copy at `<page>/index.md`, linked from its HTML head.
+
 ### Public-record profiles
 
 The same sourced-page format supports `category: "legal-study"` for super-injunctions, anonymity orders (PPT) and jigsaw identification (Craig Murray). These have distinct legal-study tiles and a research-library section, but remain in the profiles JSON dataset. `related` connects maintained pages; `featured_source` highlights the Guardian report. Citations are numbered by first use and external source links open in new tabs. Keep PPT anonymous; do not reproduce identifying clues from the Murray publications. The 2022 appeal expressly rejects a strict-liability description. Analysis is labelled separately from court findings; the PPT merits are not decided in the cited October anonymity judgment.

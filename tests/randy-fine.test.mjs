@@ -72,7 +72,7 @@ test("Randy Fine profile quotes his Gaza statements, attributes labels, and does
   const html = await read(`public/research/${id}/index.html`);
   assert.match(html, /Randy Fine/);
   assert.ok(html.includes('src="/images/randy-fine-official-portrait.webp"'));
-  assert.ok(html.includes('property="og:image" content="https://independenttribunal.org/images/randy-fine-official-portrait.webp"'));
+  assert.ok(html.includes('property="og:image" content="https://independenttribunal.org/og/research-randy-fine.jpg"'));
   assert.match(html, /https:\/\/x\.com\/RepFine\/status\/1947635219869139083/);
   assert.match(html, /https:\/\/www\.youtube\.com\/watch\?v=xCQN25HBbGw/);
   assert.match(html, /href="\/people\/"/);
@@ -161,7 +161,7 @@ test("Randy Fine profile quotes his Gaza statements, attributes labels, and does
   assert.doesNotMatch(html, /author-supplied-meeting\.webp/);
   assert.match(html, /51,109/);
   // Official portrait remains the Open Graph image.
-  assert.ok(html.includes('property="og:image" content="https://independenttribunal.org/images/randy-fine-official-portrait.webp"'));
+  assert.ok(html.includes('property="og:image" content="https://independenttribunal.org/og/research-randy-fine.jpg"'));
 
   assert.match(text("gaza-deserve-it"), /Did Gaza deserve it\?/);
   assert.match(text("gaza-deserve-it"), /replied: “Yes.”/);

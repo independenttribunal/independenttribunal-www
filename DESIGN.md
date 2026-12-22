@@ -26,6 +26,7 @@ Each page generator also invented its own palette. Readers recognise that look a
 | `--it-accent` | `#d92d16` | The red pen: the brand square, current nav item, quote bars, link underlines. 4.8:1 on white |
 | `--it-accent-ink` | `#b0220f` | Red used as small text (kickers, counts) |
 | `--it-accent-dark` | `#ff5a3c` | Red on the ink slab |
+| `--it-slab-line` | `#3a3a36` | Hairlines on the ink slab |
 | `--it-mark` | `#ffe94a` | The highlighter: emphasis in headlines, hover on cards, text selection, read-aloud current line |
 | `--it-ok` / `--it-warn` / `--it-bad` | green / amber / red | Status only, never decoration |
 | `--it-focus` | `#1d4ed8` | Keyboard focus ring |
@@ -45,6 +46,10 @@ The legacy names `--navy`, `--gold`, `--cream`, `--text`, `--muted`, `--line`, `
 6. **Dark slabs** (`--it-ink` background) are for one big statement per page (homepage New System) and the footer. Text on them uses `#fff`, `#d6d6cf` and `#a3a39b`, with `--it-accent-dark` for red.
 7. **Fonts are self-hosted** in `public/fonts/`. Do not add Google Fonts or other CDN font links (privacy policy, and one fewer third party).
 8. **Phone first.** Every page must have no horizontal scroll at 390px. The header nav is a single scrollable rail. Do not let it wrap into a second block.
+
+## Share previews
+
+Every page has a 1200×630 JPEG in `/og/`, drawn at build time by `scripts/share-cards.mjs` with the same tokens. The card has to be worth reading by itself: title, one finding, up to three facts, and the date checked. A page with its own landscape JPEG keeps it. Set the wording with `card` in the page's data file (see `data/README.md`).
 
 ## Exceptions
 

@@ -6,15 +6,18 @@ import { SiteFrame } from "../site-frame";
 export const metadata: Metadata = {
   title: "Origins of the idea — Independent Tribunal",
   description: "Why Independent Tribunal exists, the independent tribunals we support, and the work that inspires our approach to modern justice.",
+  alternates: { canonical: "/about" },
   openGraph: {
+    siteName: "Independent Tribunal", locale: "en_GB", type: "website", url: "/about",
     title: "Origins of the idea — Independent Tribunal",
     description: "Who watches the watchers—and who judges the judges? The ideas and institutions behind Independent Tribunal.",
-    images: [],
+    images: [{ url: "/og/about.jpg", width: 1200, height: 630, type: "image/jpeg", alt: "Who judges the judges? Why Independent Tribunal exists." }],
   },
   twitter: {
+    card: "summary_large_image",
     title: "Origins of the idea — Independent Tribunal",
     description: "Who watches the watchers—and who judges the judges? The ideas and institutions behind Independent Tribunal.",
-    images: [],
+    images: ["/og/about.jpg"],
   },
 };
 

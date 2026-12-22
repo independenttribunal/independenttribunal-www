@@ -10,7 +10,7 @@
 
 :root {
   --it-paper:#ffffff; --it-paper-2:#f3f3ef; --it-ink:#0d0d0d; --it-ink-2:#2b2b28; --it-muted:#5e5e58; --it-faint:#6b6b65;
-  --it-line:#dcdcd6; --it-line-strong:#0d0d0d; --it-accent:#d92d16; --it-accent-ink:#b0220f; --it-accent-dark:#ff5a3c;
+  --it-line:#dcdcd6; --it-line-strong:#0d0d0d; --it-accent:#d92d16; --it-accent-ink:#b0220f; --it-accent-dark:#ff5a3c; --it-slab-line:#3a3a36;
   --it-mark:#ffe94a; --it-ok:#0a7a3d; --it-warn:#8a5a00; --it-bad:#b0220f; --it-focus:#1d4ed8;
   --it-sans:"Schibsted Grotesk",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
   --it-mono:"IBM Plex Mono",ui-monospace,"SF Mono",Menlo,monospace;
@@ -58,7 +58,7 @@ body { margin:0; }
 .global-footer p { margin:12px 0 0; max-width:40rem; font:inherit; color:inherit; }
 .global-footer p a { color:#fff; text-decoration:underline; text-underline-offset:3px; }
 .global-footer .global-footer-statement { color:#fff; font-weight:700; font-size:18px; line-height:1.35; letter-spacing:-.01em; margin-top:24px; }
-.global-footer .global-footer-pledge { margin-top:20px; padding-top:16px; border-top:1px solid var(--it-slab-line, #3a3a36); font-weight:700; font-size:17px; line-height:1.35; }
+.global-footer .global-footer-pledge { margin-top:20px; padding-top:16px; border-top:1px solid var(--it-slab-line); font-weight:700; font-size:17px; line-height:1.35; }
 .global-footer .global-footer-pledge a { color:#fff; text-decoration:underline; text-decoration-color:var(--it-accent); text-decoration-thickness:2px; text-underline-offset:4px; }
 .global-footer .global-footer-pledge a:hover { color:var(--it-mark); }
 .global-footer h2 { margin:0 0 14px; color:#a3a39b; font:500 12px/1.5 var(--it-mono); letter-spacing:.04em; text-transform:uppercase; }
