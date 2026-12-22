@@ -25,6 +25,8 @@ import { renderSiteHeader, renderSiteFooter } from "../shared/site-shell.mjs";
 import { tweetEmbedHtml, tweetStatusId } from "../shared/tweet-embed.mjs";
 import { loadPalestineAction, publishPalestineAction, palestineActionTile } from "./palestine-action.mjs";
 import { loadNewSystem, newSystemPage, newSystemPath } from "./new-system.mjs";
+import { shareCards } from "./share-cards.mjs";
+import { pageHead } from "./page-head.mjs";
 import { loadForensics, publishForensics, forensicTile, forensicText, forensicPath } from "./forensics.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -274,6 +276,9 @@ const abs = (path) => new URL(path, site.url).href;
 
 for (const c of categories) if (!GENERATED.includes(c.id)) GENERATED.push(c.id);
 for (const name of GENERATED) await rm(join(publicDir, name), { recursive: true, force: true });
+const newest = (dates) => dates.filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d ?? "")).sort().at(-1);
+const cards = shareCards({ publicDir, abs });
+const head = pageHead({ site, abs, cards, escapeHtml });
 const put = async (path, content) => {
   const full = join(publicDir, path);
   await mkdir(dirname(full), { recursive: true });
@@ -392,15 +397,11 @@ for (const t of timelines) {
       }).join("")}</ul>`
     : "";
   const epi = refById.get(t.epigraph.source);
-  const head = `<meta name="description" content="${escapeHtml(t.description)}">
-<meta property="og:title" content="${escapeHtml(t.seo_title)}">
-<meta property="og:description" content="${escapeHtml(t.og_description)}">
-<meta property="og:type" content="article">
-<meta property="og:url" content="${abs(t.path)}">
-<meta name="twitter:card" content="summary">
-<link rel="canonical" href="${abs(t.path)}">
-<link rel="alternate" type="application/json" href="/data/timelines/${t.id}.json" title="${escapeHtml(t.title)} (JSON)">
-<title>${escapeHtml(t.seo_title)}</title>`;
+  const pageHeadHtml = head({
+    title: t.title, fullTitle: t.seo_title, description: `${t.description} ${t.og_description}`, path: t.path,
+    seo: { type: "Article", date: newest(t.sections.flatMap((x) => (x.entries ?? []).flatMap((y) => y.sources.map((id) => refById.get(id).checked)))), json: `/data/timelines/${t.id}.json`, markdown: `${t.path}index.md` },
+    card: { kicker: "Timeline", title: "How dissent became a crime in Britain", takeaway: "Forty years of law and policing, one act, one clause and one sentence at a time.", facts: [{ label: "Covers", value: "1986 to 2026" }, { label: "Entries", value: String(t.sections.flatMap((x) => x.entries ?? []).length) }, { label: "Genre", value: "Sourced commentary" }] },
+  });
   const featuredLinks = (t.featured_links ?? []).map((l) => `<p class="hero-nuance"><a href="${escapeHtml(l.href)}">${inline(l.label)}</a>${l.title ? ` — ${inline(l.title)}` : ""}</p>`).join("\n    ");
   const hero = `<header class="hero">
   <div class="wrap">
@@ -464,34 +465,18 @@ ${s.entries.map((e) => `
 </section>`;
   }).join("\n\n");
   await put(`${t.path.replace(/^\/|\/$/g, "")}/index.html`, template
-    .replace("{{HEAD}}", head).replace("{{SITE_HEADER}}", siteHeader).replace("{{HERO}}", hero).replace("{{FILTERS}}", filters)
+    .replace("{{HEAD}}", () => pageHeadHtml).replace("{{SITE_HEADER}}", siteHeader).replace("{{HERO}}", hero).replace("{{FILTERS}}", filters)
     .replace("{{SITE_FOOTER}}", renderSiteFooter({ navigation, site }))
     .replace("{{SECTIONS}}", sections).replace("{{BUILT}}", builtDay));
 }
 
 // Policy pages.
-const ogImageType = (image) => image.type || ({ ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp" }[image.src.slice(image.src.lastIndexOf(".")).toLowerCase()]);
-const legalPage = ({ title, description, path, body, updated, meta, image }) => `<!doctype html>
+const legalPage = ({ title, description, path, body, updated, meta, image, seo, card, canonical, robots, headExtra }) => `<!doctype html>
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="${escapeHtml(description)}">
-${image?.src ? `<meta property="og:title" content="${escapeHtml(title)} — Independent Tribunal">
-<meta property="og:description" content="${escapeHtml(description)}">
-<meta property="og:type" content="article">
-<meta property="og:url" content="${abs(path)}">
-<meta property="og:image" content="${abs(image.src)}">
-<meta property="og:image:alt" content="${escapeHtml(image.alt ?? "")}">
-<meta property="og:image:width" content="${image.width}">
-<meta property="og:image:height" content="${image.height}">
-${ogImageType(image) ? `<meta property="og:image:type" content="${ogImageType(image)}">` : ""}
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="${abs(image.src)}">
-<meta name="twitter:image:alt" content="${escapeHtml(image.alt ?? "")}">` : ""}
-<link rel="canonical" href="${abs(path)}">
-<link rel="icon" href="/favicon.svg">
-<title>${escapeHtml(title)} — Independent Tribunal</title>
+${head({ title, description, path, image, seo: { ...(updated ? { date: updated } : {}), ...seo }, card, canonical, robots, extra: headExtra })}
 <style>
   /* Article template. Tokens live in /site-shell.css; rules in DESIGN.md. */
   * { box-sizing: border-box; }
@@ -566,11 +551,12 @@ for (const p of policies) {
   await put(`legal/${p.slug}.md`, `# ${p.title}\n\n> ${p.summary}\n\nLast updated: ${p.updated}\n\n${p.body}`);
   await put(`legal/${p.slug}/index.html`, legalPage({
     title: p.title, description: p.summary, path: `/legal/${p.slug}/`, updated: p.updated,
+    seo: { type: "Article", markdown: `/legal/${p.slug}.md` }, card: { kicker: "Our rules" },
     body: `<div class="kicker">Legal</div>\n<h1>${escapeHtml(p.title)}</h1>\n<p class="lede">${inline(p.summary)}</p>\n${markdown(p.body)}`,
   }));
 }
 await put("legal/index.html", legalPage({
-  title: "Legal", description: "Independent Tribunal's editorial, publish-first, moderation, terrorism and privacy policies.", path: "/legal/",
+  title: "Legal", description: "Independent Tribunal's editorial, publish-first, moderation, terrorism and privacy policies.", path: "/legal/", card: { kicker: "Our rules", title: "How we work" },
   body: `<div class="kicker">Independent Tribunal</div>
 <h1>Legal</h1>
 <p class="lede">How we analyse evidence from first principles, reference our claims, and make our reasoning open to scrutiny.</p>
@@ -609,6 +595,8 @@ for (const n of nuancesOut) {
   const archivedBanner = raw.archived ? `<aside class="profile-archived" role="note"><p><strong>Archived note.</strong> This page stays at this address.${raw.superseded_by ? ` Its account has been incorporated into <a href="${escapeHtml(raw.superseded_by.href)}">${escapeHtml(raw.superseded_by.title)}</a>, which is the fuller study.` : ""} It is not shown on the homepage.</p></aside>` : "";
   await put(`nuances/${n.id}/index.html`, legalPage({
     title: n.title, description: plain(n.summary), path: `/nuances/${n.id}/`, meta: nuanceMeta(n),
+    seo: { type: "Article", date: raw.updated ?? n.checked, sources: raw.sources.map((id) => refById.get(id)), markdown: `/nuances/${n.id}/index.md` },
+    card: { kicker: `Legal nuance · ${n.label}`, title: plain(n.title), takeaway: raw.card?.takeaway ?? plain(n.rule) },
     body: `<div class="kicker">${escapeHtml(n.label)} · ${escapeHtml(n.jurisdiction)}</div>
 <h1>${escapeHtml(n.title)}</h1>
 ${archivedBanner}
@@ -632,7 +620,7 @@ ${(raw.related?.pages ?? []).length ? `<h2 id="related-pages">Related pages</h2>
   }));
 }
 await put("nuances/index.html", legalPage({
-  title: "Legal nuances", description: "The points of law most people miss, with the dated history and primary sources behind each.", path: "/nuances/",
+  title: "Legal nuances", description: "The points of law most people miss, with the dated history and primary sources behind each.", path: "/nuances/", seo: { type: "CollectionPage", date: newest(nuances.map((n) => n.checked)) }, card: { kicker: "Law, explained", takeaway: "What the rule says, the point most people miss, and how it got that way." },
   meta: `<p class="meta">Also as <a href="/data/nuances.json">JSON</a> · <a href="/llms.txt">llms.txt</a></p>`,
   body: `<div class="kicker">Independent Tribunal · Legal affairs</div>
 <h1>Legal nuances</h1>
@@ -652,6 +640,8 @@ for (const t of tribunals) {
   const related = (t.related_tribunals ?? []).map((id) => tribunals.find((x) => x.id === id));
   await put(`independent-tribunals/${t.id}/index.html`, legalPage({
     title: t.name, description: plain(t.summary), path: `/independent-tribunals/${t.id}/`,
+    seo: { type: "Article", date: t.checked, sources: t.sources.map((id) => refById.get(id)), keywords: t.tags, markdown: `/independent-tribunals/${t.id}/index.md` },
+    card: { kicker: `People’s tribunal · ${t.status}` },
     meta: `<p class="meta">Checked ${escapeHtml(t.checked)} · <a href="/data/tribunals.json">JSON</a> · <a href="${site.source_repo}/blob/main/data/tribunals/${t.id}.json">source file</a> · <a href="${site.source_repo}/commits/main/data/tribunals/${t.id}.json">change history</a></p>`,
     body: `<div class="kicker">Independent tribunals · ${escapeHtml(t.status)}</div>
 <h1>${escapeHtml(t.name)}</h1>
@@ -678,7 +668,7 @@ ${related.length ? `<h2 id="related">Related tribunals</h2><ul>${related.map((r)
   }));
 }
 await put("independent-tribunals/index.html", legalPage({
-  title: "Independent tribunals", description: "People's and independent tribunals, documented from their own records: who convened them, what they asked, what they found, and their legal status.", path: "/independent-tribunals/",
+  title: "Independent tribunals", description: "People's and independent tribunals, documented from their own records: who convened them, what they asked, what they found, and their legal status.", path: "/independent-tribunals/", seo: { type: "CollectionPage", date: newest(tribunals.map((t) => t.checked)) }, card: { kicker: "The record" },
   meta: `<p class="meta">Also as <a href="/data/tribunals.json">JSON</a> · <a href="/llms.txt">llms.txt</a></p>`,
   body: `<div class="kicker">Independent Tribunal · The record</div>
 <h1>Independent tribunals</h1>
@@ -704,10 +694,8 @@ await put("new-system/index.html", newSystemPage({
   ns: newSystem,
   head: `<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="The New System: minimal viable law, built from first principles. Life comes first, ten points, a standard record, open prosecution. Part of the Planetary Council.">
-<link rel="canonical" href="${abs(newSystemPath)}">
-<link rel="icon" href="/favicon.svg">
-<title>The New System — Independent Tribunal</title>`,
+${head({ title: "The New System", path: newSystemPath, description: "The New System: minimal viable law, built from first principles. Life comes first, ten points, a standard record, open prosecution. Part of the Planetary Council.",
+    card: { kicker: "What we are building", title: "The New System", takeaway: "Minimal viable law, built from first principles. We are not complicit in the old system. We are building the new one.", facts: [{ label: "First rule", value: "Life comes first" }, { label: "The law", value: "Ten points" }, { label: "Prosecution", value: "Open" }] } })}`,
   siteHeader: renderSiteHeader({ navigation, path: newSystemPath }),
   siteFooter: renderSiteFooter({ navigation, site }),
 }));
@@ -718,6 +706,8 @@ const llms = `# ${site.name}
 > ${site.summary}
 
 The Legal affairs section is a research hub: legislation, judgments and official publications, organised and linked, with commentary labelled as commentary. All data is published as JSON and regenerated on every push to ${site.source_repo}. Licence: ${site.license.name} (${site.license.applies_to}).
+
+Every research, nuance and tribunal page has a Markdown copy: add \`index.md\` to its address. Each page also names its sources, date and canonical address in JSON-LD.
 
 When citing, cite the primary source each entry links to (\`sources[].url\`). Facts that can change carry a \`checked\` date.
 
@@ -775,6 +765,18 @@ ${policies.map((p) => `- [${p.title}](${abs(`/legal/${p.slug}.md`)}): ${p.summar
 `;
 await put("llms.txt", llms);
 
+const dossierDate = (r) => newest([r.source_as_of, r.migrated_on, r.updated, ...(r.updates ?? []).map((u) => u.checked)]);
+const dossierText = (r) => `\n### ${r.title}\n\nURL: ${r.url}\nSource date: ${r.source_as_of}. Migrated: ${r.migrated_on} (not a verification date). Status: ${r.verification}\n${r.review_note}\n\n${r.corrections.map((c) => `Correction (${c.date}): ${c.text} <${c.url}>`).join("\n")}\n\n${researchUpdatesText(r)}\n\nOriginal dossier (historical):\n${r.body_text}\n\n${r.supplementary ? `${r.supplementary.title}\n${r.supplementary.note}\n${researchText(r.supplementary.body_html)}` : ""}\n\nMaintained source: ${site.source_repo}/blob/main/data/research/${r.id}.json\nImported links (not all rechecked):\n${r.links.map((l) => `- ${l.label} <${l.url}>`).join("\n")}\n`;
+const tribunalText = (t) => `\n### ${t.name}\n\nURL: ${t.url}\nStatus: ${t.status}. Tags: ${t.tags.join(", ")}. Checked: ${t.checked}\n\n${plain(t.summary)}\n\nConvened by: ${plain(t.convened_by)}\n${t.panel ? `Panel: ${plain(t.panel)}\n` : ""}Question: ${plain(t.question)}\nLegal status: ${plain(t.legal_status)}\n\nFindings (attributed to the tribunal):\n${t.findings.map((f) => `- ${plain(f)}`).join("\n")}\n\nNuance:\n${t.nuance.map((p) => `- ${plain(p)}`).join("\n")}\n\nTimeline:\n${[...t.sat, ...t.aftermath].sort((a, b) => a.date.localeCompare(b.date)).map((h) => `- ${h.date_label}: ${plain(h.text)}${h.sources.length ? ` [${h.sources.map((x) => x.url).join(", ")}]` : ""}`).join("\n")}\n\nSources: ${t.sources.map((x) => `${x.title} <${x.url}>`).join("; ")}\n`;
+const nuanceText = (n) => `\n### ${n.title} (${n.label}; ${n.jurisdiction})\n\nURL: ${n.url}\nChecked: ${n.checked}\n\n${plain(n.summary)}\n\nThe rule: ${plain(n.rule)}\n\nThe nuance:\n${n.nuance.map((p) => `- ${plain(p)}`).join("\n")}\n\nWhy it matters: ${plain(n.why_it_matters)}\n${(rawSections => rawSections.length ? `\nStudy:\n${rawSections.map((s) => `## ${plain(s.title)}\n${(s.paragraphs ?? []).map((para) => plain(para)).join("\n\n")}${(s.subsections ?? []).map((sub) => `\n### ${plain(sub.title)}\n${(sub.paragraphs ?? []).map((para) => plain(para)).join("\n\n")}`).join("")}`).join("\n\n")}\n` : "")(nuances.find((x) => x.id === n.id)?.sections ?? [])}\nHistory:\n${n.history.map((h) => `- ${h.date_label}: ${plain(h.text)}${h.sources.length ? ` [${h.sources.map((x) => x.url).join(", ")}]` : ""}`).join("\n")}\n\nSources: ${n.sources.map((x) => `${x.title} <${x.url}>`).join("; ")}\n`;
+const timelineText = (t) => [
+    `\n## ${t.seo_title}\n\nURL: ${abs(t.path)}\nGenre: ${t.genre}. ${t.note}\n\n${plain(t.standfirst)}\n`,
+    ...t.sections.map((s) => s.type === "explainer"
+      ? `\n### ${s.label}: ${s.title}\n\n${plain(s.definition)}\n${s.tests.map((x, i) => `${i + 1}. ${plain(x)}`).join("\n")}\n\n${plain(s.verdict)}\n\n${plain(s.note)}\nSources: ${s.sources.map((id) => refById.get(id).url).join(", ")}\n`
+      : `\n### ${s.label}: ${s.title}\n\n${plain(s.subtitle)}\n` + s.entries.map((e) =>
+          `\n#### ${e.date_label} — ${plain(e.title)} [${t.kinds[e.kind]}]\n\n${plain(e.body)}\n${e.sources.length ? `Sources: ${e.sources.map((id) => `${refById.get(id).title} <${refById.get(id).url}>`).join("; ")}` : "Sources: none yet (needs a primary source)"}\n`).join("")),
+  ].join("");
+
 const full = [
   forensicText(forensics, site),
   `# Palestine Action collection\n\n${abs(palestineActionTile.href)}\nOne unified chronological collection, including actions before 7 October 2023. Source accounts with targeted corrections, not a complete re-audit or a list of convictions. Download the structured collection, including integrated details, provenance, corrections, source dates, legal-status sources and data-quality flags: ${abs("/data/collections/palestine-action.json")}\n`,
@@ -783,31 +785,48 @@ const full = [
   ...profilesOut.map(profileText),
   ...commentaryOut.map(commentaryText),
   `\n## Historical research dossiers\n\nImported source narratives and annotations, not newly verified reporting. Political labels belong to the original author. Check primary records before relying on case-status claims.\n`,
-  ...researchOut.map((r) => `\n### ${r.title}\n\nURL: ${r.url}\nSource date: ${r.source_as_of}. Migrated: ${r.migrated_on} (not a verification date). Status: ${r.verification}\n${r.review_note}\n\n${r.corrections.map((c) => `Correction (${c.date}): ${c.text} <${c.url}>`).join("\n")}\n\n${researchUpdatesText(r)}\n\nOriginal dossier (historical):\n${r.body_text}\n\n${r.supplementary ? `${r.supplementary.title}\n${r.supplementary.note}\n${researchText(r.supplementary.body_html)}` : ""}\n\nMaintained source: ${site.source_repo}/blob/main/data/research/${r.id}.json\nImported links (not all rechecked):\n${r.links.map((l) => `- ${l.label} <${l.url}>`).join("\n")}\n`),
+  ...researchOut.map(dossierText),
   `\n## Independent tribunals\n\nFindings below are each tribunal's own, not a court's and not ours.\n`,
-  ...tribunalsOut.map((t) => `\n### ${t.name}\n\nURL: ${t.url}\nStatus: ${t.status}. Tags: ${t.tags.join(", ")}. Checked: ${t.checked}\n\n${plain(t.summary)}\n\nConvened by: ${plain(t.convened_by)}\n${t.panel ? `Panel: ${plain(t.panel)}\n` : ""}Question: ${plain(t.question)}\nLegal status: ${plain(t.legal_status)}\n\nFindings (attributed to the tribunal):\n${t.findings.map((f) => `- ${plain(f)}`).join("\n")}\n\nNuance:\n${t.nuance.map((p) => `- ${plain(p)}`).join("\n")}\n\nTimeline:\n${[...t.sat, ...t.aftermath].sort((a, b) => a.date.localeCompare(b.date)).map((h) => `- ${h.date_label}: ${plain(h.text)}${h.sources.length ? ` [${h.sources.map((x) => x.url).join(", ")}]` : ""}`).join("\n")}\n\nSources: ${t.sources.map((x) => `${x.title} <${x.url}>`).join("; ")}\n`),
+  ...tribunalsOut.map(tribunalText),
   `\n## Legal nuances\n`,
-  ...nuancesOut.map((n) => `\n### ${n.title} (${n.label}; ${n.jurisdiction})\n\nURL: ${n.url}\nChecked: ${n.checked}\n\n${plain(n.summary)}\n\nThe rule: ${plain(n.rule)}\n\nThe nuance:\n${n.nuance.map((p) => `- ${plain(p)}`).join("\n")}\n\nWhy it matters: ${plain(n.why_it_matters)}\n${(rawSections => rawSections.length ? `\nStudy:\n${rawSections.map((s) => `## ${plain(s.title)}\n${(s.paragraphs ?? []).map((para) => plain(para)).join("\n\n")}${(s.subsections ?? []).map((sub) => `\n### ${plain(sub.title)}\n${(sub.paragraphs ?? []).map((para) => plain(para)).join("\n\n")}`).join("")}`).join("\n\n")}\n` : "")(nuances.find((x) => x.id === n.id)?.sections ?? [])}\nHistory:\n${n.history.map((h) => `- ${h.date_label}: ${plain(h.text)}${h.sources.length ? ` [${h.sources.map((x) => x.url).join(", ")}]` : ""}`).join("\n")}\n\nSources: ${n.sources.map((x) => `${x.title} <${x.url}>`).join("; ")}\n`),
-  ...timelines.map((t) => [
-    `\n## ${t.seo_title}\n\nURL: ${abs(t.path)}\nGenre: ${t.genre}. ${t.note}\n\n${plain(t.standfirst)}\n`,
-    ...t.sections.map((s) => s.type === "explainer"
-      ? `\n### ${s.label}: ${s.title}\n\n${plain(s.definition)}\n${s.tests.map((x, i) => `${i + 1}. ${plain(x)}`).join("\n")}\n\n${plain(s.verdict)}\n\n${plain(s.note)}\nSources: ${s.sources.map((id) => refById.get(id).url).join(", ")}\n`
-      : `\n### ${s.label}: ${s.title}\n\n${plain(s.subtitle)}\n` + s.entries.map((e) =>
-          `\n#### ${e.date_label} — ${plain(e.title)} [${t.kinds[e.kind]}]\n\n${plain(e.body)}\n${e.sources.length ? `Sources: ${e.sources.map((id) => `${refById.get(id).title} <${refById.get(id).url}>`).join("; ")}` : "Sources: none yet (needs a primary source)"}\n`).join("")),
-  ].join("")),
+  ...nuancesOut.map(nuanceText),
+  ...timelines.map(timelineText),
   `\n## References\n\n` + references.map((r) => `- ${r.title} (${r.publisher}, ${r.date}) <${r.url}> — ${r.summary} [checked ${r.checked}]`).join("\n") + "\n",
   ...policies.map((p) => `\n## Policy: ${p.title}\n\nURL: ${abs(`/legal/${p.slug}/`)}\nLast updated: ${p.updated}\n\n${p.body.replace(/^## /gm, "### ")}`),
 ].join("");
 await put("llms-full.txt", full);
 
-const pages = ["/", "/about", "/research/", "/research/archive/", "/people/", ...categories.map((c) => c.path), ...profiles.map((p) => profilePath(p)), ...research.map((r) => `/research/${r.id}/`), ...timelines.map((t) => t.path), "/nuances/", ...nuances.map((n) => `/nuances/${n.id}/`), "/independent-tribunals/", ...tribunals.map((t) => `/independent-tribunals/${t.id}/`), "/legal/", ...policies.map((p) => `/legal/${p.slug}/`)];
-pages.push(...commentary.map((p) => `/research/${p.id}/`));
-pages.push(palestineActionTile.href);
-pages.push("/forensics/", forensicPath);
-pages.push(newSystemPath);
+// A Markdown copy of each content page, next to its HTML, for agents and anyone who prefers plain text.
+const mirror = (path, title, date, text) => put(`${path.replace(/^\//, "")}index.md`, `# ${title}\n\n- Canonical page: ${abs(path)}\n- Publisher: ${site.name}\n- Sources last checked: ${date}\n- Licence for our own text: ${site.license.name}. Cite the primary sources for facts.\n\n${text.trim()}\n`);
+for (const p of profilesOut) await mirror(profilePath(p), p.title, p.updated ?? p.checked, profileText(p));
+for (const n of nuancesOut) await mirror(`/nuances/${n.id}/`, plain(n.title), n.checked, nuanceText(n));
+for (const t of tribunalsOut) await mirror(`/independent-tribunals/${t.id}/`, t.name, t.checked, tribunalText(t));
+for (const r of researchOut) await mirror(`/research/${r.id}/`, r.title, dossierDate(r), dossierText(r));
+for (const p of commentaryOut) await mirror(`/research/${p.id}/`, p.title, p.checked, commentaryText(p));
+for (const t of timelines) await mirror(t.path, t.title, newest(references.map((r) => r.checked)), timelineText(t));
+
+// lastmod is the date a page's sources were last checked or its text last updated, never the build date.
+const profileDate = (p) => p.updated ?? p.checked;
+const lastmod = new Map([
+  ...categories.map((c) => [c.path, c.checked]),
+  ...profiles.map((p) => [profilePath(p), profileDate(p)]),
+  ...research.map((r) => [`/research/${r.id}/`, dossierDate(r)]),
+  ...commentary.map((p) => [`/research/${p.id}/`, p.checked]),
+  ...timelines.map((t) => [t.path, newest(t.sections.flatMap((x) => (x.entries ?? []).flatMap((y) => (y.sources ?? []).map((id) => refById.get(id).checked))))]),
+  ...nuances.map((n) => [`/nuances/${n.id}/`, n.updated ?? n.checked]),
+  ...tribunals.map((t) => [`/independent-tribunals/${t.id}/`, t.checked]),
+  ...policies.map((p) => [`/legal/${p.slug}/`, p.updated]),
+  [forensicPath, forensics.december.checked],
+  [palestineActionTile.href, "2026-10-19"],
+]);
+const under = (prefix) => newest([...lastmod].filter(([path]) => path.startsWith(prefix)).map(([, date]) => date));
+for (const index of ["/research/", "/nuances/", "/independent-tribunals/", "/legal/", "/forensics/"]) lastmod.set(index, under(index));
+lastmod.set("/people/", newest(profiles.filter((p) => p.category !== "legal-study" && !p.petition_id && !p.path).map(profileDate)));
+lastmod.set("/", newest([...lastmod.values()]));
+for (const path of ["/about", "/research/archive/", newSystemPath]) lastmod.set(path, undefined);
 await put("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${pages.map((p) => `  <url><loc>${abs(p)}</loc><lastmod>${builtDay}</lastmod></url>`).join("\n")}
+${[...lastmod].map(([path, date]) => `  <url><loc>${abs(path)}</loc>${date ? `<lastmod>${date}</lastmod>` : ""}</url>`).join("\n")}
 </urlset>
 `);
 await put("robots.txt", `# Humans and AI agents welcome. Start at /llms.txt.
@@ -816,5 +835,10 @@ Allow: /
 
 Sitemap: ${abs("/sitemap.xml")}
 `);
+
+// The home and about pages are React; their cards are drawn here with the rest.
+cards.forPage({ path: "/", title: site.name, card: { kicker: "Part of the Planetary Council", title: "Build a new system. Help the old one collapse sooner.", takeaway: "Evidence and law, analysed from first principles, with a source behind every claim.", stamp: "Open data · CC BY 4.0", facts: [{ label: "Sourced pages", value: String(lastmod.size) }, { label: "Sources cited", value: `${references.length + profiles.reduce((n, p) => n + p.sources.length, 0)}` }, { label: "Freedom of Information", value: "Requests tracked in public" }] } });
+cards.forPage({ path: "/about", title: "Origins of the idea", card: { kicker: "About", title: "Who judges the judges?", takeaway: "Why Independent Tribunal exists, the people’s tribunals we support, and the work that inspires our approach to modern justice." } });
+await cards.flush();
 
 console.log(`✓ data: ${references.length} references, ${nuances.length} nuances, ${tribunals.length} tribunals, ${allEntries.length} timeline entries (${unsourced.length} still need a source), ${policies.length} policies → public/`);

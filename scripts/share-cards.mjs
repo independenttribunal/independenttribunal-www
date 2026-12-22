@@ -78,7 +78,7 @@ function markup(spec, picture) {
       picture ? el("div", { width: picture.width, height: "100%", borderLeft: `2px solid ${C.ink}`, alignItems: "center", justifyContent: "center", backgroundColor: C.paper }, { type: "img", props: { src: picture.src, width: picture.width - 2, height: picture.height, style: { objectFit: "contain" } } }) : null),
     el("div", { height: 62, flexShrink: 0, backgroundColor: C.ink, alignItems: "center", justifyContent: "space-between", padding: narrow ? "0 44px" : "0 56px" },
       el("div", { alignItems: "center" },
-        el("div", { fontFamily: "Heavy", fontSize: 19, color: C.ink, backgroundColor: C.paper, padding: "3px 8px 5px", marginRight: 14 }, "IT"),
+        el("div", { fontFamily: "Heavy", fontSize: 19, color: C.paper, backgroundColor: C.accent, padding: "5px 9px 7px", marginRight: 14 }, "IT"),
         el("div", { fontFamily: "Heavy", fontSize: 25, letterSpacing: "-.015em", color: C.paper }, "Independent Tribunal")),
       el("div", mono(17, C.slabMuted), spec.stamp)));
 }

@@ -92,6 +92,8 @@ export async function publishCategory({ category: c, put, page, escapeHtml: e })
     path: c.path,
     description: `${c.lede} ${c.intro}`,
     image,
+    seo: { type: "CollectionPage", date: c.checked, json: `/data/categories/${c.id}.json` },
+    card: { kicker: "Collection", takeaway: c.lede, facts: [{ label: "Chapters", value: String(c.chapters.length) }] },
     meta: `<p class="meta">Reviewed ${e(c.checked)} · <a href="/data/categories/${c.id}.json">Download JSON</a></p>`,
     body: `<style>
       .chapter-list { list-style:none; padding:0; margin:2rem 0; counter-reset:chapter; }

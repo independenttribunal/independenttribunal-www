@@ -106,7 +106,7 @@ export async function publishForensics({record:r,dataDir,put,page,escapeHtml:e,s
     await put("forensics/sovereign-ai/"+v.text_file,await readFile(join(dataDir,"forensics",r.id,v.text_file),"utf8"));
   }
   await put("data/forensics/sovereign-ai.json",{...publicForensics(r),url:site.url+forensicPath});
-  await put("forensics/index.html",page({title:"forensics",path:"/forensics/",description:"Document comparisons, source files and archives.",
+  await put("forensics/index.html",page({title:"forensics",path:"/forensics/",seo:{type:"CollectionPage",date:r.december.checked},card:{kicker:"Supporting evidence",title:"Forensics"},description:"Document comparisons, source files and archives.",
     body:'<p class="kicker">Independent Tribunal · supporting evidence</p><h1>forensics</h1><p class="lede">Document differences, sources and metadata.</p><ul class="policy-list"><li><h2><a href="'+forensicPath+'">'+e(r.title)+' →</a></h2><p>'+e(r.summary)+'</p><p class="meta">3 guidance files · 2 comparisons</p></li></ul>'}));
   const highlighted=tokens=>tokens.map(t=>t.changed?'<mark>'+e(t.text)+'</mark>':e(t.text)).join("");
   const row=(kind,tokens)=>{
@@ -163,6 +163,6 @@ export async function publishForensics({record:r,dataDir,put,page,escapeHtml:e,s
     metadataRow("SHA-256",v=>'<details><summary>file fingerprint</summary><code>'+v.sha256+'</code><p>'+link(forensicPath+v.text_file,"extracted text")+'</p></details>')+
     '</tbody></table></div><p class="forensic-small">PDF creation timestamps are metadata, not publication dates. The original, archived and preserved copies of v1 and v2 matched byte-for-byte on '+e(r.checked)+'. V3 is marked “Last updated: '+e(r.versions[2].label_date)+'” and was obtained from the official programme page on '+e(r.december.downloaded)+'. The Wayback capture from '+e(r.versions[2].archive_timestamp)+' matched the preserved v3 PDF byte-for-byte. Its first publication date was not verified. Version numbers are comparison labels.</p></section>'+
     panels.map(panel).join("")+'</div><script defer src="/sovereign-ai-tabs.js"></script>';
-  await put("forensics/sovereign-ai/index.html",page({title:r.title,description:r.summary,path:forensicPath,
+  await put("forensics/sovereign-ai/index.html",page({title:r.title,description:r.summary,path:forensicPath,seo:{type:"Article",date:r.december.checked,json:"/data/forensics/sovereign-ai.json"},card:{kicker:"Document forensics"},
     meta:'<p class="meta">checked '+e(r.december.checked)+' · <a href="/data/forensics/sovereign-ai.json">structured JSON</a> · <a href="'+site.source_repo+'/commits/main/data/forensics/sovereign-ai">edit history</a></p>',body}));
 }

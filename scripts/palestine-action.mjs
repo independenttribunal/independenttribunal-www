@@ -125,7 +125,7 @@ export async function publishPalestineAction({ collection, records, put, page, e
   const related = records.filter((r) => ["barclays5", "filton6", "terrorist-connection", "proscription-litigation", "hunger-strikes"].includes(r.id));
   const categories = [...new Set(cases.map((c) => c.category))];
   await put("research/palestine-action/index.html", page({
-    title: "Palestine Action", path: palestineActionTile.href, description: palestineActionTile.summary,
+    title: "Palestine Action", path: palestineActionTile.href, description: palestineActionTile.summary, seo: { type: "CollectionPage", date: "2026-10-19", json: "/data/collections/palestine-action.json" }, card: { kicker: "Collection", stamp: "Updated 19 October 2026" },
     meta: '<p class="meta">Updated 19 October 2026 · One collection, with dated sources and a visible correction record</p>',
     body: `<link rel="stylesheet" href="/palestine-action.css">
       <div class="kicker"><a href="/research/">Research library</a> / UK collection</div>

@@ -142,6 +142,11 @@ export function validateProfile(p, fail) {
   for (const h of p.highlights ?? []) {
     if (!h.label || !h.value || !h.detail || !anchorIds.has(h.target)) fail("highlight requires text and an existing target");
   }
+  if (p.updated !== undefined && (!date.test(p.updated) || p.updated < p.checked)) fail("updated must be a date on or after checked");
+  if (p.card !== undefined) {
+    if (Object.keys(p.card).some((k) => !["kicker", "title", "takeaway", "facts"].includes(k))) fail("card allows only kicker, title, takeaway and facts");
+    for (const i of p.card.facts ?? []) if (!p.highlights?.[i]) fail(`card fact ${i} is not a highlight`);
+  }
   if (p.featured_source && !sourceIds.has(p.featured_source)) fail("unknown featured source");
   if (p.evidence_image?.after_section && !p.sections.some((s) => s.id === p.evidence_image.after_section)) fail("evidence image placement requires an existing section");
   if (p.interactive !== undefined) {
@@ -204,6 +209,16 @@ export function profileText(p) {
   ].join("\n\n");
 }
 
+// The image a page is shared with, before share-cards.mjs decides how to frame it.
+const shareImage = (p) => p.og_image || p.evidence_image || (p.artworks ?? []).find((image) => image.og) || undefined;
+// Share card: the first highlights, unless the page's `card` names others (by position) or its own takeaway.
+const cardFor = (p) => ({
+  kicker: p.card?.kicker ?? (p.path || p.petition_id ? "Petition" : p.category === "legal-study" ? "Legal study" : "Public record"),
+  ...(p.card?.title ? { title: p.card.title } : {}),
+  takeaway: p.card?.takeaway,
+  facts: p.card?.facts ? p.card.facts.map((i) => p.highlights[i]) : p.highlights,
+});
+
 const longDate = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
 export async function publishProfiles({ profiles, petitions = [], put, page, escapeHtml: e, site }) {
@@ -213,7 +228,7 @@ export async function publishProfiles({ profiles, petitions = [], put, page, esc
   };
   const people = profiles.filter((p) => p.category !== "legal-study" && !p.petition_id && !p.path);
   await put("people/index.html", page({
-    title: "Biography profiles", path: "/people/",
+    title: "Biography profiles", path: "/people/", seo: { type: "CollectionPage", json: "/data/profiles.json" }, card: { kicker: "Public records", takeaway: "The person. The claims. The record.", facts: [{ label: "Profiles", value: String(people.length) }] },
     description: "Individual profiles grounded in documents: public work, legal proceedings, responses and unresolved questions.",
     body: `<p class="kicker">Independent Tribunal · Research category</p><h1>Biography profiles</h1><p class="lede">The person. The claims. The record.</p><p>Public figures and individuals whose cases raise wider questions about law, power and accountability. Inclusion is not a judgment of character: an allegation is not a conviction, and a dismissal deserves the same prominence as a complaint.</p><ul class="policy-list">${people.map((p) => `<li><span class="kicker">${e(p.jurisdiction)}</span><h2><a href="/research/${p.id}/">${e(p.title)} →</a></h2><p>${e(p.summary)}</p><p class="meta">Sources reviewed ${e(p.checked)}</p></li>`).join("")}</ul><p><a href="/data/profiles.json">Download the profiles and legal studies JSON</a> · <a href="/research/">All research</a></p>`,
   }));
@@ -327,8 +342,10 @@ export async function publishProfiles({ profiles, petitions = [], put, page, esc
     };
     await put(`${profilePath(p).replace(/^\/|\/$/g, "")}/index.html`, page({
       title: p.title, description: p.summary, path: profilePath(p),
-      image: p.og_image || (p.evidence_image && !p.evidence_image.after_section ? p.evidence_image : (p.evidence_image || (p.artworks ?? []).find((image) => image.og) || undefined)),
-      meta: `<p class="meta">Sources reviewed ${e(p.checked)} · <a href="/data/profiles/${p.id}.json">Download JSON</a> · <a href="${site.source_repo}/commits/main/data/profiles/${p.id}.json">Edit history</a></p>`,
+      seo: { type: "Article", date: p.updated ?? p.checked, sources: orderedSources, keywords: p.tags, json: `/data/profiles/${p.id}.json`, markdown: `${profilePath(p)}index.md` },
+      card: cardFor(p),
+      image: shareImage(p),
+      meta: `<p class="meta">Sources reviewed ${e(p.checked)}${p.updated && p.updated !== p.checked ? ` · Updated ${e(p.updated)}` : ""} · <a href="/data/profiles/${p.id}.json">Download JSON</a> · <a href="${site.source_repo}/commits/main/data/profiles/${p.id}.json">Edit history</a></p>`,
       body: `<style>
         .profile-reader-notice { margin:0 0 1.5rem; padding:1rem 1.2rem; border:1px solid var(--gold); background:var(--it-paper-2); font:14px/1.7 var(--it-sans); }
         .profile-reader-notice p { margin:0; }
@@ -460,7 +477,7 @@ export async function publishProfiles({ profiles, petitions = [], put, page, esc
       ${petitionLead}
       ${p.reader_notice ? `<aside class="profile-reader-notice" aria-label="Research reading notice"><p>${e(p.reader_notice)}</p></aside>` : ""}
       ${p.archived ? `<aside class="profile-archived" role="note"><p><strong>Archived study.</strong> This page stays at this address and is listed in the <a href="/research/archive/">research archive</a>. It is not shown on the homepage.</p></aside>` : ""}
-      <div class="profile-hero"><a href="${p.path ? "/petitions/" : "/research/"}" class="kicker">Independent Tribunal · ${p.path ? "Petitions" : "Research"}</a><h1>${e(p.title)}</h1><p class="lede">${linkedText(p.subtitle, p.summary_links)}</p>${p.disclaimer ? `<aside class="profile-disclaimer" role="note"><p>${e(p.disclaimer)}</p></aside>` : ""}${p.evidence_image?.after_section ? "" : evidenceImage}<p>${linkedText(p.summary, p.summary_links)}</p><p class="meta">${e(p.jurisdiction)} · Sources reviewed <time datetime="${p.checked}">${e(p.checked)}</time></p></div>
+      <div class="profile-hero"><a href="${p.path ? "/petitions/" : "/research/"}" class="kicker">Independent Tribunal · ${p.path ? "Petitions" : "Research"}</a><h1>${e(p.title)}</h1><p class="lede">${linkedText(p.subtitle, p.summary_links)}</p>${p.disclaimer ? `<aside class="profile-disclaimer" role="note"><p>${e(p.disclaimer)}</p></aside>` : ""}${p.evidence_image?.after_section ? "" : evidenceImage}<p>${linkedText(p.summary, p.summary_links)}</p><p class="meta">${e(p.jurisdiction)} · Sources reviewed <time datetime="${p.checked}">${e(p.checked)}</time>${p.updated && p.updated !== p.checked ? ` · Updated <time datetime="${p.updated}">${e(p.updated)}</time>` : ""}</p></div>
       ${petitionBox}
       ${p.category !== "legal-study" && !p.petition_id ? '<p><a href="/people/">People &amp; public records →</a></p>' : ""}
       <aside class="profile-scope">${e(p.scope)}</aside>
@@ -480,12 +497,11 @@ export async function publishProfiles({ profiles, petitions = [], put, page, esc
   // GitHub Pages cannot send HTTP redirects, so an old address gets a small static page that forwards the reader and names the canonical URL.
   for (const p of profiles) for (const from of p.redirect_from ?? []) {
     const target = profilePath(p);
-    const canonical = new URL(target, site.url).href;
     const html = page({
-      title: p.title, description: `This page has moved to ${p.title}.`, path: from,
+      title: p.title, description: `This page has moved to ${p.title}.`, path: from, canonical: target, robots: "noindex", image: shareImage(p), card: cardFor(p), seo: { type: "WebPage", date: p.updated ?? p.checked },
+      headExtra: `<meta http-equiv="refresh" content="0; url=${e(target)}"><script>location.replace(${JSON.stringify(target)}+location.search+location.hash);</script>\n`,
       body: `<div class="profile-hero"><p class="kicker">Independent Tribunal · Research</p><h1>This page has moved</h1><p class="lede"><a href="${e(target)}">${e(p.title)}</a> is now at <a href="${e(target)}">${e(target)}</a>. You are being taken there.</p></div>`,
-    })
-      .replace(`<link rel="canonical" href="${new URL(from, site.url).href}">`, `<link rel="canonical" href="${e(canonical)}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${e(target)}"><script>location.replace(${JSON.stringify(target)}+location.search+location.hash);</script>`);
+    });
     await put(`${from.replace(/^\/|\/$/g, "")}/index.html`, html);
   }
 }

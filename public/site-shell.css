@@ -58,6 +58,9 @@ body { margin:0; }
 .global-footer p { margin:12px 0 0; max-width:40rem; font:inherit; color:inherit; }
 .global-footer p a { color:#fff; text-decoration:underline; text-underline-offset:3px; }
 .global-footer .global-footer-statement { color:#fff; font-weight:700; font-size:18px; line-height:1.35; letter-spacing:-.01em; margin-top:24px; }
+.global-footer .global-footer-pledge { margin-top:20px; padding-top:16px; border-top:1px solid var(--it-slab-line, #3a3a36); font-weight:700; font-size:17px; line-height:1.35; }
+.global-footer .global-footer-pledge a { color:#fff; text-decoration:underline; text-decoration-color:var(--it-accent); text-decoration-thickness:2px; text-underline-offset:4px; }
+.global-footer .global-footer-pledge a:hover { color:var(--it-mark); }
 .global-footer h2 { margin:0 0 14px; color:#a3a39b; font:500 12px/1.5 var(--it-mono); letter-spacing:.04em; text-transform:uppercase; }
 .global-footer nav { display:flex; flex-direction:column; align-items:flex-start; gap:8px; }
 .global-footer nav a { overflow-wrap:anywhere; color:#f2f2ee; }

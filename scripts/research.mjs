@@ -104,7 +104,7 @@ export async function publishResearch({ records, profiles = [], commentary = [],
     @media print { .research-nav, .contact { display:none; } }
   </style>`;
   await put("research/index.html", page({
-    title: "Legal research", path: "/research/", description: "Research dossiers, public-record profiles and labelled commentary on law, rights and institutional accountability.",
+    title: "Legal research", path: "/research/", description: "Research dossiers, public-record profiles and labelled commentary on law, rights and institutional accountability.", seo: { type: "CollectionPage", json: "/data/research.json" }, card: { kicker: "Research library", title: "Follow the evidence." },
     meta: `<p class="meta">Open research · <a href="/data/research.json">Dossiers JSON</a> · <a href="/data/profiles.json">Profiles JSON</a> · <a href="/legal/editorial-standards/">Editorial standards</a></p>`,
     body: `${styles}<div class="kicker">Independent Tribunal · Research library</div><h1>Follow the evidence.</h1>
       <p class="lede">Separate cases, distinct legal questions, and a public record you can examine for yourself.</p>
@@ -120,7 +120,7 @@ export async function publishResearch({ records, profiles = [], commentary = [],
       <ul class="policy-list">${records.map((r) => `<li><span class="kicker">0${r.order} · ${e(r.jurisdiction)}</span><h2><a href="/research/${r.id}/">${e(r.title)} →</a></h2><p>${e(r.summary)}</p><span class="meta">Historical dossier · source date ${e(r.source_as_of)}</span></li>`).join("")}</ul>`,
   }));
   await put("research/archive/index.html", page({
-    title: "Research archive", path: "/research/archive/", description: "Legal studies and profiles kept available at their original addresses, but not listed on the homepage.",
+    title: "Research archive", path: "/research/archive/", seo: { type: "CollectionPage" }, card: { kicker: "Archive" }, description: "Legal studies and profiles kept available at their original addresses, but not listed on the homepage.",
     meta: `<p class="meta">Open research · <a href="/research/">Research library</a> · <a href="/data/profiles.json">Profiles JSON</a></p>`,
     body: `${styles}<div class="kicker"><a href="/research/">Legal research</a> · Archive</div><h1>Archive</h1>
       <p class="lede">These pages remain published at their original addresses. They are listed here, and not on the homepage, so the front of the site stays easier to scan.</p>
@@ -132,6 +132,8 @@ export async function publishResearch({ records, profiles = [], commentary = [],
     const source = `${site.source_repo}/blob/main/data/research/${r.id}.json`;
     await put(`research/${r.id}/index.html`, page({
       title: r.title, description: r.summary, path: `/research/${r.id}/`,
+      seo: { type: "Article", date: [r.source_as_of, r.migrated_on, r.updated, ...(r.updates ?? []).map((u) => u.checked)].filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d ?? "")).sort().at(-1), json: `/data/research/${r.id}.json`, markdown: `/research/${r.id}/index.md`, sources: (r.updates ?? []).flatMap((u) => u.sources ?? []) },
+      card: { kicker: "Research dossier" },
       meta: `<p class="meta">Source dossier: ${e(r.source_as_of)} · Migrated: ${e(r.migrated_on)} (not a verification date)<br><a href="/data/research/${r.id}.json">Download this dossier as JSON</a> · <a href="${site.source_repo}/commits/main/data/research/${r.id}.json">Edit history</a></p>`,
       body: `${styles}<div class="kicker"><a href="/research/">Legal research</a> · ${e(r.jurisdiction)}</div>
         <h1>${e(r.title)}</h1><p class="lede">${e(r.summary)}</p>${r.id !== "prairieland" ? '<p><a href="/research/palestine-action/">Palestine Action research collection →</a></p>' : ""}${updatesHtml(r)}${relatedUpdatesHtml(r)}

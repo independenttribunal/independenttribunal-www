@@ -53,6 +53,7 @@ export async function publishCommentary({ commentary, put, page, escapeHtml: e }
     const sections = [["the-paradox", "The paradox"], ["starting-point", "Starting point"], ["the-scale", "The scale"], ["law-and-accountability", "Law and accountability"], ["questions", "Questions to test"], ["sources", "Sources"]];
     await put(`research/${p.id}/index.html`, page({
       title: p.title, description: p.summary, path: `/research/${p.id}/`,
+      seo: { type: "Article", date: p.checked, sources: p.sources, json: `/data/commentary/${p.id}.json`, markdown: `/research/${p.id}/index.md` }, card: { kicker: p.genre },
       meta: `<p class="meta">Author’s note: ${e(p.created_on)} · Cited releases checked: ${e(p.checked)}<br><a href="/data/commentary/${p.id}.json">Download the research note as JSON</a></p>`,
       body: `<style>
         .essay-hero { border-top:4px solid var(--navy); padding-top:1.6rem; }
