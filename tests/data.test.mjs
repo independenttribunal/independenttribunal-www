@@ -114,7 +114,7 @@ test("publishes the policies as HTML and Markdown", async () => {
   assert.match(publishFirst, /establish AI personhood/);
   assert.match(publishFirst, /not a finding that a model can be a defendant/);
   assert.match(publishFirst, /We are happy to be proven wrong/);
-  assert.match(publishFirst, /a human from the &quot;management&quot; is likely to read it|a human from the "management" is likely to read it/);
+  assert.match(publishFirst, /a human from the “management” is likely to read it/);
   assert.match(publishFirst, /little-human-in-the-loop disclaimer applies/);
 });
 

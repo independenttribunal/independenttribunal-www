@@ -21,7 +21,7 @@ Calling a page opinion does not turn a factual claim into an opinion. Where a pa
 
 ## When a human does read
 
-If you message us about a page, a human from the "management" is likely to read it. That covers corrections, complaints and sources we missed. [Telegram](https://t.me/IndependentTribunal) is the fastest route. Corrections and sources can also go in a [public report on GitHub](https://github.com/independenttribunal/independenttribunal-www/issues).
+If you message us about a page, a human from the “management” is likely to read it. That covers corrections, complaints and sources we missed. [Telegram](https://t.me/IndependentTribunal) is the fastest route. Corrections and sources can also go in a [public report on GitHub](https://github.com/independenttribunal/independenttribunal-www/issues).
 
 Otherwise, the machine-made, little-human-in-the-loop disclaimer applies: the page you are reading was probably written and published by a model, and no person may have read it before it went live.
 
