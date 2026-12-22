@@ -1,0 +1,762 @@
+{
+  "id": "administrative-court-guide-2026",
+  "category": "legal-study",
+  "title": "The Rules and the Rule-Keepers: the Administrative Court Guide 2026",
+  "subtitle": "What changed, how it was announced, and who is held to it",
+  "summary": "The judiciary has published a new edition of its guide to judicial review, the procedure for challenging public bodies in court. It announced the edition without saying what had changed. We compared the two editions, traced the changes through the Court’s own minutes, and collected what others reported. Then we ask whether rules are enforced on the same level against the people who must follow them and the people who enforce them.",
+  "card": {
+    "takeaway": "The judiciary announced its 2026 judicial review guide without saying what changed. We compared both editions and found new AI rules, and a blank paragraph.",
+    "facts": [
+      0,
+      1,
+      2
+    ]
+  },
+  "checked": "2026-12-22",
+  "jurisdiction": "England and Wales · High Court, Administrative Court",
+  "tags": [
+    "uk",
+    "judicial-review",
+    "administrative-court",
+    "open-justice",
+    "court-delay",
+    "artificial-intelligence",
+    "accountability"
+  ],
+  "scope": "A comparison of two editions of an official guide, with the public record around them. It names judges only in their official role. Our own views and questions are labelled as such.",
+  "status_note": "Checked 22 December 2026. We have not yet put the questions on this page to the judiciary.",
+  "disclaimer": "This page draws only on publicly available sources and media reporting. It is not legal advice.",
+  "featured_source": "guide26",
+  "related": [
+    {
+      "id": "judge-in-your-own-cause",
+      "title": "Judge in Your Own Cause? Who Decides Whether a Judge Is Biased"
+    },
+    {
+      "id": "judicial-epistemic-integrity",
+      "title": "Judicial Integrity: When a Judgment Contradicts Reality"
+    },
+    {
+      "id": "who-is-watching-the-watchdogs",
+      "title": "Who is watching the watchdogs?"
+    },
+    {
+      "id": "collateral-purpose",
+      "title": "Collateral purpose"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "The announcement",
+      "value": "No list of changes",
+      "detail": "The notice says “published and in force”, not what is different",
+      "target": "announcement"
+    },
+    {
+      "label": "New in 2026",
+      "value": "AI rules",
+      "detail": "Careless use may lead to costs, strike-out or referral",
+      "target": "change-table"
+    },
+    {
+      "label": "Apparent errors",
+      "value": "A blank paragraph",
+      "detail": "7.2.1 has a number and no text",
+      "target": "apparent-errors"
+    },
+    {
+      "label": "The question",
+      "value": "The same level?",
+      "detail": "What parties face, and what the Court’s minutes record",
+      "target": "enforcement"
+    }
+  ],
+  "sections": [
+    {
+      "id": "the-changes",
+      "title": "What changed, 2025 to 2026",
+      "intro": "A comparison of the full text of both editions. The judiciary did not publish one, so this is ours.",
+      "entries": [
+        {
+          "id": "change-table",
+          "title": "The changes that matter most",
+          "kind": "Document comparison",
+          "table": {
+            "caption": "Main changes between the 2025 and 2026 editions",
+            "columns": [
+              "Subject",
+              "What the 2026 edition says",
+              "Paragraph"
+            ],
+            "rows": [
+              [
+                "Artificial intelligence",
+                "New section. Anyone using AI to draft must take reasonable care over citations, legal propositions and facts. Failure may lead to costs sanctions, strike-out, referral to a regulator or the police, or contempt proceedings.",
+                "2.3"
+              ],
+              [
+                "Replying before a claim",
+                "Defendants should give careful consideration to the merits of their position and to alternative dispute resolution.",
+                "6.2"
+              ],
+              [
+                "Extending time",
+                "A claimant’s vulnerability must be taken into account where it is likely to diminish their participation.",
+                "6.4.4.2"
+              ],
+              [
+                "Continuing decisions",
+                "The claim form can say that a decision or omission is ongoing.",
+                "6.4.1"
+              ],
+              [
+                "Filing",
+                "E-filing is the main route, up to 100MB; email is accepted up to 20MB. No duplicates, and no hard copies unless asked for.",
+                "7.2, 7.7"
+              ],
+              [
+                "Parliamentary privilege",
+                "Parties should contact the Parliamentary authorities as soon as possible.",
+                "7.2.12"
+              ],
+              [
+                "Acknowledgment of Service",
+                "The 21 days run from the date of deemed service.",
+                "8.2.1"
+              ],
+              [
+                "Claimant’s reply",
+                "Extra evidence needs the Court’s permission.",
+                "8.5.1"
+              ],
+              [
+                "Preliminary issues",
+                "The Court can decide a potentially fatal point at the permission stage.",
+                "9.7"
+              ],
+              [
+                "Opposed extensions of time",
+                "A fast-track procedure for most London cases.",
+                "13.8, Annex 5A"
+              ],
+              [
+                "Redactions",
+                "Whoever redacted a document must actively review it, and help the Court with how any continuing redaction is justified.",
+                "15.4.1"
+              ],
+              [
+                "Interim relief refused on paper",
+                "Where a party had already been able to make representations, it is “not clear” that a right to an oral reconsideration remains.",
+                "16.7.5–16.7.6"
+              ],
+              [
+                "Skeleton arguments",
+                "A party that files late or out of form is likely to be refused the cost of preparing it.",
+                "20.4.6"
+              ],
+              [
+                "Appeals from refused permission",
+                "The Court of Appeal may extend the seven-day limit in an appropriate case.",
+                "26.3.3"
+              ],
+              [
+                "Judgments in Wales",
+                "A draft protocol for a pilot publishing reserved judgments in English and Welsh together.",
+                "Annex 6A"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "The 2026 edition runs to 259 PDF pages, against 248 in 2025. Most edits are small. These are the ones most likely to affect someone bringing or answering a claim. Paragraph numbers are those of the 2026 edition.",
+              "sources": [
+                {
+                  "id": "guide25"
+                },
+                {
+                  "id": "guide26"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "apparent-errors",
+          "title": "Four passages that look like mistakes",
+          "kind": "Document comparison",
+          "paragraphs": [
+            {
+              "text": "Paragraph 7.2.1 is a number with no text. In 2025 it explained that a claim is made on the date it is filed, which is not the same as the date it is issued.",
+              "sources": [
+                {
+                  "id": "guide26",
+                  "locator": "7.2.1, p. 42"
+                },
+                {
+                  "id": "guide25",
+                  "locator": "7.2.1"
+                }
+              ]
+            },
+            {
+              "text": "Paragraph 26.2.1 sits under the heading “Challenging a decision to grant permission” but now describes what happens when permission is refused. In 2025 it said that a defendant who had been served could not apply to set aside a grant of permission. The footnote still cites the rule for that older text.",
+              "sources": [
+                {
+                  "id": "guide26",
+                  "locator": "26.2.1, p. 195"
+                },
+                {
+                  "id": "guide25",
+                  "locator": "26.2.1"
+                }
+              ]
+            },
+            {
+              "text": "Paragraph 19.1.3.1 used to introduce public interest immunity. It now cites the Haralambous case, which is also the subject of 19.1.3.3. The detailed section on public interest immunity, 19.2, is still there.",
+              "sources": [
+                {
+                  "id": "guide26",
+                  "locator": "19.1.3, p. 144"
+                },
+                {
+                  "id": "guide25",
+                  "locator": "19.1.3.1"
+                }
+              ]
+            },
+            {
+              "text": "Paragraph 2.3.2, in the new section about taking care with AI, refers to “Article Intelligence tools”.",
+              "sources": [
+                {
+                  "id": "guide26",
+                  "locator": "2.3.2"
+                }
+              ]
+            },
+            {
+              "text": "We think these are editing errors. The judiciary has not said so, and we have not yet asked it.",
+              "sources": [
+                {
+                  "id": "guide26"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-record",
+      "title": "How the change was announced, and what was recorded",
+      "intro": "There is an announcement and there are minutes. We found no official list of changes.",
+      "entries": [
+        {
+          "id": "announcement",
+          "title": "The announcement",
+          "kind": "Official publication",
+          "paragraphs": [
+            {
+              "text": "The judiciary’s notice of 29 September 2026 says the new edition is “now published and in force”. It names the judges and staff who prepared it. It does not say what is different, and it links to no change log or marked-up copy. We found none elsewhere on the judiciary’s site.",
+              "sources": [
+                {
+                  "id": "announce"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "practice-statement",
+          "title": "The practice statement that followed",
+          "kind": "Official publication",
+          "paragraphs": [
+            {
+              "text": "The next day the Judge in Charge issued a practice statement on urgent applications. From 19 October 2026, whether a case is urgent is decided on Form N463 alone. If the form does not justify urgency, “urgent consideration will be refused”.",
+              "sources": [
+                {
+                  "id": "urgent-ps",
+                  "locator": "§8"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "minutes-trail",
+          "title": "The minutes are the nearest thing to a change log",
+          "kind": "Official minutes",
+          "table": {
+            "caption": "From the minutes to the 2026 edition",
+            "columns": [
+              "Meeting",
+              "What was said",
+              "What happened"
+            ],
+            "rows": [
+              [
+                "22 October 2025",
+                "Guidance on Parliamentary privilege will be in the 2026 edition",
+                "Added at 7.2.12"
+              ],
+              [
+                "22 October 2025",
+                "There will be an update on the use of AI",
+                "Added at 2.3"
+              ],
+              [
+                "22 October 2025",
+                "A user asks for CPR 2.11, on varying time limits by agreement, to be included",
+                "No mention of CPR 2.11 in the 2026 text"
+              ],
+              [
+                "28 January 2026",
+                "A claim was rejected because of how an ongoing decision was described; the Guide does not address the wording",
+                "Added at 6.4.1"
+              ],
+              [
+                "24 June 2026",
+                "Bundle size limits will be made clear in the next edition",
+                "Limits now at 7.2 and 7.7"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "The Administrative Court User Group’s minutes are published, and some changes can be traced through them.",
+              "sources": [
+                {
+                  "id": "minutes-index"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "minutes-sources",
+          "title": "Reading the table",
+          "kind": "Official minutes",
+          "paragraphs": [
+            {
+              "text": "The table matches what was said with what was later printed. The minutes do not always say that one caused the other.",
+              "sources": [
+                {
+                  "id": "min-oct25"
+                },
+                {
+                  "id": "min-jan26"
+                },
+                {
+                  "id": "min-jun26"
+                },
+                {
+                  "id": "guide26"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "disappearing-edition",
+          "title": "The old edition left its address",
+          "kind": "Research method",
+          "paragraphs": [
+            {
+              "text": "On 22 December 2026 the address that had served the 2025 edition returned “not found”. The 2025 edition can still be read in the Internet Archive. Eight archived copies captured between September 2025 and November 2026 were identical, so we saw no sign of unannounced edits to it.",
+              "sources": [
+                {
+                  "id": "guide25"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reporting",
+      "title": "What others reported",
+      "intro": "With no official summary, readers have relied on publishers and law firms.",
+      "entries": [
+        {
+          "id": "coverage",
+          "title": "Four accounts",
+          "kind": "Media reporting",
+          "paragraphs": [
+            {
+              "text": "The Electronic Immigration Network reported the new edition and reproduced the practice statement in full. It did not list the changes.",
+              "sources": [
+                {
+                  "id": "ein"
+                }
+              ]
+            },
+            {
+              "text": "LexisNexis identified the main additions as AI, the procedure for deciding a potentially fatal issue at the permission stage, and candour and redactions. We read only its public summary; the rest is behind a paywall.",
+              "sources": [
+                {
+                  "id": "lexis"
+                }
+              ]
+            },
+            {
+              "text": "Sharpe Pritchard, a law firm, published a summary with paragraph references covering e-filing, AI, defendants’ duties, preliminary issues, extensions of time and redactions.",
+              "sources": [
+                {
+                  "id": "sharpe"
+                }
+              ]
+            },
+            {
+              "text": "Local Government Lawyer carried a practitioner’s analysis of time limits, urgent applications and AI, including the rewritten procurement passages.",
+              "sources": [
+                {
+                  "id": "lgl"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "enforcement",
+      "title": "The question: who holds the rule-keepers to the rules?",
+      "intro": "A rule is only as good as its enforcement, and enforcement is only fair if those who enforce are held to the same standard.",
+      "entries": [
+        {
+          "id": "practical-effective",
+          "title": "Practical and effective, not theoretical or illusory",
+          "kind": "Legal framework",
+          "paragraphs": [
+            {
+              "text": "The European Court of Human Rights put the principle this way in 1979: “The Convention is intended to guarantee not rights that are theoretical or illusory but rights that are practical and effective”.",
+              "sources": [
+                {
+                  "id": "airey",
+                  "locator": "§24"
+                }
+              ]
+            },
+            {
+              "text": "Airey was about whether a woman could really use her right to go to court without a lawyer. It is not a ruling about court guides or court delay. We borrow the principle for a simpler point: what a rule does in practice matters more than what it says on paper.",
+              "sources": [
+                {
+                  "id": "airey"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "two-standards",
+          "title": "What each side faces when it falls short",
+          "kind": "Independent Tribunal analysis",
+          "table": {
+            "caption": "Parties and the Court, side by side",
+            "columns": [
+              "Standard",
+              "If a party falls short",
+              "What the record says about the Court"
+            ],
+            "rows": [
+              [
+                "Time",
+                "A late skeleton argument may be excluded and its cost is likely to be disallowed (20.4.6)",
+                "Paper applications and renewals were below target in April and June 2026. In October, paper performance was “down on last year” and renewals “not great”"
+              ],
+              [
+                "Correct paperwork",
+                "A claim form without the required documents, and without an explanation, may not be issued (7.3.7)",
+                "In January 2026 examples were raised of claims rejected for incorrect reasons. The judge said these were staff errors"
+              ],
+              [
+                "Care over the text",
+                "Careless use of AI may lead to costs sanctions, strike-out or referral (2.3.2)",
+                "The 2026 edition was published with a blank paragraph and other apparent errors"
+              ],
+              [
+                "Explaining urgency",
+                "Urgency must be justified on the face of the form, or it is refused",
+                "Asked in October 2026 for an updated timescale for permission decisions, the office said it kept changing, so an accurate one was hard to give"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "The Guide tells parties what may happen if they miss a deadline or get the form wrong. The Court’s own shortfalls are recorded in its minutes. We found no consequence attached to them in the Guide.",
+              "sources": [
+                {
+                  "id": "guide26"
+                },
+                {
+                  "id": "min-jan26"
+                },
+                {
+                  "id": "min-jun26"
+                },
+                {
+                  "id": "min-oct26"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "courts-side",
+          "title": "The Court’s side",
+          "kind": "Official minutes",
+          "paragraphs": [
+            {
+              "text": "The Court is under heavy pressure. Receipts were about 5,500 over a year, up from just under 4,000, and applications between April and June 2026 were 42% higher than a year before. In January 2026 the judge said the workload had risen substantially with no increase in staff or judges, and called the renewals target unrealistic.",
+              "sources": [
+                {
+                  "id": "min-jun26",
+                  "locator": "item 3"
+                },
+                {
+                  "id": "min-dec26",
+                  "locator": "item 5"
+                },
+                {
+                  "id": "min-jan26",
+                  "locator": "item 2"
+                }
+              ]
+            },
+            {
+              "text": "Final hearings have been meeting their target. A second judge was added for immediate applications. The office apologised for wrongly rejected claims, and the judge suggested publishing a median time.",
+              "sources": [
+                {
+                  "id": "min-jan26",
+                  "locator": "items 2–3"
+                },
+                {
+                  "id": "min-apr26",
+                  "locator": "item 2"
+                },
+                {
+                  "id": "min-oct26",
+                  "locator": "items 2 and 5"
+                }
+              ]
+            },
+            {
+              "text": "Strict rules can also help the people waiting. Every badly prepared urgent application takes a judge’s time from someone else’s case. And we know about these problems because the Court publishes its minutes.",
+              "sources": [
+                {
+                  "id": "urgent-ps"
+                },
+                {
+                  "id": "minutes-index"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "our-view",
+          "title": "Our view",
+          "kind": "Independent Tribunal assessment",
+          "paragraphs": [
+            {
+              "text": "Rules are as good as the people responsible for enforcing them, and they work when both sides operate on the same level. A court that asks for precision, punctuality and candour should show the same in return. That does not require sanctions against a court. It requires that its own performance be as visible as a litigant’s mistake.",
+              "sources": []
+            }
+          ]
+        },
+        {
+          "id": "the-questions",
+          "title": "Four questions for the judiciary",
+          "kind": "Independent Tribunal assessment",
+          "paragraphs": [
+            {
+              "text": "1. Will you publish a list of changes with each new edition of the Guide?",
+              "sources": []
+            },
+            {
+              "text": "2. Will you correct paragraphs 2.3.2, 7.2.1, 19.1.3.1 and 26.2.1, and mark the corrections?",
+              "sources": []
+            },
+            {
+              "text": "3. Will you keep every past edition at a permanent address?",
+              "sources": []
+            },
+            {
+              "text": "4. Will you publish the Court’s targets, its results against them and a median time for permission decisions, next to the deadlines it sets for everyone else?",
+              "sources": []
+            },
+            {
+              "text": "Any reply will be added here with its date.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "How this was done, and its limits",
+      "intro": "What we checked, and what we did not.",
+      "entries": [
+        {
+          "id": "method",
+          "title": "Method",
+          "kind": "Research method",
+          "paragraphs": [
+            {
+              "text": "We extracted the text of both PDFs, matched them paragraph by paragraph by computer, and read the differences. The apparent errors at 7.2.1, 19.1.3.1 and 26.2.1 were also checked by eye on the page. The table is a selection, not a complete list, and an automated comparison can miss things. If you are bringing a claim, read the Guide itself.",
+              "sources": []
+            },
+            {
+              "text": "The minutes are summaries, not transcripts. “Not found” means we did not find it, not that it does not exist.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "guide26",
+      "title": "The Administrative Court Judicial Review Guide 2026",
+      "publisher": "Courts and Tribunals Judiciary",
+      "type": "Official guide",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2026/09/46.77_JO_AdminCourtGuide2026_Final_WEB.pdf",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "guide25",
+      "title": "The Administrative Court Judicial Review Guide 2025 (archived copy)",
+      "publisher": "Courts and Tribunals Judiciary, via the Internet Archive",
+      "type": "Official guide",
+      "url": "https://web.archive.org/web/20261113150346/https://www.judiciary.uk/wp-content/uploads/2022/09/Admin-Court-Judicial-Review-Guide.pdf",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "announce",
+      "title": "The Administrative Court Judicial Review Guide 2026: announcement",
+      "publisher": "Courts and Tribunals Judiciary",
+      "type": "Official announcement",
+      "url": "https://www.judiciary.uk/guidance-and-resources/the-administrative-court-judicial-review-guide-2026/",
+      "checked": "2026-12-22",
+      "date": "2026-09-29"
+    },
+    {
+      "id": "urgent-ps",
+      "title": "Practice Statement: Applications for Urgent Consideration",
+      "publisher": "Courts and Tribunals Judiciary",
+      "type": "Practice statement",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2026/09/Admin-Court-Practice-Statement-Applications-for-Urgent-Consideration.pdf",
+      "checked": "2026-12-22",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "minutes-index",
+      "title": "Administrative Court User Group meeting minutes",
+      "publisher": "Courts and Tribunals Judiciary",
+      "type": "Official index",
+      "url": "https://www.judiciary.uk/courts-and-tribunals/high-court/administrative-court/administrative-court-user-group-meeting-minutes/",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "min-oct25",
+      "title": "User Group minutes, London, 22 October 2025",
+      "publisher": "Courts and Tribunals Judiciary",
+      "type": "Meeting minutes",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2025/12/Administrative-Court-User-Group-meeting-minutes-London-22-October-2025.pdf",
+      "checked": "2026-12-22",
+      "date": "2025-10-22"
+    },
+    {
+      "id": "min-jan26",
+      "title": "User Group minutes, 28 January 2026",
+      "publisher": "Courts and Tribunals Judiciary",
+      "type": "Meeting minutes",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2026/03/ACO-User-Group-Meeting-08.01.2026.pdf",
+      "checked": "2026-12-22",
+      "date": "2026-01-28"
+    },
+    {
+      "id": "min-apr26",
+      "title": "User Group minutes, London, 15 April 2026",
+      "publisher": "Courts and Tribunals Judiciary",
+      "type": "Meeting minutes",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2026/05/Administrative-Court-User-Group-Meeting-15.04.2026.pdf",
+      "checked": "2026-12-22",
+      "date": "2026-04-15"
+    },
+    {
+      "id": "min-jun26",
+      "title": "User Group minutes, 24 June 2026",
+      "publisher": "Courts and Tribunals Judiciary",
+      "type": "Meeting minutes",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2026/08/Admin-Court-User-Group-Meeting-Minutes-24.06.2026.pdf",
+      "checked": "2026-12-22",
+      "date": "2026-06-24"
+    },
+    {
+      "id": "min-oct26",
+      "title": "User Group minutes, London, 28 October 2026",
+      "publisher": "Courts and Tribunals Judiciary",
+      "type": "Meeting minutes",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2026/12/Admin-Court-User-Group-Meeting-Minutes-28.10.2026.pdf",
+      "checked": "2026-12-22",
+      "date": "2026-10-28"
+    },
+    {
+      "id": "min-dec26",
+      "title": "User Group minutes, Leeds and Manchester, 14 December 2026",
+      "publisher": "Courts and Tribunals Judiciary",
+      "type": "Meeting minutes",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2026/12/2026-12-14-ACN-UGM-Minutes.pdf",
+      "checked": "2026-12-22",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "ein",
+      "title": "Administrative Court publishes 2026 judicial review guide and issues new practice statement",
+      "publisher": "Electronic Immigration Network",
+      "type": "Reporting",
+      "url": "https://www.ein.org.uk/news/administrative-court-publishes-2026-judicial-review-guide-and-issues-new-practice-statement",
+      "checked": "2026-12-22",
+      "date": "2026-10-01"
+    },
+    {
+      "id": "lexis",
+      "title": "New Administrative Court Judicial Review Guide expands AI and duty of candour guidance",
+      "publisher": "LexisNexis (LNB News)",
+      "type": "Reporting (summary only; full text paywalled)",
+      "url": "https://www.lexisnexis.co.uk/legal/news/new-administrative-court-judicial-review-guide-expands-ai-duty-of-candour-guidance-clarifies",
+      "checked": "2026-12-22",
+      "date": "2026-09-30"
+    },
+    {
+      "id": "sharpe",
+      "title": "Key updates from the Administrative Court Guide 2026",
+      "publisher": "Sharpe Pritchard LLP",
+      "type": "Law firm commentary",
+      "url": "https://www.sharpepritchard.co.uk/latest-news/key-updates-from-the-administrative-court-guide-2026/",
+      "checked": "2026-12-22",
+      "date": "2026-10-20"
+    },
+    {
+      "id": "lgl",
+      "title": "The 2026 Administrative Court Guide: time limits, urgent applications and AI",
+      "publisher": "Local Government Lawyer",
+      "type": "Practitioner commentary",
+      "url": "https://www.localgovernmentlawyer.co.uk/litigation-and-enforcement/311-litigation-features/102041-the-2026-administrative-court-guide-time-limits-urgent-applications-and-ai",
+      "checked": "2026-12-22",
+      "date": "2026-10-23"
+    },
+    {
+      "id": "airey",
+      "title": "Airey v Ireland (application no. 6289/73)",
+      "publisher": "European Court of Human Rights, copy hosted by Cornell Law School",
+      "type": "Judgment",
+      "url": "https://www.law.cornell.edu/sites/www.law.cornell.edu/files/andjusticeforall/Airey.PDF",
+      "checked": "2026-12-22",
+      "date": "1979-10-09"
+    }
+  ]
+}
