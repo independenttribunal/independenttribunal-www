@@ -4,7 +4,9 @@
   "title": "Speech offences",
   "subtitle": "The wider record: words, symbols and criminal proceedings",
   "summary": "A growing register of 49 case records covering UK speech and Hamas-related allegations, Palestine Action expression cases and a separate Jersey comparator, with dated outcomes, official scale figures and an explicit coverage audit.",
-  "card": {"takeaway": "Who was charged, who was convicted and who was acquitted: a dated register of UK speech cases, with the gaps marked."},
+  "card": {
+    "takeaway": "Who was charged, who was convicted and who was acquitted: a dated register of UK speech cases, with the gaps marked."
+  },
   "updated": "2026-12-22",
   "checked": "2026-11-27",
   "jurisdiction": "United Kingdom · England and Wales and Scotland · Jersey comparator separately identified",
@@ -82,6 +84,10 @@
     {
       "id": "craig-murray",
       "title": "Craig Murray"
+    },
+    {
+      "id": "rahmeh-aladwan",
+      "title": "Dr Rahmeh Aladwan: five arrests, six criminal charges and a 15-month interim medical suspension"
     }
   ],
   "research_links": [
@@ -757,7 +763,7 @@
     {
       "id": "rahmeh-aladwan",
       "title": "Dr Rahmeh Aladwan",
-      "intro": "A criminal prosecution and a separate medical-regulation history. Findings in one process must not be transferred to the other.",
+      "intro": "A criminal prosecution and a separate medical-regulation history. Findings in one process must not be transferred to the other. A standalone page covers all five Metropolitan Police arrests, the six charges, the Old Bailey hearings and the GMC/MPTS interim-order proceedings.",
       "entries": [
         {
           "id": "aladwan-prosecution",
@@ -774,11 +780,17 @@
               ]
             },
             {
-              "text": "A BBC report by Matty Edwards, published through AOL on 24 April 2026, records charging on 26 March and a trial set for 15 March 2027 at Bristol Crown Court. The current listing and the exact statutory subsection for each count still require confirmation from court records; news reports use differing shorthand for the support allegations.",
+              "text": "A BBC report by Matty Edwards, published through AOL on 24 April 2026, records charging on 26 March and a trial set for 15 March 2027 at Bristol Crown Court. The current listing and the exact statutory subsection for each count still require confirmation from court records; news reports use differing shorthand for the support allegations. See the standalone Dr Rahmeh Aladwan page for the full five-arrest chronology and GMC/MPTS proceedings.",
               "sources": [
                 {
                   "id": "aladwan-listing",
                   "locator": "Charging date and scheduled trial"
+                }
+              ],
+              "links": [
+                {
+                  "text": "standalone Dr Rahmeh Aladwan page",
+                  "url": "/research/rahmeh-aladwan/"
                 }
               ]
             }
