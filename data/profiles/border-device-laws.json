@@ -13,7 +13,7 @@
     "legal-process",
     "research"
   ],
-  "scope": "Public legal information, not legal advice. It covers powers over travellers at United Kingdom ports; it does not cover other countries, police powers after arrest in general, or the detail of Scottish and Northern Irish procedure. Independent Tribunal's own reading is labelled as such.",
+  "scope": "Public legal information, not legal advice. It covers powers over travellers at United Kingdom ports; it does not cover other countries, police powers after arrest in general, or the detail of Scottish and Northern Irish procedure. Independent Tribunal’s own reading is labelled as such.",
   "status_note": "Checked 11 December 2026 against legislation.gov.uk, the Schedule 7 code of practice dated October 2025, and Home Office guidance on the Border Security, Asylum and Immigration Act 2025. Codes and guidance are revised often: check the current version before relying on this page.",
   "related": [
     {
@@ -214,11 +214,15 @@
               "evidence": "checked"
             },
             {
-              "text": "Independent Tribunal's reading: these rules only help if the officer knows the material is protected. Say so clearly and early. Fahad Ansari's case shows the rules on paper do not prevent a privileged work phone being downloaded, and that the reasons may stay secret.",
+              "text": "Independent Tribunal’s reading: these rules only help if the officer knows the material is protected. Say so clearly and early. Fahad Ansari’s case shows the rules on paper do not prevent a privileged work phone being downloaded, and that the reasons may stay secret.",
               "sources": [
                 {
                   "id": "sch7-code",
                   "locator": "Paragraphs 70 to 72"
+                },
+                {
+                  "id": "ansari-judgment",
+                  "locator": "the phone, privilege and closed reasons"
                 }
               ]
             }
@@ -403,7 +407,7 @@
           },
           "paragraphs": [
             {
-              "text": "The duties, time limits and protections behind this checklist are in Schedule 7 and its code of practice. Rows 7 and 8 are Independent Tribunal's reading of paragraph 18, informed by the Rabbani conviction.",
+              "text": "The duties, time limits and protections behind this checklist are in Schedule 7 and its code of practice. Rows 7 and 8 are Independent Tribunal’s reading of paragraph 18, informed by the conviction of Muhammad Rabbani in 2017 for refusing to hand over his passwords.",
               "sources": [
                 {
                   "id": "schedule-7",
@@ -507,6 +511,15 @@
       "date": "2017-09-25",
       "checked": "2026-12-04",
       "url": "https://www.theregister.com/2017/09/25/rabbani_guilty_of_terrorism_charge_for_refusing_to_give_uk_police_iphone_password/"
+    },
+    {
+      "id": "ansari-judgment",
+      "title": "R (Ansari) v Chief Constable of North Wales Police [2026] EWHC 472 (Admin)",
+      "publisher": "The National Archives · Find Case Law",
+      "type": "Published judgment",
+      "date": "2026-03-04",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2026/472",
+      "checked": "2026-10-19"
     }
   ]
 }

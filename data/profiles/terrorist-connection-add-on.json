@@ -5,8 +5,9 @@
   "subtitle": "Section 69: after a jury convicts of an ordinary offence, a judge alone decides whether it had a terrorist connection.",
   "summary": "Section 69 of the Sentencing Act 2020 lets a judge find, after conviction, that an ordinary offence such as criminal damage had a terrorist connection. The jury is not asked. The finding brings a longer sentence, restricted release and police notification duties. In 2026 one judge found it in the Filton case and another rejected it for the Barclays5. Scotland requires the connection to be charged and proved.",
   "scope": "England and Wales · Sentencing under section 69 of the Sentencing Act 2020, with the Filton and Barclays5 rulings of 2026. Scotland is covered only for comparison. The Czech Elbit 10 case is a separate page.",
-  "status_note": "Court rulings, sentencing remarks, legislation and the Independent Reviewer’s report were checked against primary sources on 25 October 2026. The appeal and sentencing status come from news reports and are labelled. Our analysis is labelled separately. This is a legal study, not legal advice, and does not express support for any proscribed organisation.",
+  "status_note": "Court rulings, sentencing remarks, legislation and the Independent Reviewer’s report were checked against primary sources on 25 October 2026, and case status on 22 December 2026. The appeal and sentencing status come from news reports and are labelled. Our analysis is labelled separately. This is a legal study, not legal advice, and does not express support for any proscribed organisation.",
   "jurisdiction": "England and Wales",
+  "updated": "2026-12-22",
   "checked": "2026-10-25",
   "tags": [
     "uk",
@@ -62,7 +63,7 @@
     {
       "label": "Filton, June 2026",
       "value": "Connection found",
-      "detail": "Four special custodial sentences and 15 years of notification. An appeal was announced on 3 September",
+      "detail": "Four special custodial sentences and 15 years of notification. Appeal heard 10–11 December 2026; no decision reported",
       "target": "filton"
     },
     {
@@ -93,7 +94,7 @@
               ]
             },
             {
-              "text": "The person remains convicted only of the ordinary offence, such as criminal damage. In the Filton case the judge said the finding does not mean the defendants were convicted of a terrorist offence, or of any offence other than criminal damage.",
+              "text": "The person remains convicted only of the ordinary offence or offences the jury found proved. In the Filton case the judge said the finding does not mean the defendants were convicted of a terrorist offence.",
               "sources": [
                 {
                   "id": "filton-ruling",
@@ -375,7 +376,7 @@
           "date": "2026-06-12",
           "paragraphs": [
             {
-              "text": "A jury at Woolwich Crown Court convicted four defendants of criminal damage at Elbit Systems UK’s factory at Filton, near Bristol, on 6 August 2024. One of them was also convicted of inflicting grievous bodily harm on a police officer. None was charged with, or convicted of, a terrorist offence. Palestine Action was not a proscribed organisation at the time.",
+              "text": "A jury at Woolwich Crown Court convicted four defendants of criminal damage at Elbit Systems UK’s factory at Filton, near Bristol. The offence took place on 6 August 2024; the convictions came at a retrial in May 2026. One of them was also convicted of inflicting grievous bodily harm on a police officer. None was charged with, or convicted of, a terrorist offence. Palestine Action was not a proscribed organisation at the time.",
               "sources": [
                 {
                   "id": "filton-remarks",
@@ -769,12 +770,12 @@
       "entries": [
         {
           "id": "filton-appeal",
-          "title": "Filton: appeal filed, permission not yet reported",
+          "title": "Filton: appeal heard 10–11 December 2026, decision awaited",
           "kind": "News reports",
           "date": "2026-09-03",
           "paragraphs": [
             {
-              "text": "On 3 September 2026, solicitors for the four said an appeal had been filed against the sentences and the terrorist-connection finding. Reported grounds include that the judge applied the wrong test for serious damage to property, and arguments under Articles 6 and 7 of the Convention. We have found no published decision on permission or hearing date. Filing an appeal is not the same as being given permission.",
+              "text": "On 3 September 2026, solicitors for the four said an appeal had been filed against the sentences and the terrorist-connection finding. Reported grounds include that the judge applied the wrong test for serious damage to property, and arguments under Articles 6 and 7 of the Convention. The Court of Appeal heard the case on 10 and 11 December 2026, with Liberty and Amnesty International UK intervening. Novara reports the grounds as: the damage was not “serious” in the statutory sense; the process breached the right to a fair trial; the sentences were manifestly excessive; and the judge relied on an expert instructed by the insurers. No terrorist connection was attached to the separate grievous bodily harm conviction. We had found no decision by 22 December 2026.",
               "sources": [
                 {
                   "id": "novara-appeal",
@@ -783,6 +784,14 @@
                 {
                   "id": "national-appeal",
                   "locator": "report"
+                },
+                {
+                  "id": "novara-hearing",
+                  "locator": "grounds, interveners and hearing dates"
+                },
+                {
+                  "id": "gc-hearing",
+                  "locator": "chambers announcement of the hearing"
                 }
               ]
             }
@@ -794,7 +803,7 @@
           "kind": "Judgment and news report",
           "paragraphs": [
             {
-              "text": "The August ruling records that sentence was adjourned to 4 September 2026. Declassified UK reported on 21 August that sentencing was scheduled for 30 October. We have not found a report of the sentence.",
+              "text": "The August ruling records that sentence was adjourned to 4 September 2026. Declassified UK reported on 21 August that sentencing was scheduled for 30 October. Brit Brief reported on 31 October that four of the five received suspended prison sentences (two years for one, 20 months each for three, all suspended for 12 months) and that the driver was to be sentenced separately. That is the only report of the sentences we have found.",
               "sources": [
                 {
                   "id": "barclays-ruling",
@@ -803,6 +812,10 @@
                 {
                   "id": "declassified-barclays",
                   "locator": "report"
+                },
+                {
+                  "id": "britbrief-barclays",
+                  "locator": "report of 31 October 2026"
                 }
               ]
             }
@@ -814,7 +827,7 @@
           "kind": "Court case record and sentencing remarks",
           "paragraphs": [
             {
-              "text": "The challenge to Palestine Action’s proscription is a separate case. The Supreme Court gave permission to appeal in part on 29 July 2026, and the hearing is listed for 4 and 5 November 2026. Listed dates can change.",
+              "text": "The challenge to Palestine Action’s proscription is a separate case. The Supreme Court gave permission to appeal in part on 29 July 2026, and heard it on 4 and 5 November 2026. Its case page still said “Awaiting judgment” on 22 December 2026.",
               "sources": [
                 {
                   "id": "uksc",
@@ -1115,6 +1128,32 @@
       "url": "https://verejnazaloba.cz/vsz-praha-aktuality/tiskova-zprava-ze-dne-30-3-2026/",
       "checked": "2026-10-25",
       "date": "2026-03-30"
+    },
+    {
+      "id": "novara-hearing",
+      "title": "Palestine Activists Appeal ‘Terrorist’ Sentencing",
+      "publisher": "Novara Media",
+      "type": "News report",
+      "date": "2026-12-11",
+      "url": "https://novaramedia.com/2026/12/11/palestine-activists-appeal-terrorist-sentencing/",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "gc-hearing",
+      "title": "Garden Court counsel appear in Court of Appeal in challenge to Palestine Action Terrorism Connection sentence",
+      "publisher": "Garden Court Chambers; its barristers act for appellants",
+      "type": "Chambers announcement",
+      "url": "https://gardencourtchambers.co.uk/garden-court-counsel-appear-in-court-of-appeal-to-challenge-palestine-action-terrorism-connection-sentence/",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "britbrief-barclays",
+      "title": "Palestine Action Barclays vandals spared jail with suspended terms",
+      "publisher": "Brit Brief",
+      "type": "News report",
+      "date": "2026-10-31",
+      "url": "https://britbrief.co.uk/crime/sentencing/barclays-vandals-spared-jail-with-suspended-terms.html",
+      "checked": "2026-12-22"
     }
   ]
 }

@@ -640,7 +640,7 @@
               ]
             },
             {
-              "text": "The false communications offence of 2023 is built around a “likely audience”: anyone who, when the message is sent, is reasonably foreseeable as someone who would encounter it. The CPS guidance says “there is no requirement that such harm should in fact be caused, only that it be intended.”",
+              "text": "The false communications offence (in the Online Safety Act 2023, in force since 31 January 2024) is built around a “likely audience”: anyone who, when the message is sent, is reasonably foreseeable as someone who would encounter it. The CPS guidance says “there is no requirement that such harm should in fact be caused, only that it be intended.”",
               "sources": [
                 {
                   "id": "osa-s179",
@@ -713,6 +713,10 @@
               "sources": [
                 {
                   "id": "law-commission-399"
+                },
+                {
+                  "id": "prosperity",
+                  "locator": "proposed replacement offence"
                 }
               ],
               "links": [
@@ -998,6 +1002,15 @@
       "url": "https://petition.parliament.uk/",
       "date": "2026-12-06",
       "checked": "2026-12-06"
+    },
+    {
+      "id": "prosperity",
+      "title": "Reversing Britain’s Free Speech Recession (Jon Holbrook; foreword by Lord Frost)",
+      "publisher": "Prosperity Institute",
+      "type": "Think-tank report and draft bill",
+      "date": "2026-07-09",
+      "url": "https://www.prosperity.com/media-publications/reversing-britains-free-speech-recession/",
+      "checked": "2026-11-11"
     }
   ]
 }

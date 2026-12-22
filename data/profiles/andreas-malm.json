@@ -251,7 +251,7 @@
           "kind": "Reported reactions",
           "paragraphs": [
             {
-              "text": "Novelist Sally Rooney said denying him entry was “an outrageous attack on a respected climate expert”. Tribune’s editor Oliver Eagleton said Malm had been coming to speak about attacks on free speech since the Palestine Action ban. An open letter urging the government to reverse the decision was reported by the Guardian as signed by more than 1,400 people from over 250 academic institutions.",
+              "text": "Novelist Sally Rooney said denying him entry was “an outrageous attack on a respected climate expert”. Tribune’s editor Oliver Eagleton said Malm had been coming to speak about attacks on free speech since the Palestine Action ban. An open letter urging the government to reverse the decision was reported by the Guardian as signed by more than 1,400 people from over 250 academic institutions. (The Guardian’s headline said “More than 900”; its text gave the later figure.) On 22 December 2026 the letter’s own page showed 2,158 signatures, 1,921 of them verified.",
               "sources": [
                 {
                   "id": "guardian-uk",
@@ -1050,6 +1050,14 @@
       "url": "https://www.lemonde.fr/en/opinion/article/2026/12/10/arrest-of-andreas-malm-to-invoke-academic-freedom-there-must-be-an-academic-subject_6800389_23.html",
       "date": "2026-12-10",
       "checked": "2026-12-11"
+    },
+    {
+      "id": "letter-page",
+      "title": "Open letter on the exclusion of Andreas Malm",
+      "publisher": "openletter.earth",
+      "type": "Open letter and live signature count",
+      "url": "https://openletter.earth/defend-academic-freedom-reverse-the-uk-travel-ban-on-andreas-malm-8e6224f4",
+      "checked": "2026-12-22"
     }
   ]
 }

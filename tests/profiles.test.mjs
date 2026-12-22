@@ -75,7 +75,7 @@ test("Menon profile distinguishes jurisdiction, a case to answer and final conte
   assert.match(text, /\[2026\] EWCA Crim 966/);
   assert.match(text, /not a final acquittal/);
   assert.match(text, /Menon disputes the accusation/);
-  assert.match(text, /No final contempt judgment or later appeal outcome has been established/);
+  assert.match(text, /no report of its decision, and no court has found him in contempt/);
   assert.match(text, /ordered a stay/);
 });
 
@@ -90,7 +90,7 @@ test("Hamas deproscription study identifies Ansari and separates reported progre
   assert.match(text, /Riverway Law/);
   assert.match(text, /Hamas remains a proscribed terrorist organisation in the UK/);
   assert.match(text, /2025-04-09/);
-  assert.match(text, /appeal in August 2025/);
+  assert.match(text, /an appeal was filed in August 2025/);
   assert.match(text, /underlying refusal letter and procedural orders have not been independently inspected/);
   assert.match(text, /Scheduled dates are not evidence/);
   assert.match(text, /ceased trading in its existing form/);
@@ -200,7 +200,7 @@ test("Hallam profile keeps sourced outcomes separate from mentions and biography
   assert.equal(p.sections.find((s) => s.id === "other-judgments").entries.length, 4);
   assert.ok(p.sources.some((s) => s.id === "uksc" && s.date === "2025-10-08"));
   const text = JSON.stringify(p);
-  assert.match(text, /five-week Inner London sentence and Lewes suspended sentence are discussed under Louise Lancaster/);
+  assert.match(text, /five-week Inner London sentence and the Lewes suspended sentence are Louise Lancaster’s/);
   assert.match(text, /current custody status/);
   assert.match(text, /not proof that the jury accepted a particular legal argument/);
   assert.doesNotMatch(text, /magistrates.*not published anywhere/i);

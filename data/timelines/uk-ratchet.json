@@ -9,12 +9,12 @@
   "standfirst": "How dissent became a crime in Britain — one act, one clause, one exemplary sentence at a time. A ratchet only turns one way. Until it breaks.",
   "cumulative": "Taken alone, each measure below was defended as reasonable, and each drew concern in its moment. It is the **cumulative** weight — visible only from the distance of years — that reveals the pattern no single headline could.",
   "epigraph": {
-    "text": "Regimes never say \"we want more police powers and less civil liberties.\"",
+    "text": "Regimes never say “we want more police powers and less civil liberties.”",
     "source": "dearmoon-totalitarian-timeline-2023",
     "cite": "Totalitarian Timeline in the UK, May 2023"
   },
   "genre": "commentary",
-  "note": "A civic record with editorial commentary. Entry text is the publisher's framing; `sources` point to the primary record. Entries with an empty `sources` array still need a primary source.",
+  "note": "A civic record with editorial commentary. Entry text is the publisher’s framing; `sources` point to the record relied on, primary where we could open it.",
   "kinds": {
     "statute": "Statute",
     "sentence": "Sentence",
@@ -105,7 +105,7 @@
           "date": "2016",
           "date_label": "2016",
           "kind": "statute",
-          "title": "Investigatory Powers Act — the \"Snoopers' Charter\"",
+          "title": "Investigatory Powers Act — the “Snoopers’ Charter”",
           "body": "Bulk interception, bulk hacking and bulk retention of communications data are written into law. The infrastructure of total visibility is now statutory.",
           "sources": [
             "ipa-2016"
@@ -126,8 +126,10 @@
           "date_label": "APR 2019",
           "kind": "event",
           "title": "Extinction Rebellion holds central London",
-          "body": "Over 1,100 arrests in ten days. Bridges and squares occupied by teachers, doctors, grandparents. The politics of protest policing changes overnight.",
-          "sources": []
+          "body": "Bridges and squares are occupied for more than a week. By the morning of 22 April the police count is 1,065 arrests and 53 people charged. The politics of protest policing changes.",
+          "sources": [
+            "taipei-times-xr-2019-04-24"
+          ]
         },
         {
           "id": "met-london-ban-2019",
@@ -157,7 +159,7 @@
           "date_label": "MAR 2021",
           "kind": "event",
           "title": "The Clapham Common vigil",
-          "body": "Women gathering to mourn Sarah Everard — killed by a serving police officer — are pinned to the ground and handcuffed by police. The following year the High Court finds the Met breached the organisers' rights.",
+          "body": "Women gathering to mourn Sarah Everard — killed by a serving police officer — are pinned to the ground and handcuffed by police. The following year the High Court finds the Met breached the organisers’ rights.",
           "sources": [
             "leigh-v-met-2022"
           ]
@@ -167,9 +169,12 @@
           "date": "2021",
           "date_label": "2021",
           "kind": "event",
-          "title": "\"Kill the Bill\"",
-          "body": "Protests erupt nationwide against the Police, Crime, Sentencing and Courts Bill. In Bristol, participants later receive some of the longest riot sentences in decades. The bill passes anyway.",
-          "sources": []
+          "title": "“Kill the Bill”",
+          "body": "Protests take place in towns and cities across the country against the Police, Crime, Sentencing and Courts Bill. In Bristol some of them turn violent, and protesters accuse the police of heavy-handed tactics. The bill becomes law the following year.",
+          "sources": [
+            "aljazeera-kill-the-bill-2021-04-03",
+            "pcsc-2022"
+          ]
         }
       ]
     },
@@ -186,7 +191,7 @@
           "date_label": "APR 2022",
           "kind": "statute",
           "title": "Police, Crime, Sentencing and Courts Act",
-          "body": "Protests can be restricted for being too *noisy*, and a protest by one person can be conditioned. Damage to a memorial is taken out of the rule that keeps low-value criminal damage in the magistrates' court, so it can be sentenced up to the ordinary maximum of ten years. Wilful obstruction of the highway, long a fine-only offence, becomes punishable with imprisonment.",
+          "body": "Protests can be restricted for being too *noisy*, and a protest by one person can be conditioned. Damage to a memorial is taken out of the rule that keeps low-value criminal damage in the magistrates’ court, so it can be sentenced up to the ordinary maximum of ten years. Wilful obstruction of the highway, long a fine-only offence, becomes punishable with imprisonment.",
           "sources": [
             "pcsc-2022"
           ]
@@ -197,8 +202,10 @@
           "date_label": "OCT 2022",
           "kind": "event",
           "title": "Two climbers on the Dartford Crossing",
-          "body": "Morgan Trowland and Marcus Decker of Just Stop Oil scale the Queen Elizabeth II bridge, closing it for over a day. No one is hurt. Their sentences will set a new benchmark.",
-          "sources": []
+          "body": "Morgan Trowland and Marcus Decker of Just Stop Oil scale the Queen Elizabeth II bridge and stay for some 36 hours. The bridge is closed for about 40. The Court of Appeal later records at least 564,942 vehicles delayed. Their sentences will set a new benchmark.",
+          "sources": [
+            "trowland-decker-summary-2023"
+          ]
         },
         {
           "id": "david-nixon-contempt-2023",
@@ -206,8 +213,10 @@
           "date_label": "FEB 2023",
           "kind": "sentence",
           "title": "Jailed for telling the jury why",
-          "body": "Insulate Britain defendant David Nixon is imprisoned for eight weeks for contempt of court — his offence was explaining his climate motivation to the jury after Judge Silas Reid forbade it. Others follow him to the cells for the same words.",
-          "sources": []
+          "body": "Insulate Britain defendant David Nixon is jailed for eight weeks for contempt of court, which he admits. He had begun telling the jury about his climate motivation in his closing address after Judge Silas Reid told the defendants not to. Others are later jailed for the same thing.",
+          "sources": [
+            "guardian-nixon-2023-02-07"
+          ]
         },
         {
           "id": "lawyers-are-responsible-2023",
@@ -215,8 +224,10 @@
           "date_label": "MAR 2023",
           "kind": "pushback",
           "title": "Lawyers Are Responsible",
-          "body": "More than one hundred lawyers — six King's Counsel among them — sign a Declaration of Conscience refusing to prosecute peaceful climate protesters, openly breaking the cab-rank rule. The revolt reaches the bar itself.",
-          "sources": []
+          "body": "More than one hundred lawyers sign a Declaration of Conscience pledging not to act for new fossil fuel projects or against peaceful climate protesters. Barristers among them, including six King’s Counsel, say they will refer themselves to their regulator for breaking the cab-rank rule. The revolt reaches the bar itself.",
+          "sources": [
+            "irish-legal-lar-2023"
+          ]
         },
         {
           "id": "public-order-act-2023",
@@ -224,7 +235,7 @@
           "date_label": "MAY 2023",
           "kind": "statute",
           "title": "Public Order Act 2023",
-          "body": "Measures the House of Lords threw out of the 2022 act are simply reintroduced and passed: criminal offences of \"locking on\" and tunnelling, Serious Disruption Prevention Orders — protest banning orders for individuals — and suspicionless stop-and-search, this time explicitly for protest. It comes into force days before the Coronation; the head of the anti-monarchy group Republic is arrested that morning, luggage straps in hand.",
+          "body": "Measures the House of Lords threw out of the 2022 act are simply reintroduced and passed: criminal offences of “locking on” and tunnelling, Serious Disruption Prevention Orders — protest banning orders for individuals — and suspicionless stop-and-search, this time explicitly for protest. It comes into force days before the Coronation; the head of the anti-monarchy group Republic is arrested that morning, luggage straps in hand.",
           "sources": [
             "poa-2023"
           ]
@@ -234,8 +245,8 @@
           "date": "2023-06",
           "date_label": "JUN 2023",
           "kind": "statute",
-          "title": "\"Serious disruption\" redefined as \"more than minor\"",
-          "body": "After the House of Lords rejects the change once, the government re-enacts it through secondary legislation — lowering the threshold at which police can impose conditions on a protest. The Independent Tribunal's [Funkylicious nuance](/nuances/more-than-minor/) sets out the parliamentary sequence, including the Lords motion that approved the regulations and called for their withdrawal.",
+          "title": "“Serious disruption” redefined as “more than minor”",
+          "body": "After the House of Lords rejects the change once, the government re-enacts it through secondary legislation — lowering the threshold at which police can impose conditions on a protest. The Independent Tribunal’s [Funkylicious nuance](/nuances/more-than-minor/) sets out the parliamentary sequence, including the unusual Lords motion of 13 June 2023, which let the regulations through and, in the same sentence, called on the government to withdraw them.",
           "sources": [
             "uksi-2023-655",
             "si-2023-655-timeline",
@@ -249,7 +260,7 @@
           "date_label": "OCT 2023",
           "kind": "statute",
           "title": "Online Safety Act",
-          "body": "The censorship apparatus goes digital: sweeping duties over \"harmful\" content, and powers that put end-to-end encryption itself on notice. The same ratchet, applied to speech online.",
+          "body": "The censorship apparatus goes digital: sweeping duties over “harmful” content, and powers that put end-to-end encryption itself on notice. The same ratchet, applied to speech online.",
           "sources": [
             "osa-2023"
           ]
@@ -260,7 +271,7 @@
           "date_label": "MAY 2024",
           "kind": "pushback",
           "title": "High Court: that regulation was unlawful",
-          "body": "In a challenge brought by Liberty, the High Court finds the government acted outside its powers. Grounds on consultation also succeed at this stage; two other grounds do not. The government's response is not repeal. It is an appeal. See the [more than minor paradox](/nuances/more-than-minor/).",
+          "body": "In a challenge brought by Liberty, the High Court finds the government acted outside its powers. Grounds on consultation also succeed at this stage; two other grounds do not. The government’s response is not repeal. It is an appeal. See the [more than minor paradox](/nuances/more-than-minor/).",
           "sources": [
             "liberty-v-sshd-2024"
           ]
@@ -270,8 +281,8 @@
           "date": "2025-05-02",
           "date_label": "MAY 2025",
           "kind": "pushback",
-          "title": "Court of Appeal: \"serious\" is not \"more than minor\"",
-          "body": "The Court of Appeal upholds the finding that the 2023 regulations were outside the 2022 amendment power. Secondary legislation cannot lower “serious disruption” to “more than minor”. The Home Secretary's appeal succeeds only on the consultation ground. The regulations are finally quashed the following month, after the government abandons a further appeal — recorded in the [more than minor paradox](/nuances/more-than-minor/).",
+          "title": "Court of Appeal: “serious” is not “more than minor”",
+          "body": "The Court of Appeal upholds the finding that the 2023 regulations were outside the 2022 amendment power. Secondary legislation cannot lower “serious disruption” to “more than minor”. The Home Secretary’s appeal succeeds only on the consultation ground. The regulations are finally quashed the following month, after the government abandons a further appeal — recorded in the [more than minor paradox](/nuances/more-than-minor/).",
           "sources": [
             "liberty-v-sshd-2025",
             "liberty-v-sshd-2024"
@@ -283,7 +294,7 @@
           "date_label": "JUN 2025",
           "kind": "pushback",
           "title": "The 2023 regulations are quashed",
-          "body": "The government abandons a further appeal. The Public Order Act 1986 (Serious Disruption to the Life of the Community) Regulations 2023 are quashed. What was reversed, and what was not — including the Public Order Act 2023's own “more than minor” provisions — is set out in the [more than minor paradox](/nuances/more-than-minor/).",
+          "body": "The government abandons a further appeal. The Public Order Act 1986 (Serious Disruption to the Life of the Community) Regulations 2023 are quashed. What was reversed, and what was not — including the Public Order Act 2023’s own “more than minor” provisions — is set out in the [more than minor paradox](/nuances/more-than-minor/).",
           "sources": [
             "liberty-regulations-quashed-2025-06-17",
             "liberty-v-sshd-2025"
@@ -304,8 +315,11 @@
           "date_label": "APR 2023",
           "kind": "sentence",
           "title": "Three years for climbing a bridge",
-          "body": "Trowland receives three years, Decker two years and seven months — at the time, the longest sentences for peaceful climate protest in modern British history. Decker, a long-settled European national, is then threatened with deportation; a tribunal later blocks it.",
-          "sources": []
+          "body": "Trowland receives three years, Decker two years and seven months. In July the Court of Appeal upholds both, saying they “go well beyond previous sentences” for this type of offending under the old law and reflect Parliament’s will in the 2022 Act. Decker’s sentence triggers automatic deportation proceedings; in November 2025 a tribunal allows his appeal.",
+          "sources": [
+            "trowland-decker-summary-2023",
+            "jso-decker-deportation-2025-11-10"
+          ]
         },
         {
           "id": "trudi-warner",
@@ -313,7 +327,7 @@
           "date_label": "APR 2024",
           "kind": "pushback",
           "title": "The Trudi Warner case collapses",
-          "body": "A retired social worker held a sign outside a courtroom stating a centuries-old principle: jurors may acquit according to their conscience. The Solicitor General sought to prosecute her for contempt. The High Court throws the case out as \"fanciful\". The state attempted to criminalise a sentence engraved at the Old Bailey.",
+          "body": "A retired social worker held a sign outside a courtroom stating a centuries-old principle: jurors may acquit according to their conscience. The Solicitor General sought to prosecute her for contempt. The High Court throws the case out as “fanciful”. The state attempted to criminalise a sentence engraved at the Old Bailey.",
           "sources": [
             "warner-2024"
           ]
@@ -323,8 +337,8 @@
           "date": "2026-01-20",
           "date_label": "JAN 2026",
           "kind": "ruling",
-          "title": "Court of Appeal: Warner is \"not a sound guide\"",
-          "body": "Dismissing appeals by five protesters convicted of criminal damage, the Court of Appeal holds that the trial judge's direction on section 20C was not wrong in law, though his statement that placards about jury conscience \"misstated the law\" was \"more questionable\". It says the Warner decision did not consider section 20C of the Juries Act 1974, which makes it an offence for a juror to show they intend to try a case otherwise than on the evidence.",
+          "title": "Court of Appeal: Warner is “not a sound guide”",
+          "body": "Dismissing appeals by five protesters convicted of criminal damage, the Court of Appeal holds that the trial judge’s direction on section 20C was not wrong in law, though his statement that placards about jury conscience “misstated the law” was “more questionable”. It says the Warner decision did not consider section 20C of the Juries Act 1974, which makes it an offence for a juror to show they intend to try a case otherwise than on the evidence.",
           "sources": [
             "webster-v-king-2026",
             "juries-act-1974-s20c"
@@ -336,7 +350,7 @@
           "date_label": "JUL 2024",
           "kind": "sentence",
           "title": "Five years for a Zoom call",
-          "body": "The \"Whole Truth Five\" are convicted of conspiracy to cause a public nuisance, for a plan to disrupt the M25 agreed on a video call. Roger Hallam is sentenced to five years. Daniel Shaw, Lucia Whittaker de Abreu, Louise Lancaster and Cressida Gethin are sentenced to four. In March 2025 the Court of Appeal substitutes four years, three years, 30 months, three years and 30 months. Conscientious motive is relevant. It does not prevent a finding of high culpability. The court upholds the general approach.",
+          "body": "The “Whole Truth Five” are convicted of conspiracy to cause a public nuisance, for a plan to disrupt the M25 agreed on a video call. Roger Hallam is sentenced to five years. Daniel Shaw, Lucia Whittaker de Abreu, Louise Lancaster and Cressida Gethin are sentenced to four. In March 2025 the Court of Appeal substitutes four years, three years, 30 months, three years and 30 months. Conscientious motive is relevant. It does not prevent a finding of high culpability. The court upholds the general approach.",
           "sources": [
             "hallam-v-r-2025"
           ]
@@ -347,7 +361,7 @@
           "date_label": "SEP 2024",
           "kind": "sentence",
           "title": "Two years for soup on glass",
-          "body": "Phoebe Plummer is sentenced to two years after soup is thrown at Van Gogh's *Sunflowers*. The painting, behind glass, is not damaged. In March 2025 the Court of Appeal treats the damage that was caused as significant and dismisses the appeals against sentence in that case.",
+          "body": "Phoebe Plummer is sentenced to two years after soup is thrown at Van Gogh’s *Sunflowers*. The painting, behind glass, is not damaged. In March 2025 the Court of Appeal treats the damage that was caused as significant and dismisses the appeals against sentence in that case.",
           "sources": [
             "hallam-v-r-2025"
           ]
@@ -388,8 +402,10 @@
           "date_label": "JUN 2025",
           "kind": "event",
           "title": "Paint on warplanes at Brize Norton",
-          "body": "Palestine Action activists spray paint into the engines of RAF aircraft. Criminal damage, plainly — and the trigger for something without precedent.",
-          "sources": []
+          "body": "Palestine Action says its activists sprayed paint into the engines of two RAF aircraft. Five people charged over the incident deny the charges, and their trial is listed for January 2027. The Home Secretary announces the ban on the group days later.",
+          "sources": [
+            "bbc-brize-norton-pleas-2026"
+          ]
         },
         {
           "id": "proscription",
@@ -410,8 +426,8 @@
           "date": "2024",
           "date_label": "2024–25",
           "kind": "sentence",
-          "title": "Filton: criminal damage, and a police officer's spine broken",
-          "body": "On 6 August 2024 activists drive a van through the shutters of Elbit Systems' site at Filton, Bristol, and damage equipment. Insurers later pay out well over £1 million. A police officer's spine is fractured with a sledgehammer. The defendants are prosecuted for criminal damage. Samuel Corner is also prosecuted for inflicting grievous bodily harm. They are not charged with a terrorism offence.",
+          "title": "Filton: criminal damage, and a police officer’s spine broken",
+          "body": "On 6 August 2024 activists drive a van through the shutters of Elbit Systems’ site at Filton, Bristol, and damage equipment. Insurers later pay out well over £1 million. A police officer’s spine is fractured with a sledgehammer. The defendants are prosecuted for criminal damage. Samuel Corner is also prosecuted for inflicting grievous bodily harm. They are not charged with a terrorism offence.",
           "sources": [
             "head-sentencing-2026"
           ]
@@ -422,7 +438,7 @@
           "date_label": "NOV 2025",
           "kind": "pushback",
           "title": "The ban reaches court — and the judge is swapped",
-          "body": "Huda Ammori, a Palestine Action co-founder, is granted permission to judicially review the decision to proscribe. The statutory route against a group already on the list is an application for deproscription, then an appeal to the Proscribed Organisations Appeal Commission. This case is a different procedure. The substantive hearing is listed before a three-judge Divisional Court, the ordinary constitution for a public-law case of this weight, rather than the judge who granted permission. Campaigners, including Defend Our Juries, call that change a \"stitch-up\".",
+          "body": "Huda Ammori, a Palestine Action co-founder, is granted permission to judicially review the decision to proscribe. The statutory route against a group already on the list is an application for deproscription, then an appeal to the Proscribed Organisations Appeal Commission. This case is a different procedure. The substantive hearing is listed before a three-judge Divisional Court, the ordinary constitution for a public-law case of this weight, rather than the judge who granted permission. Campaigners, including Defend Our Juries, call that change a “stitch-up”.",
           "sources": [
             "ammori-v-sshd-2025-permission",
             "tact-2000-s4"
@@ -434,7 +450,7 @@
           "date_label": "2025 →",
           "kind": "event",
           "title": "Mass arrests for holding a sign",
-          "body": "In the year ending June 2026 the Home Office recorded 3,867 arrests for terrorism-related activity. 3,630 of them, 94 per cent, were linked to support for Palestine Action. By publication, 634 people had been charged under section 12 or section 13. Section 13, the charge used for displaying an article in public, carries a maximum of six months. Section 12, inviting support or recklessly expressing it, carries a maximum of 14 years. Many of those arrested held a sign reading \"I oppose genocide. I support Palestine Action.\"",
+          "body": "In the year ending June 2026 the Home Office recorded 3,867 arrests for terrorism-related activity. 3,630 of them, 94 per cent, were linked to support for Palestine Action. By publication, 634 people had been charged under section 12 or section 13. Section 13, the charge used for displaying an article in public, carries a maximum of six months. Section 12, inviting support or recklessly expressing it, carries a maximum of 14 years. Many of those arrested held a sign reading “I oppose genocide. I support Palestine Action.”",
           "sources": [
             "home-office-tact-stats-2026-06",
             "tact-2000-s12",
@@ -447,7 +463,7 @@
           "date_label": "FEB 2026",
           "kind": "pushback",
           "title": "High Court: the proscription decision is quashed",
-          "body": "A Divisional Court allows Huda Ammori's claim on two grounds, dismisses two others, and proposes an order quashing the Home Secretary's decision to proscribe Palestine Action. The Home Secretary appeals.",
+          "body": "A Divisional Court allows Huda Ammori’s claim on two grounds, dismisses two others, and proposes an order quashing the Home Secretary’s decision to proscribe Palestine Action. The Home Secretary appeals.",
           "sources": [
             "ammori-v-sshd-2026-divisional"
           ]
@@ -458,7 +474,7 @@
           "date_label": "JUN 2026",
           "kind": "sentence",
           "title": "A terrorist connection, decided by the judge",
-          "body": "Mr Justice Johnson sentences four Filton defendants at Woolwich. The jury's verdicts were for ordinary offences. Under section 69 of the Sentencing Act 2020 the judge decides whether the criminal damage had a terrorist connection. He finds that it did: serious damage to property, one purpose being to influence the United Kingdom government, for a political cause. He does not find a purpose of influencing the Israeli government. Charlotte Head and Leona Kamio receive special custodial sentences of six years less 45 days. Fatima Zainab Rajwani receives five years and eight months less 45 days. Samuel Corner receives three years and eight months for the grievous bodily harm and a consecutive five-year special sentence for the damage, eight years and eight months in all. Each special sentence adds a further year on licence. Two-thirds of the custodial term must be served before the Parole Board can direct release. Terrorist notification requirements run for 15 years. None of this is a conviction for a terrorism offence.",
+          "body": "Mr Justice Johnson sentences four Filton defendants at Woolwich. The jury’s verdicts were for ordinary offences. Under section 69 of the Sentencing Act 2020 the judge decides whether the criminal damage had a terrorist connection. He finds that it did: serious damage to property, one purpose being to influence the United Kingdom government, for a political cause. He does not find a purpose of influencing the Israeli government. Charlotte Head and Leona Kamio receive special custodial sentences of six years less 45 days. Fatima Zainab Rajwani receives five years and eight months less 45 days. Samuel Corner receives three years and eight months for the grievous bodily harm and a consecutive five-year special sentence for the damage, eight years and eight months in all. Each special sentence adds a further year on licence. Two-thirds of the custodial term must be served before the Parole Board can direct release. Terrorist notification requirements run for 15 years. None of this is a conviction for a terrorism offence.",
           "sources": [
             "head-sentencing-2026",
             "sentencing-act-2020-s69",
@@ -471,7 +487,7 @@
           "date_label": "JUN 2026",
           "kind": "ruling",
           "title": "Court of Appeal: the ban stands",
-          "body": "The Court of Appeal allows the Home Secretary's appeal. It finds the Divisional Court misread the Proscription Policy and took the wrong approach to proportionality, reassesses proportionality itself, and upholds the proscription. As of October 2026, Palestine Action remains on the Home Office list of proscribed organisations.",
+          "body": "The Court of Appeal allows the Home Secretary’s appeal. It finds the Divisional Court misread the Proscription Policy and took the wrong approach to proportionality, reassesses proportionality itself, and upholds the proscription. As of 22 December 2026, Palestine Action remains on the Home Office list of proscribed organisations.",
           "sources": [
             "sshd-v-ammori-2026-appeal",
             "home-office-proscribed-list"
@@ -496,7 +512,7 @@
           "date_label": "OCT 2026",
           "kind": "event",
           "title": "A power to move people on before any offence",
-          "body": "Defend Our Juries calls a protest on public land outside the US Embassy, with participants holding signs in support of Palestine Action, four days before the Supreme Court hears the challenge to the ban. The Met puts section 35 dispersal powers in place from 8am to 11pm across a mapped area that takes in Westminster and runs south of the Thames. Commander Adam Slonecki says the force will protect lawful protest, but that it assesses people are being encouraged to attend in order to commit offences. \"Our intention is to prevent crime from occurring in the first place.\" Section 35 needs no court order. An officer of inspector rank or above authorises it. A constable can then direct a person to leave on reasonable grounds to suspect their behaviour is likely to contribute to crime or disorder, so no offence need have happened yet. Both must have particular regard to freedom of expression and assembly. Refusing without reasonable excuse is its own offence, with up to three months in prison. Notified marches and lawful pickets are exempt. A gathering that stays in one place is not on that list. Supporting a proscribed organisation is an offence ([what that covers](/speech-offences/)), and Palestine Action stays proscribed unless the Supreme Court decides otherwise. A court examines the police judgment only if someone is charged or brings a challenge. First arrests are reported shortly after 1pm. By about 4.30pm the Met reports 48 arrests, most for expressing support for a proscribed organisation, and says officers are still making arrests, so this is not a final total. Defend Our Juries estimates around 400 people attended and calls the response overzealous. No report we have seen says how many people were ordered to leave under section 35. *Publisher's note, written the same day: recording this supports no proscribed organisation and asks no one to break any law. The publisher is not complicit in letting it pass unrecorded.*",
+          "body": "Defend Our Juries calls a protest on public land outside the US Embassy, with participants holding signs in support of Palestine Action, four days before the Supreme Court hears the challenge to the ban. The Met puts section 35 dispersal powers in place from 8am to 11pm across a mapped area that takes in Westminster and runs south of the Thames. Commander Adam Slonecki says the force will protect lawful protest, but that it assesses people are being encouraged to attend in order to commit offences. “Our intention is to prevent crime from occurring in the first place.” Section 35 needs no court order. An officer of inspector rank or above authorises it. A constable can then direct a person to leave on reasonable grounds to suspect their behaviour is likely to contribute to crime or disorder, so no offence need have happened yet. Both must have particular regard to freedom of expression and assembly. Refusing without reasonable excuse is its own offence, with up to three months in prison. Notified marches and lawful pickets are exempt. A gathering that stays in one place is not on that list. Supporting a proscribed organisation is an offence ([what that covers](/speech-offences/)), and Palestine Action stays proscribed unless the Supreme Court decides otherwise. A court examines the police judgment only if someone is charged or brings a challenge. First arrests are reported shortly after 1pm. By about 4.30pm the Met reports 48 arrests, most for expressing support for a proscribed organisation, and says officers are still making arrests, so this is not a final total. Defend Our Juries estimates around 400 people attended and calls the response overzealous. No report we have seen says how many people were ordered to leave under section 35. *Publisher’s note, written the same day: recording this supports no proscribed organisation and asks no one to break any law. The publisher is not complicit in letting it pass unrecorded.*",
           "sources": [
             "met-section-35-post-2026-10-31",
             "met-slonecki-statement-2026-10-31",
@@ -517,7 +533,7 @@
           "date_label": "NOV 2026",
           "kind": "event",
           "title": "The ban goes to the Supreme Court",
-          "body": "The Supreme Court hears Huda Ammori's appeal against the ban on Palestine Action over two days, before Lords Reed, Sales, Lloyd-Jones, Briggs and Stephens. Permission was granted on one ground only: whether the ban is compatible with freedom of expression and assembly under Articles 10 and 11. Raza Husain KC, for Ms Ammori, tells the court the group's objectives \"were aligned with, rather than abhorrent to liberal democratic values\". In written submissions he says only three of its 385 actions over five years were assessed as terrorism, \"solely on the basis that they involved 'serious damage to property'\", and that it is the first of 98 proscribed organisations banned exclusively for property damage. For the Home Office, Sir James Eadie KC says the Court of Appeal made no legal error, and that serious damage to property can be terrorism without violence against the person. The afternoon of the second day is closed to the public. Outside, around 25 demonstrators are carried to police vans on the first morning. Several hold placards copying an X post by the journalist Sarah Helm, \"God help us authors who support Palestine and Palestine Action\", with other words in place of \"authors\". The Met had said her post did not cross the criminal threshold. Same words, different speakers. The court is told more than 3,000 people have been arrested since the ban. Judgment is reserved; no date is set. Craig Murray, a former ambassador who attended, published day-by-day accounts sharply critical of the bench ([day 1](https://www.craigmurray.org.uk/archives/2026/11/palestine-action-supreme-court-hearing-day-1/), [day 2](https://www.craigmurray.org.uk/archives/2026/11/palestine-action-supreme-court-hearing-day-2/)); they are one attendee's view, not a transcript. [Speech offences: what supporting a proscribed organisation means in law](/speech-offences/).",
+          "body": "The Supreme Court hears Huda Ammori’s appeal against the ban on Palestine Action over two days, before Lords Reed, Sales, Lloyd-Jones, Briggs and Stephens. Permission was granted on one ground only: whether the ban is compatible with freedom of expression and assembly under Articles 10 and 11. Raza Husain KC, for Ms Ammori, tells the court the group’s objectives “were aligned with, rather than abhorrent to liberal democratic values”. In written submissions he says only three of its 385 actions over five years were assessed as terrorism, “solely on the basis that they involved 'serious damage to property'”, and that it is the first of 98 proscribed organisations banned exclusively for property damage. For the Home Office, Sir James Eadie KC says the Court of Appeal made no legal error, and that serious damage to property can be terrorism without violence against the person. The afternoon of the second day is closed to the public. Outside, around 25 demonstrators are carried to police vans on the first morning. Several hold placards copying an X post by the journalist Sarah Helm, “God help us authors who support Palestine and Palestine Action”, with other words in place of “authors”. The Met had said her post did not cross the criminal threshold. Same words, different speakers. The court is told more than 3,000 people have been arrested since the ban. Judgment is reserved; on 22 December 2026 the case page still says “Awaiting judgment”. Craig Murray, a former ambassador who attended, published day-by-day accounts sharply critical of the bench ([day 1](https://www.craigmurray.org.uk/archives/2026/11/palestine-action-supreme-court-hearing-day-1/), [day 2](https://www.craigmurray.org.uk/archives/2026/11/palestine-action-supreme-court-hearing-day-2/)); they are one attendee’s view, not a transcript. [Speech offences: what supporting a proscribed organisation means in law](/speech-offences/).",
           "sources": [
             "ammori-v-sshd-uksc-2026-0099",
             "lbc-uksc-hearing-2026-11-04",

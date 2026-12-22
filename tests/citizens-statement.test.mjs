@@ -48,7 +48,7 @@ test("the citizen’s statement is a formal statement of concern, not a finding,
   assert.match(text("gaza-licences"), /around 30/);
   assert.match(text("gaza-licences"), /approximately 350/);
   assert.match(text("gaza-licences"), /clear risk/);
-  assert.match(text("gaza-licences"), /forthcoming/);
+  assert.match(text("gaza-licences"), /in preparation \(checked 22 December 2026\)/);
   assert.match(text("oversight-question"), /genuinely equipped, sufficiently independent and willing/);
   assert.match(text("no-presumption"), /I do not presume criminal wrongdoing/);
   assert.match(text("no-presumption"), /suspicion with proof/);

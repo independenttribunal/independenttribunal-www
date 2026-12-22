@@ -28,7 +28,7 @@ Our satire page [Disclaimer Level Three](https://independenttribunal.org/researc
 
 ## Contacting us
 
-If you message us on Telegram or X, or open an issue on GitHub, those platforms' privacy policies apply. **GitHub issues are public.** Do not put private information in an issue. For anything private, use a private contact route listed below.
+If you message us on Telegram or X, or open an issue on GitHub, those platforms' privacy policies apply. **GitHub issues are public.** Do not put private information in an issue. For anything private, message us on [Telegram](https://t.me/IndependentTribunal) or [X](https://x.com/independentTrib) and say that it is private. We do not yet have an encrypted or confidential channel, so do not send material that could put you or anyone else at risk.
 
 We use what you send us only to respond to you and, if you are reporting a problem, to deal with it.
 

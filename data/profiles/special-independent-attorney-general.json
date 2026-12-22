@@ -10,6 +10,7 @@
     "height": 630
   },
   "summary": "Petition 789822 asks for a statutory Special Independent Attorney General, accountable to Parliament, to decide contempt and other proceedings against ministers where the Attorney General and Solicitor General face a conflict. This page gives the exact petition text, a sign button, a note on why the sponsor stage depends on trust, what Parliament, the Lords, the Law Commission and a peer-reviewed article say about the Attorney General’s dual role, two case studies framed as concerns rather than findings, and a proposed model compared with the US special counsel.",
+  "updated": "2026-12-22",
   "checked": "2026-12-06",
   "jurisdiction": "United Kingdom · England and Wales · contempt of court",
   "tags": [
@@ -20,7 +21,7 @@
   ],
   "petition_id": "special-independent-attorney-general-petition",
   "scope": "A sourced page on one petition: its exact text, the constitutional question behind it, two recent examples treated as concerns, and a proposal. It is not legal advice, and it does not say that any person committed contempt of court.",
-  "status_note": "Status as of 6 December 2026. Petition 789822 was submitted on 6 December 2026 and is at the sponsor stage: it needs five supporters before the Petitions Committee checks it against the petition standards, and it is not yet published. Sources were reviewed on 6 December 2026. The petition’s own text and its creator’s statements are attributed to Mars Robertson.",
+  "status_note": "Status as of 6 December 2026. Petition 789822 was submitted on 6 December 2026 and is at the sponsor stage: five supporters must back it before the Petitions Committee checks it against the petition standards, and it is not yet published. On 22 December 2026 the signing page said it needed two more. Sources were reviewed on 6 December 2026. The petition’s own text and its creator’s statements are attributed to Mars Robertson.",
   "related": [
     {
       "id": "petition-wording",
@@ -411,7 +412,7 @@
               "evidence": "checked"
             },
             {
-              "text": "These are recommendations to the Government. The Commission said part two of its report would follow in 2026. The sources reviewed do not show whether the Government has accepted or legislated any of Part 1, so this page treats the recommendations as proposals.",
+              "text": "These are recommendations to the Government. The Commission’s project page now says it expects to publish part two, with a draft Bill, in spring 2027. The sources reviewed do not show whether the Government has accepted or legislated any of Part 1, so this page treats the recommendations as proposals.",
               "sources": [
                 {
                   "id": "lc-news"
@@ -516,6 +517,10 @@
                 },
                 {
                   "id": "novara"
+                },
+                {
+                  "id": "guardian-cps",
+                  "locator": "the CPS warning"
                 }
               ],
               "evidence": "reported_judicial"
@@ -1252,6 +1257,15 @@
       "type": "Tertiary overview (background only)",
       "url": "https://en.wikipedia.org/wiki/Special_counsel",
       "checked": "2026-12-06"
+    },
+    {
+      "id": "guardian-cps",
+      "title": "Yvette Cooper wrote Palestine Action article despite CPS warning it could affect trial",
+      "publisher": "The Guardian · Haroon Siddique",
+      "type": "Original reporting (exclusive)",
+      "date": "2026-05-17",
+      "url": "https://www.theguardian.com/uk-news/2026/may/17/yvette-cooper-palestine-action-article-despite-cps-warning-trial",
+      "checked": "2026-12-01"
     }
   ]
 }

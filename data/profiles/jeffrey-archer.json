@@ -1,18 +1,19 @@
 {
   "id": "jeffrey-archer",
   "title": "Jeffrey Archer (Lord Archer of Weston-Super-Mare)",
-  "subtitle": "2001 perjury and perverting the course of justice convictions, retention of his Lords seat, and 2024 retirement",
+  "subtitle": "2001 perjury and perverting the course of justice convictions, retention of his Lords seat, 2024 retirement, and death in October 2026",
   "disclaimer": "This page draws only on publicly available sources and media reporting.",
-  "summary": "Former MP, Conservative Party deputy chairman and novelist Jeffrey Archer was created Lord Archer of Weston-Super-Mare on 27 July 1992 on John Major’s nomination. In July 2001 he was convicted at the Old Bailey of perjury and perverting the course of justice arising from his 1987 libel action against the Daily Star and sentenced to four years’ imprisonment, serving two years before release on parole. Having been expelled from the Conservative Party, he retained his seat in the House of Lords as a non-affiliated peer because an Act of Parliament was required to remove a peerage and the House of Lords Reform Act 2014 did not apply retroactively to pre-2014 convictions. Lord Archer retired voluntarily from the House of Lords on 4 July 2024.",
+  "summary": "Former MP, Conservative Party deputy chairman and novelist Jeffrey Archer was created Lord Archer of Weston-Super-Mare on 27 July 1992 on John Major’s nomination. In July 2001 he was convicted at the Old Bailey of perjury and perverting the course of justice arising from his 1987 libel action against the Daily Star and sentenced to four years’ imprisonment. He was released in July 2003 after serving half the term. Having been expelled from the Conservative Party, he retained his seat in the House of Lords as a non-affiliated peer because an Act of Parliament was required to remove a peerage and the House of Lords Reform Act 2014 did not apply retroactively to pre-2014 convictions. Lord Archer retired voluntarily from the House of Lords on 4 July 2024. He died on 5 October 2026, aged 86.",
   "summary_links": [
     {
       "text": "House of Lords",
       "url": "/house-of-lords/"
     }
   ],
-  "scope": "Public-record biography of Jeffrey Howard Archer, Lord Archer of Weston-Super-Mare: his 1992 peerage, his 2001 Old Bailey convictions for perjury and perverting the course of justice, the statutory rules that allowed him to retain his Lords membership, and his voluntary retirement in July 2024.",
-  "status_note": "Reviewed 17 December 2026 against the UK Parliament Members API, House of Lords Hansard (10 July 2024), the House of Lords Reform Act 2014 and the Guardian (20 July 2001). Parliament’s modern Contribution Summary API shows zero recent debates and does not index all historical 1990s interventions.",
+  "scope": "Public-record biography of Jeffrey Howard Archer, Lord Archer of Weston-Super-Mare: his 1992 peerage, his 2001 Old Bailey convictions for perjury and perverting the course of justice, the statutory rules that allowed him to retain his Lords membership, his voluntary retirement in July 2024, and his death in October 2026.",
+  "status_note": "Reviewed 17 December 2026 and updated 22 December 2026 to record his death. Checked against the UK Parliament Members API, House of Lords Hansard (10 July 2024), the House of Lords Reform Act 2014 and the Guardian (20 July 2001). Parliament’s modern Contribution Summary API shows zero recent debates and does not index all historical 1990s interventions.",
   "jurisdiction": "United Kingdom",
+  "updated": "2026-12-22",
   "checked": "2026-12-17",
   "tags": [
     "house-of-lords",
@@ -146,13 +147,21 @@
               ]
             },
             {
-              "text": "Responses and limits: Lord Archer denied the charges at trial and appealed his conviction unsuccessfully; after his release on parole he did not return to the Conservative benches and ultimately retired voluntarily in July 2024. Parliament’s modern Contribution Summary API shows zero recent contributions and does not cover all historical 1990s chamber debates.",
+              "text": "Responses and limits: He was released from Hollesley Bay prison on 21 July 2003, after two years and two days, and sat as a non-affiliated peer until he retired in July 2024. His publisher, HarperCollins, said he died “suddenly and peacefully” at home on 5 October 2026, the day before his last novel was released. We have not read the trial record or any appeal judgment. Parliament’s modern Contribution Summary API shows zero recent contributions and does not cover all historical 1990s chamber debates.",
               "sources": [
                 {
                   "id": "parliament-archer"
                 },
                 {
                   "id": "guardian-archer-2001"
+                },
+                {
+                  "id": "irish-examiner-2003",
+                  "locator": "release and time served"
+                },
+                {
+                  "id": "gulf-today-2026",
+                  "locator": "death and publisher’s statement"
                 }
               ]
             }
@@ -196,6 +205,24 @@
       "date": "2001-07-20",
       "url": "https://www.theguardian.com/uk/2001/jul/20/archer.politics2",
       "checked": "2026-12-17"
+    },
+    {
+      "id": "irish-examiner-2003",
+      "title": "Jeffrey Archer released from jail",
+      "publisher": "Irish Examiner",
+      "type": "reporting",
+      "date": "2003-07-21",
+      "url": "https://www.irishexaminer.com/world/arid-30106815.html",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "gulf-today-2026",
+      "title": "Jeffrey Archer, bestselling British novelist and scandal-ridden politician, dies at 86",
+      "publisher": "Gulf Today",
+      "type": "reporting",
+      "date": "2026-10-06",
+      "url": "https://www.gulftoday.ae/culture/2026/10/06/jeffrey-archer-bestselling-british-novelist-and-scandal-ridden-politician-dies-at-86",
+      "checked": "2026-12-22"
     }
   ]
 }

@@ -21,8 +21,9 @@ test("the section 69 study rests on the primary rulings and keeps analysis label
   assert.match(textOf(entries.get("barclays")), /did not apply/);
   assert.equal(entries.get("filton-sentences").table.rows.length, 4);
   for (const id of ["charging", "why-different", "proportionality"]) assert.equal(entries.get(id).kind, "Our analysis");
-  // Appeal status comes from reporting: never present filing as permission.
-  assert.match(textOf(entries.get("filton-appeal")), /not the same as being given permission/);
+  // Appeal status comes from reporting: the appeal was heard, and no outcome is presented.
+  assert.match(textOf(entries.get("filton-appeal")), /heard the case on 10 and 11 December 2026/);
+  assert.match(textOf(entries.get("filton-appeal")), /no (?:report of a )?(?:judgment|decision|ruling)|not (?:yet )?(?:given|reported)|reserved/i);
   assert.match(textOf(entries.get("commentary")), /do not endorse any call to action/);
 });
 

@@ -37,7 +37,7 @@ The current list of proscribed organisations, with the government's stated reaso
 - Operational material: targets, methods, manuals or instructions for any unlawful act.
 - Content that glorifies attacks on people or property.
 
-If something on our pages crosses these lines, it is a mistake and we will remove it. Tell us using the contact routes below.
+If something on our pages crosses these lines, it is a mistake and we will remove it. Tell us on [Telegram](https://t.me/IndependentTribunal), [X](https://x.com/independentTrib) or [GitHub issues](https://github.com/independenttribunal/independenttribunal-www/issues).
 
 ## Different countries, different laws
 

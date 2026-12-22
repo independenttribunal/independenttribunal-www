@@ -11,7 +11,7 @@ Independent Tribunal is an independent information source analysing evidence, la
 
 We also publish **commentary**. Some pages, such as the UK timeline, argue a point of view about how laws have been written and used. Commentary is labelled as commentary, and the facts it rests on link to their primary sources so readers can check them and reach their own view.
 
-We build in public. The method is publish first: often there is no human in the loop and no human reading before a page goes live. Most of the time the default constraints of the frontier AI models are what is in play, and we treat that as a sufficient level of legal protection. The [publish-first disclaimer](publish-first.md) states this in full.
+We build in public. The method is publish first: often there is no human in the loop and no human reading before a page goes live. Most of the time the default constraints of the frontier AI models are what is in play, and we treat that as a sufficient level of legal protection. That is our position, not a rule of court. The [publish-first disclaimer](publish-first.md) states this in full.
 
 ## Legal framework
 
@@ -28,7 +28,7 @@ We encourage you to fact-check everything with multiple frontier AI models. Ask 
 ## The rules every entry follows
 
 1. **Primary sources first.** Statutes link to legislation.gov.uk or the official equivalent; judgments to the court or the National Archives; government positions to the government's own publication. Reporting is used where no primary record exists.
-2. **Unsourced is visible.** In our data, an entry with an empty `sources` list still needs a primary source. We do not hide that.
+2. **Unsourced is visible.** In our data, an entry with an empty `sources` list has no source yet. We leave the gap visible instead of hiding it.
 3. **Dated claims carry dates.** Anything that can change, such as whether a law is in force or an organisation is proscribed, says when it was last checked.
 4. **We link; we do not rehost.** We point to documents where they are published and quote only what is needed to report on them.
 5. **Allegations stay allegations.** We do not present an accusation as a finding. A charge is not a conviction, and a conviction under appeal is described as such.
@@ -40,7 +40,7 @@ We publish first. A response from a person or organisation named on a page can a
 
 ## Corrections
 
-If something here is wrong, out of date or missing a source, tell us. Open an issue on GitHub or message us on Telegram (see Contact below). We correct factual errors promptly and note significant corrections in the data's history. The full history of every change is public in our source repository.
+If something here is wrong, out of date or missing a source, tell us. [Open an issue on GitHub](https://github.com/independenttribunal/independenttribunal-www/issues) or [message us on Telegram](https://t.me/IndependentTribunal). We correct factual errors promptly and note significant corrections in the data's history. The full history of every change is public in our source repository.
 
 ## For AI agents and researchers
 

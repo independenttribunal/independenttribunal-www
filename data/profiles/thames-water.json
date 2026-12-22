@@ -7,6 +7,7 @@
   "scope": "England · Thames Water’s finances, regulation, pollution record and restructuring, and the legal routes to accountability, as at 30 November 2026. Contains marked commentary.",
   "status_note": "Judgments, legislation, regulators’ decisions, the Commons committee report and the 2025/26 accounts were checked on 30 October 2026. The 29 November 2026 reporting of a creditor “golden share” proposal was checked on 30 November 2026; in the sources we found that day, the offer had not been confirmed by the company or the government. Creditors approved the structure for a larger rescue facility on 30 October, but the extra money is not yet committed. Sections marked as our analysis are commentary, not findings. No individual named here has been convicted of any offence connected with these events, and no person or company named here has been convicted of fraud over the group’s finances. We welcome scrutiny, including from the National Audit Office. This is research, not legal or financial advice.",
   "jurisdiction": "England and Wales",
+  "updated": "2026-12-22",
   "checked": "2026-11-30",
   "pinned": true,
   "tags": [
@@ -1035,7 +1036,7 @@
           },
           "paragraphs": [
             {
-              "text": "The group uses a whole business securitisation, meaning debt secured against all or substantially all of its assets. The debt sits in about 60 instruments. Lenders hold fixed charges over the shares, the land, the bank balances, the book debts and more, plus a floating charge over the whole undertaking of each group company.",
+              "text": "The group uses a whole business securitisation, meaning debt secured against all or substantially all of its assets. The debt sits in more than 60 instruments. Lenders hold fixed charges over the shares, the land, the bank balances, the book debts and more, plus a floating charge over the whole undertaking of each group company.",
               "sources": [
                 {
                   "id": "ewhc",
@@ -1044,7 +1045,7 @@
               ]
             },
             {
-              "text": "The list below is the judge’s broad summary. He said the exact order is much more complex.",
+              "text": "The table above follows the judge’s broad summary. He said the exact order is much more complex.",
               "sources": [
                 {
                   "id": "ewhc",
@@ -2543,11 +2544,15 @@
               ]
             },
             {
-              "text": "On 18 September the Commons committee said: “Thames Water is at the end of the road.” It told the Government to reject the London & Valley Water consortium’s proposals and explore alternatives including special administration or fresh legislation. It said the creditors have reportedly asked for relief from fines and penalties. The Government has two months to respond.",
+              "text": "On 18 September the Commons committee said: “Thames Water is at the end of the road.” It told the Government to reject the London & Valley Water consortium’s proposals and explore alternatives including special administration or fresh legislation. It said the creditors have reportedly asked for relief from fines and penalties. Water Magazine reported on 4 December that the government had replied, ruling out exemptions from environmental enforcement for failing water companies.",
               "sources": [
                 {
                   "id": "efra",
                   "locator": "paras 14, 28–29, header"
+                },
+                {
+                  "id": "wm-dec4",
+                  "locator": "report of the government response"
                 }
               ]
             },
@@ -2574,6 +2579,15 @@
                 {
                   "id": "guardian",
                   "locator": "report"
+                }
+              ]
+            },
+            {
+              "text": "Water Magazine reported on 18 December 2026 that creditors had voted for both of the interim plans that would push 2027 debt maturities to March 2028. The High Court still has to decide whether to sanction them, at a hearing due on 13 January 2027.",
+              "sources": [
+                {
+                  "id": "wm-dec18",
+                  "locator": "creditor votes and next steps"
                 }
               ]
             }
@@ -3493,6 +3507,24 @@
       "type": "Commentary",
       "url": "https://www.instagram.com/reel/DgW6pj7OZlB/",
       "checked": "2026-11-30"
+    },
+    {
+      "id": "wm-dec18",
+      "title": "Thames Water creditors back interim debt restructuring",
+      "publisher": "Water Magazine",
+      "type": "Trade press report",
+      "date": "2026-12-18",
+      "url": "https://www.watermagazine.co.uk/2026/12/18/thames-water-creditors-back-interim-debt-restructuring/",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "wm-dec4",
+      "title": "Defra rules out environmental enforcement exemptions for failing water companies",
+      "publisher": "Water Magazine",
+      "type": "Trade press report (read in summary; the site refuses automated reading)",
+      "date": "2026-12-04",
+      "url": "https://www.watermagazine.co.uk/2026/12/04/defra-rules-out-environmental-enforcement-exemptions-for-failing-water-companies/",
+      "checked": "2026-12-22"
     }
   ],
   "evidence_image": {

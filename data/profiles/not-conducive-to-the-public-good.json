@@ -6,8 +6,9 @@
   "subtitle": "A rapper, politicians, two broadcasters and an author. One broad phrase let the Home Office keep them all out in 2026, and the travel authorisation system made it fast, quiet and unappealable.",
   "summary": "In 2026 the Home Office kept out Ye, an MEP and other speakers at a far-right rally, the streamers Hasan Piker and Cenk Uygur, a Finnish MEP and, in late October, the Swedish author Andreas Malm, whose exclusion drew an open letter from more than 1,400 academics. Each time the stated reason was that their presence was “not conducive to the public good”. The test needs no conviction. Most of these people were refused or lost an electronic travel authorisation, which has no appeal. Official statistics count only the Home Secretary’s personal exclusions (10 in 2025), not these refusals. The courts accept that free expression is engaged, but they give ministers great weight and have upheld exclusions.",
   "scope": "United Kingdom · Immigration law on refusing or cancelling permission to travel to or enter the UK on “non-conducive” grounds, the Home Secretary’s personal exclusion power, and the leading court cases. Covers cases reported up to 4 November 2026. It does not cover deportation, deprivation of citizenship or temporary exclusion orders against British citizens.",
-  "status_note": "Rules, guidance, official statistics and judgments were checked on 30 October 2026. The 2026 cases rest on news reporting and the people’s own accounts, because the Home Office does not publish reasons. The Malm decision and the academics’ letter are recent and may change. The pattern analysis, the fact-check of the post and artwork, and the reform proposal are our views, not court findings or current law. This is legal research, not legal advice.",
+  "status_note": "Rules, guidance, official statistics and judgments were checked on 30 October 2026, and the Malm entry was updated on 4 November and 22 December 2026. The 2026 cases rest on news reporting and the people’s own accounts, because the Home Office does not publish reasons. The Malm decision and the academics’ letter are recent and may change. The pattern analysis, the fact-check of the post and artwork, and the reform proposal are our views, not court findings or current law. This is legal research, not legal advice.",
   "jurisdiction": "United Kingdom",
+  "updated": "2026-12-22",
   "checked": "2026-11-04",
   "tags": [
     "uk",
@@ -460,7 +461,7 @@
               ]
             },
             {
-              "text": "On 30 October an open letter to the Prime Minister and the Home Secretary called the decision “a grave violation of academic freedom and freedom of expression” and asked them to “immediately reverse this decision, restore Andreas Malm’s permission to enter the UK”. It was started by Fabian Dablander, an assistant professor at the London School of Economics. By 4 November the Guardian reported more than 1,400 signatories from over 250 academic institutions. The letter says: “Excluding academics because of their political views or the topics they discuss sets a dangerous precedent.”",
+              "text": "On 30 October an open letter to the Prime Minister and the Home Secretary called the decision “a grave violation of academic freedom and freedom of expression” and asked them to “immediately reverse this decision, restore Andreas Malm’s permission to enter the UK”. It was started by Fabian Dablander, an assistant professor at the London School of Economics. By 4 November the Guardian reported more than 1,400 signatories from over 250 academic institutions; on 22 December the letter’s page showed 2,158 signatures, 1,921 of them verified. The letter says: “Excluding academics because of their political views or the topics they discuss sets a dangerous precedent.”",
               "sources": [
                 {
                   "id": "openletter-malm",
@@ -478,6 +479,21 @@
                 {
                   "id": "guardian-malm-letter",
                   "locator": "report"
+                }
+              ]
+            },
+            {
+              "text": "France followed. On 3 December 2026 police arrested Malm in Paris, and the next day he was flown to Sweden under a ministerial ban. The full account, with the authorities’ reasons and his critics, is on our Andreas Malm page.",
+              "sources": [
+                {
+                  "id": "it-malm",
+                  "locator": "the arrest and removal"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Andreas Malm page",
+                  "url": "/research/andreas-malm/"
                 }
               ]
             }
@@ -1076,6 +1092,14 @@
       "url": "https://www.theguardian.com/uk-news/2026/nov/04/andreas-malm-academics-letter-uk-reverse-entry-bar",
       "checked": "2026-11-04",
       "date": "2026-11-04"
+    },
+    {
+      "id": "it-malm",
+      "title": "Andreas Malm: the UK refusal and the French removal",
+      "publisher": "Independent Tribunal",
+      "type": "Our own page, with its sources",
+      "url": "https://independenttribunal.org/research/andreas-malm/",
+      "checked": "2026-12-22"
     }
   ]
 }

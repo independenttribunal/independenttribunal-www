@@ -3,7 +3,8 @@
   "category": "legal-study",
   "title": "POAC: structural dependence, not independence",
   "subtitle": "The government appoints, pays and schedules the body that reviews the Home Secretary’s refusals to lift a terrorism ban. When the body rules against the government, the win goes back to the government and Parliament to carry out.",
-  "summary": "The Proscribed Organisations Appeal Commission can find that the Home Secretary was wrong. It cannot take an organisation off the list. Its members are appointed and paid by the Lord Chancellor, with no statutory independent selection and no fixed term. A successful appeal produces only a duty to put an order to Parliament “as soon as is reasonably practicable”, and that duty is paused while the government appeals. Two Independent Reviewers called proscription a one-way street and recommended time limits; the government rejected them. We find a structural conflict of interest, not corruption. The Hamas appeal is listed for a strike-out hearing on 15–16 December 2026.",
+  "summary": "The Proscribed Organisations Appeal Commission can find that the Home Secretary was wrong. It cannot take an organisation off the list. Its members are appointed and paid by the Lord Chancellor, with no statutory independent selection and no fixed term. A successful appeal produces only a duty to put an order to Parliament “as soon as is reasonably practicable”, and that duty is paused while the government appeals. Two Independent Reviewers called proscription a one-way street and recommended time limits; the government rejected them. We find a structural conflict of interest, not corruption. The Home Secretary’s application to strike out the Hamas appeal was heard on 15–16 December 2026; no ruling had been reported by 22 December.",
+  "updated": "2026-12-22",
   "checked": "2026-12-11",
   "jurisdiction": "United Kingdom",
   "tags": [
@@ -16,7 +17,7 @@
     "reform"
   ],
   "scope": "United Kingdom · Terrorism Act 2000, sections 3–7, 10 and 123, and Schedule 3; the Constitutional Reform Act 2005; ECHR Article 6 case law; Independent Reviewer reports, 2012–2026; PMOI, LTTE and Palestine Action litigation.",
-  "status_note": "Statute read as revised on legislation.gov.uk on 11 December 2026. The Hamas hearing details come from the appellants’ lawyers and press reports. Independent Tribunal and Planetary Council are affiliated projects, and Planetary Council is involved in the Hamas deproscription effort. Research, not legal advice.",
+  "status_note": "Statute read as revised on legislation.gov.uk on 11 December 2026. The Hamas hearing details come from the appellants’ lawyers and press reports, and were updated on 22 December 2026. Independent Tribunal and Planetary Council are affiliated projects, and Planetary Council is involved in the Hamas deproscription effort. Research, not legal advice.",
   "related": [
     {
       "id": "hamas-deproscription",
@@ -63,7 +64,7 @@
     {
       "label": "Hamas appeal",
       "value": "15–16 Dec 2026",
-      "detail": "Strike-out hearing, as announced by the appellants’ lawyers",
+      "detail": "Strike-out application heard; no ruling reported by 22 December",
       "target": "hearing"
     }
   ],
@@ -299,21 +300,29 @@
     {
       "id": "hamas-hearing",
       "title": "Now: the Hamas appeal at POAC, 15–16 December 2026",
-      "intro": "What is announced, who announced it, and what it does and does not decide. Interest declared below.",
+      "intro": "What was heard, who reported it, and what it does and does not decide. Interest declared below.",
       "entries": [
         {
           "id": "hearing",
           "kind": "Reported by the appellant’s lawyers",
-          "title": "A strike-out hearing, not a merits hearing",
+          "title": "A strike-out hearing, not a merits hearing: heard, ruling awaited",
           "paragraphs": [
             {
-              "text": "Riverway Law, acting for the appellants, announces a POAC hearing on 15 and 16 December 2026 at 10am at Field House, 15–25 Bream’s Buildings, London EC4A 1DZ, with Dr Mousa Abu Marzouk as appellant. The hearing is reported to decide the Home Secretary’s application to strike the appeal out. Riverway says that if the strike-out succeeds, the appeal ends without the evidence being assessed. That is the appellants’ characterisation, not a ruling.",
+              "text": "POAC sat on 15 and 16 December 2026 to hear the Home Secretary’s application to strike out the appeal brought by Dr Mousa Abu Marzouk on behalf of Hamas. Press reports say the hearing ended on 16 December without a ruling, and we had found none by 22 December. Riverway, the appellants’ law firm (now called Riverway to the Sea), says that if the strike-out succeeds, the appeal ends without the evidence being assessed. That is the appellants’ characterisation, not a ruling.",
               "sources": [
                 {
                   "id": "pc-hamas"
                 },
                 {
                   "id": "riverway-x"
+                },
+                {
+                  "id": "aj-dec15",
+                  "locator": "hearing began Tuesday 15 December"
+                },
+                {
+                  "id": "wol-dec16",
+                  "locator": "concluded on Wednesday without a ruling; appellant; firm’s new name"
                 }
               ]
             },
@@ -332,7 +341,7 @@
               ]
             },
             {
-              "text": "A ministerial answer in July 2025 said that “no assessment” had yet been made of what the appeal would cost.",
+              "text": "A ministerial answer of 16 July 2025, before the appeal was filed, said that “no assessment” had yet been made of what the appeal would cost.",
               "sources": [
                 {
                   "id": "pq-66714"
@@ -828,7 +837,7 @@
           "title": "The PMOI: 207 days from win to removal",
           "paragraphs": [
             {
-              "text": "The People’s Mojahedin Organisation of Iran is the only organisation removed from the list through POAC.",
+              "text": "The People’s Mojahedin Organisation of Iran is the only organisation removed from the list because POAC ruled against the Home Secretary. Others were removed after an application, without a POAC ruling (see below).",
               "sources": [
                 {
                   "id": "home-office"
@@ -1070,7 +1079,7 @@
               ]
             },
             {
-              "text": "In February 2026 the Divisional Court held that the proscription was “disproportionate” and quashed it. The Court of Appeal allowed the Home Secretary’s appeal on 15 June 2026, in a judgment numbered [2026] EWCA Civ 721 (the Supreme Court case page gives [2026] EWCA Civ 659). The Supreme Court heard the case on 4–5 November 2026, and judgment is awaited.",
+              "text": "In February 2026 the Divisional Court held that the proscription was “disproportionate” and quashed it. The Court of Appeal allowed the Home Secretary’s appeal on 15 June 2026, in the judgment [2026] EWCA Civ 721. (The Supreme Court case page lists [2026] EWCA Civ 659, which is a separate judgment in the same litigation about reporting restrictions.) The Supreme Court heard a further appeal on 4–5 November 2026; its case page still said “Awaiting judgment” on 22 December 2026.",
               "sources": [
                 {
                   "id": "ammori-dc-2026",
@@ -1859,6 +1868,24 @@
       "url": "https://5pillarsuk.com/2026/11/27/uk-jewish-group-launches-legal-bid-to-deproscribe-hamas/",
       "checked": "2026-12-11",
       "date": "2026-11-27"
+    },
+    {
+      "id": "aj-dec15",
+      "title": "UK battles Hamas in court over ‘terror group’ designation",
+      "publisher": "Al Jazeera, syndicated by Yahoo News",
+      "type": "News report",
+      "date": "2026-12-15",
+      "url": "https://www.yahoo.com/news/world/articles/uk-battles-hamas-court-over-134949812.html",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "wol-dec16",
+      "title": "Hamas lawyers appeal against terror designation in UK, condemn ‘barbaric’ label",
+      "publisher": "World Online",
+      "type": "News report, partly relaying the Jewish Chronicle",
+      "date": "2026-12-16",
+      "url": "https://www.wol.com/2026/12/16/hamas-lawyers-appeal-against-terror-designation-in-uk-condemn-barbaric-label/",
+      "checked": "2026-12-22"
     }
   ]
 }

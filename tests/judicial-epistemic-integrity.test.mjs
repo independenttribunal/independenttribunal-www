@@ -44,7 +44,7 @@ test("judicial integrity study: exact quotes, fair record, labelled proposal, cr
   assert.match(text("multi-factor"), /rarely rest on a single factual sentence/);
   assert.match(text("relitigation-costs"), /closed or national-security material/);
   assert.match(text("four-steps"), /original judgment should remain publicly accessible/);
-  assert.match(text("status"), /6 December 2026/);
+  assert.match(text("status"), /22 December 2026/);
   assert.match(text("primary-sources-list"), /Court of Appeal judgment, 15 June 2026/);
   assert.ok(p.sources.some((s) => s.id === "tna-photos" && s.url === "https://www.nationalarchives.gov.uk/education/resources/suffragettes-on-file/campaign-in-photographs/"));
   assert.match(text("the-judgment"), /Lady Carr of Walton-on-the-Hill/);

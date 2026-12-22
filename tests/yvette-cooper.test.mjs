@@ -15,7 +15,7 @@ test("Yvette Cooper profile: attributed, unpinned, no finding asserted", async (
   assert.match(p.scope, /not a finding/);
   assert.match(p.scope, /No right of reply was sought/);
   assert.match(p.status_note, /Health and Social Care Secretary since 20 July 2026/);
-  assert.match(p.status_note, /not yet given judgment/);
+  assert.match(p.status_note, /had not given judgment by 22 December/);
   const all = JSON.stringify(p);
   assert.doesNotMatch(all, /utm_source|Review log|Corrections log/);
   assert.doesNotMatch(all, /members-api\.parliament\.uk\/api\/Members\/5099\/Biography/);
