@@ -410,7 +410,7 @@ export async function publishProfiles({ profiles, petitions = [], put, page, esc
         .profile-entry h3, .profile-entry h4 { margin-top:.6rem; }
         .profile-entry .meta { font-size:11px; }
         .profile-quotation { margin:1.25rem 0; padding:1rem 1.25rem; border-left:3px solid var(--gold); background:var(--it-paper-2); }
-        .profile-quotation p { margin:0; }
+        .profile-quotation p { margin:0; white-space:pre-line; }
         .profile-video { margin:1.25rem 0; max-width:40rem; }
         .profile-video iframe { display:block; width:100%; aspect-ratio:16 / 9; height:auto; border:0; background:#111; }
         .profile-video-fallback { margin:.65rem 0 0; font:12px/1.6 var(--it-sans); }
