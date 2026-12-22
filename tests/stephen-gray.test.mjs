@@ -50,3 +50,28 @@ test("the Stephen Gray page records the section 127 conviction and the dismissed
   for (const related of ["speech-offences", "grossly-offensive", "hypothetical-offended-person", "marieha-hussain-coconut-placard", "tony-greenstein"]) assert.ok((await read("public/research/" + related + "/index.html")).includes("/research/" + slug + "/"), related);
   assert.ok(!(await read("data/home-sections.json")).includes(slug));
 });
+
+test("the Stephen Gray page records John Cleese's post of 21 December 2026 as a sourced public reaction, with the site's X embed", async () => {
+  const p = await json("data/profiles/" + slug + ".json");
+  validateProfile(p, (message) => assert.fail(message));
+  const sources = new Map(p.sources.map((s) => [s.id, s]));
+  assert.equal(sources.get("cleese-x").url, "https://x.com/JohnCleese/status/2135056759467196770");
+  assert.equal(sources.get("lowe-x").url, "https://x.com/RupertLowe10/status/2135045028925911533");
+  const section = p.sections.find((s) => s.entries.some((x) => x.id === "cleese-post"));
+  assert.equal(section.id, "responses");
+  const e = entriesOf(p).get("cleese-post");
+  assert.equal(e.tweet.url, "https://x.com/JohnCleese/status/2135056759467196770");
+  const quotes = e.paragraphs.filter((x) => x.quote).map((x) => x.text);
+  assert.deepEqual(quotes, ["“It was a very good joke”", "“It went roughly like this”", "“If you eat bacon, you are unlikely to marry a nine-year old”", "“I'll add one for luck”", "“Why don't  Muslim women smoke marijuana ?”", "“Because they don't like getting stoned !”", "“Come and arrest me, please”", "“The court case will be very entertaining !”"]);
+  assert.match(textOf(e), /4:56 pm GMT on Monday 21 December 2026/);
+  assert.match(textOf(e), /Rupert Lowe MP/);
+  assert.match(textOf(entriesOf(p).get("limits-note")), /No report of any police or Crown Prosecution Service action or response concerning Mr Cleese/);
+  assert.doesNotMatch(JSON.stringify(p), /trending|Grok|time to be alive|GRUBA/i);
+  assert.ok(!p.sections.some((s) => /Tribunal view|opinion|correction|history|satir/i.test(s.title)));
+  const html = await read("public/research/" + slug + "/index.html");
+  assert.match(html, /<article class="profile-entry" id="cleese-post">/);
+  assert.ok(html.includes('src="https://platform.twitter.com/embed/Tweet.html?dnt=true&amp;id=2135056759467196770"'));
+  assert.ok(html.includes("This page draws only on publicly available sources and media reporting."));
+  assert.doesNotMatch(html.replace(/Independent Tribunal/g, ""), /\bTribunal\b/);
+  assert.ok(!(await read("data/home-sections.json")).includes(slug));
+});
