@@ -61,8 +61,10 @@ test("the Stephen Gray page records John Cleese's post of 21 December 2026 as a 
   assert.equal(section.id, "responses");
   const e = entriesOf(p).get("cleese-post");
   assert.equal(e.tweet.url, "https://x.com/JohnCleese/status/2135056759467196770");
-  const quotes = e.paragraphs.filter((x) => x.quote).map((x) => x.text);
-  assert.deepEqual(quotes, ["“It was a very good joke”", "“It went roughly like this”", "“If you eat bacon, you are unlikely to marry a nine-year old”", "“I'll add one for luck”", "“Why don't  Muslim women smoke marijuana ?”", "“Because they don't like getting stoned !”", "“Come and arrest me, please”", "“The court case will be very entertaining !”"]);
+  const quotes = e.paragraphs.filter((x) => x.quote);
+  assert.equal(quotes.length, 1);
+  assert.equal(quotes[0].text, "“It was a very good joke\nIt went roughly like this\nIf you eat bacon, you are unlikely to marry a nine-year old\nI'll add one for luck\nWhy don't  Muslim women smoke marijuana ?\nBecause they don't like getting stoned !\nCome and arrest me, please\nThe court case will be very entertaining !”");
+  assert.deepEqual(quotes[0].sources, [{ id: "cleese-x", locator: "post text" }]);
   assert.match(textOf(e), /4:56 pm GMT on Monday 21 December 2026/);
   assert.match(textOf(e), /Rupert Lowe MP/);
   assert.match(textOf(entriesOf(p).get("limits-note")), /No report of any police or Crown Prosecution Service action or response concerning Mr Cleese/);
@@ -70,6 +72,12 @@ test("the Stephen Gray page records John Cleese's post of 21 December 2026 as a 
   assert.ok(!p.sections.some((s) => /Tribunal view|opinion|correction|history|satir/i.test(s.title)));
   const html = await read("public/research/" + slug + "/index.html");
   assert.match(html, /<article class="profile-entry" id="cleese-post">/);
+  const article = html.slice(html.indexOf('<article class="profile-entry" id="cleese-post">'));
+  const body = article.slice(0, article.indexOf("</article>"));
+  assert.equal((body.match(/<blockquote class="profile-quotation"/g) ?? []).length, 1);
+  assert.ok(body.includes("“It was a very good joke\nIt went roughly like this\n"));
+  assert.ok(body.includes("The court case will be very entertaining !”</p></blockquote>"));
+  assert.match(html, /\.profile-quotation p \{ margin:0; white-space:pre-line; \}/);
   assert.ok(html.includes('src="https://platform.twitter.com/embed/Tweet.html?dnt=true&amp;id=2135056759467196770"'));
   assert.ok(html.includes("This page draws only on publicly available sources and media reporting."));
   assert.doesNotMatch(html.replace(/Independent Tribunal/g, ""), /\bTribunal\b/);
