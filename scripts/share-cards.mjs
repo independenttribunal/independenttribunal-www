@@ -90,8 +90,11 @@ export function shareCards({ publicDir, abs }) {
 
   /** Returns the image to put in the page's Open Graph tags, and queues the render. */
   function forPage({ path, title, description, image, card = {}, date }) {
+    // A forwarding page shares the preview of the page it points to.
+    const known = jobs.get(cardSlug(path));
+    if (known) return known.share;
     const ratio = image?.src ? image.width / image.height : 0;
-    if (ratio >= 1.6 && /\.jpe?g$/.test(image.src)) { jobs.set(cardSlug(path), { own: image.src }); return image; }
+    if (ratio >= 1.6 && /\.jpe?g$/.test(image.src)) { jobs.set(cardSlug(path), { own: image.src, share: image }); return image; }
     const slug = cardSlug(path);
     const src = `/og/${slug}.jpg`;
     const facts = (card.facts ?? []).map((f) => ({ label: drawable(f.label), value: drawable(f.value) })).filter((f) => f.label && f.value && f.value.length <= 64);
@@ -103,9 +106,10 @@ export function shareCards({ publicDir, abs }) {
       stamp: drawable(card.stamp ?? (date ? `Checked ${day(date)}` : "Every claim links to its source")),
       picture: ratio >= 1.6 ? { src: image.src, full: true } : ratio >= 0.6 && ratio <= 1.35 ? { src: image.src } : null,
     };
-    jobs.set(slug, { spec });
     const alt = spec.picture?.full ? image.alt : [`${spec.kicker}: ${spec.title}.`, spec.takeaway, ...spec.facts.map((f) => `${f.label}: ${f.value}.`), spec.picture ? image.alt : ""].filter(Boolean).join(" ");
-    return { src, alt: clip(alt, 420), width: CARD_WIDTH, height: CARD_HEIGHT, type: "image/jpeg" };
+    const share = { src, alt: clip(alt, 420), width: CARD_WIDTH, height: CARD_HEIGHT, type: "image/jpeg" };
+    jobs.set(slug, { spec, share });
+    return share;
   }
 
   const pictureFile = (src) => join(publicDir, src.replace(/^\//, ""));

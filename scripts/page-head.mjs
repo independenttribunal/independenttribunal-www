@@ -31,7 +31,9 @@ export function pageHead({ site, abs, cards, escapeHtml: e }) {
     const share = cards.forPage({ path: canonical, title, description, image, card, date: seo.date });
     const type = seo.type ?? "WebPage";
     const isArticle = type === "Article";
-    const social = clip(description, 300);
+    // The card's main point, where a page has one, is the clearest short description.
+    const lead = card.takeaway || description;
+    const social = clip(lead, 300);
     const record = {
       "@type": type, "@id": `${abs(canonical)}#page`, url: abs(canonical), ...(isArticle ? { headline: clip(title, 110), mainEntityOfPage: abs(canonical) } : { name: title }),
       description: social, inLanguage: "en-GB", isAccessibleForFree: true, license: site.license.url, image: abs(share.src),
@@ -44,7 +46,7 @@ export function pageHead({ site, abs, cards, escapeHtml: e }) {
     const website = { "@type": "WebSite", "@id": `${site.url}/#website`, name: site.name, url: `${site.url}/`, publisher: { "@id": org["@id"] } };
     const graph = JSON.stringify({ "@context": "https://schema.org", "@graph": [record, breadcrumbs(canonical, title), org, website] }).replaceAll("<", "\\u003c");
     return `<title>${e(heading)}</title>
-<meta name="description" content="${e(clip(description, 160))}">
+<meta name="description" content="${e(clip(lead, 160))}">
 <link rel="canonical" href="${abs(canonical)}">
 <meta name="robots" content="${robots ?? "index, follow, max-image-preview:large, max-snippet:-1"}">
 <meta property="og:site_name" content="${e(site.name)}">
@@ -61,7 +63,7 @@ export function pageHead({ site, abs, cards, escapeHtml: e }) {
 ${isArticle && seo.date ? `<meta property="article:modified_time" content="${e(seo.date)}">\n` : ""}<meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@${e(new URL(site.contact.x).pathname.slice(1))}">
 <meta name="twitter:title" content="${e(heading)}">
-<meta name="twitter:description" content="${e(clip(description, 200))}">
+<meta name="twitter:description" content="${e(clip(lead, 200))}">
 <meta name="twitter:image" content="${abs(share.src)}">
 <meta name="twitter:image:alt" content="${e(share.alt ?? "")}">
 ${seo.markdown ? `<link rel="alternate" type="text/markdown" href="${e(seo.markdown)}" title="${e(title)} (Markdown)">\n` : ""}${seo.json ? `<link rel="alternate" type="application/json" href="${e(seo.json)}" title="${e(title)} (JSON)">\n` : ""}<link rel="icon" href="/favicon.svg">

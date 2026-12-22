@@ -596,7 +596,7 @@ for (const n of nuancesOut) {
   await put(`nuances/${n.id}/index.html`, legalPage({
     title: n.title, description: plain(n.summary), path: `/nuances/${n.id}/`, meta: nuanceMeta(n),
     seo: { type: "Article", date: raw.updated ?? n.checked, sources: raw.sources.map((id) => refById.get(id)), markdown: `/nuances/${n.id}/index.md` },
-    card: { kicker: `Legal nuance · ${n.label}`, title: plain(n.title), takeaway: raw.card?.takeaway ?? plain(n.rule) },
+    card: { kicker: "Legal nuance", title: plain(n.title), takeaway: raw.card?.takeaway ?? plain(n.summary) },
     body: `<div class="kicker">${escapeHtml(n.label)} · ${escapeHtml(n.jurisdiction)}</div>
 <h1>${escapeHtml(n.title)}</h1>
 ${archivedBanner}
