@@ -1,0 +1,1156 @@
+{
+  "id": "terrorism-from-first-principles",
+  "category": "legal-study",
+  "no_satire_clause": true,
+  "title": "Terrorism from first principles",
+  "subtitle": "How ordinary grievance turns into the killing of strangers, and why the label depends on who is telling the story",
+  "disclaimer": "For avoidance of doubt: we are not terrorists, and we support none. We analyse human psychology and game theory. Explaining is not justifying. To explain is to name causes. To justify is to say the act was warranted. We do the first and never the second.",
+  "summary": "Nobody hijacks a plane or kills athletes at the Olympics for no reason. Millions of people with the same grievance never do it either. This page looks for what fills that gap. It starts with three attacks from the 1970s, Lod, Munich and Entebbe, then asks what the research says about causes, strategy and whether violence works.",
+  "card": {
+    "takeaway": "A cause explains a killing without excusing it. Three attacks of the 1970s, what the research says about why, and the evidence that terror rarely wins.",
+    "facts": [
+      0,
+      1,
+      2
+    ]
+  },
+  "scope": "Attacks on civilians by non-state groups, studied as history. State violence is recorded wherever it is part of the chain of events, and is studied in full in the linked war crimes research. This is a first version covering three attacks. It contains no operational detail, no group symbols and no endorsement of any group.",
+  "status_note": "First version, 23 December 2026. Three attacks are covered from secondary sources. The Algeria, Kashmir and Northern Ireland pages are placeholders. Court files, official inquiries and archives have not yet been read.",
+  "jurisdiction": "International",
+  "checked": "2026-12-23",
+  "tags": [
+    "terrorism",
+    "history",
+    "psychology",
+    "game-theory",
+    "freedom-of-speech"
+  ],
+  "related": [
+    {
+      "id": "rima-hassan-okamoto-post",
+      "title": "Rima Hassan and the Okamoto post"
+    },
+    {
+      "id": "algeria-1954-1962",
+      "title": "Algeria, 1954–1962 (placeholder)"
+    },
+    {
+      "id": "kashmir-conflict",
+      "title": "Kashmir (placeholder)"
+    },
+    {
+      "id": "northern-ireland-troubles",
+      "title": "Northern Ireland, 1968–1998 (placeholder)"
+    },
+    {
+      "id": "anarchist-cookbook-section-58",
+      "title": "The Anarchist Cookbook and section 58"
+    },
+    {
+      "id": "hamas-deproscription",
+      "title": "The Hamas deproscription application"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "Three attacks",
+      "value": "Lod, Munich, Entebbe",
+      "detail": "1972–1976",
+      "target": "record-table"
+    },
+    {
+      "label": "UN, 1972",
+      "value": "Asked why",
+      "detail": "Then failed to define it",
+      "target": "un-question"
+    },
+    {
+      "label": "Does it work?",
+      "value": "Rarely",
+      "detail": "With one hard counterexample",
+      "target": "works-evidence"
+    },
+    {
+      "label": "Our position",
+      "value": "Against all violence",
+      "detail": "For peace, diplomacy and dialogue",
+      "target": "statement"
+    }
+  ],
+  "sections": [
+    {
+      "id": "position",
+      "title": "Where we stand",
+      "intro": "Two statements first, so nobody has to guess.",
+      "entries": [
+        {
+          "id": "statement",
+          "title": "Our statement",
+          "kind": "Independent Tribunal assessment",
+          "paragraphs": [
+            {
+              "text": "“If historical research is illegal in your jurisdiction that is on you, we write about historical events from first principles, we don’t tell you what to think.”",
+              "sources": []
+            },
+            {
+              "text": "“We are decisively against violence of any kind, in fact we believe that any use of violence is likely to backfire badly – Hamas October 7th, Palestine Action Filton sledgehammer – and we are beyond-ultra decisively pro peace, diplomacy and dialogue.”",
+              "sources": []
+            },
+            {
+              "text": "Explaining is not justifying. To explain is to name causes. To justify is to say the act was warranted. We do the first and never the second. The dead come first in every record below. Our terrorism and proscribed organisations policy applies to this page.",
+              "sources": [],
+              "links": [
+                {
+                  "text": "terrorism and proscribed organisations policy",
+                  "url": "/legal/terrorism-and-proscribed-organisations/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "two-examples",
+          "title": "Our two examples are not the same size",
+          "kind": "Published sources",
+          "paragraphs": [
+            {
+              "text": "We name October 7th and Filton as examples of violence backfiring. They are not equivalent. The October 7 attacks killed about 1,200 people in Israel, and hostages were taken. The war that followed devastated Gaza.",
+              "sources": [
+                {
+                  "id": "pc-book",
+                  "locator": "October 7 attacks; Gaza war"
+                }
+              ]
+            },
+            {
+              "text": "At Filton, in August 2024, nobody was killed. Four people were convicted of criminal damage, and one of them of inflicting grievous bodily harm on a police officer. None was convicted of a terrorist offence. The judge found a terrorist connection when sentencing. The Court of Appeal has heard a challenge to that and had not ruled when this page was checked.",
+              "sources": [
+                {
+                  "id": "filton-remarks",
+                  "locator": "paras 1.1 and 3.1"
+                }
+              ],
+              "links": [
+                {
+                  "text": "The Court of Appeal has heard a challenge",
+                  "url": "/research/filton6/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beginning",
+      "title": "How does terrorism come into life?",
+      "intro": "People want to live in peace. So what has to happen before someone kills strangers for a cause?",
+      "entries": [
+        {
+          "id": "un-question",
+          "title": "The United Nations asked this question in 1972",
+          "kind": "Official record",
+          "paragraphs": [
+            {
+              "text": "On 8 September 1972, three days after the Munich attack began, the UN Secretary-General asked for terrorism to be put on the General Assembly’s agenda. The Assembly widened the item. It now covered prevention and also a:",
+              "sources": [
+                {
+                  "id": "un-avl",
+                  "locator": "procedural history"
+                }
+              ]
+            },
+            {
+              "text": "“study of the underlying causes of those forms of terrorism and acts of violence which lie in misery, frustration, grievance and despair and which cause some people to sacrifice human lives, including their own, in an attempt to effect radical changes”",
+              "sources": [
+                {
+                  "id": "un-avl",
+                  "locator": "title of the item and of resolution 3034 (XXVII), 18 December 1972"
+                }
+              ],
+              "quote": true
+            },
+            {
+              "text": "Some states wanted armed struggles for national liberation kept separate from terrorism, and wanted causes studied first. Others said that would only delay action. That argument has never been settled: a UN convention with a general definition of terrorism is still a draft.",
+              "sources": [
+                {
+                  "id": "un-avl"
+                },
+                {
+                  "id": "un-adhoc"
+                }
+              ]
+            },
+            {
+              "text": "The UN now says two things at once. Its strategy commits states to address “the conditions conducive to the spread of terrorism”. Its Security Council calls terrorist acts “criminal and unjustifiable, regardless of their motivation”. You can study the cause and still reject the act.",
+              "sources": [
+                {
+                  "id": "un-strategy"
+                },
+                {
+                  "id": "un-pahalgam"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "research-causes",
+          "title": "What the research says about causes",
+          "kind": "Peer-reviewed research",
+          "paragraphs": [
+            {
+              "text": "Martha Crenshaw’s 1981 paper separates three levels: the situation (long-running conditions, then a trigger), the group’s strategy, and the individual’s reasons for joining and staying. No single level explains an attack alone.",
+              "sources": [
+                {
+                  "id": "crenshaw"
+                }
+              ]
+            },
+            {
+              "text": "Poverty is a weak answer. Krueger and Malečková found that members of Hezbollah’s armed wing were, if anything, better educated and less poor than average, and that Israeli settlers who attacked Palestinians in the early 1980s mostly had well-paid jobs. They call their results tentative.",
+              "sources": [
+                {
+                  "id": "krueger"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "missing-step",
+          "title": "The step most explanations skip",
+          "kind": "Independent Tribunal assessment",
+          "paragraphs": [
+            {
+              "text": "“They had a grievance” is true and not enough. Millions of people shared the grievances behind the attacks below. A handful attacked. A good explanation has to account for the people who did not.",
+              "sources": []
+            },
+            {
+              "text": "The table is our working model. It is a hypothesis to test against the Algeria, Kashmir and Northern Ireland cases. It is not a finding.",
+              "sources": []
+            }
+          ],
+          "table": {
+            "caption": "From grievance to attack: a working model",
+            "columns": [
+              "Step",
+              "What changes",
+              "What could stop it here"
+            ],
+            "rows": [
+              [
+                "1. Loss",
+                "Land, family, status or safety is taken, and the loss is remembered",
+                "Redress, return, compensation, acknowledgement"
+              ],
+              [
+                "2. Closed doors",
+                "People come to believe that courts, votes and protest no longer reach them. The belief may be right or wrong",
+                "A peaceful route that visibly works"
+              ],
+              [
+                "3. A small group",
+                "Loyalty narrows to a few people. Leaving starts to feel like betrayal",
+                "A safe way out; friends and family outside the group"
+              ],
+              [
+                "4. People become symbols",
+                "An athlete becomes “the state”. A pilgrim becomes “the enemy”",
+                "Contact; naming the person; refusing the euphemism"
+              ],
+              [
+                "5. The wager",
+                "The group bets that an atrocity will force attention, concessions or an overreaction",
+                "Showing that the bet usually loses"
+              ],
+              [
+                "6. The story",
+                "Each side names its dead and forgets the other’s. The next loss begins",
+                "Keeping one record of everyone"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "game",
+      "title": "The game theory: violence as a message",
+      "intro": "An attack is aimed at people who are watching, more than at the people who are hit.",
+      "entries": [
+        {
+          "id": "five-strategies",
+          "title": "Five strategies",
+          "kind": "Peer-reviewed research",
+          "paragraphs": [
+            {
+              "text": "Andrew Kydd and Barbara Walter call terrorism “costly signaling”: the attackers show what they are willing to pay and to inflict. They describe five strategies. Each works well in some conditions and badly in others.",
+              "sources": [
+                {
+                  "id": "kydd-walter"
+                }
+              ]
+            },
+            {
+              "text": "The first two columns below summarise their paper. The third is our comment.",
+              "sources": [
+                {
+                  "id": "kydd-walter"
+                }
+              ]
+            }
+          ],
+          "table": {
+            "caption": "Who is each attack talking to?",
+            "columns": [
+              "Strategy",
+              "The message",
+              "Where the bet can go wrong"
+            ],
+            "rows": [
+              [
+                "Attrition",
+                "To the enemy: we can keep hurting you until you change policy",
+                "The target decides it is fighting for survival and stops bargaining"
+              ],
+              [
+                "Intimidation",
+                "To the local population: obey us, the government cannot protect you",
+                "People submit without believing, and turn when they can"
+              ],
+              [
+                "Provocation",
+                "To the enemy: overreact, and drive your own critics to us",
+                "It works only if the state hits back at civilians. The group’s own people pay"
+              ],
+              [
+                "Spoiling",
+                "To both sides: the moderates cannot deliver peace",
+                "It destroys the settlement that might have met the grievance"
+              ],
+              [
+                "Outbidding",
+                "To supporters: we are more committed than our rivals",
+                "Rivals must go further, and nobody can afford to stop"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "provocation-lesson",
+          "title": "The lesson for states",
+          "kind": "Independent Tribunal assessment",
+          "paragraphs": [
+            {
+              "text": "Provocation needs two players. If the attackers want an overreaction, then indiscriminate force gives them what they came for. This is one reason we ask what the state did next in every case.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "record",
+      "title": "The historical record: three attacks",
+      "intro": "Same questions each time: who died, what the attackers demanded, what came before and what came after.",
+      "entries": [
+        {
+          "id": "record-table",
+          "title": "The three attacks side by side",
+          "kind": "Published sources",
+          "paragraphs": [
+            {
+              "text": "Death tolls count victims and exclude the attackers. The entries below give details and sources.",
+              "sources": [
+                {
+                  "id": "jns-okamoto"
+                },
+                {
+                  "id": "history-munich"
+                },
+                {
+                  "id": "bacos"
+                }
+              ]
+            }
+          ],
+          "table": {
+            "caption": "Lod, Munich, Entebbe",
+            "columns": [
+              "Attack",
+              "Who was killed",
+              "What was demanded or claimed",
+              "What followed"
+            ],
+            "rows": [
+              [
+                "Lod Airport, 30 May 1972",
+                "26 people: 17 pilgrims from Puerto Rico, eight Israelis and one Canadian",
+                "No demand is recorded in our sources. The surviving gunman called himself a soldier of the revolution",
+                "Life sentence; released in a 1985 prisoner exchange"
+              ],
+              [
+                "Munich Olympics, 5–6 September 1972",
+                "11 members of the Israeli team and a German police officer",
+                "Release of 234 prisoners held by Israel and two held in West Germany",
+                "Failed police rescue; Israeli assassinations; a German apology 50 years later"
+              ],
+              [
+                "Air France 139 and Entebbe, 27 June – 4 July 1976",
+                "Four hostages, three of them during the rescue; one Israeli soldier and Ugandan soldiers",
+                "Release of more than 50 prisoners in Israel and other countries",
+                "Israeli raid freed more than 100 people"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "lod",
+          "title": "Lod Airport, 30 May 1972",
+          "kind": "Published sources",
+          "date": "1972-05-30",
+          "paragraphs": [
+            {
+              "text": "Three members of the Japanese Red Army, trained by the Popular Front for the Liberation of Palestine (PFLP), opened fire and threw grenades in the arrivals area near Tel Aviv. They killed 26 people. Seventeen were Christian pilgrims from Puerto Rico. The scientist Aharon Katzir was among the eight Israelis killed. About 80 people were wounded.",
+              "sources": [
+                {
+                  "id": "adst-lod"
+                },
+                {
+                  "id": "jns-okamoto"
+                }
+              ]
+            },
+            {
+              "text": "Most of the dead had no part in the conflict at all. The attackers were not Palestinian. This was a wager by a revolutionary group on another people’s cause.",
+              "sources": [
+                {
+                  "id": "jc-lod"
+                }
+              ]
+            },
+            {
+              "text": "Kōzō Okamoto was the only attacker to survive. He was sentenced to life, released in a 1985 exchange, and lived in Lebanon. In a 2017 interview he said he felt sorry for the victims but maintained it was armed struggle, not terrorism. His death in Beirut, aged 78, was reported in July 2026.",
+              "sources": [
+                {
+                  "id": "jpost-lod"
+                },
+                {
+                  "id": "jns-okamoto"
+                }
+              ]
+            },
+            {
+              "text": "Puerto Rico marks 30 May as a day of remembrance for its dead.",
+              "sources": [
+                {
+                  "id": "adst-lod"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "munich",
+          "title": "Munich Olympics, 5–6 September 1972",
+          "kind": "Published sources",
+          "date": "1972-09-05",
+          "paragraphs": [
+            {
+              "text": "Eight members of the Palestinian group Black September broke into the Olympic Village. They killed Moshe Weinberg and Yossef Romano and took nine hostages: David Berger, Ze’ev Friedman, Eliezer Halfin, Mark Slavin, Amitzur Shapira, Kehat Shorr, Andre Spitzer, Yakov Springer and Yossef Gutfreund. All nine were killed during a failed police rescue at Fürstenfeldbruck airfield. So was a German police officer, Anton Fliegerbauer.",
+              "sources": [
+                {
+                  "id": "history-munich"
+                }
+              ]
+            },
+            {
+              "text": "They demanded the release of 234 prisoners from Israel and two from West Germany, Andreas Baader and Ulrike Meinhof. Israel refused to negotiate.",
+              "sources": [
+                {
+                  "id": "osu-munich",
+                  "locator": "demands"
+                },
+                {
+                  "id": "bpb-munich"
+                }
+              ]
+            },
+            {
+              "text": "What came before: the attackers named the operation “Ikrit and Biram”, after two Palestinian Christian villages that Israeli forces had destroyed in 1951. The group’s own name came from September 1970, when Jordan’s army killed thousands of Palestinians.",
+              "sources": [
+                {
+                  "id": "osu-munich"
+                }
+              ]
+            },
+            {
+              "text": "What came after: Israel’s Mossad ran a campaign of targeted killings in which many civilians also died. The three surviving attackers were freed within weeks after a Lufthansa hijacking. Germany formally apologised to the families in September 2022.",
+              "sources": [
+                {
+                  "id": "bpb-munich"
+                },
+                {
+                  "id": "osu-munich"
+                }
+              ]
+            },
+            {
+              "text": "Did it work? It brought attention: a PLO publication compared it to painting the name “Palestine” on a mountaintop. It also brought worldwide horror. Attention was won. Israel refused the demand, and eleven families lost someone at a sports event.",
+              "sources": [
+                {
+                  "id": "osu-munich"
+                },
+                {
+                  "id": "bpb-munich"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "entebbe",
+          "title": "Air France 139 and the Entebbe raid, 27 June – 4 July 1976",
+          "kind": "Published sources",
+          "date": "1976-06-27",
+          "paragraphs": [
+            {
+              "text": "Two Palestinians and two Germans hijacked an Air France flight from Tel Aviv to Paris after a stop in Athens. It was flown to Entebbe in Uganda, whose ruler, Idi Amin, helped them. The hijacking was the attack. The “Entebbe raid” was the Israeli rescue.",
+              "sources": [
+                {
+                  "id": "bacos"
+                },
+                {
+                  "id": "saho-entebbe"
+                }
+              ]
+            },
+            {
+              "text": "They demanded the release of 54 prisoners held by Israel and four other countries, and $5 million. (Another account says 53.) They separated Israeli passengers and some other Jewish passengers from the rest, who were allowed to leave. The captain, Michel Bacos, and his crew were offered freedom and refused to go.",
+              "sources": [
+                {
+                  "id": "bacos"
+                },
+                {
+                  "id": "saho-entebbe"
+                }
+              ]
+            },
+            {
+              "text": "Israeli commandos freed more than 100 people. Three hostages died in the raid. Jean-Jacques Mimouni and Pasco Cohen were shot by Israeli soldiers by mistake. Captain Bacos said he saw a hostage-taker kill Ida Borochovich. A fourth hostage, Dora Bloch, was in hospital in Kampala and was murdered on Amin’s orders. The Israeli officer Yonatan Netanyahu was killed. Accounts of Ugandan soldiers killed range from 20 to 48.",
+              "sources": [
+                {
+                  "id": "bacos"
+                },
+                {
+                  "id": "saho-entebbe"
+                }
+              ]
+            },
+            {
+              "text": "Did it work? No prisoners were released through the demand. The event is remembered for the rescue.",
+              "sources": [
+                {
+                  "id": "saho-entebbe"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pattern",
+          "title": "What the three have in common",
+          "kind": "Independent Tribunal assessment",
+          "paragraphs": [
+            {
+              "text": "In all three the victims were chosen because they were there: pilgrims, athletes, passengers. In all three there was a real history of loss that the attackers could point to. Neither fact cancels the other.",
+              "sources": []
+            },
+            {
+              "text": "Three attacks tied to one conflict cannot support a general theory. That is why Algeria, Kashmir and Northern Ireland come next. They have different causes, different states and very different endings.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "works",
+      "title": "Does it work?",
+      "intro": "We say violence is likely to backfire badly. Here is the evidence for that, and the strongest case against it.",
+      "entries": [
+        {
+          "id": "works-evidence",
+          "title": "The evidence for our view",
+          "kind": "Peer-reviewed research",
+          "paragraphs": [
+            {
+              "text": "Max Abrahms studied the groups on the US list of foreign terrorist organisations. Groups that mostly attacked civilians did not tend to achieve their policy aims, whatever those aims were.",
+              "sources": [
+                {
+                  "id": "abrahms"
+                }
+              ]
+            },
+            {
+              "text": "Virginia Page Fortna compared rebel groups in civil wars. Those that used terrorism fought longer wars and were less likely to reach their larger political goals.",
+              "sources": [
+                {
+                  "id": "fortna"
+                }
+              ]
+            },
+            {
+              "text": "Maria Stephan and Erica Chenoweth compared campaigns from 1900 to 2006. Nonviolent campaigns succeeded more often than armed ones, even against repressive opponents.",
+              "sources": [
+                {
+                  "id": "chenoweth"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "works-counter",
+          "title": "The strongest case against our view",
+          "kind": "Published sources",
+          "paragraphs": [
+            {
+              "text": "Algeria. The National Liberation Front (FLN) killed civilians, France used torture and reprisals, and Algeria became independent in 1962. Anyone who says “terrorism never works” has to answer that.",
+              "sources": [
+                {
+                  "id": "osu-evian"
+                },
+                {
+                  "id": "lumen-alg"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Algeria",
+                  "url": "/research/algeria-1954-1962/"
+                }
+              ]
+            },
+            {
+              "text": "One answer from the record: the French army had greatly weakened the FLN, and the war ended at a negotiating table after French methods had destroyed support for it at home and abroad. Historians still argue over how much the attacks on civilians helped or delayed that.",
+              "sources": [
+                {
+                  "id": "lumen-alg"
+                },
+                {
+                  "id": "osu-evian"
+                }
+              ]
+            },
+            {
+              "text": "RAND looked at 268 groups that ended between 1968 and 2006. In 43% of cases the group moved into politics, and in 40% policing broke it. Military force ended 7%. The group won in 10%. So victory is uncommon and does happen.",
+              "sources": [
+                {
+                  "id": "rand",
+                  "locator": "figures as reported from the brief; RAND’s site refused our automated reader"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "works-limits",
+          "title": "What this evidence cannot show",
+          "kind": "Coverage limitation",
+          "paragraphs": [
+            {
+              "text": "“Success” depends on whose goals you count and when you stop counting. Groups that turn to terrorism may already be losing. Lists of terrorist groups are drawn up by governments. And a tactic that works is not therefore right. Our opposition to violence does not depend on the statistics.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "names",
+      "title": "Hero or traitor? Terrorist or freedom fighter?",
+      "intro": "Ultimately it is a narrative exercise. The dead stay dead in every version.",
+      "entries": [
+        {
+          "id": "mandela",
+          "title": "One man, two labels",
+          "kind": "News report",
+          "paragraphs": [
+            {
+              "text": "The apartheid government called the African National Congress (ANC) a terrorist group. So did the US State Department, in 1988, while noting that the ANC disavowed deliberately targeting civilians. Nelson Mandela had once led its military wing. He became president in 1994. His name stayed on a US terrorism watch list until 2008, when he was 90.",
+              "sources": [
+                {
+                  "id": "nbc-mandela"
+                }
+              ]
+            },
+            {
+              "text": "So the label can be wrong, political or out of date. It does not follow that it is always empty.",
+              "sources": [
+                {
+                  "id": "nbc-mandela"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "five-questions",
+          "title": "Five questions that survive a change of narrator",
+          "kind": "Independent Tribunal assessment",
+          "paragraphs": [
+            {
+              "text": "Swap the flags and ask again. If your answer changes when the side changes, you are describing your loyalty, not the act.",
+              "sources": []
+            },
+            {
+              "text": "The definition of terrorism in UK law is a separate legal question.",
+              "sources": [],
+              "links": [
+                {
+                  "text": "definition of terrorism in UK law",
+                  "url": "/nuances/terrorism-definition/"
+                }
+              ]
+            }
+          ],
+          "table": {
+            "caption": "A test that works for states and for armed groups",
+            "columns": [
+              "Question",
+              "Why it matters"
+            ],
+            "rows": [
+              [
+                "Who was hit?",
+                "Killing civilians on purpose is wrong whoever does it"
+              ],
+              [
+                "Was the harm the aim or a side effect?",
+                "It separates targeting from recklessness, and both from accident"
+              ],
+              [
+                "What peaceful routes were open?",
+                "“No other way” is a factual claim. Check it"
+              ],
+              [
+                "Who paid for it afterwards?",
+                "It is usually people who were never asked"
+              ],
+              [
+                "Who is missing from the story?",
+                "A record that names one side’s dead is propaganda, however accurate"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "same-psychology",
+      "title": "The same psychology as war crimes",
+      "intro": "Terrorism and state atrocity are filed on different shelves. Some of the mechanisms are the same.",
+      "entries": [
+        {
+          "id": "book-link",
+          "title": "What we carry over",
+          "kind": "Published sources",
+          "paragraphs": [
+            {
+              "text": "Psychology of War Crimes and Genocide, published by the Planetary Council, describes 16 mechanisms across documented cases from My Lai to Srebrenica to October 7 and Gaza. Two matter most here. In dehumanisation, victims are placed outside the moral community before the act. In prior loss and displaced revenge, a group takes its losses out on whoever is within reach.",
+              "sources": [
+                {
+                  "id": "pc-book",
+                  "locator": "mechanisms M03 and M07"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Psychology of War Crimes and Genocide",
+                  "url": "https://planetarycouncil.org/publications/psychology-of-war-crimes-and-genocide.pdf"
+                }
+              ]
+            },
+            {
+              "text": "The War Crimes Safari is an evidence archive. Its list opens with Hind Rajab, aged six, killed in Gaza City with her relatives and the two paramedics sent to save her.",
+              "sources": [
+                {
+                  "id": "pc-safari"
+                }
+              ],
+              "links": [
+                {
+                  "text": "War Crimes Safari",
+                  "url": "https://warcrimes.planetarycouncil.org/"
+                }
+              ]
+            },
+            {
+              "text": "The book also records the refusers: people in the same situation who would not take part. They are the proof that the situation did not decide for anyone.",
+              "sources": [
+                {
+                  "id": "pc-book",
+                  "locator": "M13 and introduction"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "publishing",
+      "title": "Can history itself be a crime?",
+      "intro": "Mostly no. Praise can be.",
+      "entries": [
+        {
+          "id": "law-line",
+          "title": "Where the line runs",
+          "kind": "Law and official guidance",
+          "paragraphs": [
+            {
+              "text": "In the UK it is an offence to publish a statement that encourages terrorism, if you intend that or are reckless about it. That includes glorifying past attacks, where readers could reasonably infer that they should copy them now.",
+              "sources": [
+                {
+                  "id": "ta2006-s1",
+                  "locator": "subsections (1) to (3)"
+                }
+              ]
+            },
+            {
+              "text": "France goes further. Its official guidance says it is an offence to present terrorist acts favourably, to support the person who carried one out, or to show “equal consideration” for victims and perpetrators.",
+              "sources": [
+                {
+                  "id": "fr-guidance",
+                  "locator": "Apologie du terrorisme; our translation"
+                }
+              ]
+            },
+            {
+              "text": "In November 2026 a Paris court convicted an MEP, Rima Hassan, over a post quoting Kōzō Okamoto. The court’s objection was to favourable presentation. It did not say that Lod may not be discussed. We cover the case separately.",
+              "sources": [
+                {
+                  "id": "ici-hassan"
+                }
+              ],
+              "links": [
+                {
+                  "text": "We cover the case separately",
+                  "url": "/research/rima-hassan-okamoto-post/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "our-line",
+          "title": "How we stay on the right side of it",
+          "kind": "Independent Tribunal assessment",
+          "paragraphs": [
+            {
+              "text": "We name the victims. We call an attack on civilians an attack on civilians. We state causes without approving of the act. If a line on this page reads as praise, it is a mistake: tell us and we will fix it.",
+              "sources": []
+            },
+            {
+              "text": "Laws differ. If reading or sharing this is restricted where you are, that is a matter for you to check.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "title": "What comes next",
+      "intro": "This is the first version of a larger study.",
+      "entries": [
+        {
+          "id": "plan",
+          "title": "Research plan",
+          "kind": "Research method",
+          "paragraphs": [
+            {
+              "text": "Each case will be tested against the six-step model: which steps are supported by evidence, which are not, and what happened to the people who refused. We will read official inquiries, court records and historians from more than one side.",
+              "sources": []
+            },
+            {
+              "text": "The order is Northern Ireland, Algeria, then Kashmir. Northern Ireland has the best public data and a peace agreement to study.",
+              "sources": [],
+              "links": [
+                {
+                  "text": "Northern Ireland",
+                  "url": "/research/northern-ireland-troubles/"
+                },
+                {
+                  "text": "Algeria",
+                  "url": "/research/algeria-1954-1962/"
+                },
+                {
+                  "text": "Kashmir",
+                  "url": "/research/kashmir-conflict/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gaps",
+          "title": "What we have not checked",
+          "kind": "Coverage limitation",
+          "paragraphs": [
+            {
+              "text": "The three attack records rest on newspapers, university articles and reference sites. We have not read the trial record of Kōzō Okamoto, the German files on Munich or the Israeli and Ugandan files on Entebbe. Sources disagree on some numbers, and we say so where they do.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "pc-book",
+      "title": "Psychology of War Crimes and Genocide (version 5.0)",
+      "publisher": "Planetary Council",
+      "type": "Research book",
+      "url": "https://planetarycouncil.org/publications/psychology-of-war-crimes-and-genocide.pdf",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "filton-remarks",
+      "title": "R v Charlotte Head and others: sentencing remarks",
+      "publisher": "Judiciary of England and Wales",
+      "type": "Judgment",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2026/06/R-v-Charlotte-Head-and-others-sentencing-remarks.pdf",
+      "date": "2026-06-12",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "un-avl",
+      "title": "Declaration on Measures to Eliminate International Terrorism: introductory note and procedural history",
+      "publisher": "UN Audiovisual Library of International Law",
+      "type": "Official legal history",
+      "url": "https://legal.un.org/avl/ha/dot/dot.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "un-adhoc",
+      "title": "Ad Hoc Committee established by General Assembly resolution 51/210 (Terrorism)",
+      "publisher": "UN Office of Legal Affairs",
+      "type": "Official record",
+      "url": "https://legal.un.org/committees/terrorism/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "un-strategy",
+      "title": "United Nations Global Counter-Terrorism Strategy",
+      "publisher": "UN Office of Counter-Terrorism",
+      "type": "Official guidance",
+      "url": "https://www.un.org/counterterrorism/un-global-counter-terrorism-strategy",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "un-pahalgam",
+      "title": "UN strongly condemns deadly terror attack in Kashmir",
+      "publisher": "United Nations in India",
+      "type": "Official statement",
+      "url": "https://india.un.org/en/node/293519",
+      "date": "2025-04-30",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "crenshaw",
+      "title": "The Causes of Terrorism (Martha Crenshaw, 1981): review and summary",
+      "publisher": "Radicalisation Research",
+      "type": "Academic summary",
+      "url": "https://radicalisationresearch.org/research/crenshaw-1981-causes/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "krueger",
+      "title": "Education, Poverty and Terrorism: Is There a Causal Connection? (Krueger and Malečková, 2003)",
+      "publisher": "Journal of Economic Perspectives",
+      "type": "Peer-reviewed research",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/089533003772034925",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "kydd-walter",
+      "title": "The Strategies of Terrorism (Kydd and Walter, 2006)",
+      "publisher": "International Security / Belfer Center",
+      "type": "Peer-reviewed research",
+      "url": "https://www.belfercenter.org/publication/strategies-terrorism",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "jns-okamoto",
+      "title": "Japanese terrorist behind 1972 Lod Airport massacre dies",
+      "publisher": "JNS",
+      "type": "News report",
+      "url": "https://www.jns.org/news/israel-news/japanese-terrorist-behind-1972-lod-airport-massacre-dies",
+      "date": "2026-07-26",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "history-munich",
+      "title": "Munich Massacre",
+      "publisher": "HISTORY",
+      "type": "Historical article",
+      "url": "https://www.history.com/articles/munich-massacre-olympics",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bacos",
+      "title": "Entebbe pilot Michel Bacos ‘saw hostage murdered’ (Raffi Berg, BBC News, republished)",
+      "publisher": "Eagle Online",
+      "type": "News report",
+      "url": "https://eagle.co.ug/2016/07/03/entebbe-pilot-michel-bacos-saw-hostage-murdered/",
+      "date": "2016-07-03",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "adst-lod",
+      "title": "Japanese Terrorists in Israel",
+      "publisher": "Association for Diplomatic Studies and Training",
+      "type": "Oral history and summary",
+      "url": "https://adst.org/?p=3625",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "jc-lod",
+      "title": "The Lod Airport Terrorist Attack",
+      "publisher": "Jewish Currents",
+      "type": "Historical summary",
+      "url": "https://www.jewishcurrents.org/the-lod-airport-terrorist-attack",
+      "date": "2017-05-29",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "jpost-lod",
+      "title": "On this day: Japanese terrorists kill 26 in Israel’s Lod Airport Massacre",
+      "publisher": "The Jerusalem Post",
+      "type": "News report",
+      "url": "https://www.jpost.com/israel-news/on-this-day-japanese-terrorists-kill-26-in-israels-lod-airport-massacre-669584",
+      "date": "2021-05-30",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "osu-munich",
+      "title": "The Munich Olympic Massacre",
+      "publisher": "Origins, Ohio State University",
+      "type": "Historical article",
+      "url": "https://origins.osu.edu/read/munich-olympic-massacre",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "bpb-munich",
+      "title": "Münchner Olympia-Attentat von 1972 (in German)",
+      "publisher": "Bundeszentrale für politische Bildung",
+      "type": "Official civic-education article",
+      "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/512600/muenchner-olympia-attentat-von-1972/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "saho-entebbe",
+      "title": "Air France A-300B Airbus hijacked from Athens arrives at Entebbe, Uganda",
+      "publisher": "South African History Online",
+      "type": "Historical summary",
+      "url": "https://sahistory.org.za/dated-event/air-france-300b-airbus-hijacked-athens-arrives-entebbe-uganda",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "abrahms",
+      "title": "Why Terrorism Does Not Work (Max Abrahms, 2006)",
+      "publisher": "International Security / Belfer Center",
+      "type": "Peer-reviewed research",
+      "url": "https://www.belfercenter.org/publication/why-terrorism-does-not-work",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "fortna",
+      "title": "Do Terrorists Win? Rebels’ Use of Terrorism and Civil War Outcomes (Virginia Page Fortna, 2015)",
+      "publisher": "International Organization, via EconPapers",
+      "type": "Peer-reviewed research",
+      "url": "https://econpapers.repec.org/RePEc:cup:intorg:v:69:y:2015:i:03:p:519-556_00",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "chenoweth",
+      "title": "Why Civil Resistance Works (Stephan and Chenoweth, 2008)",
+      "publisher": "International Security / Belfer Center",
+      "type": "Peer-reviewed research",
+      "url": "https://www.belfercenter.org/publication/why-civil-resistance-works-strategic-logic-nonviolent-conflict",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "osu-evian",
+      "title": "The Evian Accords: An Uncertain Peace",
+      "publisher": "Origins, Ohio State University",
+      "type": "Historical article",
+      "url": "https://origins.osu.edu/index.php/milestones/march-2017-evian-accords-uncertain-peace",
+      "date": "2017-03-01",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "lumen-alg",
+      "title": "The Algerian War of Independence",
+      "publisher": "Lumen Learning, World History",
+      "type": "Textbook chapter",
+      "url": "https://courses.lumenlearning.com/suny-worldhistory/chapter/33-1-2-the-algerian-war-of-independence/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "rand",
+      "title": "How Terrorist Groups End: research brief RB9351 (Jones and Libicki, 2008)",
+      "publisher": "RAND Corporation",
+      "type": "Research report",
+      "url": "https://www.rand.org/pubs/research_briefs/RB9351.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "nbc-mandela",
+      "title": "US government considered Nelson Mandela a terrorist until 2008",
+      "publisher": "NBC News",
+      "type": "News report",
+      "url": "https://www.nbcnews.com/news/world/us-government-considered-nelson-mandela-terrorist-until-2008-flna2d11708787",
+      "date": "2013-12-07",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "pc-safari",
+      "title": "War Crimes Safari",
+      "publisher": "Planetary Council",
+      "type": "Evidence archive",
+      "url": "https://warcrimes.planetarycouncil.org/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "ta2006-s1",
+      "title": "Terrorism Act 2006, section 1",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/11/section/1",
+      "checked": "2026-11-11"
+    },
+    {
+      "id": "fr-guidance",
+      "title": "Apologie du terrorisme – Provocation au terrorisme (in French)",
+      "publisher": "Service-Public.fr, French government",
+      "type": "Official guidance",
+      "url": "https://www.service-public.fr/particuliers/vosdroits/F32512",
+      "date": "2026-08-07",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "ici-hassan",
+      "title": "L’eurodéputée LFI Rima Hassan condamnée à six mois de prison avec sursis pour apologie du terrorisme (in French)",
+      "publisher": "ICI, Radio France",
+      "type": "News report",
+      "url": "https://www.ici.fr/infos/faits-divers-justice/l-eurodeputee-lfi-rima-hassan-condamnee-a-six-mois-de-prison-avec-sursis-pour-apologie-du-terrorisme-4303919",
+      "date": "2026-11-30",
+      "checked": "2026-12-23"
+    }
+  ]
+}

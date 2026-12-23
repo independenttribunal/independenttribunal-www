@@ -43,7 +43,10 @@ test("the three companion pages cross-link in a Related block, and Randy Fine ca
   assert.ok(tiles.find((t) => t.id === "randy-fine").tags.includes("defamation"));
 });
 
-test("every legal study has the shared satire footer; people profiles do not", async () => {
+// These pages list people who were killed. The clause's vulgar joke does not belong under them.
+const RECORDS_OF_THE_DEAD = ["terrorism-from-first-principles", "rima-hassan-okamoto-post", "northern-ireland-troubles", "algeria-1954-1962", "kashmir-conflict"];
+
+test("every legal study has the shared satire footer, except records of the dead; people profiles do not", async () => {
   const files = (await readdir(new URL("../data/profiles", import.meta.url))).filter((f) => f.endsWith(".json"));
   let studies = 0;
   let people = 0;
@@ -51,7 +54,11 @@ test("every legal study has the shared satire footer; people profiles do not", a
     const p = await json(`data/profiles/${file}`);
     const html = await read(`public${profilePath(p)}index.html`);
     const hasFooter = html.includes('id="satire-clause"') && html.includes("Satire clause");
-    if (p.category === "legal-study") {
+    if (p.no_satire_clause) {
+      assert.ok(RECORDS_OF_THE_DEAD.includes(p.id), `${p.id}: only records of people killed may drop the satire clause`);
+      assert.equal(hasFooter, false, p.id);
+      assert.doesNotMatch(await read(`public${profilePath(p)}index.md`), /Satire clause/);
+    } else if (p.category === "legal-study") {
       studies += 1;
       assert.ok(hasFooter, p.id);
       assert.match(html, /militarised satire/);

@@ -1,0 +1,135 @@
+{
+  "id": "terrorism",
+  "path": "/terrorism/",
+  "title": "Terrorism from first principles",
+  "lede": "How ordinary people come to kill for a cause: the historical record, the psychology and the game theory.",
+  "intro": "People want to live in peace. Nobody hijacks a plane or kills athletes at the Olympics for no reason, and most people with the same grievance never do. We keep the record, name the dead on every side, and ask what happens in between. Explaining is not justifying. For avoidance of doubt: we are not terrorists. Hero or traitor? Terrorist or freedom fighter? We show the evidence and you decide.",
+  "checked": "2026-12-23",
+  "position": {
+    "kicker": "Our statement",
+    "text": "We are decisively against violence of any kind, in fact we believe that any use of violence is likely to backfire badly – Hamas October 7th, Palestine Action Filton sledgehammer – and we are beyond-ultra decisively pro peace, diplomacy and dialogue.",
+    "more": [
+      "If historical research is illegal in your jurisdiction that is on you, we write about historical events from first principles, we don’t tell you what to think."
+    ]
+  },
+  "parts": [
+    {
+      "id": "first-principles",
+      "title": "First principles",
+      "text": "Where terrorism comes from, how it is meant to work and how often it does."
+    },
+    {
+      "id": "record",
+      "title": "The historical record",
+      "text": "Attacks from the 1970s: who was killed, what was demanded, what came before and after."
+    },
+    {
+      "id": "cases",
+      "title": "Case studies in progress",
+      "text": "Three deeply studied conflicts with three different endings. These pages are placeholders: short, sourced and unfinished."
+    },
+    {
+      "id": "speech",
+      "title": "Talking about it",
+      "text": "When writing about an attack becomes an offence."
+    }
+  ],
+  "chapters": [
+    {
+      "part": "first-principles",
+      "title": "Terrorism from first principles",
+      "href": "/research/terrorism-from-first-principles/",
+      "summary": "A cause explains a killing without excusing it. The question the UN asked in 1972, a six-step working model, five strategies, and the evidence on whether violence works.",
+      "links": [
+        {
+          "label": "The six-step model",
+          "href": "/research/terrorism-from-first-principles/#missing-step"
+        },
+        {
+          "label": "Does it work?",
+          "href": "/research/terrorism-from-first-principles/#works"
+        },
+        {
+          "label": "Hero or traitor?",
+          "href": "/research/terrorism-from-first-principles/#names"
+        }
+      ]
+    },
+    {
+      "part": "record",
+      "title": "Lod Airport, 1972",
+      "href": "/research/terrorism-from-first-principles/#lod",
+      "summary": "Three Japanese gunmen killed 26 people for a Palestinian group. Seventeen of the dead were pilgrims from Puerto Rico."
+    },
+    {
+      "part": "record",
+      "title": "Munich Olympics, 1972",
+      "href": "/research/terrorism-from-first-principles/#munich",
+      "summary": "Eleven members of the Israeli team and a German police officer were killed. The attackers wanted 236 prisoners released."
+    },
+    {
+      "part": "record",
+      "title": "Air France 139 and Entebbe, 1976",
+      "href": "/research/terrorism-from-first-principles/#entebbe",
+      "summary": "A hijacking, a separation of passengers, a crew that refused to leave and a rescue that cost lives."
+    },
+    {
+      "part": "cases",
+      "title": "Northern Ireland (placeholder)",
+      "href": "/research/northern-ireland-troubles/",
+      "summary": "3,532 deaths counted one by one, and an agreement that largely ended it."
+    },
+    {
+      "part": "cases",
+      "title": "Algeria (placeholder)",
+      "href": "/research/algeria-1954-1962/",
+      "summary": "The strongest counterexample to our view that violence backfires."
+    },
+    {
+      "part": "cases",
+      "title": "Kashmir (placeholder)",
+      "href": "/research/kashmir-conflict/",
+      "summary": "A dispute from 1947 that still has no settlement."
+    },
+    {
+      "part": "speech",
+      "title": "Rima Hassan and the Okamoto post",
+      "href": "/research/rima-hassan-okamoto-post/",
+      "summary": "An MEP was given a suspended sentence in Paris for a repost quoting one of the Lod gunmen. What the court objected to, and what worries us."
+    },
+    {
+      "part": "speech",
+      "title": "The Anarchist Cookbook and section 58",
+      "href": "/research/anarchist-cookbook-section-58/",
+      "summary": "When possessing information becomes a terrorism offence in the UK."
+    }
+  ],
+  "related": [
+    {
+      "label": "Definition of terrorism in UK law",
+      "href": "/nuances/terrorism-definition/"
+    },
+    {
+      "label": "Our terrorism and proscribed organisations policy",
+      "href": "/legal/terrorism-and-proscribed-organisations/"
+    },
+    {
+      "label": "Freedom of speech",
+      "href": "/freedom-of-speech/"
+    },
+    {
+      "label": "Speech offences",
+      "href": "/speech-offences/"
+    }
+  ],
+  "external": [
+    {
+      "label": "Psychology of War Crimes and Genocide (PDF, Planetary Council)",
+      "href": "https://planetarycouncil.org/publications/psychology-of-war-crimes-and-genocide.pdf"
+    },
+    {
+      "label": "War Crimes Safari (Planetary Council)",
+      "href": "https://warcrimes.planetarycouncil.org/"
+    }
+  ]
+}

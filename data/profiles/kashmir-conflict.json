@@ -1,0 +1,270 @@
+{
+  "id": "kashmir-conflict",
+  "category": "legal-study",
+  "no_satire_clause": true,
+  "title": "Kashmir",
+  "subtitle": "A dispute from 1947, an insurgency from 1989, and no agreement yet",
+  "summary": "Placeholder page. India and Pakistan both claim Kashmir. Armed groups have killed civilians and soldiers. UN investigators have reported serious abuses by armed groups and by security forces. Unlike our other two cases, this one has no settlement.",
+  "disclaimer": "Explaining is not justifying. To explain is to name causes. To justify is to say the act was warranted. We do the first and never the second.",
+  "card": {
+    "takeaway": "Placeholder: a dispute from 1947 with no settlement. UN investigators have reported serious abuses by armed groups and by security forces."
+  },
+  "scope": "A short, sourced outline that opens the file. It lists what the record already shows on each side and the questions we will ask. It draws no conclusions.",
+  "status_note": "Placeholder, opened 23 December 2026. The UN findings are taken from a Human Rights Watch report of them. No full study has been done.",
+  "jurisdiction": "India; Pakistan; Jammu and Kashmir",
+  "checked": "2026-12-23",
+  "tags": [
+    "terrorism",
+    "history",
+    "kashmir",
+    "human-rights"
+  ],
+  "related": [
+    {
+      "id": "terrorism-from-first-principles",
+      "title": "Terrorism from first principles"
+    },
+    {
+      "id": "northern-ireland-troubles",
+      "title": "Northern Ireland, 1968–1998 (placeholder)"
+    },
+    {
+      "id": "algeria-1954-1962",
+      "title": "Algeria, 1954–1962 (placeholder)"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "Status",
+      "value": "Placeholder",
+      "detail": "Opened 23 December 2026",
+      "target": "not-done"
+    },
+    {
+      "label": "Since 1989",
+      "value": "Over 50,000 deaths",
+      "detail": "As reported by Human Rights Watch",
+      "target": "kashmir-toll"
+    },
+    {
+      "label": "Settlement",
+      "value": "None",
+      "detail": "A vote was proposed in 1948",
+      "target": "origins"
+    }
+  ],
+  "sections": [
+    {
+      "id": "known",
+      "title": "What the record already shows",
+      "intro": "A starting point, with harm by every side.",
+      "entries": [
+        {
+          "id": "origins",
+          "title": "Where it starts",
+          "kind": "Published sources",
+          "paragraphs": [
+            {
+              "text": "India and Pakistan became independent in 1947 and went to war over Kashmir. In 1948 the UN Security Council proposed a “free and impartial plebiscite” to decide which state it should join. A Line of Control still divides it.",
+              "sources": [
+                {
+                  "id": "unsc47"
+                },
+                {
+                  "id": "cnn-kashmir"
+                }
+              ]
+            },
+            {
+              "text": "An armed uprising began in Indian-administered Kashmir in 1989. In August 2019 India ended the region’s autonomous status under Article 370 and imposed a communications blackout.",
+              "sources": [
+                {
+                  "id": "cnn-kashmir"
+                },
+                {
+                  "id": "outlook-kashmir"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "abuses",
+          "title": "Harm by armed groups and by states",
+          "kind": "UN findings, as reported",
+          "paragraphs": [
+            {
+              "text": "The UN human rights office found that armed groups were responsible for kidnappings, killings of civilians, sexual violence and recruiting children. Its report also raised the killing and forced displacement of Hindu Kashmiri Pandits.",
+              "sources": [
+                {
+                  "id": "hrw-kashmir"
+                }
+              ]
+            },
+            {
+              "text": "It found that Indian forces often used excessive force, including pellet-firing shotguns, and that a special-powers law blocks accountability. In Pakistan-held Kashmir it found limits on expression, misuse of anti-terrorism law and allegations of enforced disappearance.",
+              "sources": [
+                {
+                  "id": "hrw-kashmir"
+                }
+              ]
+            },
+            {
+              "text": "India rejected the report as a “false and motivated narrative” that ignored cross-border terrorism. Pakistan welcomed it but asked for changes to the sections about itself.",
+              "sources": [
+                {
+                  "id": "hrw-kashmir"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pahalgam",
+          "title": "Pahalgam, 22 April 2025",
+          "kind": "Official statement",
+          "date": "2025-04-22",
+          "paragraphs": [
+            {
+              "text": "Gunmen killed 26 people at a tourist spot near Pahalgam. The UN said attacks on civilians are “unacceptable under any circumstances”. India alleged links across the border. Pakistan denied any role.",
+              "sources": [
+                {
+                  "id": "un-pahalgam"
+                },
+                {
+                  "id": "cnn-kashmir"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "kashmir-toll",
+          "title": "How many died",
+          "kind": "Published sources",
+          "paragraphs": [
+            {
+              "text": "Human Rights Watch says attacks have caused more than 50,000 deaths since 1989. The Indian government counted more than 47,000 between 1989 and 2008. Some rights groups say the toll is higher.",
+              "sources": [
+                {
+                  "id": "hrw-kashmir"
+                },
+                {
+                  "id": "cnn-kashmir"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "title": "What we will ask",
+      "intro": "The same questions for every case.",
+      "entries": [
+        {
+          "id": "case-questions",
+          "title": "Questions for this case",
+          "kind": "Research method",
+          "paragraphs": [
+            {
+              "text": "What did the disputed 1987 state election do to belief in voting, and who turned to arms afterwards?",
+              "sources": []
+            },
+            {
+              "text": "How far was the insurgency local, and how far supported from outside?",
+              "sources": []
+            },
+            {
+              "text": "What would a peaceful route look like when there is no agreement to study?",
+              "sources": []
+            }
+          ]
+        },
+        {
+          "id": "model-link",
+          "title": "The model being tested",
+          "kind": "Research method",
+          "paragraphs": [
+            {
+              "text": "We will test this case against the six-step model on the main page, and look hardest for evidence that does not fit.",
+              "sources": [],
+              "links": [
+                {
+                  "text": "six-step model",
+                  "url": "/research/terrorism-from-first-principles/#missing-step"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What is not done",
+      "intro": "This is a placeholder.",
+      "entries": [
+        {
+          "id": "not-done",
+          "title": "Not yet done",
+          "kind": "Coverage limitation",
+          "paragraphs": [
+            {
+              "text": "We have not read the two UN reports themselves, only reporting on them, because the UN human rights site blocked our automated reader. We have not read Indian, Pakistani or Kashmiri histories or court records. Several armed groups active in Kashmir are proscribed in the UK. We name none of their claims as justified and link to none of their material.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "unsc47",
+      "title": "Security Council resolution 47 (1948): The India–Pakistan Question",
+      "publisher": "UNSCR.com",
+      "type": "Summary of a UN resolution",
+      "url": "https://unscr.com/en/resolutions/47",
+      "date": "1948-04-21",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cnn-kashmir",
+      "title": "Kashmir Fast Facts",
+      "publisher": "CNN, via WRAL",
+      "type": "Chronology",
+      "url": "https://www.wral.com/kashmir-fast-facts/21399011/",
+      "date": "2025-05-05",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "outlook-kashmir",
+      "title": "From 1987 Assembly Election to Article 370 Abrogation: Watershed Moments in Kashmir’s History",
+      "publisher": "Outlook India",
+      "type": "Historical article",
+      "url": "https://www.outlookindia.com/elections/from-1987-assembly-election-to-article-370-abrogation-watershed-moments-in-kashmirs-history",
+      "date": "2024-06-01",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "hrw-kashmir",
+      "title": "Kashmir: UN Reports Serious Abuses",
+      "publisher": "Human Rights Watch",
+      "type": "Report on a UN human rights report",
+      "url": "https://www.hrw.org/news/2019/07/10/kashmir-un-reports-serious-abuses",
+      "date": "2019-07-10",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "un-pahalgam",
+      "title": "UN strongly condemns deadly terror attack in Kashmir",
+      "publisher": "United Nations in India",
+      "type": "Official statement",
+      "url": "https://india.un.org/en/node/293519",
+      "date": "2025-04-30",
+      "checked": "2026-12-23"
+    }
+  ]
+}

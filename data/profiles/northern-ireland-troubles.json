@@ -1,0 +1,255 @@
+{
+  "id": "northern-ireland-troubles",
+  "category": "legal-study",
+  "no_satire_clause": true,
+  "title": "Northern Ireland: the Troubles",
+  "subtitle": "Three decades of conflict, 3,532 recorded deaths to 2001, and an agreement that largely ended it",
+  "summary": "Placeholder page. More than 3,500 people were killed, by republican and loyalist paramilitaries and by state forces. The conflict was largely ended by negotiation. It is our first case because the deaths are counted one by one and the peace can be studied too.",
+  "disclaimer": "Explaining is not justifying. To explain is to name causes. To justify is to say the act was warranted. We do the first and never the second.",
+  "card": {
+    "takeaway": "Placeholder: 3,532 deaths counted one by one, by republicans, loyalists and the state, and an agreement reached by talking. Our first case study."
+  },
+  "scope": "A short, sourced outline that opens the file. It lists what the record already shows on each side and the questions we will ask. It draws no conclusions.",
+  "status_note": "Placeholder, opened 23 December 2026. Counts are from the CAIN tables of the Sutton Index. No full study has been done.",
+  "jurisdiction": "Northern Ireland; United Kingdom; Ireland",
+  "checked": "2026-12-23",
+  "tags": [
+    "terrorism",
+    "history",
+    "northern-ireland",
+    "peace-process"
+  ],
+  "related": [
+    {
+      "id": "terrorism-from-first-principles",
+      "title": "Terrorism from first principles"
+    },
+    {
+      "id": "algeria-1954-1962",
+      "title": "Algeria, 1954–1962 (placeholder)"
+    },
+    {
+      "id": "kashmir-conflict",
+      "title": "Kashmir (placeholder)"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "Status",
+      "value": "Placeholder",
+      "detail": "Opened 23 December 2026",
+      "target": "not-done"
+    },
+    {
+      "label": "Deaths, 1969–2001",
+      "value": "3,532",
+      "detail": "1,840 were civilians",
+      "target": "deaths"
+    },
+    {
+      "label": "10 April 1998",
+      "value": "Belfast Agreement",
+      "detail": "Approved by voters on 22 May",
+      "target": "agreement"
+    }
+  ],
+  "sections": [
+    {
+      "id": "known",
+      "title": "What the record already shows",
+      "intro": "A starting point, with harm by every side.",
+      "entries": [
+        {
+          "id": "deaths",
+          "title": "Who was killed, and by whom",
+          "kind": "Research database",
+          "paragraphs": [
+            {
+              "text": "Malcolm Sutton’s index, hosted by Ulster University, records 3,532 deaths between July 1969 and the end of 2001. It lists 1,840 of the dead as civilians.",
+              "sources": [
+                {
+                  "id": "cain-status"
+                }
+              ]
+            },
+            {
+              "text": "By organisation responsible, the index attributes the deaths as shown below.",
+              "sources": [
+                {
+                  "id": "cain-org"
+                }
+              ]
+            }
+          ],
+          "table": {
+            "caption": "Deaths by organisation responsible, 1969–2001",
+            "columns": [
+              "Responsible",
+              "Deaths"
+            ],
+            "rows": [
+              [
+                "Republican paramilitaries",
+                "2,058"
+              ],
+              [
+                "Loyalist paramilitaries",
+                "1,027"
+              ],
+              [
+                "British security forces",
+                "366"
+              ],
+              [
+                "Irish security forces",
+                "5"
+              ],
+              [
+                "Not known",
+                "76"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "bloody-sunday",
+          "title": "The state’s part: Bloody Sunday",
+          "kind": "Parliamentary statement",
+          "date": "1972-01-30",
+          "paragraphs": [
+            {
+              "text": "On 30 January 1972 British soldiers shot civilians at a march in Derry. In 2010, after the Saville Inquiry, the Prime Minister, David Cameron, told Parliament:",
+              "sources": [
+                {
+                  "id": "cain-cameron"
+                }
+              ]
+            },
+            {
+              "text": "“What happened on Bloody Sunday was both unjustified and unjustifiable. It was wrong.”",
+              "sources": [
+                {
+                  "id": "cain-cameron"
+                }
+              ],
+              "quote": true
+            }
+          ]
+        },
+        {
+          "id": "agreement",
+          "title": "How it was largely ended",
+          "kind": "Official record",
+          "date": "1998-04-10",
+          "paragraphs": [
+            {
+              "text": "The Belfast Agreement, also called the Good Friday Agreement, was signed on 10 April 1998 and approved by voters on 22 May. It set up power-sharing and recognised the right to identify as British, Irish or both.",
+              "sources": [
+                {
+                  "id": "gfa"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "title": "What we will ask",
+      "intro": "The same questions for every case.",
+      "entries": [
+        {
+          "id": "case-questions",
+          "title": "Questions for this case",
+          "kind": "Research method",
+          "paragraphs": [
+            {
+              "text": "Which peaceful routes were open in 1968, and who believed they were closed?",
+              "sources": []
+            },
+            {
+              "text": "What did internment and Bloody Sunday do to recruitment, and what is the evidence?",
+              "sources": []
+            },
+            {
+              "text": "Why did people who had killed each other sign, and could it have happened earlier?",
+              "sources": []
+            }
+          ]
+        },
+        {
+          "id": "model-link",
+          "title": "The model being tested",
+          "kind": "Research method",
+          "paragraphs": [
+            {
+              "text": "We will test this case against the six-step model on the main page, and look hardest for evidence that does not fit.",
+              "sources": [],
+              "links": [
+                {
+                  "text": "six-step model",
+                  "url": "/research/terrorism-from-first-principles/#missing-step"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What is not done",
+      "intro": "This is a placeholder.",
+      "entries": [
+        {
+          "id": "not-done",
+          "title": "Not yet done",
+          "kind": "Coverage limitation",
+          "paragraphs": [
+            {
+              "text": "We have not read the Saville report, the cases of the Birmingham Six or the Guildford Four, inquest findings or the histories. This page does not yet name the major bombings and shootings by republican and loyalist groups. It must before it is finished.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "cain-status",
+      "title": "Sutton Index of Deaths: status of the person killed",
+      "publisher": "CAIN, Ulster University",
+      "type": "Research database",
+      "url": "https://cain.ulster.ac.uk/sutton/tables/Status_Summary.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cain-org",
+      "title": "Sutton Index of Deaths: organisation responsible",
+      "publisher": "CAIN, Ulster University",
+      "type": "Research database",
+      "url": "https://cain.ulster.ac.uk/sutton/tables/Organisation_Summary.html",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "cain-cameron",
+      "title": "Statement by David Cameron on the Saville Report, 15 June 2010",
+      "publisher": "CAIN, Ulster University",
+      "type": "Parliamentary statement",
+      "url": "https://cain.ulster.ac.uk/issues/politics/docs/pmo/dc150610.htm",
+      "date": "2010-06-15",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "gfa",
+      "title": "The Belfast Agreement",
+      "publisher": "Northern Ireland Office, GOV.UK",
+      "type": "Official record",
+      "url": "https://www.gov.uk/government/publications/the-belfast-agreement",
+      "date": "1998-04-10",
+      "checked": "2026-12-23"
+    }
+  ]
+}

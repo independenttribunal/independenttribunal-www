@@ -40,6 +40,9 @@ export function validateCategory(c, targets, fail) {
     if (!link.label?.trim()) fail(where, "related link without label");
     check(link.href ?? "");
   }
+  for (const link of c.external ?? []) {
+    if (!link.label?.trim() || !/^https:\/\/[^\s"<>]+$/.test(link.href ?? "")) fail(where, "external link requires a label and an https URL");
+  }
   if (c.image) {
     const image = c.image;
     if (!imageOk(image) || !image.caption?.trim()) fail(where, "category image requires a local image path, alt text, caption and positive integer dimensions");
@@ -59,6 +62,7 @@ export function validateCategory(c, targets, fail) {
   }
   if (c.position) {
     if (!c.position.kicker?.trim() || !c.position.text?.trim()) fail(where, "position requires a kicker and text");
+    if (c.position.more !== undefined && (!Array.isArray(c.position.more) || !c.position.more.length || !c.position.more.every((t) => typeof t === "string" && t.trim()))) fail(where, "position.more must be a nonempty array of paragraphs");
   }
   if (c.parts) {
     if (!Array.isArray(c.parts) || !c.parts.length) fail(where, "parts must be a nonempty array");
@@ -74,9 +78,10 @@ export function validateCategory(c, targets, fail) {
 
 export function categoryText(c, abs) {
   return [
-    `## ${c.title} — ${c.lede}\nURL: ${abs(c.path)}\nReviewed: ${c.checked}\n${c.intro}${c.position ? `\n\nPosition: ${c.position.text}` : ""}${c.lead ? `\n\nLead: ${c.lead.title} <${abs(c.lead.href)}>\n${c.lead.text}\nInstagram: ${c.lead.instagram}\nPetition: ${c.lead.petition}` : ""}`,
+    `## ${c.title} — ${c.lede}\nURL: ${abs(c.path)}\nReviewed: ${c.checked}\n${c.intro}${c.position ? `\n\nPosition: ${[c.position.text, ...(c.position.more ?? [])].join("\n\n")}` : ""}${c.lead ? `\n\nLead: ${c.lead.title} <${abs(c.lead.href)}>\n${c.lead.text}\nInstagram: ${c.lead.instagram}\nPetition: ${c.lead.petition}` : ""}`,
     ...(c.parts ?? []).map((part) => `Part: ${part.title}\n${part.text}`),
     ...c.chapters.map((ch, i) => `${i + 1}. ${ch.title} <${abs(ch.href)}>\n${ch.summary}${(ch.links ?? []).map((l) => `\n   - ${l.label} <${PETITION_URL.test(l.href) ? l.href : abs(l.href)}>`).join("")}`),
+    ...(c.external ?? []).map((l) => `Further research: ${l.label} <${l.href}>`),
     ...(c.satire ?? []).map((image) => `${image.caption}\n${image.link ? `${image.link.text} <${image.link.url}>\n` : ""}Text of the image: ${image.transcript}`),
   ].join("\n\n");
 }
@@ -86,7 +91,7 @@ export async function publishCategory({ category: c, put, page, escapeHtml: e })
   const figure = (image) => `<figure class="category-evidence"><a href="${e(image.src)}" target="_blank" rel="noopener noreferrer" aria-label="Open image at full size (opens in a new tab)"><img src="${e(image.src)}" alt="${e(image.alt)}" width="${image.width}" height="${image.height}"></a><figcaption>${e(image.caption)}${image.link ? ` <a href="${e(image.link.url)}" target="_blank" rel="noopener noreferrer">${e(image.link.text)} ↗</a>` : ""}</figcaption>${image.transcript ? `<details class="category-transcript"><summary>Read the image text</summary><p>${e(image.transcript)}</p></details>` : ""}</figure>`;
   const imageHtml = image ? figure(image) : "";
   const lead = c.lead;
-  const positionHtml = c.position ? `<aside class="category-position" id="position"><p class="kicker">${e(c.position.kicker)}</p><p>${e(c.position.text)}</p></aside>` : "";
+  const positionHtml = c.position ? `<aside class="category-position" id="position"><p class="kicker">${e(c.position.kicker)}</p>${[c.position.text, ...(c.position.more ?? [])].map((t) => `<p>${e(t)}</p>`).join("")}</aside>` : "";
   const leadHtml = lead ? `<section class="category-letter" id="letter"><p class="kicker">${e(lead.kicker)}</p><h2><a href="${e(lead.href)}">${e(lead.title)} →</a></h2><div class="category-letter-pages">${lead.figures.map(figure).join("")}</div><p>${e(lead.text)}</p><ul class="chapter-links"><li><a href="${e(lead.instagram)}"${ext(lead.instagram)}>Instagram post</a></li><li><a href="${e(lead.petition)}"${ext(lead.petition)}>Parliament petition</a></li><li><a href="${e(lead.href)}">The letter, transcribed, with the Government reply</a></li></ul></section>` : "";
   const satireHtml = c.satire?.length ? `<section class="category-satire" id="satire"><h2>Satire</h2><div class="category-letter-pages">${c.satire.map(figure).join("")}</div></section>` : "";
   const chapterHtml = (ch) => `<li><h3><a href="${e(ch.href)}">${e(ch.title)} →</a></h3><p>${e(ch.summary)}</p>${ch.links?.length ? `<ul class="chapter-links">${ch.links.map((l) => `<li><a href="${e(l.href)}"${ext(l.href)}>${e(l.label)}</a></li>`).join("")}</ul>` : ""}</li>`;
@@ -112,7 +117,7 @@ export async function publishCategory({ category: c, put, page, escapeHtml: e })
       .category-evidence img { display:block; width:100%; height:auto; border:1px solid var(--line); }
       .category-evidence figcaption { margin-top:.65rem; color:var(--muted); font:12px/1.6 var(--it-sans); }
       .category-position { margin:0 0 1.4rem; padding:1rem 1.1rem; background:var(--it-paper-2); border-left:3px solid var(--it-accent); }
-      .category-position p:last-child { margin:.35rem 0 0; color:var(--it-ink); font-size:1.25rem; line-height:1.35; font-weight:700; letter-spacing:-.02em; }
+      .category-position p:not(.kicker) { margin:.35rem 0 0; color:var(--it-ink); font-size:1.25rem; line-height:1.35; font-weight:700; letter-spacing:-.02em; }
       .category-letter { margin:0 0 1.6rem; }
       .category-letter h2 { margin:0 0 .6rem; font-size:1.7rem; letter-spacing:-.02em; }
       .category-letter-pages { display:grid; grid-template-columns:1fr 1fr; gap:.8rem; margin:.2rem 0 1rem; }
@@ -130,6 +135,7 @@ export async function publishCategory({ category: c, put, page, escapeHtml: e })
     ${chaptersHtml}
     ${satireHtml}
     ${c.related?.length ? `<h2>Related</h2><ul>${c.related.map((l) => `<li><a href="${e(l.href)}">${e(l.label)}</a></li>`).join("")}</ul>` : ""}
+    ${c.external?.length ? `<h2>Further research</h2><ul>${c.external.map((l) => `<li><a href="${e(l.href)}" target="_blank" rel="noopener noreferrer">${e(l.label)} ↗</a></li>`).join("")}</ul>` : ""}
     <p><a href="/research/">All research</a></p>`,
   }));
 }

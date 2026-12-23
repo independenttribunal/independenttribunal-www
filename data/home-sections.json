@@ -24,6 +24,13 @@
       "tiles": ["speech-offences", "border-device-laws", "speech-law-reform", "grossly-offensive", "message-ultra", "public-order", "regulated-riots", "aggressive-begging", "anarchist-cookbook-section-58", "terrorist-connection", "terrorist-connection-add-on", "terrorism-definition", "proscription-support", "not-conducive-to-the-public-good", "reflective-essay-paradox-kcl-prevent", "jigsaw-identification", "reporting-limits", "prairieland"]
     },
     {
+      "id": "terrorism",
+      "title": "Terrorism from first principles",
+      "blurb": "The historical record, the psychology and the game theory. Explaining is not justifying.",
+      "href": "/terrorism/",
+      "tiles": ["terrorism-from-first-principles", "rima-hassan-okamoto-post", "northern-ireland-troubles", "algeria-1954-1962", "kashmir-conflict"]
+    },
+    {
       "id": "nuances",
       "title": "Legal nuances",
       "blurb": "Paradoxes, tests and edge cases.",

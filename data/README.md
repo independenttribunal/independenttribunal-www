@@ -95,3 +95,7 @@ A petition entry in `petitions.json` may carry `page` (the id of a profile in `d
 A supporting page about the petitions, rather than a petition itself, may set `path` to `/petitions/<slug>/`. It is listed on the Petitions category page, is not pinned to the homepage, and is excluded from the research library and biography lists.
 
 A profile may also set `og_image` (`src`, `alt`, `width`, `height`) for the page’s Open Graph and Twitter card. Use a 1200×630 JPG for the share card (`og:image:type` is set from the file extension); keep a WebP only if the same image is shown on the page. If `og_image` is omitted, the page falls back to `evidence_image` or an artwork marked `og: true`.
+
+## Terrorism research (`/terrorism/`)
+
+The hub is `categories/terrorism.json`; the pages are `terrorism-from-first-principles`, `rima-hassan-okamoto-post` and three placeholders in `profiles/`. Name the dead before the motives, record harm by every side, state causes without approving of the act, and follow the terrorism policy. These pages set `"no_satire_clause": true`, because the clause's joke does not belong under a list of people killed. A category may carry `position.more` (extra statement paragraphs) and `external` (outside research links).

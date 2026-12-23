@@ -19,6 +19,10 @@ export function profilePath(p) {
   return p.path ?? `/research/${p.id}/`;
 }
 
+// Legal studies carry the satire clause. Records of people killed opt out with
+// no_satire_clause: a joke has no place under a list of the dead.
+export const hasSatireClause = (p) => p.category === "legal-study" && !p.no_satire_clause;
+
 export function validateProfile(p, fail) {
   const safeId = /^[a-z0-9-]+$/;
   const date = /^\d{4}-\d{2}-\d{2}$/;
@@ -50,6 +54,7 @@ export function validateProfile(p, fail) {
   if (p.category && p.category !== "legal-study") fail("unknown profile category");
   if (p.pinned !== undefined && p.pinned !== true) fail("pinned must be true when set");
   if (p.archived !== undefined && p.archived !== true) fail("archived must be true when set");
+  if (p.no_satire_clause !== undefined && (p.no_satire_clause !== true || p.category !== "legal-study")) fail("no_satire_clause must be true when set, and only on a legal study");
   if (p.archived && p.pinned) fail("a profile cannot be both pinned and archived");
   if (p.artworks !== undefined && !Array.isArray(p.artworks)) fail("artworks must be an array");
   for (const image of [p.evidence_image, ...(p.artworks ?? [])].filter(Boolean)) {
@@ -206,7 +211,7 @@ export function profileText(p) {
       }).join("\n")}`).join("\n\n")
     ).join("\n\n")),
     `Related:\n${(p.related?.length || p.research_links?.length ? [...(p.related ?? []), ...(p.research_links ?? [])].map((r) => `- ${r.title} <https://independenttribunal.org${r.href ?? `/research/${r.id}/`}>`) : ["- People & public records <https://independenttribunal.org/people/>", "- Research library <https://independenttribunal.org/research/>"]).join("\n")}`,
-    ...(p.category === "legal-study" ? [`Satire clause. In the unlikely event that educating people about the law is itself found to break the law, everything on this page should be read as militarised satire. Get-out-of-jail-free statement: “You are so ugly because your mother was raped by a dog.” — Mars Robertson. (Mere vulgar abuse, addressed to no one. See the absurdity paradox <https://independenttribunal.org/research/absurdity-paradox/>.) This clause is tongue-in-cheek. It does not change the not-legal-advice notes on this page, and it is not aimed at any real person.`] : []),
+    ...(hasSatireClause(p) ? [`Satire clause. In the unlikely event that educating people about the law is itself found to break the law, everything on this page should be read as militarised satire. Get-out-of-jail-free statement: “You are so ugly because your mother was raped by a dog.” — Mars Robertson. (Mere vulgar abuse, addressed to no one. See the absurdity paradox <https://independenttribunal.org/research/absurdity-paradox/>.) This clause is tongue-in-cheek. It does not change the not-legal-advice notes on this page, and it is not aimed at any real person.`] : []),
   ].join("\n\n");
 }
 
@@ -486,14 +491,14 @@ export async function publishProfiles({ profiles, petitions = [], put, page, esc
       <div class="profile-status">${p.highlights.map((h) => `<a href="#${h.target}"><small>${e(h.label)}</small><strong>${e(h.value)}</strong><small>${e(h.detail)}</small></a>`).join("")}</div>
       <p class="attributed">${e(p.status_note)}</p>
       ${featured ? `<p><a href="${e(featured.url)}" target="_blank" rel="noopener noreferrer">${/legislation\.gov\.uk/.test(featured.url) ? "Read the legislation on" : /caselaw\.nationalarchives|bailii\.org|supremecourt\.uk/.test(featured.url) ? "Read the judgment on" : "Read the key source from"} ${e(featured.publisher)} ↗</a> <span class="meta">(opens in a new tab)</span></p>` : ""}
-      <nav class="profile-nav" aria-label="On this page">${navItems.join("")}<a href="#sources">Source register</a><a href="#related">Related</a>${endSections.map((s) => `<a href="#${s.id}">${e(s.title)}</a>`).join("")}${p.category === "legal-study" ? '<a href="#satire-clause">Satire clause</a>' : ""}</nav>
+      <nav class="profile-nav" aria-label="On this page">${navItems.join("")}<a href="#sources">Source register</a><a href="#related">Related</a>${endSections.map((s) => `<a href="#${s.id}">${e(s.title)}</a>`).join("")}${hasSatireClause(p) ? '<a href="#satire-clause">Satire clause</a>' : ""}</nav>
       ${mainSections.map(sectionBlock).join("")}
       ${p.sections.some((s) => s.collapsed) ? `<script>(function(){function openTargeted(){var id=decodeURIComponent((location.hash||"").replace(/^#/,""));if(!id)return;var el=document.getElementById(id);if(!el)return;var d=el.tagName==="DETAILS"?el:(el.querySelector("details")||el.closest("details"));if(d)d.open=true;}openTargeted();addEventListener("hashchange",openTargeted);})();</script>` : ""}
       <section class="profile-section" id="sources"><h2>Source register</h2><p>Sources are numbered in order of first citation; repeated citations keep their number. Source links open in a new tab. A source’s type matters: a campaign statement or personal account is not a judgment. The review date records this page’s source check, not a guarantee of completeness.</p><ol class="profile-sources">${orderedSources.map((s) => `<li id="source-${s.id}"><a href="${e(s.url)}" target="_blank" rel="noopener noreferrer">${e(s.title)}</a><small>${e(s.publisher)} · ${e(s.type)}${s.date ? ` · ${e(s.date)}` : ""}<br>Checked ${e(s.checked)}</small></li>`).join("")}</ol></section>
       <section class="profile-related" id="related"><h2>Related</h2><ul>${p.related?.length || p.research_links?.length ? [...(p.related ?? []), ...(p.research_links ?? [])].map((r) => `<li><a href="${hrefFor(r)}">${e(r.title)}</a></li>`).join("") : '<li><a href="/people/">People &amp; public records</a></li><li><a href="/research/">Research library</a></li>'}</ul></section>
       ${endSections.map(sectionBlock).join("")}
       <p><a href="${site.source_repo}/blob/main/data/profiles/${p.id}.json">View the maintained source</a> · <a href="${site.contact.issues}">Submit a source or correction</a>. Do not post private case material publicly.</p>
-      ${p.category === "legal-study" ? `<aside class="profile-satire" id="satire-clause" role="note"><p class="profile-satire-label">Satire clause</p><p>In the unlikely event that educating people about the law is itself found to break the law, everything on this page should be read as militarised satire. Get-out-of-jail-free statement: “You are so ugly because your mother was raped by a dog.” — Mars Robertson. (Mere vulgar abuse, addressed to no one. See the <a href="/research/absurdity-paradox/">absurdity paradox</a>.)</p><p>This clause is tongue-in-cheek. It does not change the not-legal-advice notes on this page, and it is not aimed at any real person.</p></aside>` : ""}`,
+      ${hasSatireClause(p) ? `<aside class="profile-satire" id="satire-clause" role="note"><p class="profile-satire-label">Satire clause</p><p>In the unlikely event that educating people about the law is itself found to break the law, everything on this page should be read as militarised satire. Get-out-of-jail-free statement: “You are so ugly because your mother was raped by a dog.” — Mars Robertson. (Mere vulgar abuse, addressed to no one. See the <a href="/research/absurdity-paradox/">absurdity paradox</a>.)</p><p>This clause is tongue-in-cheek. It does not change the not-legal-advice notes on this page, and it is not aimed at any real person.</p></aside>` : ""}`,
     }));
   }
   // GitHub Pages cannot send HTTP redirects, so an old address gets a small static page that forwards the reader and names the canonical URL.
