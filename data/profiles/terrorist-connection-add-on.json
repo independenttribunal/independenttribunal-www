@@ -776,7 +776,7 @@
           "date": "2026-09-03",
           "paragraphs": [
             {
-              "text": "On 3 September 2026, solicitors for the four said an appeal had been filed against the sentences and the terrorist-connection finding. Reported grounds include that the judge applied the wrong test for serious damage to property, and arguments under Articles 6 and 7 of the Convention. The Court of Appeal heard the case on 10 and 11 December 2026, with Liberty and Amnesty International UK intervening. Novara reports the grounds as: the damage was not “serious” in the statutory sense; the process breached the right to a fair trial; the sentences were manifestly excessive; and the judge relied on an expert instructed by the insurers. No terrorist connection was attached to the separate grievous bodily harm conviction. We had found no decision by 22 December 2026.",
+              "text": "On 3 September 2026, solicitors for the four said an appeal had been filed against the sentences and the terrorist-connection finding. Reported grounds include that the judge applied the wrong test for serious damage to property, and arguments under Articles 6 and 7 of the Convention. The Court of Appeal heard the case on 10 and 11 December 2026, before Lady Justice May, Mr Justice Calver and Sir Robin Spencer, with Liberty and Amnesty International UK intervening. Novara reports the grounds as: the damage was not “serious” in the statutory sense; the process breached the right to a fair trial; the sentences were manifestly excessive; and the judge relied on an expert instructed by the insurers. No terrorist connection was attached to the separate grievous bodily harm conviction. Real Media’s report of both days writes “section 69 of the Terrorism Act 2020”; the section is section 69 of the Sentencing Act 2020. Its expectation of a ruling early in 2027 is the outlet’s account, not an order. We had found no decision by 22 December 2026.",
               "sources": [
                 {
                   "id": "novara-appeal",
@@ -793,6 +793,14 @@
                 {
                   "id": "gc-hearing",
                   "locator": "chambers announcement of the hearing"
+                },
+                {
+                  "id": "bbc-filton-appeal",
+                  "locator": "panel and the challenge as reported"
+                },
+                {
+                  "id": "realmedia-filton-appeal",
+                  "locator": "court reporting of the five grounds"
                 }
               ]
             }
@@ -1146,6 +1154,24 @@
       "type": "Chambers announcement",
       "url": "https://gardencourtchambers.co.uk/garden-court-counsel-appear-in-court-of-appeal-to-challenge-palestine-action-terrorism-connection-sentence/",
       "checked": "2026-12-22"
+    },
+    {
+      "id": "bbc-filton-appeal",
+      "title": "Jailed Palestine Action activists dispute ‘terror’ findings over Bristol Elbit raid",
+      "publisher": "BBC News",
+      "type": "News report",
+      "url": "https://www.bbc.co.uk/news/articles/cj20qyxv4eqvo",
+      "checked": "2026-12-22",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "realmedia-filton-appeal",
+      "title": "Filton sentencing appeal — full report",
+      "publisher": "Real Media",
+      "type": "Court reporting",
+      "url": "https://realmedia.press/filton-sentencing-challenge/",
+      "checked": "2026-12-22",
+      "date": "2026-12-21"
     },
     {
       "id": "britbrief-barclays",

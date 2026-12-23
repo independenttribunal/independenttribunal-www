@@ -2,7 +2,7 @@
   "id": "filton6",
   "title": "Filton6",
   "jurisdiction": "Filton · England and Wales",
-  "summary": "Four defendants from the Filton case were sentenced on 12 June 2026 after a judge found a terrorist connection; their appeal was heard on 10–11 December 2026 and a decision is awaited. The original dossier also covers the initial six defendants and the wider Filton proceedings.",
+  "summary": "Four defendants from the Filton case were sentenced on 12 June 2026 after a judge found a terrorist connection. The Court of Appeal heard their sentence appeal on 10 and 11 December 2026. No judgment had been published by 22 December. The original dossier also covers the initial six defendants and the wider Filton proceedings.",
   "tags": [
     "uk",
     "protest",
@@ -14,6 +14,63 @@
   "verification": "historical-import-needs-current-review",
   "review_note": "“Filton6” is the entry point for this research. The original dossier also covers the broader Filton 24/25 proceedings; counts, verdicts and sentences must be tied to the particular defendants and trial.",
   "updates": [
+    {
+      "id": "2026-12-11-hearing",
+      "date": "2026-12-11",
+      "date_label": "10–11 December 2026",
+      "checked": "2026-12-22",
+      "title": "Sentence appeal heard; no judgment published",
+      "summary": "The Court of Appeal heard the Filton four’s appeal against sentence, and against the terrorist-connection finding, on 10 and 11 December 2026. BBC News names the panel. No judgment had been published by 22 December. Real Media’s account of the five grounds is court reporting, not the ruling.",
+      "paragraphs": [
+        "BBC News reported on 10 December 2026 that Charlotte Head, Samuel Corner, Leona Kamio and Fatema Rajwani were challenging Mr Justice Johnson’s finding as fundamentally unfair, and the sentences as manifestly excessive. The Crown Prosecution Service opposes the appeal. The hearing was before Lady Justice May, Mr Justice Calver and Sir Robin Spencer, and was due to finish on 11 December. The BBC reports the damage at about £1.2 million. The convictions are not what this hearing was about.",
+        "Before the hearing, Amnesty International UK said the appeal is against the sentences, not the convictions, that it was listed for 10 and 11 December 2026, and that the court could rule at the end of the hearing or reserve its decision. Amnesty’s sentence figures match the sentencing remarks already on this page: Head and Kamio, six years less 45 days; Rajwani, five years and eight months less 45 days; Corner, five years for criminal damage and three years and eight months for grievous bodily harm, eight years and eight months in all.",
+        "Novara Media, reporting on 11 December, said Liberty and Amnesty International UK had intervened. It reports the grounds as: the damage was not serious in the statutory sense; the process breached the right to a fair trial; the sentences were manifestly excessive; and the judge relied on an expert instructed by the insurers. No terrorist connection was attached to the separate grievous bodily harm conviction. Garden Court Chambers, whose barristers act for appellants, announced the hearing. Novara does not report a result.",
+        "Real Media published a full report on 21 December 2026 after sitting through both days. It lists five grounds: admission of an insurer’s damage report by Richard Kempster; the section 69 finding; whether that finding was foreseeable enough to satisfy Article 7; whether the sentences were manifestly excessive; and recusal. Real Media writes “section 69 of the Terrorism Act 2020”. The section is section 69 of the Sentencing Act 2020. Real Media says the court was waiting for a transcript and that a ruling is expected early in 2027. That timetable is the outlet’s account. We have not seen an order.",
+        "As of 22 December 2026 we have found no judgment on the judiciary.uk pages we checked for this appeal. A filing, a hearing, and a judgment are three different things."
+      ],
+      "sources": [
+        {
+          "title": "Jailed Palestine Action activists dispute ‘terror’ findings over Bristol Elbit raid",
+          "publisher": "BBC News",
+          "type": "news-report",
+          "date": "2026-12-10",
+          "checked": "2026-12-22",
+          "url": "https://www.bbc.co.uk/news/articles/cj20qyxv4eqvo"
+        },
+        {
+          "title": "Who are the Filton Four and why is their case important?",
+          "publisher": "Amnesty International UK",
+          "type": "news-report",
+          "date": "2026-12-10",
+          "checked": "2026-12-22",
+          "url": "https://www.amnesty.org.uk/latest/who-are-the-filton-four-and-why-is-their-case-important/"
+        },
+        {
+          "title": "Palestine activists appeal ‘terrorist’ sentencing",
+          "publisher": "Novara Media",
+          "type": "news-report",
+          "date": "2026-12-11",
+          "checked": "2026-12-22",
+          "url": "https://novaramedia.com/2026/12/11/palestine-activists-appeal-terrorist-sentencing/"
+        },
+        {
+          "title": "Garden Court counsel appear in Court of Appeal in challenge to Palestine Action terrorism connection sentence",
+          "publisher": "Garden Court Chambers; its barristers act for appellants",
+          "type": "chambers-announcement",
+          "date": "2026-12-10",
+          "checked": "2026-12-22",
+          "url": "https://gardencourtchambers.co.uk/garden-court-counsel-appear-in-court-of-appeal-to-challenge-palestine-action-terrorism-connection-sentence/"
+        },
+        {
+          "title": "Filton sentencing appeal — full report",
+          "publisher": "Real Media",
+          "type": "court-reporting",
+          "date": "2026-12-21",
+          "checked": "2026-12-22",
+          "url": "https://realmedia.press/filton-sentencing-challenge/"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-recursive-reporting",
       "date": "2026-12-13",

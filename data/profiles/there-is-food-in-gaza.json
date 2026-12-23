@@ -1,0 +1,258 @@
+{
+  "id": "there-is-food-in-gaza",
+  "category": "legal-study",
+  "title": "“There is food in Gaza”",
+  "subtitle": "An Israeli government video, a Google advertising contract, and a Trust and Safety email. Not a judgment.",
+  "summary": "On 24 August 2025, two days after the Integrated Food Security Phase Classification said famine was under way in the Gaza governorate, Israel’s Foreign Ministry posted a YouTube video that ends “There is food in Gaza. Any other claim is a lie.” Google sold the placement inside a larger advertising contract and, after complaints, told staff the ads did not violate its policies. No court has ruled on the ads, on Google, or on the comparison with Nuremberg or the Zyklon B suppliers.",
+  "scope": "The August 2025 Foreign Ministry video, the June–December 2025 Lapam advertising contracts as described by reporters who read the disclosure, Google’s published ad policies, and the 4 September 2025 Trust and Safety email as reported by the Washington Post. The Nuremberg and Zyklon B entries are the legal record behind a later poster, not a finding that those cases decide this one. Project Nimbus is named only so it is not mixed up with the ad buy.",
+  "status_note": "Checked 22 December 2026. The Washington Post has not published the Google email. This review did not download the Hebrew procurement protocol; the contract figures are Drop Site News’s reading of a public disclosure. The YouTube line is taken from reporters who describe the video, not from a transcript made here. This is a source record, not legal advice, and not a finding that any crime was committed.",
+  "jurisdiction": "Public record · Israel, Google, and the famine assessment",
+  "checked": "2026-12-22",
+  "tags": ["gaza", "google", "famine", "advertising", "sources"],
+  "related": [
+    { "id": "press-and-genocide", "title": "Press and genocide: what a charge, plea or judgment is" }
+  ],
+  "highlights": [
+    { "label": "The line", "value": "“Any other claim is a lie.”", "detail": "Foreign Ministry video, 24 August 2025, two days after the IPC famine finding", "target": "the-line" },
+    { "label": "The buy", "value": "About NIS 150 million", "detail": "YouTube and Display & Video 360, 17 June to 31 December 2025. Not a famine-only line item", "target": "the-contract" },
+    { "label": "Google’s email", "value": "Ads stay up", "detail": "4 September 2025, as reported: the escalated ads do not violate the policies, and later videos of this kind are “not in scope”", "target": "the-email" },
+    { "label": "What is missing", "value": "No judgment", "detail": "No charge, plea or ruling against Google. The Nuremberg and Zyklon B cases are a different record", "target": "not-a-finding" }
+  ],
+  "sections": [
+    {
+      "id": "the-claim",
+      "title": "The line, and the finding it answered",
+      "intro": "Two public statements landed two days apart. One is a famine classification. The other is a government video that calls every other claim a lie.",
+      "entries": [
+        {
+          "id": "the-line",
+          "title": "“There is food in Gaza. Any other claim is a lie.”",
+          "kind": "Reported video and famine assessment",
+          "date": "2025-08-24",
+          "paragraphs": [
+            {
+              "text": "On 22 August 2025 the Integrated Food Security Phase Classification published an assessment that famine was under way in large parts of the Gaza Strip. DW, citing that assessment, reported the classification the same day the advertising campaign answered it.",
+              "evidence": "supported",
+              "sources": [{ "id": "dw" }, { "id": "ipc" }]
+            },
+            {
+              "text": "Drop Site News describes a Foreign Ministry video, published on YouTube in late August 2025 and viewed more than 6 million times, that ends: “There is food in Gaza. Any other claim is a lie.” The Washington Post dates that video to 24 August, with a July–August label, and says the English cut had passed 7 million views and was last shown as an advertisement on 29 August. The Post also records the line “Cynical politicians and biased media are lying.”",
+              "evidence": "reported_documentary",
+              "sources": [{ "id": "dropsite" }, { "id": "youtube" }, { "id": "wapo" }]
+            },
+            {
+              "text": "DW’s fact check, with BR24, ORF, VRT and the EBU, says the Israeli Government Advertising Agency launched the campaign on 22 August, the day of the IPC publication. The videos use on-screen text and an AI-generated voiceover and end on the same sentence. DW counted more than 18 million views across English, Italian, German and Polish, bought against viewers in Germany, Austria, Italy, Poland, the United Kingdom and the United States. Google’s Ad Transparency Center is DW’s source for that targeting.",
+              "evidence": "supported",
+              "sources": [{ "id": "dw" }]
+            },
+            {
+              "text": "The same day the blockade was announced, 2 March 2025, IDF spokesperson Avichai Edrei told a Knesset subcommittee, in Drop Site’s account of the hearing: “We could also decide to launch a digital campaign in this context, to explain that there is no hunger and present the data.” The question had come from MK Moshe Tur-Paz.",
+              "evidence": "reported_documentary",
+              "sources": [{ "id": "dropsite" }]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-footage",
+      "title": "What the pictures show",
+      "intro": "Food in a frame is not the same fact as food a person can buy. The reporters who checked the clips say the prices were the point.",
+      "entries": [
+        {
+          "id": "prices",
+          "title": "Open stalls, prices most people could not pay",
+          "kind": "News investigations",
+          "paragraphs": [
+            {
+              "text": "The Washington Post says several clips are Getty footage by a Palestinian photojournalist of some of the first food let into Gaza after months of Israeli restrictions, offered at prices unaffordable to most Palestinians. The Post says the video was presented without that context.",
+              "evidence": "reported_documentary",
+              "sources": [{ "id": "wapo" }, { "id": "bhrrc" }]
+            },
+            {
+              "text": "DW traced restaurant clips to the businesses’ own accounts, mostly from June and July 2025, and spoke to them. Estkana Cafe in Rimal told DW it closed often for lack of staples. A Nutella waffle was about €25. Riham Abu Aita of the Palestinian fact-checking group Kashif told DW that a kilo of sugar had cost about 250 shekels and a piece of bread with one falafel about 30. The journalist Majdi Fathi, who filmed a vegetable stall, told DW the produce was real and that most people in Gaza could not afford it. DW’s conclusion is that the videos are misleading: food may be on sale in some places and scarce or unaffordable in others.",
+              "evidence": "supported",
+              "sources": [{ "id": "dw" }]
+            },
+            {
+              "text": "A later round is separate. On 3 December 2026 France 24 examined Israeli videos from early November 2026 that again show stocked markets and restaurants. NGOs told France 24 that a full supermarket is the exception, and that goods for sale are not proof of consistent, affordable access. France 24 also notes that the IPC’s July 2026 report recorded an improvement after the 10 October 2025 ceasefire, and that the supply can still be cut.",
+              "evidence": "supported",
+              "sources": [{ "id": "france24" }]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-money",
+      "title": "The contract",
+      "intro": "Google sold advertising space. The sum reporters describe is a six-month government buy, not a purchase order that says “deny the famine.”",
+      "entries": [
+        {
+          "id": "the-contract",
+          "title": "About NIS 150 million, for Rising Lion and for ongoing work",
+          "kind": "Contract as reported",
+          "date": "2025-06-17",
+          "paragraphs": [
+            {
+              "text": "Drop Site News, by Jack Poulson and Lee Fang on 3 September 2025, reports a public disclosure by Lapam, the Israeli Government Advertising Agency, which reports to the Prime Minister’s Office. The disclosure is procurement 4000604070. Drop Site reads it as about NIS 150 million, roughly $45 million, with YouTube and Google’s Display & Video 360, from 17 June to 31 December 2025. The contract calls the work hasbara. The same disclosure, on Drop Site’s reading, has about NIS 10 million (about $3 million) for X and about NIS 7 million (about $2.1 million) for Outbrain/Teads.",
+              "evidence": "reported_documentary",
+              "sources": [{ "id": "dropsite" }, { "id": "procurement" }]
+            },
+            {
+              "text": "The contract text, as Drop Site quotes it, says the request is for campaigns following Operation Rising Lion as well as ongoing activities. The $45 million figure is the whole Google allocation in that disclosure. It is not a line item whose only purpose is the famine video. The famine video was placed during the contract. DW’s figure for platform spending since mid-June 2025, across YouTube and X, is at least €42 million.",
+              "evidence": "reported_documentary",
+              "sources": [{ "id": "dropsite" }, { "id": "dw" }]
+            },
+            {
+              "text": "Other creatives from the same advertiser, again as Drop Site describes Google’s ad library, accuse the United Nations of “deliberate sabotage” of aid, promote the Gaza Humanitarian Foundation, and attack the Hind Rajab Foundation. DW found a paid Google result on the query “IPC famine” that led to an Israeli government page accusing the IPC of using partial or misrepresented data. DW says the IPC rejected that account, and that Google did not answer DW.",
+              "evidence": "supported",
+              "sources": [{ "id": "dropsite" }, { "id": "dw" }]
+            },
+            {
+              "text": "This advertising contract is not Project Nimbus. Drop Site discusses Nimbus, the Google and Amazon cloud contract with the Israeli government, in the same article because of a separate UN report and a reported comment by Sergey Brin. The two deals are different documents.",
+              "evidence": "reported_documentary",
+              "sources": [{ "id": "dropsite" }]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "google",
+      "title": "What Google decided",
+      "intro": "The company did not write the slogan. It took the money, received complaints, and ruled that the ads could stay.",
+      "entries": [
+        {
+          "id": "the-email",
+          "title": "“The escalated ads do not violate our policies.”",
+          "kind": "Internal email as reported",
+          "date": "2025-09-04",
+          "paragraphs": [
+            {
+              "text": "On 15 October 2025 the Washington Post reported a 4 September 2025 email from Google’s Trust and Safety team. The paper says the company had received many complaints, including from government authorities. The sentence the Post quotes is: “The escalated ads do not violate our policies.” Staff were told the videos do not break the rules on dangerous or derogatory content, shocking content, sensitive events, or unreliable claims, and that future Israeli video ads about food, famine or humanitarian aid in Gaza are “not in scope” of those policies.",
+              "evidence": "reported_documentary",
+              "sources": [{ "id": "wapo" }, { "id": "bhrrc" }]
+            },
+            {
+              "text": "Michael Aciman, a Google spokesman, told the Post that the company has clear policies, that teams examine how those policies apply to current events, and that ads which violate them are blocked or removed. The Post says the Israeli government did not comment. The email itself has not been published. The Business and Human Rights Centre’s summary carries the same quotations and the company’s comment.",
+              "evidence": "reported_documentary",
+              "sources": [{ "id": "wapo" }, { "id": "bhrrc" }]
+            }
+          ]
+        },
+        {
+          "id": "the-policies",
+          "title": "The published rules next to that email",
+          "kind": "Google’s own policy pages",
+          "paragraphs": [
+            {
+              "text": "The misrepresentation policy, which Display & Video 360 users must follow, says ads or destinations that deceive users by excluding relevant information or providing misleading information about products, services and businesses can compromise trust. The unreliable-claims page bars inaccurate claims and claims that present an improbable result as the likely outcome. Its health examples include denial of the existence of medical conditions such as AIDS or Covid-19. Its political example is a claim that could significantly undermine participation or trust in an election. The pages do not mention famine.",
+              "evidence": "checked",
+              "sources": [{ "id": "ads-misrep" }, { "id": "ads-unreliable" }]
+            },
+            {
+              "text": "A sensitive event, in Google’s February 2024 policy update, includes a public health emergency, conflict, or mass violence. The update’s prohibited examples include products or services that exploit, dismiss or condone the event, and “claims that victims of a sensitive event are not deserving of remedy or support.” The current inappropriate-content page uses the same definition of a sensitive event.",
+              "evidence": "checked",
+              "sources": [{ "id": "ads-sensitive" }, { "id": "ads-inappropriate" }]
+            },
+            {
+              "text": "The record is the gap between those pages and the email. The published examples speak about dismissing a sensitive event and about telling victims they do not deserve help. The email, as the Post reports it, told staff that this advertiser’s famine videos, and later ones like them, are not in scope. That is a decision by Google’s reviewers. It is not a finding that the sentence on the screen was true.",
+              "evidence": "supported",
+              "sources": [{ "id": "wapo" }, { "id": "ads-sensitive" }]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "older-cases",
+      "title": "Two older defences, kept separate",
+      "intro": "A later poster puts “we were just serving ads” in a line with Nuremberg and the Zyklon B suppliers. Those cases have judgments. This one does not. The judgments also do not say what the poster’s shortest version says.",
+      "entries": [
+        {
+          "id": "nuremberg",
+          "title": "Superior orders: not a defence, and still able to mitigate",
+          "kind": "Charter and judgment",
+          "paragraphs": [
+            {
+              "text": "Article 8 of the London Charter of the International Military Tribunal says that acting on the order of a government or a superior shall not free a defendant from responsibility, but may be considered in mitigation of punishment if the Tribunal determines that justice so requires.",
+              "evidence": "checked",
+              "sources": [{ "id": "nuremberg-charter" }]
+            },
+            {
+              "text": "The Tribunal held that the article accords with the law of all nations, and that “the true test… is not the existence of the order, but whether moral choice was in fact possible.” An order did not decide guilt. It could still be used to argue for a lower sentence.",
+              "evidence": "checked",
+              "sources": [{ "id": "nuremberg-judgment" }]
+            }
+          ]
+        },
+        {
+          "id": "zyklon",
+          "title": "Supplying Zyklon B: two convictions, one acquittal, and an acquittal at I.G. Farben",
+          "kind": "Law report",
+          "paragraphs": [
+            {
+              "text": "A British military court in Hamburg tried Bruno Tesch, Karl Weinbacher and Joachim Drosihn of Tesch & Stabenow from 1 to 8 March 1946. The charge, in the United Nations War Crimes Commission law report, was that between 1 January 1941 and 31 March 1945 they supplied poison gas used for the extermination of Allied nationals in concentration camps, well knowing that the gas was to be so used. Tesch and Weinbacher were convicted and hanged at Hameln on 16 May 1946. Drosihn was acquitted because he was not in a position to influence the sales.",
+              "evidence": "supported",
+              "sources": [{ "id": "zyklon-report" }, { "id": "wollheim" }]
+            },
+            {
+              "text": "At the I.G. Farben trial, Heinrich Hörlein, Carl Wurster and Wilhelm Rudolf Mann were charged over Degesch supplies of Zyklon B and acquitted of that charge. The Wollheim Memorial records the judges’ reason: the evidence did not prove that they had a decisive influence on Degesch or legally relevant knowledge of the use. “We only supplied it” failed for the owner and his deputy. It did not fail for everyone in the chain.",
+              "evidence": "supported",
+              "sources": [{ "id": "wollheim" }]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "What this page does not decide",
+      "intro": "Independent Tribunal analysis. The sources above are the record. This section says what we will not add to it.",
+      "entries": [
+        {
+          "id": "not-a-finding",
+          "title": "No charge, no plea, no judgment",
+          "kind": "Our analysis",
+          "paragraphs": [
+            {
+              "text": "Google has not been charged. Michael Aciman is the only Google speaker on the public record of this decision. The Trust and Safety author of the email is unnamed. The company’s stated position is that the ads met its policies, not that it was ordered to run them and not that it had no choice.",
+              "evidence": "supported",
+              "sources": [{ "id": "wapo" }]
+            },
+            {
+              "text": "The closest of the two older cases is the commercial-supply case, and only as a question: a firm sold a thing, knew the public controversy about how it would be used, and continued. That question is not an answer. Tesch was convicted of knowing supply of poison gas for killing. Google sold advertising placements. No court has tried that comparison, and this page does not.",
+              "evidence": "supported",
+              "sources": [{ "id": "zyklon-report" }, { "id": "wapo" }]
+            },
+            {
+              "text": "This page is not an entry on the press-and-genocide register. That register requires a charge, a plea or a judgment. Hatred, a false report, or a moral accusation is not an entry. The IPC’s word for the famine is the IPC’s. A court has not adopted it here.",
+              "evidence": "supported",
+              "sources": [{ "id": "ipc" }],
+              "links": [{ "text": "press-and-genocide register", "url": "/research/press-and-genocide/" }]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    { "id": "dw", "title": "Fact check: Israel spends vast sums on propaganda ads", "publisher": "DW, with Eurovision News Spotlight (BR24, ORF, VRT, EBU)", "type": "Fact check", "url": "https://www.dw.com/en/israel-propaganda-downplays-gaza-food-scarcity-fact-check/a-73875380", "date": "2025-09-08", "checked": "2026-12-22" },
+    { "id": "ipc", "title": "Gaza Strip: famine review, IPC country in focus", "publisher": "Integrated Food Security Phase Classification", "type": "Famine assessment", "url": "https://www.ipcinfo.org/ipcinfo-website/countries-in-focus-archive/issue-134/en/", "date": "2025-08-22", "checked": "2026-12-22" },
+    { "id": "dropsite", "title": "Google’s $45 million contract with Netanyahu’s office to spread Israeli propaganda", "publisher": "Drop Site News · Jack Poulson and Lee Fang", "type": "Investigation", "url": "https://www.dropsitenews.com/p/google-youtube-netanyahu-israel-propaganda-gaza-famine", "date": "2025-09-03", "checked": "2026-12-22" },
+    { "id": "youtube", "title": "Foreign Ministry video identified by Drop Site as the “There is food in Gaza” advertisement", "publisher": "YouTube", "type": "Video", "url": "https://www.youtube.com/watch?v=yKB0SKNOfbA", "date": "2025-08-24", "checked": "2026-12-22" },
+    { "id": "wapo", "title": "Google email shows it ruled Israel’s ads claiming ‘There is food in Gaza’ aren’t misleading", "publisher": "The Washington Post", "type": "News report of an internal email", "url": "https://www.washingtonpost.com/technology/2025/10/15/israel-ads-youtube-famine-gaza/", "date": "2025-10-15", "checked": "2026-12-22" },
+    { "id": "bhrrc", "title": "Google declines to remove Israeli ads that deny the famine in Gaza, including the company’s comments", "publisher": "Business and Human Rights Centre, summarising the Washington Post", "type": "Secondary summary", "url": "https://www.business-humanrights.org/en/latest-news/israelopt-google-refuses-to-remove-israeli-ads-that-deny-the-famine-in-gaza-includes-companys-comments/", "date": "2025-10-15", "checked": "2026-12-22" },
+    { "id": "procurement", "title": "Lapam procurement 4000604070", "publisher": "Israeli Government Advertising Agency, as linked by Drop Site News", "type": "Procurement notice", "url": "https://mr.gov.il/ilgstorefront/en/p/4000604070", "date": "2025-06-17", "checked": "2026-12-22" },
+    { "id": "france24", "title": "Do these videos shared by Israel really prove that there is lots of food in Gaza?", "publisher": "France 24", "type": "Fact check", "url": "https://www.france24.com/en/middle-east/20261203-videos-israel-food-gaza-aid", "date": "2026-12-03", "checked": "2026-12-22" },
+    { "id": "ads-misrep", "title": "Misrepresentation", "publisher": "Google Ads policy", "type": "Published policy", "url": "https://support.google.com/adspolicy/answer/6020955", "checked": "2026-12-22" },
+    { "id": "ads-unreliable", "title": "Misrepresentation: unreliable claims", "publisher": "Google Ads policy", "type": "Published policy", "url": "https://support.google.com/adspolicy/answer/15936857", "checked": "2026-12-22" },
+    { "id": "ads-sensitive", "title": "Update to the inappropriate content policy: sensitive events (February 2024)", "publisher": "Google Ads policy", "type": "Published policy", "url": "https://support.google.com/adspolicy/answer/14153911", "checked": "2026-12-22" },
+    { "id": "ads-inappropriate", "title": "Inappropriate content", "publisher": "Google Ads policy", "type": "Published policy", "url": "https://support.google.com/adspolicy/answer/6015406", "checked": "2026-12-22" },
+    { "id": "nuremberg-charter", "title": "Charter of the International Military Tribunal, Article 8", "publisher": "Avalon Project, Yale Law School", "type": "Charter", "url": "https://avalon.law.yale.edu/imt/imtconst.asp", "date": "1945-08-08", "checked": "2026-12-22" },
+    { "id": "nuremberg-judgment", "title": "Nuremberg judgment: the law of the Charter", "publisher": "Avalon Project, Yale Law School", "type": "Judgment", "url": "https://avalon.law.yale.edu/imt/judlawch.asp", "date": "1946-10-01", "checked": "2026-12-22" },
+    { "id": "zyklon-report", "title": "Trial of Bruno Tesch and two others (the Zyklon B case)", "publisher": "United Nations War Crimes Commission, Law Reports of Trials of War Criminals, Volume I, Case No. 9", "type": "Law report", "url": "https://www.legal-tools.org/doc/10c581/", "date": "1946-03-08", "checked": "2026-12-22" },
+    { "id": "wollheim", "title": "Postwar trials for supplying Zyklon B to the SS (1946–1955)", "publisher": "Wollheim Memorial", "type": "Secondary account of the trials", "url": "https://www.wollheim-memorial.de/en/prozesse_wegen_der_lieferung_von_zyklon_b_an_die_ss_19461955", "checked": "2026-12-22" }
+  ]
+}
