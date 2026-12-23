@@ -2,10 +2,10 @@
   "id": "darvo",
   "category": "legal-study",
   "title": "DARVO: Deny, Attack, Reverse Victim and Offender",
-  "subtitle": "Placeholder. A term from psychology for a pattern of response to accusations of wrongdoing: deny, attack, and reverse victim and offender.",
+  "subtitle": "A term from psychology for a pattern of response to accusations of wrongdoing: deny, attack, and reverse victim and offender.",
   "disclaimer": "This page draws only on publicly available sources and media reporting.",
-  "summary": "Placeholder. DARVO stands for “Deny, Attack, and Reverse Victim and Offender”. The psychologist Jennifer Freyd introduced the term in 1997 for a reaction she had observed when someone accused of wrongdoing is confronted: the accused person denies the behaviour, attacks the person raising it, and reverses the roles, so that the accused appears to be the victim and the accuser the offender. This is a working entry. A full Independent Tribunal research page on DARVO is in progress.",
-  "checked": "2026-12-12",
+  "summary": "DARVO stands for “Deny, Attack, and Reverse Victim and Offender”. The psychologist Jennifer Freyd introduced the term in 1997 for a reaction she had observed when someone accused of wrongdoing is confronted: the accused person denies the behaviour, attacks the person raising it, and reverses the roles, so that the accused appears to be the victim and the accuser the offender. This page gives the short definition. Ten worked examples, with sources, are on War Crimes Safari.",
+  "checked": "2026-12-23",
   "jurisdiction": "Not jurisdiction-specific · psychology",
   "tags": [
     "darvo",
@@ -14,8 +14,8 @@
     "rhetoric",
     "research"
   ],
-  "scope": "A placeholder entry that defines DARVO from the work of the psychologist who coined the term. It applies the term to no person, organisation or dispute, and it makes no finding that anyone has used DARVO. A labelled satirical section appears at the end.",
-  "status_note": "Placeholder, opened 12 December 2026. A full Independent Tribunal research page on DARVO is in progress. Freyd’s 1997 article has been read. Later empirical studies of DARVO have not yet been reviewed for this page.",
+  "scope": "A short definition of DARVO from the work of the psychologist who coined the term. It makes no finding that anyone has used DARVO. Worked examples are on a separate site, War Crimes Safari.",
+  "status_note": "Short definition, opened 12 December 2026 and shortened on 23 December 2026, when the examples moved to War Crimes Safari. Freyd’s 1997 article has been read. Later empirical studies of DARVO have not been reviewed for this page.",
   "related": [
     {
       "id": "bbc-is-complicit",
@@ -36,10 +36,10 @@
       "target": "definition"
     },
     {
-      "label": "Status",
-      "value": "Placeholder",
-      "detail": "Full Independent Tribunal research page in progress",
-      "target": "placeholder-note"
+      "label": "Examples",
+      "value": "Ten, all sides",
+      "detail": "On War Crimes Safari, with sources",
+      "target": "examples-link"
     }
   ],
   "sections": [
@@ -74,22 +74,6 @@
           ]
         },
         {
-          "id": "three-parts",
-          "title": "The three parts",
-          "kind": "Summary of the definition",
-          "paragraphs": [
-            {
-              "text": "Read together, Freyd’s description has three parts. Deny: the accused person denies the behaviour or the harm. Attack: the accused person attacks the credibility of the person raising the accusation, sometimes with threats of legal action. Reverse Victim and Offender: the accused person presents themselves as the wronged party and the accuser as the wrongdoer.",
-              "sources": [
-                {
-                  "id": "freyd-1997",
-                  "locator": "pp. 29–30"
-                }
-              ]
-            }
-          ]
-        },
-        {
           "id": "freyd-caveat",
           "title": "Freyd’s own caveat about denial",
           "kind": "The author of the term, in the same passage",
@@ -108,66 +92,36 @@
       ]
     },
     {
-      "id": "placeholder",
-      "title": "Placeholder: full page in progress",
-      "intro": "What this working entry does not yet cover.",
+      "id": "examples",
+      "title": "Examples",
+      "intro": "Where the worked examples are, and why this page makes no finding.",
       "entries": [
         {
-          "id": "placeholder-note",
-          "title": "A full Independent Tribunal research page is in progress",
+          "id": "examples-link",
+          "title": "Ten examples, on War Crimes Safari",
           "kind": "Coverage limitation",
           "paragraphs": [
             {
-              "text": "This is a placeholder and working entry. A full Independent Tribunal research page on DARVO is in progress. It is expected to review later research on the term, and to look at how accusations and responses to them are framed in public disputes, including disputes reported on this site. Until then, this page defines the term only. It does not apply DARVO to any person, organisation, government or dispute.",
-              "sources": []
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "limits",
-      "title": "Limits of this page",
-      "entries": [
-        {
-          "id": "limits-note",
-          "title": "Limits of this placeholder",
-          "kind": "Coverage limitation",
-          "paragraphs": [
+              "text": "The examples are on War Crimes Safari: DARVO, ten examples. They cover Hamas, Israel, the United States, Russia and the argument over the BBC. Each gives the original accusation, the reply in its own words, and what the reply leaves unanswered.",
+              "sources": [],
+              "links": [
+                {
+                  "text": "War Crimes Safari: DARVO, ten examples",
+                  "url": "https://warcrimes.planetarycouncil.org/darvo-deny-attack-reverse-victim-offender-examples/"
+                }
+              ]
+            },
             {
-              "text": "This is a placeholder, not a complete account. It reflects sources reviewed on 12 December 2026, principally Freyd’s 1997 article. Later studies that have measured DARVO responses, and the ways the term is used in public debate, have not yet been reviewed here. DARVO is a psychological concept, not a legal test, and describing a response as DARVO does not establish that any accusation is true or false. This page draws only on publicly available sources and media reporting.",
-              "sources": []
-            }
-          ]
-        }
-      ],
-      "intro": "What this placeholder does not yet cover."
-    },
-    {
-      "id": "satirical-commentary",
-      "title": "Satirical commentary",
-      "intro": "Satire. This section is satire and should be read separately from the sourced definition above. The graphic is satirical artwork. It is commentary, not evidence, not a statement of fact, and not a finding about any person, government or court.",
-      "after_sources": true,
-      "entries": [
-        {
-          "id": "satire-moral-inversion",
-          "title": "Welcome to the age of moral inversion",
-          "kind": "Satirical commentary",
-          "paragraphs": [
-            {
-              "text": "The graphic below is satire. Its character, labelled “Professor General Admiral F. L. Amingo, Battalion of Militarized Satire”, insists that “This is not a satire.” The speech bubble is part of the joke. The television shows accusations turned back on the accuser: “You are lying” is answered with “No, you are lying”, and the same reversal follows for propaganda and for waging war.",
+              "text": "Some behaviour by the UK state, including some recorded on this site, might be seen as DARVO. We are aware of cognitive biases, our own included, so this page makes no such finding. DARVO is a psychological concept, not a legal test. Describing a response as DARVO does not establish that any accusation is true or false.",
               "sources": []
             },
             {
-              "text": "The caption attributes a quotation about the International Criminal Court to Secretary of State Marco Rubio, dated July 13, 2026. Rubio did use those words in a recorded message on the ICC published on 13 July 2026, as reported by Reuters and transcribed by American Rhetoric: “The ICC and its friends are waging a war against our country, not with bullets or missiles, but with statutes and compacts and the force of so-called international law.” The graphic quotes his words; it does not report his argument, and nothing in this satirical section is a comment on whether his criticism of the ICC is justified.",
-              "sources": [
+              "text": "Nobody takes pleasure in working in an environment like that. For something more constructive, read the Open Letter addressed to Sovereign AI. People are doing AI, and the process runs like it’s 1986. Good old days.",
+              "sources": [],
+              "links": [
                 {
-                  "id": "rubio-ar",
-                  "locator": "Transcript of the recorded message, 13 July 2026"
-                },
-                {
-                  "id": "rubio-reuters",
-                  "locator": "Quotation of Rubio’s video remarks"
+                  "text": "Open Letter addressed to Sovereign AI",
+                  "url": "https://paragraph.com/@planetary-council/open-letter-addressed-to-sovereign-ai"
                 }
               ]
             }
@@ -181,17 +135,21 @@
       "src": "/images/darvo-moral-inversion-satire.webp",
       "width": 1400,
       "height": 1399,
-      "after_entry": "satire-moral-inversion",
+      "after_entry": "examples-link",
       "alt": "Satirical graphic headed “Welcome to the age of moral inversion”. A flamingo in an admiral’s uniform, labelled “Professor General Admiral F. L. Amingo, Battalion of Militarized Satire”, stands beside a cracked television showing accusations reversed: “You are lying” answered by “No, you are lying”, and the same for “spinning propaganda” and “waging war”. A speech bubble reads “This is not a satire. This is a well-documented phenomenon. DARVO: Deny, Attack, Reverse Victim and Offender.” Below, a quotation attributed to Secretary of State Marco Rubio, July 13, 2026, about the ICC.",
-      "caption": "Satire. Satirical artwork supplied for this page, published as commentary, not as evidence or a finding. The quotation it attributes to Marco Rubio matches his recorded message on the ICC published on 13 July 2026, as reported by Reuters. Open the image for full size.",
-      "transcript": "WELCOME TO THE AGE OF MORAL INVERSION.\nThis is not a satire. This is a well-documented phenomenon. DARVO: Deny, Attack, Reverse Victim and Offender.\nYOU ARE LYING → NO, YOU ARE LYING. YOU ARE SPINNING PROPAGANDA → NO, YOU ARE SPINNING PROPAGANDA. YOU ARE WAGING WAR → NO, YOU ARE WAGING WAR.\nProfessor General Admiral F. L. Amingo. Battalion of Militarized Satire.\nSecretary of State Marco Rubio — July 13, 2026. “The ICC and its friends are waging a war against our country, not with bullets or missiles, but with statutes, compacts and the force of so-called international law.”"
+      "caption": "Satire: artwork, not evidence or a finding. The Rubio quotation is real, lightly shortened; he said “statutes and compacts and the force of so-called international law” on 13 July 2026.",
+      "transcript": "WELCOME TO THE AGE OF MORAL INVERSION.\nThis is not a satire. This is a well-documented phenomenon. DARVO: Deny, Attack, Reverse Victim and Offender.\nYOU ARE LYING → NO, YOU ARE LYING. YOU ARE SPINNING PROPAGANDA → NO, YOU ARE SPINNING PROPAGANDA. YOU ARE WAGING WAR → NO, YOU ARE WAGING WAR.\nProfessor General Admiral F. L. Amingo. Battalion of Militarized Satire.\nSecretary of State Marco Rubio — July 13, 2026. “The ICC and its friends are waging a war against our country, not with bullets or missiles, but with statutes, compacts and the force of so-called international law.”",
+      "link": {
+        "text": "The transcript and nine more examples",
+        "url": "https://warcrimes.planetarycouncil.org/darvo-deny-attack-reverse-victim-offender-examples/"
+      }
     }
   ],
   "og_image": {
     "src": "/images/darvo-moral-inversion-preview.jpg",
     "width": 1200,
     "height": 630,
-    "alt": "Satirical graphic “Welcome to the age of moral inversion”, with a flamingo admiral labelled “Battalion of Militarized Satire” and a television showing accusations reversed. DARVO placeholder, Independent Tribunal."
+    "alt": "Satirical graphic “Welcome to the age of moral inversion”, with a flamingo admiral labelled “Battalion of Militarized Satire” and a television showing accusations reversed. DARVO, Independent Tribunal."
   },
   "sources": [
     {
@@ -201,24 +159,12 @@
       "type": "Journal article",
       "url": "https://dynamic.uoregon.edu/jjf/articles/freyd97r.pdf",
       "checked": "2026-12-12"
-    },
+    }
+  ],
+  "summary_links": [
     {
-      "id": "rubio-ar",
-      "title": "Marco Rubio: Recorded Message on the International Criminal Court (transcript)",
-      "publisher": "American Rhetoric",
-      "type": "Speech transcript",
-      "url": "https://www.americanrhetoric.com/speeches/marcorubioagainstICC.htm",
-      "date": "2026-07-13",
-      "checked": "2026-12-12"
-    },
-    {
-      "id": "rubio-reuters",
-      "title": "Rubio lashes out at International Criminal Court, accuses it of ‘waging war’ against US",
-      "publisher": "Dawn (Reuters)",
-      "type": "News report",
-      "url": "https://www.dawn.com/news/2015154",
-      "date": "2026-07-13",
-      "checked": "2026-12-12"
+      "text": "Ten worked examples",
+      "url": "https://warcrimes.planetarycouncil.org/darvo-deny-attack-reverse-victim-offender-examples/"
     }
   ]
 }
