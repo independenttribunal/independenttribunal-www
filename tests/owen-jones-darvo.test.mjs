@@ -16,14 +16,13 @@ function houseStyle(p) {
   assert.doesNotMatch(all, /legend/i);
 }
 
-test("DARVO placeholder: validates, defines the term from Freyd 1997, and keeps the satire labelled", async () => {
+test("DARVO page: validates, defines the term from Freyd 1997, and links the examples", async () => {
   const p = JSON.parse(await read("data/profiles/darvo.json"));
   validateProfile(p, (message) => assert.fail(message));
   assert.equal(p.id, "darvo");
   assert.equal(p.category, "legal-study");
   houseStyle(p);
-  assert.match(p.summary, /placeholder/i);
-  assert.match(p.summary, /full Independent Tribunal research page on DARVO is in progress/);
+  assert.doesNotMatch(JSON.stringify(p), /placeholder/i);
 
   const entries = new Map(p.sections.flatMap((s) => s.entries.map((e) => [e.id, e])));
   const text = (id) => entries.get(id).paragraphs.map((x) => x.text).join(" ");
@@ -33,28 +32,20 @@ test("DARVO placeholder: validates, defines the term from Freyd 1997, and keeps 
   assert.match(text("freyd-caveat"), /denial is not evidence of guilt/);
   assert.ok(p.sources.some((s) => s.id === "freyd-1997" && /Feminism & Psychology/.test(s.publisher)));
 
-  const satire = p.sections.find((s) => s.id === "satirical-commentary");
-  assert.equal(satire.title, "Satirical commentary");
-  assert.equal(satire.after_sources, true);
-  assert.match(satire.intro, /^Satire\./);
-  assert.match(satire.intro, /satirical artwork/);
-  assert.ok(satire.entries.every((e) => e.kind === "Satirical commentary"));
-  // The graphic sits inside the satire section, attached to its satire entry.
+  // The examples live on War Crimes Safari; this page makes no finding of its own.
+  const links = entries.get("examples-link").paragraphs.flatMap((x) => x.links ?? []).map((l) => l.url);
+  assert.ok(links.includes("https://warcrimes.planetarycouncil.org/darvo-deny-attack-reverse-victim-offender-examples/"));
+  assert.ok(links.includes("https://paragraph.com/@planetary-council/open-letter-addressed-to-sovereign-ai"));
+  assert.match(text("examples-link"), /makes no such finding/);
   assert.equal(p.artworks.length, 1);
-  assert.equal(p.artworks[0].after_entry, "satire-moral-inversion");
-  assert.match(p.artworks[0].caption, /^Satire\./);
-  assert.match(text("satire-moral-inversion"), /waging a war against our country/);
-  // The satire does not leak into the sourced sections.
-  const sourced = JSON.stringify([p.summary, p.sections.filter((s) => s.id !== "satirical-commentary")]);
-  assert.doesNotMatch(sourced, /moral inversion|Amingo/i);
+  assert.match(p.artworks[0].caption, /^Satire:/);
 });
 
-test("DARVO placeholder is built, listed in the research library, and not listed under people", async () => {
+test("DARVO page is built, listed in the research library, and not listed under people", async () => {
   const html = await read("public/research/darvo/index.html");
   assert.match(html, /<h1>DARVO: Deny, Attack, Reverse Victim and Offender<\/h1>/);
-  const satireAt = html.indexOf('id="satirical-commentary"');
-  assert.ok(satireAt > html.indexOf('id="sources"'));
-  assert.ok(html.indexOf("darvo-moral-inversion-satire.webp") > satireAt);
+  assert.ok(html.includes("darvo-moral-inversion-satire.webp"));
+  assert.ok(html.includes("https://warcrimes.planetarycouncil.org/darvo-deny-attack-reverse-victim-offender-examples/"));
   assert.match(html, /og:image" content="https:\/\/independenttribunal\.org\/images\/darvo-moral-inversion-preview\.jpg"/);
   const research = await read("public/research/index.html");
   assert.ok(research.includes('href="/research/darvo/"'));
