@@ -7,7 +7,7 @@
 
 import { clip } from "./share-cards.mjs";
 
-const SECTIONS = { research: ["Research", "/research/"], nuances: ["Legal nuances", "/nuances/"], "independent-tribunals": ["Independent tribunals", "/independent-tribunals/"], legal: ["Legal", "/legal/"], petitions: ["Petitions", "/petitions/"], forensics: ["Forensics", "/forensics/"] };
+const SECTIONS = { research: ["Research", "/research/"], nuances: ["Legal nuances", "/nuances/"], "independent-tribunals": ["Independent tribunals", "/independent-tribunals/"], legal: ["Legal", "/legal/"], petitions: ["Petitions", "/petitions/"], forensics: ["Forensics", "/forensics/"], "legal-structures": ["Legal structures", "/legal-structures/"] };
 const MAX_CITATIONS = 60;
 
 export function pageHead({ site, abs, cards, escapeHtml: e }) {

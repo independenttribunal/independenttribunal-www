@@ -42,6 +42,7 @@ jobs:
           test -s dist/client/data/index.json
           test -s dist/client/legal/index.html
           test -s dist/client/uk-timeline/index.html
+          test -s dist/client/legal-structures/index.html
           test -s dist/client/research/index.html
           test -s dist/client/research/palestine-action/index.html
           test -s dist/client/data/collections/palestine-action.json

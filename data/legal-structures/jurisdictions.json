@@ -1,0 +1,183 @@
+{
+  "checked": "2026-12-24",
+  "jurisdictions": [
+    {
+      "id": "united-kingdom",
+      "name": "United Kingdom",
+      "where": "in the UK",
+      "lede": "UK legal structures from sole trader and limited company to CIC, LLP, CIO and co-operative: who runs each one, who is liable and which law creates it.",
+      "intro": [
+        "The UK is three legal systems under one company register, and it shows. The Partnership Act 1890 makes a Scottish partnership a legal person (something that can own property and sue in its own name) and leaves an English one as a relationship between its partners.",
+        "Most businesses choose between sole trader, private limited company and LLP. The rest of the list exists because charities, co-operatives, flat owners, insurers and public bodies each needed something slightly different.",
+        "Two forms are leftovers. The UK Societas and the UK Economic Interest Grouping are what European Union forms became after Brexit."
+      ],
+      "owner_register": {
+        "access": "Public",
+        "detail": "Anyone can search the Companies House register of people with significant control, which generally covers holdings above 25%. The trust register is separate and mostly not public.",
+        "source": "https://www.gov.uk/guidance/people-with-significant-control-pscs"
+      },
+      "anonymous_accounts": {
+        "rule": "Money Laundering Regulations 2017 reg 29(6)",
+        "source": "https://www.legislation.gov.uk/uksi/2017/692/regulation/29"
+      }
+    },
+    {
+      "id": "jersey",
+      "name": "Jersey",
+      "where": "in Jersey",
+      "lede": "Jersey companies, three kinds of limited partnership, foundations, trusts, LLCs and two forms made by the Royal Court under a law of 1862.",
+      "intro": [
+        "Jersey offers three limited partnerships that differ mainly on one question: is the partnership a legal person? The ordinary one is not. The separate limited partnership is, without being a body corporate (an incorporated body, like a company). The incorporated limited partnership is both.",
+        "The oldest forms are the strangest. The incorporated association and the fidéicommis are both created through the Royal Court under a law of 1862. A fidéicommis works much like a trust, but unlike a Jersey trust it can own Jersey land directly."
+      ],
+      "owner_register": {
+        "access": "Not public",
+        "detail": "Held for the authorities. The government consulted on wider access for people with a legitimate interest between October 2025 and January 2026; we found no law in force.",
+        "source": "https://www.walkersglobal.com/en/Insights/2026/02/Beneficial-Ownership-Legitimate-interest-access-Guernsey-and-Jersey"
+      },
+      "anonymous_accounts": {
+        "rule": "Money Laundering (Jersey) Order 2008 art 23B",
+        "source": "https://www.jerseylaw.je/laws/current/PDFs/RO_20_2008.pdf"
+      }
+    },
+    {
+      "id": "guernsey",
+      "name": "Guernsey",
+      "where": "in Guernsey",
+      "lede": "Guernsey companies, protected and incorporated cell companies, foundations, trusts and partnerships, plus the one legal person you can form in Alderney.",
+      "intro": [
+        "Guernsey legislated for protected cell companies first, in 1997. It also allows a mixed liability company, in which different members of the same company carry different kinds of liability.",
+        "A Guernsey limited partnership can choose to be a legal person. The choice cannot be undone.",
+        "Alderney is part of the Bailiwick of Guernsey but makes its own company law. A company is the only legal person that can be formed there."
+      ],
+      "owner_register": {
+        "access": "Not public",
+        "detail": "Open to the authorities and, since 2025, to regulated firms making checks. In November 2026 Guernsey confirmed plans to extend access to people with a legitimate interest; the proposal goes to the States, its parliament, in early 2027.",
+        "source": "https://www.gov.gg/article/210020/Guernsey-confirms-next-step-in-beneficial-ownership-transparency"
+      },
+      "anonymous_accounts": {
+        "rule": "Schedule 3 to the Proceeds of Crime Law, in the regulator’s Handbook",
+        "source": "https://www.gfsc.gg/sites/default/files/media/helix-file/20241119%20-%20Handbook%20on%20Countering%20Financial%20Crime%20(AMLCFTCPF).pdf"
+      }
+    },
+    {
+      "id": "isle-of-man",
+      "name": "Isle of Man",
+      "where": "in the Isle of Man",
+      "lede": "Isle of Man companies under the 1931 and 2006 Acts, LLCs, limited partnerships, foundations and trusts, with the law and register for each.",
+      "intro": [
+        "The Isle of Man runs two company regimes side by side. The Companies Acts 1931–2004 give the traditional company. The Companies Act 2006 gives a lighter one that needs a registered agent. That Act is Manx law and is not the UK Act of the same name.",
+        "We found no Isle of Man law creating a limited liability partnership, and the registry does not list one. The island does have limited liability companies, under an Act of 1996."
+      ],
+      "owner_register": {
+        "access": "Not public",
+        "detail": "Covers owners at 25% or more. Open to the authorities and regulated firms. A consultation on legitimate-interest access was held in 2026.",
+        "source": "https://www.iomfsa.im/beneficial-ownership/overview"
+      },
+      "anonymous_accounts": {
+        "rule": "Anti-Money Laundering Code 2019, para 40 (which covers numbered accounts too)",
+        "source": "https://legislation.gov.im/cms/images/LEGISLATION/SUBORDINATE/2019/2019-0202/2019-0202_2.pdf"
+      }
+    },
+    {
+      "id": "gibraltar",
+      "name": "Gibraltar",
+      "where": "in Gibraltar",
+      "lede": "Gibraltar companies, LLPs, private foundations, trusts and a rarity: a limited partnership divided into protected cells.",
+      "intro": [
+        "Gibraltar still offers something the UK stopped creating in 1980: a company limited by guarantee that also has share capital.",
+        "It also puts cells inside a partnership. The protected cell limited partnership has existed since 25 November 2021. The Act says the partnership is one legal person and that creating a cell does not create another.",
+        "Gibraltar passed its limited liability partnership law in 2009, but it only came into force on 24 March 2016."
+      ],
+      "owner_register": {
+        "access": "Public",
+        "detail": "Anyone can search company owners for free. Express trusts are excluded from public inspection.",
+        "source": "https://www.gibraltar.gov.gi/press-releases/ultimate-beneficial-ownership-register-1112026-11724"
+      },
+      "anonymous_accounts": {
+        "rule": "Proceeds of Crime Act 2015 s.22(3)",
+        "source": "https://www.gibraltarlaws.gov.gi/uploads/legislations/proceeds-of-crime/2015-22/2015-22(15-07-26).pdf"
+      }
+    },
+    {
+      "id": "british-virgin-islands",
+      "name": "British Virgin Islands",
+      "where": "in the British Virgin Islands",
+      "lede": "BVI business companies, portfolio companies, limited partnerships and VISTA trusts, and why a “BVI foundation” does not exist.",
+      "intro": [
+        "Nearly everything in the BVI is a variation on the business company, created by an Act of 2004. It can be limited by shares or by guarantee, unlimited, restricted to one purpose, or split into portfolios.",
+        "A BVI limited partnership is a legal person unless it opts out when it registers, and the opt-out is irrevocable.",
+        "Some formation agents advertise BVI foundations. A 2026 law firm guide says there is no legislation for them."
+      ],
+      "owner_register": {
+        "access": "Legitimate interest",
+        "detail": "People who can show a legitimate interest have been able to apply for access since 1 April 2026.",
+        "source": "https://maples.com/regulatory-round-up/bvi-beneficial-ownership-legitimate-interest-access-now-fully-operational"
+      },
+      "anonymous_accounts": {
+        "rule": "Anti-money laundering Code of Practice (numbered accounts must trace to a name)",
+        "source": "https://www.bvifsc.vg/sites/default/files/anti-money_laundering_and_terrorist_financing_code_of_practice.pdf",
+        "basis": "We read the regulator’s copy but did not confirm that it is the latest version."
+      }
+    },
+    {
+      "id": "cayman-islands",
+      "name": "Cayman Islands",
+      "where": "in the Cayman Islands",
+      "lede": "Cayman exempted companies, foundation companies, LLCs, exempted limited partnerships, segregated portfolio companies and STAR trusts, compared.",
+      "intro": [
+        "The Cayman Islands went its own way on foundations. Instead of a separate foundation law it created the foundation company: a company that can carry on with no members at all.",
+        "A Cayman limited liability partnership is a legal person, but the Act says it is not a body corporate (an incorporated body, like a company).",
+        "Exempted trusts file their deed with the Registrar of Trusts. The public cannot see it."
+      ],
+      "owner_register": {
+        "access": "Legitimate interest",
+        "detail": "Since 28 February 2025, journalists, academics, civil society groups and people doing business with an entity can apply.",
+        "source": "https://www.cima.ky/upimages/lawsregulations/BeneficialOwnershipTransparencyLegitimateInterestAccessRegulations,2024_1742316520.pdf"
+      },
+      "anonymous_accounts": {
+        "rule": "Anti-Money Laundering Regulations (2025 Revision) reg 10",
+        "source": "https://www.cima.ky/upimages/lawsregulations/Anti-MoneyLaunderingRegulations2025Revision,LG6,S1_1738770781.pdf"
+      }
+    },
+    {
+      "id": "bermuda",
+      "name": "Bermuda",
+      "where": "in Bermuda",
+      "lede": "Bermuda exempted and local companies, LLCs, segregated accounts companies, partnerships and purpose trusts, with the law behind each.",
+      "intro": [
+        "Bermuda uses its own vocabulary. What other places call a protected cell company is here a segregated accounts company, and an incorporated cell company is an incorporated segregated accounts company.",
+        "Law firms say Bermuda has no foundation law. A purpose trust, which exists to carry out a purpose instead of benefiting named people, fills that gap."
+      ],
+      "owner_register": {
+        "access": "Legitimate interest",
+        "detail": "Access for people with a legitimate interest was enacted in 2026. We have not confirmed the date it started.",
+        "source": "https://www.walkersglobal.com/en/Insights/2026/09/Bermuda-updates-to-the-Beneficial-Ownership-reporting-regime"
+      },
+      "anonymous_accounts": {
+        "rule": "Bermuda Monetary Authority guidance, para 3.38",
+        "source": "https://cdn.bma.bm/documents/2021-07-15-13-07-03-General-Guidance-Notes-for-AML-ATF-Regulated-Entities.pdf",
+        "basis": "From the regulator’s 2021 guidance."
+      }
+    },
+    {
+      "id": "seychelles",
+      "name": "Seychelles",
+      "where": "in Seychelles",
+      "lede": "Seychelles international business companies, protected cell companies, foundations, trusts and limited partnerships, with the law behind each.",
+      "intro": [
+        "The international business company, or IBC, is the form Seychelles is known for. Its current law dates from 2016.",
+        "Seychelles rewrote its trust law in 2021, replacing the International Trusts Act 1994."
+      ],
+      "owner_register": {
+        "access": "Not public",
+        "detail": "Held for the authorities. Commercial sources report that current directors’ names become public on 1 January 2027. We have not confirmed that in the published law.",
+        "source": "https://seychellesinc.com/resources/seychelles-company-privacy"
+      },
+      "anonymous_accounts": {
+        "rule": "AML/CFT Act 2020 s.44(2)",
+        "source": "https://www.finance.gov.sc/wp-content/uploads/2025/09/Ch.-251-%E2%80%93-Anti-Money-Laundering-Act_Revised-28.02.25.pdf"
+      }
+    }
+  ]
+}

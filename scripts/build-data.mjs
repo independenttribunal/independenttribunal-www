@@ -5,6 +5,7 @@
 //   public/data/**            machine-readable JSON (sources resolved inline)
 //   public/uk-timeline/       the timeline page, from templates/uk-timeline.html
 //   public/legal/**           policy pages (HTML) + their raw Markdown
+//   public/legal-structures/** hub, jurisdiction pages, type pages
 //   public/nuances/**         one page per legal nuance + an index
 //   public/independent-tribunals/**  one page per people's tribunal + an index
 //   public/data/tiles.json    the homepage grid (nuances, tribunals, timelines)
@@ -27,12 +28,13 @@ import { loadPalestineAction, publishPalestineAction, palestineActionTile } from
 import { loadNewSystem, newSystemPage, newSystemPath } from "./new-system.mjs";
 import { shareCards } from "./share-cards.mjs";
 import { pageHead } from "./page-head.mjs";
+import { loadLegalStructures, publishLegalStructures, legalStructurePaths, legalStructureTiles, hubPath as legalStructuresPath } from "./legal-structures.mjs";
 import { loadForensics, publishForensics, forensicTile, forensicText, forensicPath } from "./forensics.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dataDir = join(root, "data");
 const publicDir = join(root, "public");
-const GENERATED = ["data", "legal", "nuances", "independent-tribunals", "research", "people", "speech-offences", "forensics", "uk-timeline", "new-system", "llms.txt", "llms-full.txt", "robots.txt", "sitemap.xml"];
+const GENERATED = ["data", "legal", "nuances", "independent-tribunals", "research", "people", "speech-offences", "forensics", "uk-timeline", "new-system", "legal-structures", "llms.txt", "llms-full.txt", "robots.txt", "sitemap.xml"];
 
 const REFERENCE_TYPES = new Set(["legislation", "judgment", "official", "report", "article", "organisation", "dataset"]);
 const DATE = /^\d{4}(-\d{2}(-\d{2})?)?$/;
@@ -214,6 +216,7 @@ const research = await loadResearch(dataDir, fail);
 const palestineAction = await loadPalestineAction(dataDir);
 const profiles = await loadProfiles(dataDir, fail);
 const forensics = await loadForensics(dataDir);
+const legalStructures = await loadLegalStructures(dataDir, fail);
 const newSystem = await loadNewSystem(dataDir);
 for (const p of profiles) for (const related of p.research_links ?? []) {
   if (![...research.map((r) => r.id), palestineActionTile.id].includes(related.id)) fail(`profiles/${p.id}`, `missing related research ${related.id}`);
@@ -260,6 +263,7 @@ for (const t of timelines) linkTargets.set(t.path, new Set(t.sections.flatMap((s
 for (const p of policies) linkTargets.set(`/legal/${p.slug}/`, new Set());
 for (const t of tribunals) linkTargets.set(`/independent-tribunals/${t.id}/`, new Set());
 linkTargets.set("/independent-tribunals/", new Set());
+for (const path of legalStructurePaths(legalStructures)) linkTargets.set(path, new Set());
 for (const c of categories) linkTargets.set(c.path, new Set());
 for (const c of categories) validateCategory(c, linkTargets, fail);
 
@@ -342,6 +346,7 @@ const tiles = [
   forensicTile(forensics),
   ...petitions.map(({ action, details, status, stage, submitted, signUrl, page, petitionNumber, ...p }) => ({ ...p, kind: "petition", external: page === undefined, uk: p.tags.includes("uk") })),
   palestineActionTile,
+  ...legalStructureTiles(legalStructures),
   ...commentary.map((p) => ({ kind: "commentary", id: p.id, title: p.title, label: p.genre, summary: p.summary, tags: p.tags, href: `/research/${p.id}/`, uk: p.tags.includes("uk") })),
   // A page that belongs to a petition is listed once, as the petition's tile.
   ...profiles.filter((p) => !p.archived && !p.petition_id && !p.path).map((p) => ({ kind: p.category === "legal-study" ? "study" : "profile", id: p.id, title: p.title, label: p.subtitle, summary: p.summary, tags: p.category === "legal-study" ? p.tags : [...new Set(["people", ...p.tags])], href: profilePath(p), uk: p.tags.includes("uk"), ...(p.pinned ? { pinned: true } : {}) })),
@@ -379,6 +384,7 @@ await put("data/index.json", {
     { id: "petitions", url: abs("/data/petitions.json"), count: petitions.length, description: "Official petitions tracked for law reform and public oversight." },
     ...timelinesOut.map((t) => ({ id: t.id, url: abs(`/data/timelines/${t.id}.json`), page: t.url, count: t.sections.flatMap((s) => s.entries ?? []).length, description: t.description, genre: t.genre })),
     { id: "nuances", url: abs("/data/nuances.json"), page: abs("/nuances/"), count: nuances.length, description: "Legal nuances: rule, the point most people miss, and dated history with sources." },
+    { id: "legal-structures", url: abs("/data/legal-structures.json"), page: abs(legalStructuresPath), count: legalStructures.structures.length, description: "Legal structures in the UK and eight offshore jurisdictions: personality, liability, governing law, register, source and source type." },
     { id: "tribunals", url: abs("/data/tribunals.json"), page: abs("/independent-tribunals/"), count: tribunals.length, description: "People's and independent tribunals, documented from their own records and primary sources." },
     { id: "policies", url: abs("/data/policies.json"), count: policies.length, description: "Editorial, moderation, terrorism and privacy policies." },
   ],
@@ -688,6 +694,7 @@ for (const category of categories) {
 }
 await publishCommentary({ commentary, put, page: legalPage, escapeHtml });
 await publishForensics({ record: forensics, dataDir, put, page: legalPage, escapeHtml, site });
+const legalStructureTexts = await publishLegalStructures({ data: legalStructures, put, page: legalPage, inline, escapeHtml, site, built });
 
 // The New System: the method behind the tribunal, part of the Planetary Council.
 await put("new-system/index.html", newSystemPage({
@@ -737,6 +744,11 @@ ${nuancesOut.map((n) => `- [${n.title}](${n.url}): ${plain(n.summary)}`).join("\
 ## Independent tribunals
 
 ${tribunalsOut.map((t) => `- [${t.name}](${t.url}): ${plain(t.summary)}`).join("\n")}
+
+## Legal structures
+
+${legalStructureTexts.map((p) => `- [${p.title}](${abs(p.path)})`).join("\n")}
+- [Legal structures data](${abs("/data/legal-structures.json")}): ${legalStructures.structures.length} entries; read the \`about\` field for what was and was not checked
 
 ## Pages
 
@@ -788,6 +800,7 @@ const full = [
   ...researchOut.map(dossierText),
   `\n## Independent tribunals\n\nFindings below are each tribunal's own, not a court's and not ours.\n`,
   ...tribunalsOut.map(tribunalText),
+  ...legalStructureTexts.map((p) => `\n# ${p.title}\n\nURL: ${abs(p.path)}\nChecked: ${legalStructures.checked}\n\n${p.text}\n`),
   `\n## Legal nuances\n`,
   ...nuancesOut.map(nuanceText),
   ...timelines.map(timelineText),
@@ -807,6 +820,7 @@ const lastmod = new Map([
   ...nuances.map((n) => [`/nuances/${n.id}/`, n.updated ?? n.checked]),
   ...tribunals.map((t) => [`/independent-tribunals/${t.id}/`, t.checked]),
   ...policies.map((p) => [`/legal/${p.slug}/`, p.updated]),
+  ...legalStructurePaths(legalStructures).map((path) => [path, legalStructures.checked]),
   [forensicPath, forensics.december.checked],
   [palestineActionTile.href, "2026-10-19"],
 ]);
@@ -822,6 +836,7 @@ for (const n of nuancesOut) await mirror(`/nuances/${n.id}/`, plain(n.title), n.
 for (const t of tribunalsOut) await mirror(`/independent-tribunals/${t.id}/`, t.name, t.checked, tribunalText(t));
 for (const r of researchOut) await mirror(`/research/${r.id}/`, r.title, dossierDate(r), dossierText(r));
 for (const p of commentaryOut) await mirror(`/research/${p.id}/`, p.title, p.checked, commentaryText(p));
+for (const p of legalStructureTexts) await mirror(p.path, p.title, legalStructures.checked, p.text);
 for (const t of timelines) await mirror(t.path, t.title, lastmod.get(t.path), timelineText(t));
 
 await put("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>

@@ -13,6 +13,7 @@ Everything in the Legal affairs hub starts here. Edit these files (by hand or wi
 | `research/*.json` | Dated imported dossiers, annotations, links, corrections and immutable provenance | `/research/<id>/`, `/data/research.json` and `/data/research/<id>.json` |
 | `research-migration.json` | Original citation inventory from the Barclays5 source repository | Used by migration-integrity tests |
 | `profiles/*.json` | Selected public-record profiles with per-paragraph source ids, locators, source types and review dates | `/research/<id>/`, `/data/profiles.json` and `/data/profiles/<id>.json` |
+| `legal-structures/*.json` | Legal structures in the UK and eight offshore jurisdictions: `structures.json` (one record per form), `jurisdictions.json` and `topics.json` (page text) | `/legal-structures/**` and `/data/legal-structures.json` |
 
 Generated for agents: `/llms.txt`, `/llms-full.txt`, `/data/index.json`, `/sitemap.xml`, `/robots.txt`.
 
@@ -87,6 +88,10 @@ The original narrative and annotated sources are retained as constrained HTML in
 For current-status updates, obtain the primary records and record exactly what was verified and when. Add an `updates` item with a stable `id`, event `date` and `date_label`, `checked` date, `title`, `summary`, `paragraphs`, and attributed `sources` (title, publisher, type, date, checked, URL). Updates render above the historical dossier and appear in JSON and agent-facing text. They do not remove the historical-import warning or imply that the rest of the dossier has been verified. `related_updates` lists dossier ids whose update should also be signposted above a related page. Keep the dossier summary current so homepage tiles and the research index do not repeat superseded claims. Individual corrections can be recorded in `corrections` without implying that all other assertions were verified.
 
 Read [the editorial standards](policies/editorial-standards.md) and [the terrorism and proscribed organisations policy](policies/terrorism-and-proscribed-organisations.md) before adding anything about proscribed organisations.
+
+### Legal structures
+
+Add a form once, in `legal-structures/structures.json`. It then appears on its jurisdiction page, on the comparison page for its `group`, and in the counts. `source_type` is `official` only for a statute, registry or government page that shows the form exists and under which law. `liability` and `run_by` have not been checked line by line, and every page says so: keep that note until they have been. A form that is advertised but has no law behind it can be listed with status `does not exist`, and is left out of the counts. Move `checked` forward only after opening the sources again.
 
 ### Petitions with their own page
 

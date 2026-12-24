@@ -1,0 +1,312 @@
+{
+  "checked": "2026-12-24",
+  "topics": [
+    {
+      "id": "companies",
+      "label": "Companies",
+      "title": "Types of company: UK and offshore compared",
+      "nav": "Companies",
+      "description": "Limited by shares or guarantee, unlimited, exempted, IBC and CIC: how company types compare in the UK and eight offshore jurisdictions.",
+      "lede": "A company is a legal person. It owns its own property, signs its own contracts and carries on when its owners change. What varies is how much the members can lose, and what the company must tell the public.",
+      "sections": [
+        {
+          "id": "types-of-liability",
+          "title": "What are the main types of company?",
+          "text": [
+            "The basic split is about what members owe if the company fails. UK law puts it in one section, [section 3 of the Companies Act 2006](https://www.legislation.gov.uk/ukpga/2006/46/section/3), and most of the other jurisdictions here use the same categories."
+          ],
+          "list": [
+            "**Limited by shares:** members owe only what is unpaid on their shares.",
+            "**Limited by guarantee:** members promise a fixed sum if the company is wound up. Common for clubs, charities and flat management.",
+            "**Unlimited:** there is no cap on what members owe."
+          ]
+        },
+        {
+          "id": "unlimited-company",
+          "title": "Why would anyone choose an unlimited company?",
+          "text": [
+            "Mostly for privacy. A UK unlimited company can avoid filing its accounts publicly. It loses that if it is the parent or subsidiary of a limited undertaking ([Companies Act 2006, section 448](https://www.legislation.gov.uk/ukpga/2006/46/section/448))."
+          ]
+        },
+        {
+          "id": "cic",
+          "title": "Is a community interest company a separate type of company?",
+          "text": [
+            "No. A CIC is an ordinary limited company with an asset lock, a rule that keeps its assets working for the community. It is not a charity, even if its purposes are charitable ([2004 Act, section 26](https://www.legislation.gov.uk/ukpga/2004/27/section/26))."
+          ]
+        },
+        {
+          "id": "exempted-company",
+          "title": "What is an exempted company?",
+          "text": [
+            "In the Cayman Islands and Bermuda, “exempted” companies are the ones built for international business. A Cayman exempted company does its business mainly outside the islands. In Bermuda, exempted companies are free of the local ownership tests that apply to a local company."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "partnerships",
+      "label": "Partnerships",
+      "title": "General and limited partnerships compared",
+      "nav": "Partnerships",
+      "description": "General and limited partnerships in the UK, Jersey, Guernsey, Cayman, the BVI and beyond: who is liable, and whether the partnership is a legal person.",
+      "lede": "Two questions decide what a partnership is: who pays if it fails, and whether the law treats it as a person in its own right. The second has a different answer almost everywhere.",
+      "sections": [
+        {
+          "id": "general-or-limited",
+          "title": "What is the difference between a general and a limited partnership?",
+          "text": [
+            "In a general partnership every partner is liable for all the debts. In a limited partnership at least one general partner is, while limited partners risk only what they put in.",
+            "Because the general partner’s liability is unlimited, that role is usually given to a company. So one limited partnership is normally two entities."
+          ]
+        },
+        {
+          "id": "legal-person",
+          "title": "Is a partnership a separate legal person?",
+          "text": [
+            "In England, Wales and Northern Ireland, no. In Scotland, yes. Both answers come from the same section of the same Act: [Partnership Act 1890, section 4](https://www.legislation.gov.uk/ukpga/Vict/53-54/39/section/4).",
+            "Offshore, it is often a switch. Guernsey, the Isle of Man and Bermuda let a partnership opt in. The BVI and Gibraltar treat a limited partnership as a legal person unless it chooses otherwise at registration. In Guernsey, Gibraltar, Bermuda and the BVI the choice is irrevocable."
+          ]
+        },
+        {
+          "id": "three-jersey-partnerships",
+          "title": "Why does Jersey have three kinds of limited partnership?",
+          "text": [
+            "Each gives a different answer on personality. The ordinary limited partnership is not a legal person. The separate limited partnership is a legal person but not a body corporate. The incorporated limited partnership is a body corporate."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "llps-and-llcs",
+      "label": "LLPs and LLCs",
+      "title": "LLP vs LLC: UK and offshore compared",
+      "nav": "LLPs and LLCs",
+      "description": "LLP vs LLC: what the difference is and where you can form one, with the UK, Jersey, Guernsey, Isle of Man, Gibraltar, Cayman and Bermuda compared.",
+      "lede": "Both forms mix the flexibility of a partnership with the limited liability of a company. The names look alike, but which one you can form depends on where you are.",
+      "sections": [
+        {
+          "id": "difference",
+          "title": "What is the difference between an LLP and an LLC?",
+          "text": [
+            "A limited liability partnership (LLP) starts from partnership and adds limited liability. A limited liability company (LLC) starts from the American idea of a company run by contract between its members. In both, the members’ liability is limited and the entity is a legal person."
+          ]
+        },
+        {
+          "id": "uk-llc",
+          "title": "Can you form an LLC in the UK?",
+          "text": [
+            "No. UK law has no form called an LLC. The nearest equivalents are the private limited company (Ltd) and the LLP. The LLP is a body corporate, separate from its members, under [section 1 of the Limited Liability Partnerships Act 2000](https://www.legislation.gov.uk/ukpga/2000/12/section/1).",
+            "Of the places covered here, Jersey, the Isle of Man, the Cayman Islands and Bermuda have an LLC law."
+          ]
+        },
+        {
+          "id": "cayman-llp",
+          "title": "Is an LLP always a body corporate?",
+          "text": [
+            "No. The Cayman Islands gives its LLP legal personality but says it is not a body corporate. That matters when another law applies only to bodies corporate."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cell-companies",
+      "label": "Cell companies",
+      "title": "Protected and incorporated cell companies (PCC vs ICC)",
+      "nav": "Cell companies",
+      "description": "How a protected cell company differs from an incorporated cell company, where you can form each, and what SPC, SAC and ISAC mean.",
+      "lede": "A cell company is one company divided into compartments. Each cell holds its own assets and debts, so that trouble in one should not reach the others.",
+      "sections": [
+        {
+          "id": "pcc-or-icc",
+          "title": "What is the difference between a PCC and an ICC?",
+          "text": [
+            "In a protected cell company (PCC) the cells are ring-fenced but are not separate legal persons: there is one company. In an incorporated cell company (ICC) every cell is a legal person of its own."
+          ]
+        },
+        {
+          "id": "names",
+          "title": "PCC, SPC, SAC, ISAC: are they the same thing?",
+          "text": [
+            "Mostly. The names change with the jurisdiction."
+          ],
+          "list": [
+            "**Protected cell company (PCC):** Jersey, Guernsey, Isle of Man, Gibraltar, Seychelles, and the UK for one use only.",
+            "**Segregated portfolio company (SPC):** Cayman Islands and British Virgin Islands. It works like a PCC.",
+            "**Segregated accounts company (SAC):** Bermuda’s PCC.",
+            "**Incorporated cell company (ICC):** Jersey and Guernsey.",
+            "**Incorporated segregated accounts company (ISAC):** Bermuda’s ICC."
+          ]
+        },
+        {
+          "id": "uk-pcc",
+          "title": "Can you form a protected cell company in the UK?",
+          "text": [
+            "Only for insurance risk transformation, which means passing insurance risk to investors, under [regulations made in 2017](https://www.legislation.gov.uk/uksi/2017/1212/contents). The UK has no general-purpose PCC and no ICC."
+          ]
+        },
+        {
+          "id": "partnership-cells",
+          "title": "Can a partnership have cells?",
+          "text": [
+            "In Gibraltar, yes. The [Protected Cell Limited Partnerships Act 2021](https://www.gibraltarlaws.gov.gi/legislations/protected-cell-limited-partnerships-act-2021-5916/download) allows it for a limited partnership that has elected to be a legal person."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "foundations",
+      "label": "Foundations",
+      "title": "Offshore foundations compared",
+      "nav": "Foundations",
+      "description": "Which offshore jurisdictions have foundations, who controls them, how they differ from trusts, and why the UK and BVI have no such form.",
+      "lede": "A foundation is a legal person with no owners. Someone sets it up and gives it assets, and a council runs it for the purposes or people named in its rules.",
+      "sections": [
+        {
+          "id": "foundation-or-trust",
+          "title": "What is the difference between a foundation and a trust?",
+          "text": [
+            "A foundation is a legal person, so it owns its assets itself. A trust is not. The trustees own the assets and are bound to use them for others."
+          ]
+        },
+        {
+          "id": "where",
+          "title": "Which jurisdictions have foundations?",
+          "text": [
+            "Jersey, Guernsey, the Isle of Man, Gibraltar and Seychelles have foundation laws. The Cayman Islands has the foundation company, which is a company that behaves like one.",
+            "The UK has no such form: a British “foundation” is a name, usually for a charity that is legally a company, a trust or a charitable incorporated organisation. Law firms say Bermuda has no foundation law either, and purpose trusts do that job there."
+          ]
+        },
+        {
+          "id": "bvi-foundation",
+          "title": "Is there such a thing as a BVI foundation?",
+          "text": [
+            "No. Some formation agents advertise them, but a [2026 law firm guide](https://www.legal500.com/guides/chapter/british-virgin-islands-private-client/) says the British Virgin Islands has no legislation for foundations."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trusts",
+      "label": "Trusts",
+      "title": "Types of trust: UK and offshore compared",
+      "nav": "Trusts",
+      "description": "Express, charitable, purpose, STAR and VISTA trusts in the UK, Jersey, Guernsey, Cayman, BVI and Bermuda: how they work and who can see them.",
+      "lede": "A trust is a relationship, not a legal person. Trustees own the assets and must use them for beneficiaries or for a purpose, so the trustees are the ones who sign, sue and answer for it.",
+      "sections": [
+        {
+          "id": "purpose-trust",
+          "title": "What is a purpose trust?",
+          "text": [
+            "A trust that exists to do something, instead of benefiting named people. Because no beneficiary can complain if it goes wrong, the law usually requires an enforcer, a person whose job is to hold the trustees to the purpose."
+          ]
+        },
+        {
+          "id": "star-and-vista",
+          "title": "What are STAR and VISTA trusts?",
+          "text": [
+            "Two island specialities."
+          ],
+          "list": [
+            "**STAR trust (Cayman Islands):** can serve people, purposes or both, with no limit on how long it lasts. It needs an enforcer and a Cayman-licensed trustee.",
+            "**VISTA trust (British Virgin Islands):** the trustee holds a BVI company but stays out of running it."
+          ]
+        },
+        {
+          "id": "register",
+          "title": "Are trusts on a public register?",
+          "text": [
+            "Mostly not. In the UK, resident express trusts must [register with HMRC](https://www.gov.uk/guidance/register-a-trust-as-a-trustee) unless excluded, but that register is mostly not public. Cayman exempted trusts file their deed with the Registrar of Trusts, where the public cannot see it.",
+            "A trust loses some of that cover when it owns a company. A trust that owns a BVI company, for example, is caught by that company’s own filing about who owns it."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "charities-and-mutuals",
+      "label": "Charities, co-operatives and associations",
+      "title": "Charity and co-operative legal structures compared",
+      "nav": "Charities and co-operatives",
+      "description": "CIO, SCIO, co-operative, community benefit society, credit union and unincorporated association: legal structures for groups run by members.",
+      "lede": "These are the forms for people doing something together without an owner taking the profit: charities, co-operatives, credit unions, friendly societies, trade unions and clubs.",
+      "sections": [
+        {
+          "id": "cio-or-company",
+          "title": "What is the difference between a CIO and a charitable company?",
+          "text": [
+            "Both are bodies corporate. A charitable company answers to two registers, Companies House and the charity regulator. A charitable incorporated organisation (CIO) registers only with the Charity Commission. Its members owe nothing if it is wound up, or a fixed maximum ([Charities Act 2011, section 205](https://www.legislation.gov.uk/ukpga/2011/25/section/205))."
+          ]
+        },
+        {
+          "id": "co-op-or-cbs",
+          "title": "What is the difference between a co-operative and a community benefit society?",
+          "text": [
+            "A co-operative is run for its own members. A community benefit society is run for the wider community. Both register under the [2014 Act](https://www.legislation.gov.uk/ukpga/2014/14/section/3)."
+          ]
+        },
+        {
+          "id": "trade-union",
+          "title": "Is a trade union a legal person?",
+          "text": [
+            "Nearly. The law says a union is not a body corporate and bars it from registering as a company, but lets it make contracts, sue and be sued in its own name ([1992 Act, section 10](https://www.legislation.gov.uk/ukpga/1992/52/section/10))."
+          ]
+        },
+        {
+          "id": "unincorporated-association",
+          "title": "What is an unincorporated association?",
+          "text": [
+            "A group of people with a shared purpose and some rules, such as a sports club. It costs nothing to form and needs no registration. It is not a legal person, so members or officers can be personally liable for its debts ([GOV.UK](https://www.gov.uk/unincorporated-associations))."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "company-ownership-registers",
+      "guide": true,
+      "label": "Who can see who owns a company?",
+      "title": "Beneficial ownership registers: who can see who owns a company?",
+      "nav": "Ownership registers",
+      "description": "Which company ownership registers are public, which need a legitimate interest and which are closed, in the UK and eight offshore jurisdictions.",
+      "lede": "A beneficial owner is the real person behind a company, whoever’s name is on the paperwork. In the UK and Gibraltar anyone can look that person up. Elsewhere you may need a good reason, or be refused.",
+      "sections": [
+        {
+          "id": "legitimate-interest",
+          "title": "What does “legitimate interest” access mean?",
+          "text": [
+            "The register is not open to everyone, but some people can apply to see an entry. In the Cayman Islands that means journalists, academics, civil society groups and people doing business with the entity. It sits between a public register and a closed one."
+          ]
+        },
+        {
+          "id": "private-from-whom",
+          "title": "Private from whom?",
+          "text": [
+            "Privacy and anonymity are different things. Depending on the place and the structure, an owner can lawfully stay out of public view. They cannot lawfully stay hidden from their bank, the tax authorities or the police.",
+            "UK rules make this explicit. When a bank’s customer is owned by someone else, the bank must identify that owner and understand the chain in between ([Money Laundering Regulations 2017, regulation 28](https://www.legislation.gov.uk/uksi/2017/692/regulation/28)). Lying about who the owner is can be [fraud by false representation](https://www.legislation.gov.uk/ukpga/2006/35/section/2)."
+          ]
+        },
+        {
+          "id": "anonymous-bank-account",
+          "title": "Can a company open an anonymous bank account?",
+          "text": [
+            "No. All nine jurisdictions covered here prohibit anonymous accounts, and adding more companies or trusts to the chain does not change that."
+          ],
+          "table": "accounts"
+        },
+        {
+          "id": "bearer-shares",
+          "title": "What happened to bearer shares?",
+          "text": [
+            "A bearer share belonged to whoever physically held the certificate, so no name appeared anywhere. The UK stopped companies issuing them on 26 May 2015 ([Companies Act 2006, section 779](https://www.legislation.gov.uk/ukpga/2006/46/section/779))."
+          ]
+        },
+        {
+          "id": "overseas-entities",
+          "title": "Can an offshore company own UK land without naming its owners?",
+          "text": [
+            "Generally no. A foreign entity that wants to buy, sell or transfer UK land must join the [Register of Overseas Entities](https://www.gov.uk/guidance/register-an-overseas-entity) at Companies House and say who its beneficial owners are."
+          ]
+        }
+      ]
+    }
+  ]
+}
