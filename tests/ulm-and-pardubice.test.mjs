@@ -27,13 +27,24 @@ test("the Czech and Ulm pages are separate cases and never tie the accused to a 
     validateProfile(p, (m) => assert.fail(m));
     const own = JSON.stringify([p.title, p.subtitle, p.summary, p.scope, p.card, p.highlights, p.sections]);
     assert.doesNotMatch(own, /Palestine Action/, id);
-    assert.doesNotMatch(JSON.stringify(p), /czechelbit10\.org/, id);
+    // The campaign site may be shown as plain text, never as a link.
+    for (const file of ["index.html", "index.md"]) assert.doesNotMatch(await read(`public/research/${id}/${file}`), /(?:href="|https?:\/\/)[^"\s]*czechelbit10\.org/, id);
     assert.match(own, /[Aa]ccused, not convicted/, id);
     assert.match(own, /We do not name the accused/, id);
   }
   const collection = await read("public/research/palestine-action/index.html");
   assert.match(collection, /href="\/research\/ulm-5\/"/);
   assert.match(collection, /A separate case\. Terrorism charged from the start/);
+});
+
+test("the Wise Owl explains the unlinked address and is marked as satire, not the CPS", async () => {
+  const html = await read("public/research/czech-elbit-10/index.html");
+  assert.match(html, /We can still show the address: czechelbit10\.org\./);
+  assert.match(html, /we do not show support to the organisation\. We show support to the people involved\./);
+  assert.match(html, /presumed innocent and are owed a fair trial/);
+  assert.match(html, /Satire\. The owl is invented and does not speak for the Crown Prosecution Service/);
+  assert.match(html, /<svg class="wise-owl-art"[^>]*role="img"[^>]*aria-label=/);
+  assert.match(await read("public/research/czech-elbit-10/index.md"), /Satire, the Wise Owl/);
 });
 
 test("the Ulm page compares three legal labels", async () => {

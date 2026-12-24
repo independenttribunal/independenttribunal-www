@@ -103,3 +103,7 @@ The hub is `categories/terrorism.json`; the pages are `terrorism-from-first-prin
 ## Instagram embeds
 
 A profile entry may carry `"instagram": {"title": "…", "url": "https://www.instagram.com/p/<id>/"}`. Read every slide first. Attribute the post, and check its factual claims in the same entry.
+
+## The Wise Owl
+
+Where a page shows an address but does not link to it, a profile entry may carry `"owl": {"say": ["…"]}` (drawing in `shared/wise-owl.mjs`). It is satire and its caption says it is not the Crown Prosecution Service. State the real position in the entry’s own paragraphs, never only in the speech bubble.
