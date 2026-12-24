@@ -1,7 +1,7 @@
 {
   "id": "epstein-files",
   "title": "Jeffrey Epstein: the Epstein Files",
-  "subtitle": "Favourite evidence: three documents, what each one shows and what it does not",
+  "subtitle": "Favourite evidence and most interesting papers: what each document shows and what it does not",
   "disclaimer": "This page draws on published reporting about the US Justice Department’s release. We have not opened the original files.",
   "summary": "Three widely shared items from the Epstein Files: an FBI informant’s claim that Epstein was trained as a spy, the “I loved the torture video” email, and the order for six drums of sulfuric acid dated the day the FBI opened its New York case. Each is set out with what the document says, the suspicion it raises, the best innocent explanation and what would settle it.",
   "scope": "A selection of evidence, not a verdict and not a full biography. “Favourite” means the items we find most worth examining, not the most proven. Being named in the files is not evidence of a crime.",
@@ -231,6 +231,172 @@
       ]
     },
     {
+      "id": "interesting-papers",
+      "title": "Most interesting papers",
+      "intro": "The original files behind the evidence above, for readers to open and judge. The Justice Department asks visitors to confirm they are 18 or over. We link to them; descriptions come from published reporting.",
+      "entries": [
+        {
+          "id": "paper-spy-memo",
+          "kind": "Justice Department file",
+          "title": "The FBI informant report",
+          "paragraphs": [
+            {
+              "text": "The 2020 report containing the “trained as a spy” claim. Look for what the source saw directly and what they only came to believe. Open the original: EFTA00090314.",
+              "links": [
+                {
+                  "text": "EFTA00090314",
+                  "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00090314.pdf"
+                }
+              ],
+              "sources": [
+                {
+                  "id": "mee-memo",
+                  "locator": "document as reported and linked"
+                }
+              ]
+            }
+          ],
+          "date": "2020-10-19"
+        },
+        {
+          "id": "paper-torture-email",
+          "kind": "Justice Department file",
+          "title": "The “torture video” email",
+          "paragraphs": [
+            {
+              "text": "Epstein’s message and the one-line reply, with the correspondent’s address redacted. Open the original: EFTA00774231.",
+              "links": [
+                {
+                  "text": "EFTA00774231",
+                  "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00774231.pdf"
+                }
+              ],
+              "sources": [
+                {
+                  "id": "spectrum-sulayem",
+                  "locator": "link to the released email"
+                }
+              ]
+            }
+          ],
+          "date": "2009-04-24"
+        },
+        {
+          "id": "paper-name",
+          "kind": "Justice Department file",
+          "title": "The file showing the unredacted name",
+          "paragraphs": [
+            {
+              "text": "The document Todd Blanche pointed to when challenged about the redaction. It lists the name “Sultan Bin Sulayem”. Appearing in it is not evidence of wrongdoing. Open the original: EFTA00666117.",
+              "links": [
+                {
+                  "text": "EFTA00666117",
+                  "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00666117.pdf"
+                }
+              ],
+              "sources": [
+                {
+                  "id": "spectrum-sulayem",
+                  "locator": "Blanche’s reply and linked file"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paper-acid-form",
+          "kind": "Justice Department file",
+          "title": "The sulfuric acid payment form",
+          "paragraphs": [
+            {
+              "text": "The wire transfer request for six drums, with the water-plant parts on the same form. Open the original: EFTA01223564.",
+              "links": [
+                {
+                  "text": "EFTA01223564",
+                  "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01223564.pdf"
+                }
+              ],
+              "sources": [
+                {
+                  "id": "snopes-acid",
+                  "locator": "wire transfer request form"
+                }
+              ]
+            }
+          ],
+          "date": "2018-12-06"
+        },
+        {
+          "id": "paper-fbi-opening",
+          "kind": "Justice Department file",
+          "title": "The FBI file dating the new case",
+          "paragraphs": [
+            {
+              "text": "Snopes cites page 93 for the investigation starting on 6 December 2018, the date on the acid form. Open the original: EFTA00276784.",
+              "links": [
+                {
+                  "text": "EFTA00276784",
+                  "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00276784.pdf"
+                }
+              ],
+              "sources": [
+                {
+                  "id": "snopes-acid",
+                  "locator": "page 93 of the FBI document"
+                }
+              ]
+            }
+          ],
+          "date": "2018-12-06"
+        },
+        {
+          "id": "paper-2013-pump",
+          "kind": "Justice Department file",
+          "title": "The 2013 acid pump email",
+          "paragraphs": [
+            {
+              "text": "Roy Hodges tells Epstein that the island’s seawater plant needs a sulfuric acid injection pump. This is five years before the FBI case, and the best evidence for the innocent explanation. Open the original: EFTA01971762.",
+              "links": [
+                {
+                  "text": "EFTA01971762",
+                  "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01971762.pdf"
+                }
+              ],
+              "sources": [
+                {
+                  "id": "snopes-acid",
+                  "locator": "email of 8 May 2013"
+                }
+              ]
+            }
+          ],
+          "date": "2013-05-08"
+        },
+        {
+          "id": "paper-2014-service",
+          "kind": "Justice Department file",
+          "title": "The 2014 water-plant service report",
+          "paragraphs": [
+            {
+              "text": "A technician’s report mentioning new tubing on the sulfuric acid feed pump. Open the original: EFTA01109916.",
+              "links": [
+                {
+                  "text": "EFTA01109916",
+                  "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01109916.pdf"
+                }
+              ],
+              "sources": [
+                {
+                  "id": "snopes-acid",
+                  "locator": "service report, February 2014"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "limits",
       "title": "Limits and corrections",
       "intro": "What this page has not done.",
@@ -270,7 +436,7 @@
     },
     {
       "id": "mee-memo",
-      "title": "Report on the FBI document alleging Epstein was trained as an Israeli spy",
+      "title": "Epstein trained as an Israeli spy, FBI document says",
       "publisher": "Middle East Eye",
       "type": "reporting",
       "url": "https://www.middleeasteye.net/news/epstein-trained-israeli-spy-fbi-document-says",

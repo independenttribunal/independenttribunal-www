@@ -19,5 +19,7 @@ test("Epstein Files page keeps each document separate from the inference drawn f
   assert.match(text("acid-drums"), /body-disposal theory is speculation/);
   const html = await read("public/research/epstein-files/index.html");
   assert.match(html, /Favourite evidence/);
+  assert.match(html, /Most interesting papers/);
+  for (const id of ["EFTA00090314", "EFTA00774231", "EFTA00666117", "EFTA01223564", "EFTA00276784", "EFTA01971762", "EFTA01109916"]) assert.ok(html.includes(`/${id}.pdf"`), id);
   assert.match(await read("public/people/index.html"), /href="\/research\/epstein-files\/"/);
 });
