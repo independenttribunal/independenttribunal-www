@@ -1,0 +1,499 @@
+{
+  "id": "ulm-5",
+  "category": "legal-study",
+  "title": "Ulm 5",
+  "subtitle": "A break-in at an Elbit site in Germany, tried as a criminal-organisation case. Accused, not convicted.",
+  "summary": "Five people are on trial in Stuttgart over a break-in at Elbit Systems’ site in Ulm on 8 September 2025. They are charged with trespass, criminal damage, use of banned symbols and membership of a criminal organisation. Nobody is alleged to have been hurt. All five have been held since the day after. The trial goes on in 2027.",
+  "scope": "Germany · The Ulm break-in of 8 September 2025 and the trial that followed. Allegations are distinguished from findings; the accused are not named.",
+  "status_note": "Checked on 24 December 2026 from news reports, trial observers and the German Criminal Code. We have not read the indictment or any ruling. Much of the detailed coverage comes from outlets that sympathise with the defendants, and is attributed. This is a legal study, not legal advice, and does not express support for any act or group.",
+  "jurisdiction": "Germany",
+  "card": {
+    "takeaway": "Five people are on trial over damage at Elbit’s site in Ulm. Germany charged a criminal organisation, not terrorism. No verdict after 37 hearing days."
+  },
+  "checked": "2026-12-24",
+  "tags": [
+    "germany",
+    "protest",
+    "courts",
+    "comparative"
+  ],
+  "related": [
+    {
+      "id": "czech-elbit-10",
+      "title": "Czech Elbit 11: terrorism charged from the start"
+    },
+    {
+      "id": "terrorist-connection-add-on",
+      "title": "Terrorist connection add-on: the UK’s section 69 route"
+    }
+  ],
+  "research_links": [
+    {
+      "id": "filton6",
+      "title": "Filton6: the UK case at Elbit’s Filton factory"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "Charge that matters",
+      "value": "Criminal organisation",
+      "detail": "Section 129. Up to five years. Not a terrorism offence",
+      "target": "charges"
+    },
+    {
+      "label": "In custody",
+      "value": "Over 15 months",
+      "detail": "Extended again before Christmas 2026",
+      "target": "custody"
+    },
+    {
+      "label": "Status",
+      "value": "No verdict",
+      "detail": "37 hearing days by 18 December 2026",
+      "target": "trial"
+    }
+  ],
+  "sections": [
+    {
+      "id": "case",
+      "title": "The case",
+      "intro": "What is reported, and by whom. No court has decided whether anyone is guilty.",
+      "entries": [
+        {
+          "id": "break-in",
+          "title": "The break-in",
+          "kind": "News reports",
+          "paragraphs": [
+            {
+              "text": "On 8 September 2025, five people are alleged to have broken into Elbit Systems’ site in Ulm. They are accused of smashing screens, computers, telephones and laboratory measuring equipment. Reports put the damage at about €1 million.",
+              "sources": [
+                {
+                  "id": "yahoo",
+                  "locator": "report"
+                },
+                {
+                  "id": "nd-dec",
+                  "locator": "report"
+                },
+                {
+                  "id": "ditch",
+                  "locator": "report"
+                }
+              ]
+            },
+            {
+              "text": "They were arrested at the site without resisting. No harm to any person is alleged, and none of the five has a previous conviction.",
+              "sources": [
+                {
+                  "id": "yahoo",
+                  "locator": "report"
+                },
+                {
+                  "id": "gcn",
+                  "locator": "report"
+                }
+              ]
+            }
+          ],
+          "date": "2025-09-08"
+        },
+        {
+          "id": "charges",
+          "title": "The charges",
+          "kind": "News reports and legislation",
+          "paragraphs": [
+            {
+              "text": "The charges are trespass, criminal damage, use of the symbols of a banned organisation, and membership of a criminal organisation under section 129 of the German Criminal Code. Prosecutors also allege an antisemitic motive, pointing to slogans left at the scene.",
+              "sources": [
+                {
+                  "id": "nd-dec",
+                  "locator": "report"
+                },
+                {
+                  "id": "nd-jul",
+                  "locator": "report"
+                },
+                {
+                  "id": "ditch",
+                  "locator": "report"
+                }
+              ]
+            },
+            {
+              "text": "Section 129 covers founding or joining an organisation of more than two people whose purpose is to commit crimes punishable by at least two years at the maximum. It carries up to five years’ imprisonment or a fine. It does not apply where crime is only a minor purpose of the group.",
+              "sources": [
+                {
+                  "id": "stgb129",
+                  "locator": "§ 129(1)–(3)"
+                }
+              ]
+            },
+            {
+              "text": "The reports name the group that prosecutors say the five belonged to. We leave the name out: whether they were members of any criminal organisation is the question the court has to decide.",
+              "sources": [
+                {
+                  "id": "ditch",
+                  "locator": "report"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "custody",
+          "title": "Custody",
+          "kind": "News reports",
+          "paragraphs": [
+            {
+              "text": "The five have been held since 9 September 2025. In the week before Christmas 2026 the court extended their detention again. Some spend up to 23 hours a day in their cells.",
+              "sources": [
+                {
+                  "id": "dublin",
+                  "locator": "report"
+                },
+                {
+                  "id": "nd-dec",
+                  "locator": "report"
+                }
+              ]
+            },
+            {
+              "text": "Amnesty International called the combination of organised-crime law, long detention and courtroom restrictions “disproportionate”. The head of the European Center for Constitutional and Human Rights called the trial a “farce”. We read these through news reports, not the original documents.",
+              "sources": [
+                {
+                  "id": "ditch",
+                  "locator": "report quoting Amnesty International"
+                },
+                {
+                  "id": "gcn",
+                  "locator": "report"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trial-section",
+      "title": "The trial",
+      "intro": "One question divides the courtroom: does it matter what the factory makes?",
+      "entries": [
+        {
+          "id": "trial",
+          "title": "Since April 2026",
+          "kind": "News reports and trial observers",
+          "paragraphs": [
+            {
+              "text": "The trial opened on 27 April 2026 before the Stuttgart Regional Court, in the high-security courtroom at Stammheim built for the Red Army Faction cases. It was meant to end in July. The 37th hearing day was 18 December, and no end is in sight.",
+              "sources": [
+                {
+                  "id": "ditch",
+                  "locator": "opening date"
+                },
+                {
+                  "id": "iadl",
+                  "locator": "court"
+                },
+                {
+                  "id": "imi",
+                  "locator": "courtroom"
+                },
+                {
+                  "id": "observers",
+                  "locator": "report"
+                },
+                {
+                  "id": "nd-dec",
+                  "locator": "report"
+                }
+              ]
+            },
+            {
+              "text": "The defendants sit behind security glass and speak to their lawyers through it. The public may not bring pens or paper. The reason given is that a pen could be misused as a weapon.",
+              "sources": [
+                {
+                  "id": "observers",
+                  "locator": "report"
+                },
+                {
+                  "id": "imi",
+                  "locator": "report"
+                }
+              ]
+            }
+          ],
+          "date": "2026-12-18"
+        },
+        {
+          "id": "defence",
+          "title": "The defence: stopping an attack on others",
+          "kind": "Trial report",
+          "paragraphs": [
+            {
+              "text": "The defence asks for acquittal, not a lighter sentence. It relies on section 32 of the Criminal Code, which covers averting a present unlawful attack on oneself or someone else. To succeed it needs to link the equipment in Ulm to attacks in Gaza.",
+              "sources": [
+                {
+                  "id": "imi",
+                  "locator": "report"
+                }
+              ]
+            },
+            {
+              "text": "The court has refused the expert witnesses the defence offered. According to observers, it treats the arms deliveries and international law as irrelevant to the verdict, and says the defendants’ motives are already before it.",
+              "sources": [
+                {
+                  "id": "observers",
+                  "locator": "report"
+                },
+                {
+                  "id": "imi",
+                  "locator": "report"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "exports",
+          "title": "What does Ulm send to Israel?",
+          "kind": "Trial report",
+          "paragraphs": [
+            {
+              "text": "This is disputed. An Elbit finance employee told the court they believed Elbit’s German company had “never sold anything to Israel”. The defence says it has a list of 114 deliveries from Ulm to Israel through one logistics firm. The court refused to seize a further package as evidence.",
+              "sources": [
+                {
+                  "id": "imi",
+                  "locator": "report"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "title": "Three countries, three labels",
+      "intro": "Three cases about damage at sites linked, or said to be linked, to Elbit. The cases are separate.",
+      "entries": [
+        {
+          "id": "table",
+          "title": "Filton, Ulm and Pardubice",
+          "kind": "Comparison of the record",
+          "paragraphs": [
+            {
+              "text": "The act alleged is similar in kind: damage to an arms company’s property. The legal label is not. The UK added terrorism at sentencing, Germany charged a criminal organisation, and the Czech Republic charged terrorism from the start.",
+              "sources": [
+                {
+                  "id": "filton-ruling",
+                  "locator": "ruling"
+                },
+                {
+                  "id": "nd-dec",
+                  "locator": "report"
+                },
+                {
+                  "id": "cz-march",
+                  "locator": "press release"
+                }
+              ]
+            },
+            {
+              "text": "The cases also differ on the facts. Pardubice was a fire that destroyed a production hall, and the accused there deny any part in it. In Ulm the five were arrested at the scene. At Filton one defendant was convicted of inflicting grievous bodily harm on a police officer.",
+              "sources": [
+                {
+                  "id": "cz-july",
+                  "locator": "report"
+                },
+                {
+                  "id": "yahoo",
+                  "locator": "report"
+                },
+                {
+                  "id": "filton-remarks",
+                  "locator": "para 3.1"
+                }
+              ]
+            }
+          ],
+          "table": {
+            "caption": "The three cases, as checked on 24 December 2026",
+            "columns": [
+              "Case",
+              "What happened",
+              "Where terrorism comes in",
+              "Status"
+            ],
+            "rows": [
+              [
+                "Filton, UK",
+                "Damage at an Elbit factory, 6 August 2024",
+                "Found by the judge at sentencing",
+                "Four convicted. Appeal on sentence heard, decision awaited"
+              ],
+              [
+                "Ulm, Germany",
+                "Damage at an Elbit site, 8 September 2025",
+                "Not charged. Criminal organisation instead",
+                "On trial. No verdict"
+              ],
+              [
+                "Pardubice, Czech Republic",
+                "Fire at an LPP Holding site, 20 March 2026",
+                "Charged from the start",
+                "In custody. No trial date"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Limits of this page",
+      "intro": "What we did not see.",
+      "entries": [
+        {
+          "id": "method",
+          "title": "Research method",
+          "kind": "Research method",
+          "paragraphs": [
+            {
+              "text": "We read German, Irish and international news reports, a report by trial observers and the text of section 129. We have not read the indictment, the detention orders or the court’s rulings on evidence. The observers are open about their sympathies, and one is related to a defendant.",
+              "sources": []
+            },
+            {
+              "text": "We do not name the accused, because none has been convicted, although reports do. This page describes a court case. It does not express support for any act or group.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "nd-dec",
+      "title": "Ulm 5 trial: “Where would Jesus be born if he came into the world today?”",
+      "publisher": "nd",
+      "type": "News report (German, left-leaning)",
+      "url": "https://nd-aktuell.de/artikel/1204711.ulm-prozess-wo-wuerde-jesus-geboren-werden-wenn-er-heute-auf-die-welt-kaeme.html",
+      "checked": "2026-12-24",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "nd-jul",
+      "title": "Trial in Stammheim: the staged danger of the “Ulm 5”",
+      "publisher": "nd",
+      "type": "News report (German, left-leaning)",
+      "url": "https://www.nd-aktuell.de/artikel/1200882.elbit-sabotage-prozess-in-stammheim-inszenierte-gefaehrlichkeit-der-ulm.html",
+      "checked": "2026-12-24",
+      "date": "2026-07-04"
+    },
+    {
+      "id": "yahoo",
+      "title": "“Ulm 5” activists on trial in Germany for damage to Israeli arms site",
+      "publisher": "Yahoo News (syndicated)",
+      "type": "News report",
+      "url": "https://www.yahoo.com/news/articles/ulm-5-activists-trial-germany-062324390.html",
+      "checked": "2026-12-24",
+      "date": "2026-04-27"
+    },
+    {
+      "id": "ditch",
+      "title": "Amnesty: Irish activist’s right to fair trial at risk",
+      "publisher": "The Ditch",
+      "type": "News report",
+      "url": "https://www.ontheditch.com/amnesty-international-treatment-ulm-5/",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "gcn",
+      "title": "NGOs raise concerns about trial of Irish activist in Germany",
+      "publisher": "GCN via Yahoo News UK",
+      "type": "News report",
+      "url": "https://uk.news.yahoo.com/ngos-raise-concerns-trial-irish-152206536.html",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "dublin",
+      "title": "Family concerned over treatment in German custody",
+      "publisher": "Dublin People",
+      "type": "News report",
+      "url": "https://dublinpeople.com/news/dublin/articles/2026/12/22/ulm5-letter",
+      "checked": "2026-12-24",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "imi",
+      "title": "Better late than never: report from the Ulm 5 trial, 4 December 2026",
+      "publisher": "Informationsstelle Militarisierung",
+      "type": "Trial report (German, anti-militarist group)",
+      "url": "https://www.imi-online.de/2026/12/10/besser-spaet-als-nie-zur-sache-kommen/",
+      "checked": "2026-12-24",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "observers",
+      "title": "Update on the Ulm5 trial, 9 October to 27 November 2026",
+      "publisher": "KriSol debate blog",
+      "type": "Trial observers’ report (sympathetic to the defence)",
+      "url": "https://debatte.krisol-wissenschaft.org/en/update-on-the-ulm5-trial-october-9-to-november-27-2026-all-expert-witnesses-have-been-rejected/",
+      "checked": "2026-12-24",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "iadl",
+      "title": "International legal organizations condemn the treatment of the Ulm 5",
+      "publisher": "International Association of Democratic Lawyers",
+      "type": "Joint statement",
+      "url": "https://iadllaw.org/2026/11/international-legal-organizations-condemn-the-treatment-of-the-ulm-5/",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "stgb129",
+      "title": "Section 129, German Criminal Code: forming criminal organisations",
+      "publisher": "buzer.de",
+      "type": "Legislation (unofficial consolidated text)",
+      "url": "https://www.buzer.de/129_StGB.htm",
+      "checked": "2026-12-24"
+    },
+    {
+      "id": "filton-ruling",
+      "title": "R v Head and others: ruling on terrorist connection",
+      "publisher": "Crown Court at Woolwich, Mr Justice Johnson (judiciary.uk)",
+      "type": "Judgment",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2026/06/Ruling-on-terrorism-connection.pdf",
+      "checked": "2026-10-25",
+      "date": "2026-06-15"
+    },
+    {
+      "id": "filton-remarks",
+      "title": "R v Charlotte Head and others: sentencing remarks",
+      "publisher": "Crown Court at Woolwich, Mr Justice Johnson (judiciary.uk)",
+      "type": "Sentencing remarks",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2026/06/R-v-Charlotte-Head-and-others-sentencing-remarks.pdf",
+      "checked": "2026-10-25",
+      "date": "2026-06-12"
+    },
+    {
+      "id": "cz-march",
+      "title": "Press release of 30 March 2026 on the Pardubice arson case",
+      "publisher": "High Public Prosecutor’s Office, Prague",
+      "type": "Prosecutor statement",
+      "url": "https://verejnazaloba.cz/vsz-praha-aktuality/tiskova-zprava-ze-dne-30-3-2026/",
+      "checked": "2026-10-25",
+      "date": "2026-03-30"
+    },
+    {
+      "id": "cz-july",
+      "title": "Court in Pardubice extends custody of four accused over the LPP arms factory attack",
+      "publisher": "ČTK via České noviny",
+      "type": "News agency report (Czech)",
+      "url": "https://www.ceskenoviny.cz/zpravy/2854002",
+      "checked": "2026-12-24",
+      "date": "2026-07-23"
+    }
+  ]
+}

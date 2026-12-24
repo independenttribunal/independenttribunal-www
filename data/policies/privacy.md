@@ -22,6 +22,8 @@ We do not receive or store these logs ourselves.
 
 A page that embeds a post from X loads that post from `platform.twitter.com` inside a frame, with the do-not-track flag set. X may process your IP address and set its own cookies inside that frame. We do not receive that data, and we do not add X's script to the page.
 
+A page that embeds a post from Instagram loads that post from `www.instagram.com` inside a frame. Instagram (Meta) may process your IP address and set its own cookies inside that frame. We do not receive that data, and we do not add Instagram's script to the page.
+
 ## The bark gate
 
 Our satire page [Disclaimer Level Three](https://independenttribunal.org/research/disclaimer-level-three/) has a button that records you barking. Your browser asks for microphone permission first. The recording, and anything you tick or type in its word-of-honour checklist, stays in your browser tab: the page sends nothing to us or anyone else, and the recording is gone when you close the tab unless you save it to your own device.

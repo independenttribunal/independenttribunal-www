@@ -1,14 +1,16 @@
 {
   "id": "czech-elbit-10",
   "category": "legal-study",
-  "title": "Czech Elbit 10",
+  "title": "Czech Elbit 11",
   "subtitle": "Terrorism charges after a fire at a Czech arms factory with a disputed Elbit link. Accused, not convicted.",
-  "summary": "After a fire at an LPP Holding factory in Pardubice on 20 March 2026, Czech prosecutors charged a terrorist attack and participation in a terrorist group. ČTK reports 11 people detained. Four of them deny involvement, according to ČTK. LPP says its planned cooperation with Elbit never went ahead. No trial date or verdict has been reported. Supporters call the group the Czech Elbit 10, now 11.",
+  "summary": "After a fire at an LPP Holding factory in Pardubice on 20 March 2026, Czech prosecutors charged a terrorist attack and participation in a terrorist group. Eleven people were detained, and eight are in custody in the Czech Republic. Those whose position has been reported deny involvement. LPP says its planned cooperation with Elbit never went ahead. No trial date or verdict has been reported. Supporters first called the group the Czech Elbit 10.",
   "scope": "Czech Republic · The Pardubice fire of 20 March 2026 and the terrorism proceedings that followed. Allegations are distinguished from findings; the accused are not named.",
-  "status_note": "Prosecutor statements, Czech news agency reporting and the Criminal Code were checked on 25 October 2026. Everyone detained is presumed innocent; no court has ruled on guilt. Campaign claims are attributed. This is a legal study, not legal advice, and does not express support for any act or group.",
+  "status_note": "Custody news and the Criminal Code were checked on 24 December 2026; the prosecutor’s statements on 25 October 2026. Everyone detained is presumed innocent; no court has ruled on guilt. Campaign claims are attributed. This is a legal study, not legal advice, and does not express support for any act or group.",
   "jurisdiction": "Czech Republic",
-  "card": {"takeaway": "Czech prosecutors charged a terrorist attack after a factory fire in Pardubice on 20 March 2026. Eleven people were reported detained. There is no verdict."},
-  "checked": "2026-10-25",
+  "card": {
+    "takeaway": "Czech prosecutors charged a terrorist attack after a factory fire in Pardubice on 20 March 2026. Eleven people were reported detained. There is no verdict."
+  },
+  "checked": "2026-12-24",
   "tags": [
     "czech-republic",
     "terrorism-law",
@@ -17,6 +19,10 @@
     "comparative"
   ],
   "related": [
+    {
+      "id": "ulm-5",
+      "title": "Ulm 5: the German case, and all three countries compared"
+    },
     {
       "id": "terrorist-connection-add-on",
       "title": "Terrorist connection add-on: the UK’s section 69 route"
@@ -42,14 +48,14 @@
     {
       "label": "Detained",
       "value": "11 people",
-      "detail": "Eight held in the Czech Republic and three in Poland, according to ČTK",
+      "detail": "Eight in custody in the Czech Republic; three were detained in Poland",
       "target": "arrests"
     },
     {
       "label": "Status",
       "value": "No verdict",
-      "detail": "The four whose custody was reviewed in July deny involvement. No trial date reported",
-      "target": "current"
+      "detail": "Custody extended again in December. No trial date reported",
+      "target": "december"
     }
   ],
   "sections": [
@@ -77,6 +83,15 @@
                 },
                 {
                   "id": "ctk-september",
+                  "locator": "report"
+                }
+              ]
+            },
+            {
+              "text": "The damage reached firms with no reported Elbit link. Radio Prague reports that the badly damaged buildings included those of a Ukrainian-Czech company making optical sights for Ukraine, and a company making railway radios.",
+              "sources": [
+                {
+                  "id": "radio-prague",
                   "locator": "report"
                 }
               ]
@@ -143,11 +158,15 @@
           "kind": "Prosecutor statements and news reports",
           "paragraphs": [
             {
-              "text": "Prague’s High Public Prosecutor’s Office announced proceedings for a terrorist attack and for participation in a terrorist group. By 30 March 2026 four people had been charged in the Czech Republic and a fifth was in custody in Slovakia. (Later ČTK totals list eight in the Czech Republic and three in Poland, and none in Slovakia; we have not found a report that explains the change.) On 27 May it announced that a further foreign national had been detained and charged.",
+              "text": "Prague’s High Public Prosecutor’s Office announced proceedings for a terrorist attack and for participation in a terrorist group. By 30 March 2026 four people had been charged in the Czech Republic and a fifth was in custody in Slovakia. Slovakia handed that person over on 16 April, and Bulgaria handed over another on 24 April. On 27 May the office announced that a further foreign national had been detained and charged.",
               "sources": [
                 {
                   "id": "vsz-march",
                   "locator": "press release"
+                },
+                {
+                  "id": "ct24",
+                  "locator": "reports of 16 and 24 April 2026"
                 },
                 {
                   "id": "vsz-may",
@@ -180,37 +199,114 @@
           ]
         },
         {
-          "id": "name",
-          "title": "Why “Czech Elbit 10”",
-          "kind": "Campaign and movement-aligned reporting",
+          "id": "december",
+          "title": "November and December: still in custody",
+          "kind": "News reports",
+          "date": "2026-12-08",
           "paragraphs": [
             {
-              "text": "Supporters called the detained people the Czech Elbit 10, and now the Czech Elbit 11 after a further detention. Their campaign describes the case as a political witch-hunt and asks for release on bail, full access to evidence, and for the fire to be treated as arson rather than terrorism. These are the campaign’s claims and demands, not established facts.",
+              "text": "On 13 November 2026 it was reported that the Pardubice district court had refused one accused person’s request for release. On 8 December it extended custody a second time for one of the women accused, citing a risk of flight and of further offending. By then four of the accused had been given a second extension, of three months.",
               "sources": [
                 {
-                  "id": "unicorn",
+                  "id": "ekonomicky",
                   "locator": "report"
                 },
                 {
-                  "id": "campaign",
-                  "locator": "campaign statement"
+                  "id": "denik",
+                  "locator": "report"
                 }
               ]
             },
             {
-              "text": "The campaign’s figures do not match the official reporting exactly. For example, it gives different counts for the people held in each country. We use ČTK’s figures above.",
+              "text": "Her lawyer said she was in a Prague bar when the fire started and that witnesses can confirm it. He also said the defence has seen only part of the file. She has appealed against the extension.",
               "sources": [
                 {
-                  "id": "campaign",
-                  "locator": "campaign statement"
-                },
-                {
-                  "id": "ctk-september",
+                  "id": "denik",
                   "locator": "report"
                 }
               ]
             }
           ]
+        },
+        {
+          "id": "name",
+          "title": "Why “Czech Elbit 11”",
+          "kind": "Campaign and movement-aligned reporting",
+          "paragraphs": [
+            {
+              "text": "Supporters called the detained people the Czech Elbit 10, and then the Czech Elbit 11 after one more detention. They describe the arrests as a political “witchhunt” against pro-Palestinian activism. That is their claim, not an established fact.",
+              "sources": [
+                {
+                  "id": "unicorn",
+                  "locator": "report"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "campaign-post",
+          "title": "The campaign post, checked",
+          "kind": "Campaign statement",
+          "date": "2026-12-23",
+          "paragraphs": [
+            {
+              "text": "On 23 December 2026 the Global Sumud Flotilla’s Instagram account posted 13 slides about the case, asking people to defend the right to a fair trial. We show it as evidence of what the campaign says. We do not endorse it or its appeal for donations.",
+              "sources": [
+                {
+                  "id": "sumud",
+                  "locator": "all 13 slides and caption"
+                }
+              ]
+            },
+            {
+              "text": "“8 facing life in prison” goes further than the law we read. The law allows a life sentence for this offence only where the offender intentionally caused someone’s death. No injuries were reported in Pardubice. The maximum on the reported facts looks like 30 years.",
+              "sources": [
+                {
+                  "id": "sumud",
+                  "locator": "slide 4"
+                },
+                {
+                  "id": "cz-code",
+                  "locator": "§§ 54, 311"
+                },
+                {
+                  "id": "expats",
+                  "locator": "report"
+                }
+              ]
+            },
+            {
+              "text": "“Lives put on hold for opposing genocide” is the campaign’s view. The accused whose position has been reported do not claim the fire as a protest. They say they had nothing to do with it.",
+              "sources": [
+                {
+                  "id": "sumud",
+                  "locator": "slide 4"
+                },
+                {
+                  "id": "ctk-july",
+                  "locator": "report"
+                }
+              ]
+            },
+            {
+              "text": "“23 hours a day in isolation” is reported by the campaign. One defence lawyer said on 8 December that his client was almost completely isolated in the first months, and that things are now somewhat better.",
+              "sources": [
+                {
+                  "id": "sumud",
+                  "locator": "slide 6"
+                },
+                {
+                  "id": "denik",
+                  "locator": "report"
+                }
+              ]
+            }
+          ],
+          "instagram": {
+            "title": "Global Sumud Flotilla on Instagram, 23 December 2026: “The Czech Elbit 11” (13 slides)",
+            "url": "https://www.instagram.com/p/DhTRRYmE9zC/"
+          }
         }
       ]
     },
@@ -225,11 +321,20 @@
           "kind": "Legislation",
           "paragraphs": [
             {
-              "text": "Section 311 of the Czech Criminal Code (terrorist attack) covers listed acts, including destroying or damaging property on a large scale, or causing a fire that puts property at risk of large-scale damage. It requires an intent such as seriously intimidating the population or unlawfully forcing a government or other public body to act. The basic offence carries 3 to 12 years’ imprisonment; aggravated forms carry 5 to 15 or 12 to 20 years.",
+              "text": "Section 311 of the Czech Criminal Code (terrorist attack) covers listed acts, including destroying or damaging property on a large scale, or causing a fire that puts property at risk of large-scale damage. It requires an intent such as seriously intimidating the population or unlawfully forcing a government or other public body to act. The basic offence carries 3 to 12 years’ imprisonment; more serious forms carry 5 to 15 years, or 12 to 20 years or an “exceptional sentence”. Damage on a large scale, or acting as part of an organised group, is enough for that top band.",
               "sources": [
                 {
                   "id": "cz-code",
-                  "locator": "§ 311"
+                  "locator": "§ 311(1)–(3)"
+                }
+              ]
+            },
+            {
+              "text": "An exceptional sentence means either 20 to 30 years or life. For a terrorist attack, life is available only if the offender intentionally caused a death.",
+              "sources": [
+                {
+                  "id": "cz-code",
+                  "locator": "§ 54(1) and (3)"
                 }
               ]
             },
@@ -278,7 +383,7 @@
     {
       "id": "status",
       "title": "Where things stand",
-      "intro": "As checked on 25 October 2026.",
+      "intro": "As checked on 24 December 2026.",
       "entries": [
         {
           "id": "current",
@@ -286,10 +391,19 @@
           "kind": "News reports",
           "paragraphs": [
             {
-              "text": "We found no indictment date, trial date or verdict. The people detained are accused, not convicted. Questions to follow: the charge particulars for each person, further custody decisions, the roster of accused people, and the outcome of the false-flag line of inquiry.",
+              "text": "We found no indictment, trial date or verdict. In December the prosecutor said the number of accused was unchanged and declined to say how long the investigation would take. The people detained are accused, not convicted.",
               "sources": [
                 {
-                  "id": "ctk-september",
+                  "id": "denik",
+                  "locator": "report"
+                }
+              ]
+            },
+            {
+              "text": "Questions to follow: the charge particulars for each person, further custody decisions, and the outcome of the false-flag line of inquiry.",
+              "sources": [
+                {
+                  "id": "denik",
                   "locator": "report"
                 }
               ]
@@ -302,7 +416,15 @@
           "kind": "Research method",
           "paragraphs": [
             {
-              "text": "We used the Prague prosecutor’s press releases, reports from the Czech news agency ČTK, and the consolidated text of the Criminal Code, checked on 25 October 2026. Campaign and movement-aligned sources are used only for the campaign’s own name, claims and demands. We do not name the accused, because none has been convicted, and we do not link to material that praises the fire. This page does not express support for any act or group.",
+              "text": "We used the Prague prosecutor’s press releases, Czech news reports and the consolidated text of the Criminal Code. Campaign and movement-aligned sources are used only for the campaign’s own name, claims and demands. We do not name the accused, because none has been convicted, and we do not link to material that praises the fire. This page does not express support for any act or group.",
+              "sources": []
+            },
+            {
+              "text": "This is a separate case under Czech law. None of the court, prosecutor or news sources we read ties the accused to a UK organisation.",
+              "sources": []
+            },
+            {
+              "text": "The campaign’s own website says the three people arrested in Poland are now at liberty while they are prosecuted. We found no independent confirmation. We read that site but do not link to it, because its public signature list includes a message supporting a group banned in the UK.",
               "sources": []
             }
           ]
@@ -344,7 +466,7 @@
       "publisher": "ČTK via České noviny",
       "type": "News agency report (Czech)",
       "url": "https://www.ceskenoviny.cz/zpravy/2854002",
-      "checked": "2026-10-25",
+      "checked": "2026-12-24",
       "date": "2026-07-23"
     },
     {
@@ -362,7 +484,7 @@
       "publisher": "Zákony pro lidi",
       "type": "Legislation (unofficial consolidated text)",
       "url": "https://www.zakonyprolidi.cz/cs/2009-40",
-      "checked": "2026-10-25"
+      "checked": "2026-12-24"
     },
     {
       "id": "unicorn",
@@ -370,16 +492,53 @@
       "publisher": "Unicorn Riot",
       "type": "Documentary report (movement-aligned)",
       "url": "https://unicornriot.ninja/media/terror-charges-repression-and-the-czech-pro-palestine-movement/",
-      "checked": "2026-10-25",
+      "checked": "2026-12-24",
       "date": "2026-06-22"
     },
     {
-      "id": "campaign",
-      "title": "Defend the Czech Elbit 11",
-      "publisher": "Supporters’ campaign",
+      "id": "ct24",
+      "title": "Fire at the arms factory in Pardubice: topic page",
+      "publisher": "ČT24, Czech Television",
+      "type": "News reports (Czech)",
+      "url": "https://ct24.ceskatelevize.cz/tema/pozar-zbrojovky-v-pardubicich-106042",
+      "checked": "2026-12-24",
+      "date": "2026-04-30"
+    },
+    {
+      "id": "radio-prague",
+      "title": "Court extends custody for two more accused over the Pardubice arson",
+      "publisher": "Radio Prague International",
+      "type": "News report (Ukrainian)",
+      "url": "https://ukraina.radio.cz/sud-prodovzhyv-aresht-ishche-dvom-obvynuvachenym-u-spravi-pidpalu-zbroyarskoyi-8895265",
+      "checked": "2026-12-24",
+      "date": "2026-08-21"
+    },
+    {
+      "id": "ekonomicky",
+      "title": "Arson attack on the Pardubice arms factory: accused remains behind bars",
+      "publisher": "Ekonomický deník",
+      "type": "News report (Czech)",
+      "url": "https://ekonomickydenik.cz/zharsky-utok-zbrojovka-obvineny-z-terorismu-vezeni/",
+      "checked": "2026-12-24",
+      "date": "2026-11-13"
+    },
+    {
+      "id": "denik",
+      "title": "Court extends custody of woman accused over the Pardubice arms factory attack",
+      "publisher": "ČTK via Deník",
+      "type": "News agency report (Czech)",
+      "url": "https://pardubicky.denik.cz/zpravy-region/soud-prodlouzil-vazbu-obvinene-z-utoku-na-pardubickou-zbrojovku/",
+      "checked": "2026-12-24",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "sumud",
+      "title": "Instagram post on the Czech Elbit 11",
+      "publisher": "Global Sumud Flotilla",
       "type": "Campaign statement",
-      "url": "https://czechelbit10.org/",
-      "checked": "2026-10-25"
+      "url": "https://www.instagram.com/p/DhTRRYmE9zC/",
+      "checked": "2026-12-24",
+      "date": "2026-12-23"
     }
   ]
 }

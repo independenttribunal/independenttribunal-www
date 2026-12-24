@@ -99,3 +99,7 @@ A profile may also set `og_image` (`src`, `alt`, `width`, `height`) for the page
 ## Terrorism research (`/terrorism/`)
 
 The hub is `categories/terrorism.json`; the pages are `terrorism-from-first-principles`, `rima-hassan-okamoto-post` and three placeholders in `profiles/`. Name the dead before the motives, record harm by every side, state causes without approving of the act, and follow the terrorism policy. These pages set `"no_satire_clause": true`, because the clause's joke does not belong under a list of people killed. A category may carry `position.more` (extra statement paragraphs) and `external` (outside research links).
+
+## Instagram embeds
+
+A profile entry may carry `"instagram": {"title": "…", "url": "https://www.instagram.com/p/<id>/"}`. Read every slide first. Attribute the post, and check its factual claims in the same entry.
