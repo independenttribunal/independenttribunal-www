@@ -53,3 +53,11 @@ test("the unchecked columns are disclosed and a form that does not exist is not 
   const sitemap = await read("public/sitemap.xml");
   for (const { path } of pages) assert.ok(sitemap.includes(`independenttribunal.org${path}<`), path);
 });
+
+test("the hub lists every structure and Sark is covered", () => {
+  const hub = pages[0].html;
+  const list = hub.slice(hub.indexOf('id="all"'), hub.indexOf('id="what"'));
+  for (const s of structures) assert.ok(list.includes(`<th scope="row"><a href="/legal-structures/${s.jurisdiction}/#${s.id}">`), `${s.jurisdiction}#${s.id}`);
+  assert.equal(list.match(/<th scope="row">/g).length, structures.length);
+  assert.match(pages.find((p) => p.path.endsWith("/sark/")).html, /Company: does not exist/);
+});

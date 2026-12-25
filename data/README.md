@@ -13,7 +13,7 @@ Everything in the Legal affairs hub starts here. Edit these files (by hand or wi
 | `research/*.json` | Dated imported dossiers, annotations, links, corrections and immutable provenance | `/research/<id>/`, `/data/research.json` and `/data/research/<id>.json` |
 | `research-migration.json` | Original citation inventory from the Barclays5 source repository | Used by migration-integrity tests |
 | `profiles/*.json` | Selected public-record profiles with per-paragraph source ids, locators, source types and review dates | `/research/<id>/`, `/data/profiles.json` and `/data/profiles/<id>.json` |
-| `legal-structures/*.json` | Legal structures in the UK and eight offshore jurisdictions: `structures.json` (one record per form), `jurisdictions.json` and `topics.json` (page text) | `/legal-structures/**` and `/data/legal-structures.json` |
+| `legal-structures/*.json` | Legal structures in the UK and nine offshore jurisdictions: `structures.json` (one record per form), `jurisdictions.json` and `topics.json` (page text) | `/legal-structures/**` and `/data/legal-structures.json` |
 
 Generated for agents: `/llms.txt`, `/llms-full.txt`, `/data/index.json`, `/sitemap.xml`, `/robots.txt`.
 

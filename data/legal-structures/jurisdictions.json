@@ -61,6 +61,27 @@
       }
     },
     {
+      "id": "sark",
+      "name": "Sark",
+      "where": "in Sark",
+      "lede": "Can you form a company in Sark? No: the island has no company, partnership, trust or foundation laws. What is left is customary law and a charity register.",
+      "intro": [
+        "Sark is a self-governing island in the Bailiwick of Guernsey, with a population its government put at about 560 in 2016. In [the same statement](https://img1.wsimg.com/blobby/go/5ff82f30-38d7-4ae5-98f1-e93b4ee65820/downloads/64048d42-455b-44de-900e-ff517914add8/Tax%20Transparency%20Statement.pdf) it says: “On Sark there are no company laws, no partnership laws, no trusts laws, no foundations laws and no income tax laws.” We found nothing newer that changes this.",
+        "So a “Sark company” is not a thing. A business on the island that wants limited liability has to use a company formed somewhere else, such as Guernsey.",
+        "Partnerships and trusts can still exist without a statute, under customary law (rules that come from long practice, here Norman in origin)."
+      ],
+      "owner_register": {
+        "access": "No register",
+        "detail": "Sark cannot form companies, so it has no register of company owners. A company from elsewhere that operates in Sark is covered by the rules of the place that formed it.",
+        "source": "https://www.gfsc.gg/news/sark-company-registry"
+      },
+      "anonymous_accounts": {
+        "rule": "Schedule 3 to the Proceeds of Crime Law, in the regulator’s Handbook",
+        "source": "https://www.gfsc.gg/sites/default/files/media/helix-file/20241119%20-%20Handbook%20on%20Countering%20Financial%20Crime%20(AMLCFTCPF).pdf",
+        "basis": "It is a law for the whole Bailiwick of Guernsey, which includes Sark."
+      }
+    },
+    {
       "id": "isle-of-man",
       "name": "Isle of Man",
       "where": "in the Isle of Man",

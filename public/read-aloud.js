@@ -9,7 +9,7 @@
 
   // Blocks read in document order. Citations, the source register and navigation are skipped.
   const BLOCKS = "h1,h2,h3,h4,p,li,blockquote,caption,th,td,figcaption,dt,dd,summary";
-  const SKIP = "nav,script,style,noscript,[hidden],[aria-hidden='true'],.ra-bar,.profile-citations,.profile-sources,#sources,.profile-nav,.meta,.src,.tags,button,select,input";
+  const SKIP = "nav,script,style,noscript,[hidden],[aria-hidden='true'],.ra-bar,.profile-citations,.profile-sources,#sources,.profile-nav,.meta,.src,.ls-full,.tags,button,select,input";
   const WPM = 165;
   const store = {
     get: (k) => { try { return localStorage.getItem(`readAloud.${k}`); } catch { return null; } },

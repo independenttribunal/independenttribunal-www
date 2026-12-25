@@ -1,5 +1,5 @@
 {
-  "about": "Legal structures in the UK and eight nearby or British-linked offshore jurisdictions. source_type covers whether the form exists and under which law: \"official\" is a statute, registry or government page; \"secondary\" is a law firm or similar, or an official page that only partly covers it. liability and run_by are general legal knowledge, not checked line by line.",
+  "about": "Legal structures in the UK and nine nearby or British-linked offshore jurisdictions. source_type covers whether the form exists and under which law: \"official\" is a statute, registry or government page; \"secondary\" is a law firm or similar, or an official page that only partly covers it. liability and run_by are general legal knowledge, not checked line by line.",
   "checked": "2026-12-24",
   "structures": [
     {
@@ -1917,6 +1917,81 @@
       "source": "https://seylii.org/akn/sc/act/2021/34/eng@2022-09-30",
       "source_type": "secondary",
       "note": "Replaced the International Trusts Act 1994"
+    },
+    {
+      "id": "company",
+      "jurisdiction": "sark",
+      "group": "companies",
+      "name": "Company",
+      "legal_personality": "n/a",
+      "liability": "n/a",
+      "run_by": "n/a",
+      "law": "none",
+      "register": "n/a",
+      "status": "does not exist",
+      "source": "https://www.gfsc.gg/news/sark-company-registry",
+      "source_type": "official",
+      "note": "Sark has no company law. In 2017 the financial regulator warned about a private body calling itself the Sark Company Registry, and told people to take legal advice on the standing of anything “registered” with it"
+    },
+    {
+      "id": "partnership",
+      "jurisdiction": "sark",
+      "group": "partnerships",
+      "name": "Partnership (customary law)",
+      "legal_personality": "no",
+      "liability": "unlimited",
+      "run_by": "partners",
+      "law": "customary law; Sark has no partnership law",
+      "register": "none",
+      "status": "available",
+      "source": "https://img1.wsimg.com/blobby/go/5ff82f30-38d7-4ae5-98f1-e93b4ee65820/downloads/b7918971-aa55-437e-b7c0-ea96be6ae199/Notification%20of%20new%20legal%20requirements%20for%20tru.pdf",
+      "source_type": "secondary",
+      "note": "With no statute, there is no limited partnership or LLP to register. Partners must still keep records and disclose their role under a 2023 Bailiwick-wide ordinance"
+    },
+    {
+      "id": "foundation",
+      "jurisdiction": "sark",
+      "group": "foundations",
+      "name": "Foundation",
+      "legal_personality": "n/a",
+      "liability": "n/a",
+      "run_by": "n/a",
+      "law": "none",
+      "register": "n/a",
+      "status": "does not exist",
+      "source": "https://img1.wsimg.com/blobby/go/5ff82f30-38d7-4ae5-98f1-e93b4ee65820/downloads/64048d42-455b-44de-900e-ff517914add8/Tax%20Transparency%20Statement.pdf",
+      "source_type": "official",
+      "note": "Sark’s government says the island has no foundations law"
+    },
+    {
+      "id": "trust",
+      "jurisdiction": "sark",
+      "group": "trusts",
+      "name": "Trust (customary law)",
+      "legal_personality": "no",
+      "liability": "trustees personally",
+      "run_by": "trustees",
+      "law": "customary law; Sark has no trusts law",
+      "register": "no public register found",
+      "status": "available",
+      "source": "https://www.gov.gg/CHttpHandler.ashx?id=168020&p=0",
+      "source_type": "secondary",
+      "note": "A Guernsey policy paper says a small number of trusts exist under the statute or customary law of the other islands in the Bailiwick, and Sark has no trusts statute"
+    },
+    {
+      "id": "registered-charity-or-non-profit",
+      "jurisdiction": "sark",
+      "group": "charities-and-mutuals",
+      "name": "Registered charity or non-profit organisation",
+      "legal_personality": "no (registering does not create a legal person)",
+      "liability": "depends on the body behind it",
+      "run_by": "its members, committee or trustees",
+      "law": "Charities and Non Profit Organisations (Registration) (Sark) Law 2010",
+      "register": "Sark Registrar of Non Profit Organisations",
+      "status": "available",
+      "source": "https://www.gfsc.gg/sites/default/files/Charities%20and%20Non%20Profit%20Organisations%20(Registration)%20(Sark)%20Law,%202010.pdf",
+      "source_type": "official",
+      "note": "A registration, not a separate legal form: it covers associations, trusts and other bodies based in Sark. Registering is compulsory. The 2026 registers list 16 charities and 15 other non-profits"
     }
   ]
 }
