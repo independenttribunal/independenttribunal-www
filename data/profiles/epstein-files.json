@@ -1,0 +1,501 @@
+{
+  "id": "epstein-files",
+  "title": "Jeffrey Epstein: the Epstein Files",
+  "subtitle": "Favourite evidence and most interesting papers: what each document shows and what it does not",
+  "disclaimer": "This page draws on published reporting about the US Justice Department’s release. We have not opened the original files.",
+  "summary": "Three widely shared items from the Epstein Files: an FBI informant’s claim that Epstein was trained as a spy, the “I loved the torture video” email, and the order for six drums of sulfuric acid dated the day the FBI opened its New York case. Each is set out with what the document says, the suspicion it raises, the best innocent explanation and what would settle it.",
+  "scope": "A selection of evidence, not a verdict and not a full biography. “Favourite” means the items we find most worth examining, not the most proven. Being named in the files is not evidence of a crime.",
+  "status_note": "Reporting reviewed on 24 December 2026. The Justice Department originals sit behind an age check and were not inspected here, so document wording is given as reported.",
+  "jurisdiction": "United States · US Virgin Islands",
+  "card": {
+    "takeaway": "Three famous Epstein documents, tested: an informant’s spy claim, an unexplained “torture video” email, and acid with a documented water-plant use."
+  },
+  "checked": "2026-12-24",
+  "tags": [
+    "united-states",
+    "epstein-files",
+    "evidence",
+    "public-records"
+  ],
+  "related": [
+    {
+      "id": "who-is-watching-the-watchdogs",
+      "title": "Who is watching the watchdogs?"
+    },
+    {
+      "id": "frameworks-of-truth",
+      "title": "Frameworks of Truth"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "FBI informant memo, 2020",
+      "value": "Claim, no proof",
+      "detail": "One source’s account that Epstein was trained as a spy",
+      "target": "spy-memo"
+    },
+    {
+      "label": "“I loved the torture video”",
+      "value": "Unexplained",
+      "detail": "Email dated 24 April 2009; what the video showed is not known",
+      "target": "torture-video"
+    },
+    {
+      "label": "Sulfuric acid, 6 December 2018",
+      "value": "6 drums",
+      "detail": "Same day the FBI case opened; paperwork points to the water plant",
+      "target": "acid-drums"
+    }
+  ],
+  "sections": [
+    {
+      "id": "bio",
+      "title": "Who he was",
+      "intro": "The established record in brief.",
+      "entries": [
+        {
+          "id": "record",
+          "kind": "Reported record",
+          "title": "Conviction, second case and death",
+          "paragraphs": [
+            {
+              "text": "Jeffrey Epstein was a wealthy American financier. In June 2008 he pleaded guilty to state charges in Florida, including soliciting prostitution from someone under 18, and was sentenced to 18 months in jail. On 6 December 2018 the FBI and Manhattan prosecutors began a new investigation. He was arrested on federal sex trafficking charges on 6 July 2019 and died in his New York jail cell on 10 August 2019, before any trial. The Associated Press timeline records the death as suicide.",
+              "sources": [
+                {
+                  "id": "ap-timeline",
+                  "locator": "entries for June 2008, 6 December 2018, 6 July 2019 and 10 August 2019"
+                }
+              ]
+            },
+            {
+              "text": "The Associated Press reviewed the released files and reported that the FBI collected ample proof that Epstein sexually abused underage girls, but found scant evidence that he led a trafficking ring serving powerful men. That is a report of what investigators concluded, not proof that nothing was missed.",
+              "sources": [
+                {
+                  "id": "ap-review",
+                  "locator": "main findings, updated 9 February 2026"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "favourite-evidence",
+      "title": "Favourite evidence",
+      "intro": "Each item separates the document from the inference people draw from it.",
+      "entries": [
+        {
+          "id": "spy-memo",
+          "kind": "FBI informant report",
+          "title": "“Trained as a spy”",
+          "date": "2020-10-19",
+          "paragraphs": [
+            {
+              "text": "What it says: an FBI report dated 19 October 2020 records a confidential source’s claim that Epstein was close to former Israeli prime minister Ehud Barak and “trained as a spy under him”. The source “became convinced” that Epstein was a co-opted Mossad agent.",
+              "sources": [
+                {
+                  "id": "mee-memo",
+                  "locator": "report on the 2020 FBI document"
+                }
+              ],
+              "evidence": "reported_documentary"
+            },
+            {
+              "text": "What it does not show: this is a record of what one source told an agent, not an FBI conclusion. The Times of Israel reported that the source gave no evidence. Alan Dershowitz, whom the memo also links to Mossad, called the claims about him “completely false”.",
+              "sources": [
+                {
+                  "id": "toi-source",
+                  "locator": "Luke Tress, 11 February 2026"
+                }
+              ]
+            },
+            {
+              "text": "What would settle it: agency records, payments, communications, or a second independent witness with direct knowledge.",
+              "sources": [
+                {
+                  "id": "toi-source",
+                  "locator": "source offered no evidence; the test proposed here is this page’s own analysis"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "torture-video",
+          "kind": "Email in the released files",
+          "title": "“I loved the torture video”",
+          "date": "2009-04-24",
+          "paragraphs": [
+            {
+              "text": "What it says: on 24 April 2009 Epstein wrote, “where are you? Are you ok, I loved the torture video.” The reply said, “I am in china I will be in the US 2nd week of May.”",
+              "sources": [
+                {
+                  "id": "tnr-email",
+                  "locator": "email text and date as reported, 10 February 2026"
+                }
+              ],
+              "evidence": "reported_documentary"
+            },
+            {
+              "text": "Who received it: the address was redacted. Representative Thomas Massie identified the correspondent as Sultan Ahmed bin Sulayem, then head of the ports company DP World. Deputy Attorney General Todd Blanche replied that an email address had been redacted and that the Sultan’s name appeared unredacted elsewhere in the files. DP World announced his resignation on 13 February 2026. He has not been charged with any crime in connection with Epstein.",
+              "sources": [
+                {
+                  "id": "spectrum-sulayem",
+                  "locator": "Massie and Blanche exchange, resignation and charging position, 13 February 2026"
+                }
+              ]
+            },
+            {
+              "text": "What it does not show: what the video was. It could be a recording of real abuse, staged material, a film or news clip, or a joke. The published reporting does not say, and the email alone cannot tell us.",
+              "sources": [
+                {
+                  "id": "cyprus-mail",
+                  "locator": "“the nature of the alleged ‘torture video’ remains unknown”, 10 February 2026"
+                }
+              ]
+            },
+            {
+              "text": "What would settle it: the video itself, the messages before and after this one, or testimony from the correspondent.",
+              "sources": [
+                {
+                  "id": "cyprus-mail",
+                  "locator": "nature of the video unknown; the test proposed here is this page’s own analysis"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "acid-drums",
+          "kind": "Payment record in the released files",
+          "title": "Six drums of sulfuric acid",
+          "date": "2018-12-06",
+          "paragraphs": [
+            {
+              "text": "What it says: a wire transfer request dated 6 December 2018, from LSJE, LLC to Gemini Seawater Systems, covers “x 6 55 gal drums sulfuric acid”, about 330 US gallons, within a payment of $4,373.17. It also lists conductivity probe materials and a “replacement pH and cable” for the “RO Plant”, meaning the reverse osmosis plant that turns seawater into fresh water.",
+              "sources": [
+                {
+                  "id": "snopes-acid",
+                  "locator": "wire transfer request form, EFTA01223564, as reported"
+                },
+                {
+                  "id": "wion-acid",
+                  "locator": "item wording and total, 12 February 2026"
+                }
+              ],
+              "evidence": "reported_documentary"
+            },
+            {
+              "text": "Why it raises suspicion: the form carries the same date the FBI opened its New York investigation, and sulfuric acid can be used to destroy remains. This is why people ask whether it was meant to dissolve bodies.",
+              "sources": [
+                {
+                  "id": "snopes-acid",
+                  "locator": "same-day finding and readers’ question"
+                },
+                {
+                  "id": "ap-timeline",
+                  "locator": "entry for 6 December 2018"
+                }
+              ]
+            },
+            {
+              "text": "The innocent explanation is strong. The supplier is a seawater treatment company and the other items are water-plant parts. The plant was using acid years earlier: a May 2013 email called for a sulfuric acid injection pump, and a February 2014 service report mentions the acid feed pump. Snopes confirmed the matching date and concluded that the purchase appeared to be routine maintenance.",
+              "sources": [
+                {
+                  "id": "snopes-acid",
+                  "locator": "Roy Hodges email of 8 May 2013, February 2014 service report and conclusion"
+                }
+              ]
+            },
+            {
+              "text": "What it does not show: we found no reported evidence that the acid was used on a body, or that whoever placed the order knew about the investigation that day. The date is real; the body-disposal theory is speculation. On current evidence this is the weakest of the three as proof of a crime.",
+              "sources": [
+                {
+                  "id": "snopes-acid",
+                  "locator": "routine-maintenance conclusion; the ranking is this page’s own assessment"
+                }
+              ]
+            },
+            {
+              "text": "What would settle it: earlier and later acid orders to compare quantities, delivery and usage logs, evidence of who knew about the FBI case, or forensic findings from the island.",
+              "sources": [
+                {
+                  "id": "snopes-acid",
+                  "locator": "documents located so far; the test proposed here is this page’s own analysis"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "interesting-papers",
+      "title": "Most interesting papers",
+      "intro": "The original files behind the evidence above, for readers to open and judge. The Justice Department asks visitors to confirm they are 18 or over. We link to them; descriptions come from published reporting.",
+      "entries": [
+        {
+          "id": "paper-spy-memo",
+          "kind": "Justice Department file",
+          "title": "The FBI informant report",
+          "paragraphs": [
+            {
+              "text": "The 2020 report containing the “trained as a spy” claim. Look for what the source saw directly and what they only came to believe. Open the original: EFTA00090314.",
+              "links": [
+                {
+                  "text": "EFTA00090314",
+                  "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00090314.pdf"
+                }
+              ],
+              "sources": [
+                {
+                  "id": "mee-memo",
+                  "locator": "document as reported and linked"
+                }
+              ]
+            }
+          ],
+          "date": "2020-10-19"
+        },
+        {
+          "id": "paper-torture-email",
+          "kind": "Justice Department file",
+          "title": "The “torture video” email",
+          "paragraphs": [
+            {
+              "text": "Epstein’s message and the one-line reply, with the correspondent’s address redacted. Open the original: EFTA00774231.",
+              "links": [
+                {
+                  "text": "EFTA00774231",
+                  "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00774231.pdf"
+                }
+              ],
+              "sources": [
+                {
+                  "id": "spectrum-sulayem",
+                  "locator": "link to the released email"
+                }
+              ]
+            }
+          ],
+          "date": "2009-04-24"
+        },
+        {
+          "id": "paper-name",
+          "kind": "Justice Department file",
+          "title": "The file showing the unredacted name",
+          "paragraphs": [
+            {
+              "text": "The document Todd Blanche pointed to when challenged about the redaction. It lists the name “Sultan Bin Sulayem”. Appearing in it is not evidence of wrongdoing. Open the original: EFTA00666117.",
+              "links": [
+                {
+                  "text": "EFTA00666117",
+                  "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00666117.pdf"
+                }
+              ],
+              "sources": [
+                {
+                  "id": "spectrum-sulayem",
+                  "locator": "Blanche’s reply and linked file"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paper-acid-form",
+          "kind": "Justice Department file",
+          "title": "The sulfuric acid payment form",
+          "paragraphs": [
+            {
+              "text": "The wire transfer request for six drums, with the water-plant parts on the same form. Open the original: EFTA01223564.",
+              "links": [
+                {
+                  "text": "EFTA01223564",
+                  "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01223564.pdf"
+                }
+              ],
+              "sources": [
+                {
+                  "id": "snopes-acid",
+                  "locator": "wire transfer request form"
+                }
+              ]
+            }
+          ],
+          "date": "2018-12-06"
+        },
+        {
+          "id": "paper-fbi-opening",
+          "kind": "Justice Department file",
+          "title": "The FBI file dating the new case",
+          "paragraphs": [
+            {
+              "text": "Snopes cites page 93 for the investigation starting on 6 December 2018, the date on the acid form. Open the original: EFTA00276784.",
+              "links": [
+                {
+                  "text": "EFTA00276784",
+                  "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00276784.pdf"
+                }
+              ],
+              "sources": [
+                {
+                  "id": "snopes-acid",
+                  "locator": "page 93 of the FBI document"
+                }
+              ]
+            }
+          ],
+          "date": "2018-12-06"
+        },
+        {
+          "id": "paper-2013-pump",
+          "kind": "Justice Department file",
+          "title": "The 2013 acid pump email",
+          "paragraphs": [
+            {
+              "text": "Roy Hodges tells Epstein that the island’s seawater plant needs a sulfuric acid injection pump. This is five years before the FBI case, and the best evidence for the innocent explanation. Open the original: EFTA01971762.",
+              "links": [
+                {
+                  "text": "EFTA01971762",
+                  "url": "https://www.justice.gov/epstein/files/DataSet%2010/EFTA01971762.pdf"
+                }
+              ],
+              "sources": [
+                {
+                  "id": "snopes-acid",
+                  "locator": "email of 8 May 2013"
+                }
+              ]
+            }
+          ],
+          "date": "2013-05-08"
+        },
+        {
+          "id": "paper-2014-service",
+          "kind": "Justice Department file",
+          "title": "The 2014 water-plant service report",
+          "paragraphs": [
+            {
+              "text": "A technician’s report mentioning new tubing on the sulfuric acid feed pump. Open the original: EFTA01109916.",
+              "links": [
+                {
+                  "text": "EFTA01109916",
+                  "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA01109916.pdf"
+                }
+              ],
+              "sources": [
+                {
+                  "id": "snopes-acid",
+                  "locator": "service report, February 2014"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Limits and corrections",
+      "intro": "What this page has not done.",
+      "entries": [
+        {
+          "id": "method",
+          "kind": "Research method",
+          "title": "Reported, not inspected",
+          "paragraphs": [
+            {
+              "text": "We relied on published reporting for the wording of all three documents. The spy memo’s remaining pages and the earlier reports it refers to were not reviewed. If you have a primary document that changes any assessment here, send it and we will correct the page.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ap-timeline",
+      "title": "A timeline of the Jeffrey Epstein investigation and the fight to make the government’s files public",
+      "publisher": "Associated Press / PBS News",
+      "type": "reporting",
+      "url": "https://www.pbs.org/newshour/politics/a-timeline-of-the-jeffrey-epstein-investigation-and-the-fight-to-make-the-governments-files-public",
+      "checked": "2026-12-24",
+      "date": "2026-02-06"
+    },
+    {
+      "id": "ap-review",
+      "title": "4 takeaways from the Epstein files about the FBI investigation of possible sex trafficking",
+      "publisher": "Associated Press / PBS News",
+      "type": "reporting",
+      "url": "https://www.pbs.org/newshour/nation/ap-review-on-what-the-epstein-files-show-about-the-fbi-investigation-of-possible-sex-trafficking",
+      "checked": "2026-12-24",
+      "date": "2026-02-08"
+    },
+    {
+      "id": "mee-memo",
+      "title": "Epstein trained as an Israeli spy, FBI document says",
+      "publisher": "Middle East Eye",
+      "type": "reporting",
+      "url": "https://www.middleeasteye.net/news/epstein-trained-israeli-spy-fbi-document-says",
+      "checked": "2026-12-24",
+      "date": "2026-02-06"
+    },
+    {
+      "id": "toi-source",
+      "title": "Epstein files source who alleged Mossad links is identified as Holocaust denier",
+      "publisher": "The Times of Israel",
+      "type": "reporting",
+      "url": "https://www.timesofisrael.com/epstein-files-source-who-alleged-mossad-links-is-identified-as-holocaust-denier/",
+      "checked": "2026-12-24",
+      "date": "2026-02-11"
+    },
+    {
+      "id": "tnr-email",
+      "title": "DOJ Identifies UAE Sultan Behind “Torture Video” Epstein Email",
+      "publisher": "The New Republic",
+      "type": "reporting",
+      "url": "https://newrepublic.com/post/206396/justice-department-uae-sultan-epstein-email-torture-video",
+      "checked": "2026-12-24",
+      "date": "2026-02-10"
+    },
+    {
+      "id": "spectrum-sulayem",
+      "title": "Massie comments on resignation of CEO named in Epstein files",
+      "publisher": "Spectrum News 1",
+      "type": "reporting",
+      "url": "https://spectrumnews1.com/ky/louisville/news/2026/02/13/massie-epstein-records-sulayem.html",
+      "checked": "2026-12-24",
+      "date": "2026-02-13"
+    },
+    {
+      "id": "cyprus-mail",
+      "title": "US congressman names Limassol port operator in Epstein ‘torture video’ email",
+      "publisher": "Cyprus Mail",
+      "type": "reporting",
+      "url": "https://cyprus-mail.com/2026/02/10/us-congressman-names-limassol-port-operator-in-epstein-torture-video-email",
+      "checked": "2026-12-24",
+      "date": "2026-02-10"
+    },
+    {
+      "id": "snopes-acid",
+      "title": "Fact Check: Epstein ordered sulfuric acid on same day FBI opened probe. Files show mundane reason",
+      "publisher": "Snopes / Yahoo News",
+      "type": "reporting",
+      "url": "https://www.yahoo.com/news/articles/fact-check-epstein-ordered-sulfuric-160000576.html",
+      "checked": "2026-12-24",
+      "date": "2026-02-12"
+    },
+    {
+      "id": "wion-acid",
+      "title": "Epstein files show 330-gallon sulfuric acid delivery to Little St. James island",
+      "publisher": "WION",
+      "type": "reporting",
+      "url": "https://www.wionews.com/world/epstein-files-330-gallons-sulfuric-acid-little-st-james-doj-ro-plant-1770873317929",
+      "checked": "2026-12-24",
+      "date": "2026-02-12"
+    }
+  ]
+}
