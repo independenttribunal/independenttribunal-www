@@ -54,8 +54,9 @@ body { margin:0; }
 main :is(p,li,dd,dt,blockquote,figcaption,cite,summary):not(table *) { overflow-wrap:anywhere; }
 
 /* Footer: an ink slab. */
+.global-footer-intro { grid-column:1/-1; }
 .global-footer-surface { background:var(--it-ink); color:#c9c9c2; margin-top:72px; }
-.global-footer { width:min(1280px,calc(100% - 48px)); margin:0 auto; padding:56px 0 28px; display:grid; grid-template-columns:minmax(240px,2fr) repeat(4,minmax(110px,1fr)); gap:32px; font:400 14px/1.65 var(--it-sans); }
+.global-footer { width:min(1280px,calc(100% - 48px)); margin:0 auto; padding:56px 0 28px; display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:32px; font:400 14px/1.65 var(--it-sans); }
 .global-footer .global-brand { color:#fff; }
 .global-footer .global-brand small { color:#a3a39b; }
 .global-footer p { margin:12px 0 0; max-width:40rem; font:inherit; color:inherit; }

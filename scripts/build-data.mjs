@@ -19,7 +19,7 @@ import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadResearch, publishResearch, researchText, researchUpdatesText } from "./research.mjs";
-import { loadProfiles, publishProfiles, profileText, profilePath } from "./profiles.mjs";
+import { loadProfiles, publishProfiles, profileText, profilePath, isBiography } from "./profiles.mjs";
 import { loadCategories, validateCategory, publishCategory, categoryText } from "./categories.mjs";
 import { loadCommentary, publishCommentary, commentaryText } from "./commentary.mjs";
 import { renderSiteHeader, renderSiteFooter } from "../shared/site-shell.mjs";
@@ -826,7 +826,7 @@ const lastmod = new Map([
 ]);
 const under = (prefix) => newest([...lastmod].filter(([path]) => path.startsWith(prefix)).map(([, date]) => date));
 for (const index of ["/research/", "/nuances/", "/independent-tribunals/", "/legal/", "/forensics/"]) lastmod.set(index, under(index));
-lastmod.set("/people/", newest(profiles.filter((p) => p.category !== "legal-study" && !p.petition_id && !p.path).map(profileDate)));
+lastmod.set("/people/", newest(profiles.filter((p) => isBiography(p) && !p.petition_id && !p.path).map(profileDate)));
 lastmod.set("/", newest([...lastmod.values()]));
 for (const path of ["/about", "/research/archive/", newSystemPath]) lastmod.set(path, undefined);
 // A Markdown copy of each content page, next to its HTML, for agents and anyone who prefers plain text.
