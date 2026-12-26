@@ -1,0 +1,887 @@
+{
+  "id": "prairieland-what-was-in-the-box",
+  "category": "legal-study",
+  "title": "Prairieland: what was in the box?",
+  "subtitle": "An officer was shot at a Texas detention centre. A man who was not there moved a box of zines. He got 30 years.",
+  "summary": "On 4 July 2025 a police officer was shot in the neck during a protest at an immigration detention centre in Texas. Sixteen people were sentenced to more than 562 years between them. One was the husband of a protester. He was not there. He moved a cardboard box of zines, drawings and notes. We read the transcripts to find out which item was evidence of which crime.",
+  "scope": "United States · The box, the obstruction convictions and the 30-year sentence of Daniel Sanchez Estrada. The shooting and the other sentences are covered only as far as needed.",
+  "status_note": "Checked on 26 December 2026 from court transcripts, the statute, Justice Department releases and reporting. Appeals are pending. This is a legal study, not legal advice, and it does not express support for any act or group.",
+  "jurisdiction": "United States",
+  "card": {
+    "takeaway": "A man moved a box of zines after his wife’s arrest and got 30 years. Asked if it was evidence of the crime, the FBI agent said: “Which crime?”"
+  },
+  "checked": "2026-12-26",
+  "tags": [
+    "us",
+    "protest",
+    "sentencing",
+    "terrorism-law",
+    "freedom-of-speech"
+  ],
+  "related": [
+    {
+      "id": "terrorist-connection-add-on",
+      "title": "Terrorist connection add-on: the UK’s way to raise a sentence"
+    },
+    {
+      "id": "anarchist-cookbook-section-58",
+      "title": "The Anarchist Cookbook and section 58"
+    },
+    {
+      "id": "ulm-5",
+      "title": "Ulm 5: the same argument about labels, in Germany"
+    },
+    {
+      "id": "terrorism-from-first-principles",
+      "title": "Terrorism from first principles"
+    }
+  ],
+  "research_links": [
+    {
+      "id": "prairieland",
+      "title": "Prairieland: the earlier link dossier"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "The box",
+      "value": "Nothing illegal in it",
+      "detail": "The FBI case agent, under cross-examination",
+      "target": "contents"
+    },
+    {
+      "label": "His sentence",
+      "value": "30 years",
+      "detail": "10 for hiding it, 20 for agreeing to",
+      "target": "arithmetic"
+    },
+    {
+      "label": "Everyone’s sentences",
+      "value": "562 years",
+      "detail": "16 people. One of them shot the officer",
+      "target": "table"
+    }
+  ],
+  "sections": [
+    {
+      "id": "answer",
+      "title": "The short answer",
+      "intro": "The flamingo asks two questions. The court record answers both.",
+      "entries": [
+        {
+          "id": "two-questions",
+          "title": "Which item, which crime, why 30 years?",
+          "kind": "Court record",
+          "paragraphs": [
+            {
+              "text": "Which item? None was tied to the shooting or the damage. The prosecution pointed to notes naming a co-defendant, as a link between people. The FBI agent in charge of his case agreed that nothing in the box was illegal to own, and that nothing in it showed who fired a shot.",
+              "sources": [
+                {
+                  "id": "trial-8",
+                  "locator": "pp 215, 226–228"
+                },
+                {
+                  "id": "trial-14",
+                  "locator": "p 199"
+                }
+              ]
+            },
+            {
+              "text": "Which crime? Hiding documents from a court case, and agreeing to. That offence does not require the documents to be illegal, or to prove anything. It asks what the person meant to do by hiding them.",
+              "sources": [
+                {
+                  "id": "s1512",
+                  "locator": "§ 1512(c)(1) and (k)"
+                },
+                {
+                  "id": "trial-14",
+                  "locator": "pp 72–74"
+                }
+              ]
+            },
+            {
+              "text": "Why 30 years? Ten years on one count and twenty on the other, back to back. The judge said the box was moved while “a known terrorist was on the run”, and called it “part of a cleanup operation”.",
+              "sources": [
+                {
+                  "id": "sentencing",
+                  "locator": "pp 34–37"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "title": "The night of 4 July 2025",
+      "intro": "A police officer was shot. That comes first, because it is easy to lose behind a funny question about a box.",
+      "entries": [
+        {
+          "id": "shooting",
+          "title": "A protest, fireworks and a rifle",
+          "kind": "Court record and prosecution account",
+          "paragraphs": [
+            {
+              "text": "Late that night a group dressed in black went to the Prairieland Detention Center in Alvarado, Texas, which holds people for US immigration enforcement. They set off fireworks. A guard hut was sprayed with graffiti, a van’s tyres were punctured and a security camera was broken.",
+              "sources": [
+                {
+                  "id": "doj-june",
+                  "locator": "press release"
+                },
+                {
+                  "id": "lawfare",
+                  "locator": "introduction and trial"
+                }
+              ]
+            },
+            {
+              "text": "A local police lieutenant answered the 911 call. Benjamin Song opened fire with a rifle and hit him in the neck. The lieutenant fired back three times. He survived, and gave evidence.",
+              "sources": [
+                {
+                  "id": "doj-june",
+                  "locator": "press release"
+                },
+                {
+                  "id": "trial-4",
+                  "locator": "testimony of Lieutenant Gross"
+                }
+              ]
+            },
+            {
+              "text": "The defendants said it was meant as a noise demonstration, so the people held inside would know they were not alone. The jury convicted Song of one attempted murder. It cleared the four others accused of attempted murder.",
+              "sources": [
+                {
+                  "id": "lawfare",
+                  "locator": "trial and verdicts"
+                },
+                {
+                  "id": "trial-16",
+                  "locator": "verdicts"
+                }
+              ]
+            }
+          ],
+          "date": "2025-07-04"
+        },
+        {
+          "id": "husband",
+          "title": "The man who was not there",
+          "kind": "Court record",
+          "paragraphs": [
+            {
+              "text": "Daniel “Des” Sanchez Estrada is an artist and former teacher. His wife, Maricela Rueda, was arrested that night. He was not at the protest and was not charged with violence or terrorism. The prosecution told the judge it had no evidence that he helped plan it.",
+              "sources": [
+                {
+                  "id": "sentencing",
+                  "locator": "pp 19–20"
+                }
+              ]
+            },
+            {
+              "text": "He was free when he moved the box. He is in prison now.",
+              "sources": [
+                {
+                  "id": "sentencing",
+                  "locator": "pp 34–35"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "box",
+      "title": "The box",
+      "intro": "What moved, what was inside, and how the cartoon compares with the exhibits.",
+      "entries": [
+        {
+          "id": "moving",
+          "title": "From Garland to Denton",
+          "kind": "Court record and news report",
+          "paragraphs": [
+            {
+              "text": "On 6 July his wife rang from jail, on a recorded line. She worried about her pets and her car. She said: “Do whatever you need to do, move whatever you need to move at the house.” An FBI agent agreed in court that she could have meant the kittens and bunnies, but thought the pair were guarding their words.",
+              "sources": [
+                {
+                  "id": "trial-7",
+                  "locator": "pp 233–234"
+                },
+                {
+                  "id": "lawfare",
+                  "locator": "trial"
+                }
+              ]
+            },
+            {
+              "text": "The FBI watched him carry a taped cardboard box out of his parents’ home in Garland and drive to a flat in Denton. Police stopped him that afternoon. Agents found the box in a closet.",
+              "sources": [
+                {
+                  "id": "dmn",
+                  "locator": "report"
+                },
+                {
+                  "id": "trial-8",
+                  "locator": "pp 69–75, 221–223"
+                }
+              ]
+            },
+            {
+              "text": "Agents had lost sight of the box for about ten minutes. It then sat in the flat for about four hours with two other people, who were not arrested. The case agent could not say for certain that nobody had added to it.",
+              "sources": [
+                {
+                  "id": "trial-8",
+                  "locator": "pp 222–224"
+                }
+              ]
+            }
+          ],
+          "date": "2025-07-06"
+        },
+        {
+          "id": "contents",
+          "title": "What was in the box",
+          "kind": "Court record",
+          "paragraphs": [
+            {
+              "text": "Zines (homemade booklets), anarchist and anti-police material, his own drawings and tattoo designs, handwritten notes, a child’s thank-you letter to a hip-hop class, and a picture of Donald Trump with a swastika. In closing, his lawyer also pointed to pictures of an opossum and an armadillo, and a spelling worksheet.",
+              "sources": [
+                {
+                  "id": "trial-8",
+                  "locator": "pp 191–207"
+                },
+                {
+                  "id": "trial-14",
+                  "locator": "p 185"
+                }
+              ]
+            },
+            {
+              "text": "The defence said nothing in it was newer than 2021 (2022 in the closing speech). The agent could not give a date, but agreed the box might have been packed in 2021 and never opened since.",
+              "sources": [
+                {
+                  "id": "sentencing",
+                  "locator": "p 25"
+                },
+                {
+                  "id": "trial-14",
+                  "locator": "p 184"
+                },
+                {
+                  "id": "trial-8",
+                  "locator": "pp 219–220"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cartoon-check",
+          "title": "The cartoon, checked",
+          "kind": "Comparison with the court record",
+          "paragraphs": [
+            {
+              "text": "The drawing is a joke, not an inventory.",
+              "sources": [
+                {
+                  "id": "trial-8",
+                  "locator": "pp 75–76, 82–83, 191–207"
+                },
+                {
+                  "id": "trial-13",
+                  "locator": "p 195"
+                },
+                {
+                  "id": "trial-14",
+                  "locator": "p 185"
+                },
+                {
+                  "id": "intercept-zines",
+                  "locator": "court photographs and text"
+                },
+                {
+                  "id": "drc",
+                  "locator": "photo caption"
+                }
+              ]
+            }
+          ],
+          "table": {
+            "caption": "The flamingo’s box against the record",
+            "columns": [
+              "In the cartoon",
+              "In the record"
+            ],
+            "rows": [
+              [
+                "“War in the Streets”",
+                "Yes. Its cover is in the photographs filed with the court, beside “It’s Vacant, Take It!” and “Another Critique of Insurrectionalism”."
+              ],
+              [
+                "The anarchist A",
+                "Yes. Agents described anarchist symbols on several items."
+              ],
+              [
+                "“Organizing for Attack!”",
+                "Disputed between sources. One commentator lists it with the boxed zines. The local paper’s caption says it was found while searching the suspects, vehicles and area near the detention centre."
+              ],
+              [
+                "“Fuck la migra” (la migra: immigration police)",
+                "Not shown to be in the box. The similar phrase “Chinga la migra” was seen at the flat, and on a sweater from his truck."
+              ],
+              [
+                "Emma Goldman Book Club",
+                "Not in the box, on the evidence we read. The sticker was on a laptop in the flat."
+              ],
+              [
+                "The opossum",
+                "Missing from the cartoon. A serious omission."
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "which-crime",
+      "title": "Which item? Which crime?",
+      "intro": "The question was asked at trial, in almost the same words.",
+      "entries": [
+        {
+          "id": "exchange",
+          "title": "“Which crime?”",
+          "kind": "Court transcript",
+          "paragraphs": [
+            {
+              "text": "His lawyer asked the FBI case agent whether his papers were evidence wherever he kept them: in the truck, in the box or at his parents’ house.",
+              "sources": [
+                {
+                  "id": "trial-8",
+                  "locator": "pp 227–228"
+                }
+              ]
+            },
+            {
+              "text": "Q. … they are all evidence, in your mind, of the crime?\nA. Which crime?\nQ. That he is charged with.\nA. So the crime of transporting the evidence and trying to conceal it from law enforcement?\nQ. Right.\nA. Yes.",
+              "sources": [
+                {
+                  "id": "trial-8",
+                  "locator": "p 228"
+                }
+              ],
+              "quote": true
+            },
+            {
+              "text": "Our reading: that is a circle. The papers were evidence of the crime of moving the papers.",
+              "sources": [
+                {
+                  "id": "trial-8",
+                  "locator": "p 228"
+                }
+              ]
+            }
+          ],
+          "date": "2026-03-03"
+        },
+        {
+          "id": "closest",
+          "title": "The closest thing to an answer",
+          "kind": "Court record",
+          "paragraphs": [
+            {
+              "text": "Two items came nearest. One was an article about noise demonstrations with fireworks outside prisons, with passages already highlighted. The other was a set of handwritten notes naming “Ines”, whom agents took to be a co-defendant from the book club.",
+              "sources": [
+                {
+                  "id": "trial-8",
+                  "locator": "pp 191–198, 206, 232–234"
+                }
+              ]
+            },
+            {
+              "text": "The prosecutor told the jury why it mattered: “It connects them, all of them, including Rueda. That’s why he’s getting this box out of here.”",
+              "sources": [
+                {
+                  "id": "trial-14",
+                  "locator": "p 199"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "law",
+          "title": "Why the box did not have to be guilty",
+          "kind": "Legislation and jury directions",
+          "paragraphs": [
+            {
+              "text": "The jury had to be sure of four things: that he hid a document or object, or tried to; that he acted knowingly; that he acted corruptly, meaning dishonestly and to undermine justice; and that he meant to keep it from being used in an official proceeding, such as a federal court case.",
+              "sources": [
+                {
+                  "id": "trial-14",
+                  "locator": "pp 72–73"
+                }
+              ]
+            },
+            {
+              "text": "None of the four asks whether the document is illegal or proves another crime. So “there was nothing illegal in the box” is true, and it is not a complete defence. The real fight was over his intention.",
+              "sources": [
+                {
+                  "id": "trial-14",
+                  "locator": "pp 72–73"
+                },
+                {
+                  "id": "s1512",
+                  "locator": "§ 1512(c)(1)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "both-sides",
+          "title": "Both sides, at their strongest",
+          "kind": "Closing arguments and legal analysis",
+          "paragraphs": [
+            {
+              "text": "Prosecution: his wife was in jail on terrorism charges, he had spent five and a half hours at her house, and “the most important thing he needs to do is get this insignificant box to Denton”. He gave the police a vague account of why he was there.",
+              "sources": [
+                {
+                  "id": "trial-14",
+                  "locator": "pp 198–199"
+                }
+              ]
+            },
+            {
+              "text": "Defence: the papers were his, not hers. Nobody told him to hide them, nothing was destroyed, and the government never said which item was the evidence. “They don’t have the answer to what in this box is the evidence he tried to conceal.”",
+              "sources": [
+                {
+                  "id": "trial-14",
+                  "locator": "pp 185–189"
+                }
+              ]
+            },
+            {
+              "text": "Lawfare, a US legal journal that thinks many of the Prairieland verdicts were wrong, thinks this one was half right. It says he “appears to have obstructed justice” because he had no innocent explanation for the trip. It would have cleared the couple of conspiracy, because she never asked him to move any documents.",
+              "sources": [
+                {
+                  "id": "lawfare",
+                  "locator": "counts 11 and 12"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thirty-years",
+      "title": "Why 30 years?",
+      "intro": "This is where the flamingo is on its strongest ground.",
+      "entries": [
+        {
+          "id": "arithmetic",
+          "title": "The arithmetic",
+          "kind": "Court record and legal analysis",
+          "paragraphs": [
+            {
+              "text": "Each count carries up to 20 years. He got 120 months for hiding the documents and 240 months for agreeing to hide them, one after the other: 360 months.",
+              "sources": [
+                {
+                  "id": "s1512",
+                  "locator": "§ 1512(c) and (k)"
+                },
+                {
+                  "id": "sentencing",
+                  "locator": "pp 34–35"
+                }
+              ]
+            },
+            {
+              "text": "US judges start from a sentencing table. His lawyer said the first calculation came out at 10 to 16 months. The court’s final range was 360 to 480 months, using the highest criminal-history category. His lawyer said he had no criminal record.",
+              "sources": [
+                {
+                  "id": "sentencing",
+                  "locator": "pp 26, 28, 33–34"
+                }
+              ]
+            },
+            {
+              "text": "Lawfare gives one likely reason for ranges this high across the case: an adjustment for crimes that “involved, or [were] intended to promote” federal terrorism. It can apply to someone who was never charged with terrorism. We have not seen the report that sets out his calculation.",
+              "sources": [
+                {
+                  "id": "lawfare",
+                  "locator": "sentencing"
+                }
+              ]
+            },
+            {
+              "text": "His lawyers also objected to stacking the two terms, because the only aim of the conspiracy was the other offence. The judge overruled them.",
+              "sources": [
+                {
+                  "id": "sentencing",
+                  "locator": "pp 35–37"
+                }
+              ]
+            }
+          ],
+          "date": "2026-06-23"
+        },
+        {
+          "id": "judge",
+          "title": "The judge’s reason",
+          "kind": "Court transcript",
+          "paragraphs": [
+            {
+              "text": "I understand the argument the defendant was simply moving a box and that isn’t really an issue here, but that actually is a problem in this case. Because what was at stake at that time was that a known terrorist was on the run for shooting a police officer during a terrorist attack. And the defendant was part of a cleanup operation.",
+              "sources": [
+                {
+                  "id": "sentencing",
+                  "locator": "p 37, Chief Judge Reed O’Connor"
+                }
+              ],
+              "quote": true
+            }
+          ],
+          "date": "2026-06-23"
+        },
+        {
+          "id": "character",
+          "title": "The time he was let out by mistake",
+          "kind": "Defence statement in court",
+          "paragraphs": [
+            {
+              "text": "His lawyer told the judge that in November 2025, before trial, the government released him by accident. He called his lawyers and the marshals, spent about two weeks with his family, and went back in voluntarily.",
+              "sources": [
+                {
+                  "id": "sentencing",
+                  "locator": "pp 26–27"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "five-hundred",
+      "title": "The 562 years",
+      "intro": "“More than 500 years” is right. The nine who went to trial account for exactly 500.",
+      "entries": [
+        {
+          "id": "table",
+          "title": "Who got what",
+          "kind": "Prosecution announcements and news report",
+          "paragraphs": [
+            {
+              "text": "Sixteen people were sentenced in the federal case. Seven of them pleaded guilty.",
+              "sources": [
+                {
+                  "id": "doj-june",
+                  "locator": "press release"
+                },
+                {
+                  "id": "doj-july",
+                  "locator": "press release"
+                },
+                {
+                  "id": "fox4",
+                  "locator": "report"
+                }
+              ]
+            },
+            {
+              "text": "One of the seven was there that night, pleaded guilty and gave evidence for the prosecution. He got 22 months. The man who was not there got 30 years.",
+              "sources": [
+                {
+                  "id": "doj-july",
+                  "locator": "press release"
+                },
+                {
+                  "id": "doj-june",
+                  "locator": "press release"
+                }
+              ]
+            }
+          ],
+          "table": {
+            "caption": "Federal sentences, June and July 2026",
+            "columns": [
+              "Who",
+              "Sentence",
+              "Running total"
+            ],
+            "rows": [
+              [
+                "Benjamin Song, who shot the officer",
+                "100 years",
+                "100 years"
+              ],
+              [
+                "Maricela Rueda, at the protest; also convicted over the box",
+                "70 years",
+                "170 years"
+              ],
+              [
+                "Six others at the protest, convicted at trial",
+                "50 years each",
+                "470 years"
+              ],
+              [
+                "Daniel Sanchez Estrada, who moved the box",
+                "30 years",
+                "500 years"
+              ],
+              [
+                "Six who pleaded guilty, sentenced 1 July",
+                "22 months to 15 years",
+                "556 years 2 months"
+              ],
+              [
+                "A seventh who pleaded guilty, sentenced 6 July",
+                "6 years",
+                "562 years 2 months"
+              ]
+            ]
+          }
+        },
+        {
+          "id": "appeal",
+          "title": "What happens next",
+          "kind": "News report and court record",
+          "paragraphs": [
+            {
+              "text": "The judge directed that a notice of appeal be filed for Sanchez Estrada. The appeals go to the Fifth Circuit, the federal appeal court for Texas. In late September 2026 it had not yet set a timetable for written arguments. We found no ruling by 26 December.",
+              "sources": [
+                {
+                  "id": "sentencing",
+                  "locator": "p 38"
+                },
+                {
+                  "id": "intercept-appeal",
+                  "locator": "report"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "our-view",
+      "title": "Our view",
+      "intro": "Opinion, kept apart from the record.",
+      "entries": [
+        {
+          "id": "view",
+          "title": "The bird is half right, and the half matters",
+          "kind": "Independent Tribunal assessment",
+          "paragraphs": [
+            {
+              "text": "The conviction for hiding the box can be defended. A man who drives his papers an hour up the road two days after his wife’s arrest has some explaining to do, and the law does not need the papers to be guilty.",
+              "sources": []
+            },
+            {
+              "text": "The sentence is another matter. If the crime does not depend on what was in the box, the punishment should not depend on how frightening the box looked. Nobody named an item that would have changed the case against anyone else. We think 30 years is out of all proportion to that.",
+              "sources": []
+            },
+            {
+              "text": "There is a cost for everyone else too. If ordinary political reading can link you to a stranger’s crime, people will clear their shelves. Then clearing the shelves becomes the crime.",
+              "sources": []
+            },
+            {
+              "text": "What would change our mind: proof that he knew the box held something investigators needed, or that it came from his wife’s house, as the prosecution argued. Its own case agent thought the contents were his.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "How we checked this",
+      "intro": "What we read, and what we could not.",
+      "entries": [
+        {
+          "id": "method",
+          "title": "Sources and gaps",
+          "kind": "Research method",
+          "paragraphs": [
+            {
+              "text": "We read the official transcripts of his sentencing and the relevant days of the trial. The copies are hosted by a site run by the defendants’ supporters. They carry the court’s filing stamps. We have not compared them with the court’s own file.",
+              "sources": []
+            },
+            {
+              "text": "We have not seen the exhibits themselves, apart from the photographs published by the press, and we have not heard the jail call. The prosecution calls the group an “Antifa cell”. That is its description. The terrorism-support offence turns on what people did and meant, not on belonging to a named group.",
+              "sources": []
+            },
+            {
+              "text": "We do not link to the zines. For readers in the UK, having some manuals can itself be an offence: see The Anarchist Cookbook and section 58.",
+              "sources": [],
+              "links": [
+                {
+                  "text": "The Anarchist Cookbook and section 58",
+                  "url": "/research/anarchist-cookbook-section-58/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "sentencing",
+      "title": "Transcript of sentencing, Daniel Rolando Sanchez-Estrada, 23 June 2026",
+      "publisher": "US District Court, Northern District of Texas; copy hosted by the defendants’ supporters",
+      "type": "Official court transcript",
+      "url": "https://prairielanddefendants.com/wp-content/uploads/2026/11/Prairieland_Federal_Sentencing_Transcripts_DesSanchez.pdf",
+      "checked": "2026-12-26",
+      "date": "2026-06-23"
+    },
+    {
+      "id": "trial-4",
+      "title": "Trial transcript, volume 4 of 16 (24 February 2026)",
+      "publisher": "US District Court, Northern District of Texas; copy hosted by the defendants’ supporters",
+      "type": "Official court transcript",
+      "url": "https://prairielanddefendants.com/wp-content/uploads/2026/11/Prairieland_Federal_Trial_Transcript_Vol04of16.pdf",
+      "checked": "2026-12-26",
+      "date": "2026-02-24"
+    },
+    {
+      "id": "trial-7",
+      "title": "Trial transcript, volume 7 of 16 (27 February 2026)",
+      "publisher": "US District Court, Northern District of Texas; copy hosted by the defendants’ supporters",
+      "type": "Official court transcript",
+      "url": "https://prairielanddefendants.com/wp-content/uploads/2026/11/Prairieland_Federal_Trial_Transcript_Vol07of16.pdf",
+      "checked": "2026-12-26",
+      "date": "2026-02-27"
+    },
+    {
+      "id": "trial-8",
+      "title": "Trial transcript, volume 8 of 16 (3 March 2026)",
+      "publisher": "US District Court, Northern District of Texas; copy hosted by the defendants’ supporters",
+      "type": "Official court transcript",
+      "url": "https://prairielanddefendants.com/wp-content/uploads/2026/11/Prairieland_Federal_Trial_Transcript_Vol08of16.pdf",
+      "checked": "2026-12-26",
+      "date": "2026-03-03"
+    },
+    {
+      "id": "trial-13",
+      "title": "Trial transcript, volume 13 of 16 (10 March 2026)",
+      "publisher": "US District Court, Northern District of Texas; copy hosted by the defendants’ supporters",
+      "type": "Official court transcript",
+      "url": "https://prairielanddefendants.com/wp-content/uploads/2026/11/Prairieland_Federal_Trial_Transcript_Vol13of16.pdf",
+      "checked": "2026-12-26",
+      "date": "2026-03-10"
+    },
+    {
+      "id": "trial-14",
+      "title": "Trial transcript, volume 14 of 16 (11 March 2026)",
+      "publisher": "US District Court, Northern District of Texas; copy hosted by the defendants’ supporters",
+      "type": "Official court transcript",
+      "url": "https://prairielanddefendants.com/wp-content/uploads/2026/11/Prairieland_Federal_Trial_Transcript_Vol14of16.pdf",
+      "checked": "2026-12-26",
+      "date": "2026-03-11"
+    },
+    {
+      "id": "trial-16",
+      "title": "Trial transcript, volume 16 of 16 (13 March 2026)",
+      "publisher": "US District Court, Northern District of Texas; copy hosted by the defendants’ supporters",
+      "type": "Official court transcript",
+      "url": "https://prairielanddefendants.com/wp-content/uploads/2026/11/Prairieland_Federal_Trial_Transcript_Vol16of16.pdf",
+      "checked": "2026-12-26",
+      "date": "2026-03-13"
+    },
+    {
+      "id": "s1512",
+      "title": "18 U.S. Code § 1512: tampering with a witness, victim, or an informant",
+      "publisher": "Legal Information Institute, Cornell Law School",
+      "type": "Legislation",
+      "url": "https://www.law.cornell.edu/uscode/text/18/1512",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "doj-june",
+      "title": "Leader of Antifa Cell Members in North Texas Sentenced to 100 Years in Prison for Terrorist Attack on ICE Facility",
+      "publisher": "US Department of Justice",
+      "type": "Prosecution press release",
+      "url": "https://www.justice.gov/opa/pr/leader-antifa-cell-members-north-texas-sentenced-100-years-prison-terrorist-attack-ice",
+      "checked": "2026-12-26",
+      "date": "2026-06-23"
+    },
+    {
+      "id": "doj-july",
+      "title": "Remainder of Antifa Cell Members in North Texas Sentenced for Terrorist Attack on ICE Facility",
+      "publisher": "US Attorney’s Office, Northern District of Texas; copy on Texas Case Wire",
+      "type": "Prosecution press release",
+      "url": "https://texascasewire.com/federal-enforcement/remainder-of-antifa-cell-members-in-north-texas-sentenced-for-terrorist-attack-on-ice-facility/",
+      "checked": "2026-12-26",
+      "date": "2026-07-01"
+    },
+    {
+      "id": "fox4",
+      "title": "North Texas woman sentenced to six years for aiding Antifa cell after Alvarado ICE center attack",
+      "publisher": "FOX 4 Dallas–Fort Worth",
+      "type": "News report",
+      "url": "https://www.fox4news.com/news/north-texas-woman-sentenced-six-years-aiding-antifa-cell-after-alvarado-ice-center-attack",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "lawfare",
+      "title": "‘Antifa’ on Trial: The Prairieland Nine",
+      "publisher": "Lawfare",
+      "type": "Legal analysis",
+      "url": "https://www.lawfaremedia.org/article/antifa--on-trial--the-prairieland-nine",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "dmn",
+      "title": "FBI arrests 11th suspect related to attack at North Texas ICE detention center",
+      "publisher": "The Dallas Morning News",
+      "type": "News report",
+      "url": "https://www.dallasnews.com/news/crime/2025/07/09/fbi-arrests-11th-suspect-related-to-attack-at-north-texas-ice-detention-center/",
+      "checked": "2026-12-26",
+      "date": "2025-07-09"
+    },
+    {
+      "id": "drc",
+      "title": "Denton police, FBI arrest man accused in ICE detention facility ‘ambush’",
+      "publisher": "Denton Record-Chronicle",
+      "type": "News report",
+      "url": "https://dentonrc.com/news/crime/denton-police-fbi-arrest-man-accused-in-ice-detention-facility-ambush/article_bf6915b0-b927-4af0-b102-96fbd3c53822.html",
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "intercept-zines",
+      "title": "Commentary on the indictment, with the court photographs of the zines",
+      "publisher": "The Intercept (author from Freedom of the Press Foundation)",
+      "type": "Commentary reproducing a court exhibit",
+      "url": "https://theintercept.com/2025/11/23/prairieland-ice-antifa-zines-criminalize-protest-journalism/",
+      "checked": "2026-12-26",
+      "date": "2025-11-23"
+    },
+    {
+      "id": "intercept-appeal",
+      "title": "Prairieland Appeal: What the Jury Never Heard At Trial",
+      "publisher": "The Intercept",
+      "type": "News report",
+      "url": "https://theintercept.com/2026/09/27/prairieland-appeal-gun-bullet-ricochet-benjamin-song/",
+      "checked": "2026-12-26",
+      "date": "2026-09-27"
+    }
+  ],
+  "artworks": [
+    {
+      "src": "/images/prairieland-what-was-in-the-box.webp",
+      "width": 1688,
+      "height": 1730,
+      "after_section": "answer",
+      "og": true,
+      "alt": "Cartoon of a pink flamingo in a deerstalker hat and tweed cape, smoking a pipe and peering through a magnifying glass at an open cardboard box marked “what was in the box?”. The box is full of booklets and stickers. The flamingo asks: “Which exact item was evidence of which exact crime, and why was moving it worth 30 years?”",
+      "caption": "Satirical cartoon supplied by a reader; artist not identified. If it is yours, tell us and we will credit you or take it down. Commentary, not evidence. We compare its contents with the court exhibits below.",
+      "transcript": "Flamingo: “Which exact item was evidence of which exact crime — and why was moving it worth 30 years?” On the box: “what was in the box?” Inside: “War in the Streets”; a purple booklet with an anarchist A; “Organizing for Attack!”; “Fuck la migra”; “Emma Goldman Book Club”; a portrait; a card with a red star and a raised fist."
+    }
+  ]
+}
