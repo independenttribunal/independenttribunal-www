@@ -23,6 +23,10 @@ export function profilePath(p) {
 
 // Legal studies carry the satire clause. Records of people killed opt out with
 // no_satire_clause: a joke has no place under a list of the dead.
+// A legal study about one person can also be listed under Biography profiles with
+// biography: true. It stays a legal study everywhere else (research library, satire clause).
+export const isBiography = (p) => p.category !== "legal-study" || p.biography === true;
+
 export const hasSatireClause = (p) => p.category === "legal-study" && !p.no_satire_clause;
 
 export function validateProfile(p, fail) {
@@ -56,6 +60,7 @@ export function validateProfile(p, fail) {
   if (p.category && p.category !== "legal-study") fail("unknown profile category");
   if (p.pinned !== undefined && p.pinned !== true) fail("pinned must be true when set");
   if (p.archived !== undefined && p.archived !== true) fail("archived must be true when set");
+  if (p.biography !== undefined && (p.biography !== true || p.category !== "legal-study")) fail("biography must be true when set, and only on a legal study about a person");
   if (p.no_satire_clause !== undefined && (p.no_satire_clause !== true || p.category !== "legal-study")) fail("no_satire_clause must be true when set, and only on a legal study");
   if (p.archived && p.pinned) fail("a profile cannot be both pinned and archived");
   if (p.artworks !== undefined && !Array.isArray(p.artworks)) fail("artworks must be an array");
@@ -240,7 +245,7 @@ export async function publishProfiles({ profiles, petitions = [], put, page, esc
     const other = profiles.find((x) => x.id === r.id);
     return other ? profilePath(other) : `/research/${r.id}/`;
   };
-  const people = profiles.filter((p) => p.category !== "legal-study" && !p.petition_id && !p.path);
+  const people = profiles.filter((p) => isBiography(p) && !p.petition_id && !p.path);
   await put("people/index.html", page({
     title: "Biography profiles", path: "/people/", seo: { type: "CollectionPage", json: "/data/profiles.json" }, card: { kicker: "Public records", takeaway: "The person. The claims. The record.", facts: [{ label: "Profiles", value: String(people.length) }] },
     description: "Individual profiles grounded in documents: public work, legal proceedings, responses and unresolved questions.",
@@ -496,7 +501,7 @@ ${wiseOwlCss}
       ${p.archived ? `<aside class="profile-archived" role="note"><p><strong>Archived study.</strong> This page stays at this address and is listed in the <a href="/research/archive/">research archive</a>. It is not shown on the homepage.</p></aside>` : ""}
       <div class="profile-hero"><a href="${p.path ? "/petitions/" : "/research/"}" class="kicker">Independent Tribunal · ${p.path ? "Petitions" : "Research"}</a><h1>${e(p.title)}</h1><p class="lede">${linkedText(p.subtitle, p.summary_links)}</p>${p.disclaimer ? `<aside class="profile-disclaimer" role="note"><p>${e(p.disclaimer)}</p></aside>` : ""}${p.evidence_image?.after_section ? "" : evidenceImage}<p>${linkedText(p.summary, p.summary_links)}</p><p class="meta">${e(p.jurisdiction)} · Sources reviewed <time datetime="${p.checked}">${e(p.checked)}</time>${p.updated && p.updated !== p.checked ? ` · Updated <time datetime="${p.updated}">${e(p.updated)}</time>` : ""}</p></div>
       ${petitionBox}
-      ${p.category !== "legal-study" && !p.petition_id ? '<p><a href="/people/">People &amp; public records →</a></p>' : ""}
+      ${isBiography(p) && !p.petition_id ? '<p><a href="/people/">People &amp; public records →</a></p>' : ""}
       <aside class="profile-scope">${e(p.scope)}</aside>
       <div class="profile-status">${p.highlights.map((h) => `<a href="#${h.target}"><small>${e(h.label)}</small><strong>${e(h.value)}</strong><small>${e(h.detail)}</small></a>`).join("")}</div>
       <p class="attributed">${e(p.status_note)}</p>

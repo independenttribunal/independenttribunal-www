@@ -38,7 +38,7 @@ test("people category contains people, not legal studies, and is discoverable", 
   const content = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1];
   assert.ok(content);
   for (const p of profiles) {
-    const onPeople = p.category !== "legal-study" && !p.petition_id && !p.path;
+    const onPeople = (p.category !== "legal-study" || p.biography === true) && !p.petition_id && !p.path;
     assert.equal(content.includes(`href="/research/${p.id}/"`), onPeople, p.id);
     if (p.path) {
       assert.equal(p.url, `https://independenttribunal.org${p.path}`);
@@ -310,4 +310,21 @@ test("legal-study pages have sequential first citations, safe links and related 
     const { tiles } = await json("public/data/tiles.json");
     assert.equal(tiles.find((t) => t.id === id).kind, "study");
   }
+});
+
+test("person pages kept as legal studies are also listed under Biography profiles", async () => {
+  const html = await read("public/people/index.html");
+  const research = await read("public/research/index.html");
+  const ids = ["tony-greenstein", "stephen-gray", "amira-abdelhamid", "rahmeh-aladwan", "eastland-staveley", "donald-mcnaughton", "marieha-hussain-coconut-placard", "rima-hassan-okamoto-post", "craig-murray", "reflective-essay-paradox-kcl-prevent"];
+  for (const id of ids) {
+    const p = await json(`data/profiles/${id}.json`);
+    assert.equal(p.category, "legal-study", `${id} stays a legal study`);
+    assert.equal(p.biography, true, id);
+    assert.ok(html.includes(`href="/research/${id}/"`), `${id} listed on /people/`);
+    assert.ok(research.includes(`href="/research/${id}/"`), `${id} still listed in the research library`);
+    const page = await read(`public/research/${id}/index.html`);
+    assert.ok(page.includes('href="/people/">People &amp; public records'), `${id} links back to Biography profiles`);
+  }
+  // Topic studies that are not about one person stay off Biography profiles.
+  for (const id of ["speech-offences", "grossly-offensive", "uklfi-case-register", "ulm-5"]) assert.ok(!html.includes(`href="/research/${id}/"`), `${id} is not a biography`);
 });
