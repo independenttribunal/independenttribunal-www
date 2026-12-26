@@ -1,0 +1,1332 @@
+{
+  "id": "uklfi-case-register",
+  "category": "legal-study",
+  "title": "UK Lawyers for Israel (UKLFI): UK domestic case register",
+  "subtitle": "A sourced case register of UK domestic interventions by UK Lawyers for Israel (UKLFI) across hospitals, universities, museums, retailers, arts venues, and regulators — including compliances, reversals, rejections, disputed causation, and regulatory complaints.",
+  "disclaimer": "This page draws only on publicly available sources and media reporting.",
+  "summary": "This register tracks verified UK domestic cases in which UK Lawyers for Israel (UKLFI) wrote to, complained about, or was itself the subject of complaints before British institutions and regulators between 2023 and 2026. It keeps UKLFI Limited (company no. 07396781, a non-profit company limited by guarantee and not a regulated law firm) strictly distinct from UKLFI Charitable Trust (registered charity no. 1169041, CIO CE008714). Each entry records the date, target, allegation, stated legal basis, institutional action, final outcome, UKLFI’s response, sources, and last-checked date — including cases where institutions complied, reversed course, rejected UKLFI’s position, or disputed causation, alongside pending and declined regulatory complaints. For the separate record of UKLFI’s reported Israeli government contacts and International Criminal Court interventions, see the sister page at warcrimes.planetarycouncil.org/uklfi/.",
+  "card": {
+    "takeaway": "Eleven verified UK domestic cases involving UKLFI across NHS trusts, universities, the British Museum, Co-op, arts venues, the GMC/MPTS, Charity Commission, SRA, and BSB — with outcomes, reversals, rejections, and regulatory status."
+  },
+  "checked": "2026-12-25",
+  "jurisdiction": "United Kingdom (England, Wales and Scotland)",
+  "tags": [
+    "UKLFI",
+    "case register",
+    "freedom of speech",
+    "SLAPP",
+    "SRA",
+    "Charity Commission",
+    "GMC",
+    "MPTS",
+    "Equality Act 2010"
+  ],
+  "scope": "UK domestic institutional and regulatory cases involving UKLFI Limited or UKLFI Charitable Trust where a British institution, regulator, or tribunal is the target or decision-maker. Reported Israeli state contacts and ICC interventions are documented separately on warcrimes.planetarycouncil.org/uklfi/ and are not duplicated here.",
+  "status_note": "As of 25 December 2026, three regulatory or appellate matters in this register remain without a published final outcome: the Charity Commission’s active case into UKLFI Charitable Trust, the Solicitors Regulation Authority’s investigation into the August 2025 PILC/ELSC complaint against UKLFI, and the GMC’s High Court appeal following the MPTS’s January 2026 clearance of Dr Ghassan Abu-Sittah.",
+  "related": [
+    {
+      "id": "rahmeh-aladwan",
+      "title": "Dr Rahmeh Aladwan: five arrests, six criminal charges and a 15-month interim medical suspension"
+    },
+    {
+      "id": "someone-will-sue",
+      "title": "Someone will sue"
+    },
+    {
+      "id": "cancelled-screenings-and-broadcasts",
+      "title": "Cancelled screenings and broadcasts: UK films, a broadcast and award speeches"
+    },
+    {
+      "id": "speech-offences",
+      "title": "Speech offences: the case register"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "Cases tracked",
+      "value": "11 UK domestic cases",
+      "detail": "Six UK institutional interventions, two GMC/MPTS medical cases, and three regulatory complaints involving UKLFI, UKLFI Charitable Trust, or UKLFI patrons",
+      "target": "register-summary"
+    },
+    {
+      "label": "Two separate entities",
+      "value": "Ltd (07396781) vs Trust (1169041)",
+      "detail": "UKLFI Limited is a non-profit company limited by guarantee (not a charity or regulated law firm); UKLFI Charitable Trust is a separate registered charity",
+      "target": "entity-distinction"
+    },
+    {
+      "label": "Reversals & rejections",
+      "value": "OU, Co-op, Abu-Sittah, BSB",
+      "detail": "Open University reversed its commitment (Mar 2026); Co-op passed boycott motion (May–Jun 2025); MPTS cleared Dr Abu-Sittah (Jan 2026, under GMC appeal); BSB declined to investigate UKLFI patrons (Oct 2026)",
+      "target": "open-university-ancient-palestine"
+    },
+    {
+      "label": "Pending inquiries",
+      "value": "SRA & Charity Commission",
+      "detail": "SRA confirmed investigation into PILC/ELSC complaint (Aug 2025) and Charity Commission confirmed active case into UKLFI Charitable Trust (Jul 2025); no published outcome found for either",
+      "target": "sra-complaint-pilc-elsc"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "title": "Register overview and entity distinction",
+      "intro": "Each UK domestic case in this register has a permanent anchor and a uniform nine-field record. Reported Israeli government contacts and International Criminal Court interventions are documented separately on the sister site and are not duplicated here.",
+      "entries": [
+        {
+          "id": "entity-distinction",
+          "title": "UKLFI Limited vs UKLFI Charitable Trust, and scope split",
+          "kind": "Corporate and charity records",
+          "date": "2026-12-25",
+          "paragraphs": [
+            {
+              "text": "Public records distinguish two separate entities. UKLFI Limited (Companies House no. 07396781, incorporated 5 October 2010; formerly Action 4 Peace Limited and UK LFI Limited) is a private company limited by guarantee without share capital, listed under SIC 94920 (activities of political organisations). It operates under the name UK Lawyers for Israel, is not a registered charity, and is not a regulated law firm.",
+              "sources": [
+                {
+                  "id": "ch-uklfi-ltd",
+                  "locator": "Company overview, no. 07396781"
+                },
+                {
+                  "id": "uklfi-trust-page",
+                  "locator": "UKLFI Limited description"
+                }
+              ]
+            },
+            {
+              "text": "UKLFI Charitable Trust (registered charity no. 1169041; Charitable Incorporated Organisation, Companies House no. CE008714) is a separate entity established in September 2016 to advance legal education on Israel and antisemitism and to provide legal support to victims of antisemitism. For the financial year ending 31 December 2025, the Charity Commission register records total income of £831,720, expenditure of £476,320, 7 trustees, 1 employee, and 50 volunteers, with charity reporting up to date.",
+              "sources": [
+                {
+                  "id": "cc-uklfi-trust",
+                  "locator": "Charity overview, no. 1169041"
+                },
+                {
+                  "id": "uklfi-trust-page",
+                  "locator": "UKLFI Charitable Trust description"
+                }
+              ]
+            },
+            {
+              "text": "Separately from the UK domestic cases below, leaked Israeli Ministry of Justice documents and public reporting describe contacts between UKLFI figures and Israeli government officials (which UKLFI states do not compromise its independence); the primary evidence on those reported state links and on UKLFI’s International Criminal Court interventions is documented at https://warcrimes.planetarycouncil.org/uklfi/.",
+              "sources": [
+                {
+                  "id": "warcrimes-uklfi",
+                  "locator": "P12 UKLFI state-links and ICC record"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "register-summary",
+          "title": "Master summary table (11 verified UK domestic cases)",
+          "kind": "Case register index",
+          "date": "2026-12-25",
+          "table": {
+            "columns": [
+              "Date",
+              "Target / Regulator",
+              "Outcome classification",
+              "Anchor"
+            ],
+            "rows": [
+              [
+                "Feb 2023",
+                "Chelsea and Westminster Hospital",
+                "Institution complied (artwork removed)",
+                "#chelsea-and-westminster-hospital"
+              ],
+              [
+                "Mar – Nov 2024",
+                "Rio Cinema, Dalston (Charity Commission)",
+                "Regulatory advice issued to trustees",
+                "#rio-cinema-eurovision"
+              ],
+              [
+                "Mar – Jul 2025",
+                "Barts Health NHS Trust",
+                "Institution revised uniform policy",
+                "#barts-health-nhs-trust"
+              ],
+              [
+                "May – Jun 2025",
+                "Co-operative Group (Co-op)",
+                "Rejected (motion passed; sourcing halted)",
+                "#co-op-agm-boycott"
+              ],
+              [
+                "Nov 2025 – Mar 2026",
+                "The Open University",
+                "Initial compliance, then reversed (U-turn)",
+                "#open-university-ancient-palestine"
+              ],
+              [
+                "Feb – Mar 2026",
+                "The British Museum",
+                "Disputed causation (edits predated letter)",
+                "#british-museum-gallery-labels"
+              ],
+              [
+                "2024 – Nov 2025",
+                "Dr Rahmeh Aladwan (GMC / MPTS)",
+                "15-month interim suspension (not a finding)",
+                "#dr-rahmeh-aladwan-gmc"
+              ],
+              [
+                "Jan – Mar 2026",
+                "Dr Ghassan Abu-Sittah (GMC / MPTS)",
+                "Cleared by MPTS; GMC High Court appeal pending",
+                "#dr-ghassan-abu-sittah-gmc"
+              ],
+              [
+                "Jul 2025 – ongoing",
+                "UKLFI Charitable Trust (Charity Commission)",
+                "Active case confirmed; no published outcome",
+                "#charity-commission-uklfi-trust"
+              ],
+              [
+                "Aug 2025 – ongoing",
+                "UKLFI & Caroline Turner (SRA)",
+                "Complaint under investigation; no published outcome",
+                "#sra-complaint-pilc-elsc"
+              ],
+              [
+                "Oct 2026",
+                "Three UKLFI patrons (Bar Standards Board)",
+                "Regulator declined to investigate (review sought)",
+                "#bsb-complaint-uklfi-patrons"
+              ]
+            ],
+            "caption": "Master summary table (11 verified UK domestic cases)"
+          },
+          "paragraphs": [
+            {
+              "text": "Summary index of all eleven verified UK domestic cases in this register, ordered by section with their permanent anchor addresses.",
+              "sources": [
+                {
+                  "id": "ch-uklfi-ltd",
+                  "locator": "UKLFI Limited overview"
+                },
+                {
+                  "id": "cc-uklfi-trust",
+                  "locator": "UKLFI Charitable Trust register"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uk-institutions",
+      "title": "UK institutions: NHS trusts, universities, museums, retailers and arts venues",
+      "intro": "Six verified cases in which UKLFI wrote to or complained about a British hospital, arts venue, retailer, university, or museum.",
+      "entries": [
+        {
+          "id": "chelsea-and-westminster-hospital",
+          "title": "Chelsea and Westminster Hospital — Gaza schoolchildren’s plate display",
+          "kind": "Case register entry",
+          "date": "2023-02-27",
+          "table": {
+            "columns": [
+              "Field",
+              "Record"
+            ],
+            "rows": [
+              [
+                "Date",
+                "February 2023 (UKLFI post 14 February 2023; Guardian report 27 February 2023)."
+              ],
+              [
+                "Target",
+                "Chelsea and Westminster Hospital, London (entrance to the children’s outpatients department)."
+              ],
+              [
+                "What was alleged",
+                "UKLFI complained on behalf of Jewish patients that a display of decorated plates (“Crossing Borders — a festival of Plates”, designed by children at two UNRWA schools in Gaza) incorporated “Palestinian political propaganda” — citing a plate showing the Dome of the Rock with a Palestinian flag and text describing Palestine’s shoreline from Rafah to Rosh HaNikra — and made Jewish patients feel “vulnerable, harassed and victimised”."
+              ],
+              [
+                "Legal basis",
+                "UKLFI raised patient-harassment and discrimination concerns on behalf of Jewish patients using the NHS hospital."
+              ],
+              [
+                "What the institution did",
+                "Chelsea and Westminster Hospital removed the display from the hospital corridor."
+              ],
+              [
+                "Final outcome",
+                "Display removed in February 2023."
+              ],
+              [
+                "UKLFI’s response",
+                "On 14 February 2023 UKLFI welcomed the removal, describing the display as divisive and discriminatory and claiming the drawings appeared to be in a single professional style."
+              ],
+              [
+                "Sources",
+                "The Guardian (27 February 2023); UKLFI (14 February 2023)."
+              ],
+              [
+                "Last checked",
+                "2026-12-25"
+              ]
+            ],
+            "caption": "Chelsea and Westminster Hospital — Gaza schoolchildren’s plate display"
+          },
+          "paragraphs": [
+            {
+              "text": "The Guardian reported that the display consisted of decorated plates designed by children at two United Nations schools in Gaza accompanied by brief explanations, and that the hospital took it down after UKLFI’s complaint.",
+              "sources": [
+                {
+                  "id": "guardian-chelsea-2023",
+                  "locator": "27 February 2023 report"
+                },
+                {
+                  "id": "uklfi-chelsea-2023",
+                  "locator": "14 February 2023 post"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rio-cinema-eurovision",
+          "title": "Rio Cinema, Dalston — Eurovision screening cancellation and Charity Commission advice",
+          "kind": "Case register entry",
+          "date": "2024-11-15",
+          "table": {
+            "columns": [
+              "Field",
+              "Record"
+            ],
+            "rows": [
+              [
+                "Date",
+                "March 2024 (cancellation and complaint) – April 2024 (regulator case opened) – November 2024 (regulatory advice reported)."
+              ],
+              [
+                "Target",
+                "The Rio Centre (charity operating the Rio Cinema, Dalston, London), referred to the Charity Commission for England and Wales."
+              ],
+              [
+                "What was alleged",
+                "After the Rio Cinema announced it would not screen the Eurovision Song Contest Grand Final while Israel remained in the competition, UKLFI complained to the Charity Commission alleging the charity had breached its charitable objects."
+              ],
+              [
+                "Legal basis",
+                "Charity law duties to act within registered charitable objects (advancing community access to film and educational initiatives) and avoid improper political boycotts."
+              ],
+              [
+                "What the institution did",
+                "Third Sector reported on 3 April 2024 that the Charity Commission opened a regulatory compliance case into the Rio Centre. UKLFI reported on 15 November 2024 that the Charity Commission issued regulatory advice and guidance to the trustees."
+              ],
+              [
+                "Final outcome",
+                "Charity Commission issued regulatory advice and guidance to the trustees (as reported by UKLFI; full Commission letter not publicly published)."
+              ],
+              [
+                "UKLFI’s response",
+                "UKLFI described the Charity Commission’s regulatory advice as a strong reprimand finding misconduct and/or mismanagement following complaints by UKLFI and others."
+              ],
+              [
+                "Sources",
+                "Third Sector (3 April 2024); UKLFI (15 November 2024)."
+              ],
+              [
+                "Last checked",
+                "2026-12-25"
+              ]
+            ],
+            "caption": "Rio Cinema, Dalston — Eurovision screening cancellation and Charity Commission advice"
+          },
+          "paragraphs": [
+            {
+              "text": "Third Sector independently confirmed the opening of the Charity Commission’s regulatory compliance case in April 2024. The specific wording of the Commission’s November 2024 advice to trustees is attributed to UKLFI’s published account because the underlying regulatory correspondence was not published on GOV.UK.",
+              "sources": [
+                {
+                  "id": "thirdsector-rio-2024",
+                  "locator": "3 April 2024 report"
+                },
+                {
+                  "id": "uklfi-rio-2024",
+                  "locator": "15 November 2024 post"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "barts-health-nhs-trust",
+          "title": "Barts Health NHS Trust — staff Palestine and watermelon badges",
+          "kind": "Case register entry",
+          "date": "2025-07-11",
+          "table": {
+            "columns": [
+              "Field",
+              "Record"
+            ],
+            "rows": [
+              [
+                "Date",
+                "March 2025 (UKLFI letter and policy update) – 11 July 2025 (Novara Media report on correspondence)."
+              ],
+              [
+                "Target",
+                "Barts Health NHS Trust (including Whipps Cross Hospital) and Barking, Havering and Redbridge University Hospitals NHS Trust."
+              ],
+              [
+                "What was alleged",
+                "In a three-page letter from director Caroline Turner seen by Novara Media, UKLFI relayed a complaint from a Jewish maternity patient at Whipps Cross Hospital who felt “extremely vulnerable” and “panicked” seeing two staff wearing “Free Palestine” badges and one a watermelon badge — while stressing that “she had excellent care from these individuals and they were very kind”. UKLFI also argued the badges were “likely to harass Jewish or Israeli staff”, though Novara Media noted no staff complaint was cited."
+              ],
+              [
+                "Legal basis",
+                "UKLFI alleged breaches of section 29 of the Equality Act 2010 (harassment in the provision of services) and asserted that the trust was “criminally liable” for permitting the badges."
+              ],
+              [
+                "What the institution did",
+                "Barts Health NHS Trust confirmed a revised uniform policy prohibiting hospital staff from wearing political symbols, taking effect in March 2025."
+              ],
+              [
+                "Final outcome",
+                "No-political-symbols staff dress code introduced at Barts Health NHS Trust."
+              ],
+              [
+                "UKLFI’s response",
+                "On 10 March 2025 UKLFI welcomed the policy, publishing the patient’s account that political badges in a patient-facing surgical setting felt “wholly unpleasant” and created fear that care might be affected."
+              ],
+              [
+                "Sources",
+                "Novara Media (11 July 2025); UKLFI (10 March 2025)."
+              ],
+              [
+                "Last checked",
+                "2026-12-25"
+              ]
+            ],
+            "caption": "Barts Health NHS Trust — staff Palestine and watermelon badges"
+          },
+          "paragraphs": [
+            {
+              "text": "Novara Media reported that UKLFI’s March 2025 letter confirmed it had contacted the trusts repeatedly on similar subjects and characterised staff wearing the badges as “a poor role model for others”.",
+              "sources": [
+                {
+                  "id": "novara-barts-2025",
+                  "locator": "11 July 2025 report"
+                },
+                {
+                  "id": "uklfi-barts-2025",
+                  "locator": "10 March 2025 post"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "co-op-agm-boycott",
+          "title": "Co-operative Group (Co-op) — AGM Motion 13 and sourcing policy (rejected)",
+          "kind": "Case register entry",
+          "date": "2025-06-24",
+          "table": {
+            "columns": [
+              "Field",
+              "Record"
+            ],
+            "rows": [
+              [
+                "Date",
+                "3 May 2025 (UKLFI letter) – 17 May 2025 (AGM vote) – 24 June 2025 (Co-op sourcing announcement)."
+              ],
+              [
+                "Target",
+                "Co-operative Group (Co-op) Group Secretary and Council."
+              ],
+              [
+                "What was alleged",
+                "UKLFI urged the Co-op Council to withdraw AGM Motion 13 (a non-binding member motion calling on Co-op to stop selling Israeli products), alleging the motion contained false and defamatory statements — including its citation of a Lancet letter projecting 186,000 indirect Gaza deaths — and promoted racial hatred of Israelis and Jews."
+              ],
+              [
+                "Legal basis",
+                "Co-op’s internal governance rules, defamation law, and racial-hatred arguments; UKLFI argued that even if passed, the motion should be treated as invalid and disregarded."
+              ],
+              [
+                "What the institution did",
+                "Co-op did not withdraw Motion 13. Members debated and passed the motion at the 17 May 2025 AGM, and on 24 June 2025 Co-op announced it would stop sourcing own-label goods and ingredients from Israel alongside 16 other countries (including Russia, Iran, Syria, Belarus, Afghanistan, Myanmar, and Sudan) citing “internationally recognised” rights abuses and violations of international law."
+              ],
+              [
+                "Final outcome",
+                "UKLFI’s request rejected: motion remained on the agenda, passed, and Co-op ended sourcing from Israel and 16 other countries."
+              ],
+              [
+                "UKLFI’s response",
+                "UKLFI maintained that the motion breached Co-op rules and relied on inaccurate casualty figures. Chief executive Jonathan Turner’s remark in the letter suggesting that a reduction in obesity during the Gaza war might increase life expectancy drew widespread public condemnation, reported by The Guardian on 10 May 2025."
+              ],
+              [
+                "Sources",
+                "UKLFI (3 May 2025); The Guardian (10 May 2025); The Guardian (24 June 2025)."
+              ],
+              [
+                "Last checked",
+                "2026-12-25"
+              ]
+            ],
+            "caption": "Co-operative Group (Co-op) — AGM Motion 13 and sourcing policy (rejected)"
+          },
+          "paragraphs": [
+            {
+              "text": "This case is an example of a major UK retailer declining to adopt UKLFI’s legal objections: Co-op allowed the member vote to proceed and subsequently implemented a broader 17-country ethical sourcing restriction covering around 100 products.",
+              "sources": [
+                {
+                  "id": "uklfi-coop-2025",
+                  "locator": "3 May 2025 post"
+                },
+                {
+                  "id": "guardian-coop-obesity-2025",
+                  "locator": "10 May 2025 report"
+                },
+                {
+                  "id": "guardian-coop-ban-2025",
+                  "locator": "24 June 2025 report"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "open-university-ancient-palestine",
+          "title": "The Open University — “ancient Palestine” commitment and March 2026 reversal",
+          "kind": "Case register entry",
+          "date": "2026-03-03",
+          "table": {
+            "columns": [
+              "Field",
+              "Record"
+            ],
+            "rows": [
+              [
+                "Date",
+                "30 November 2025 (UKLFI letter) – 18 December 2025 (OU commitment letter) – 3 March 2026 (OU reversal reported)."
+              ],
+              [
+                "Target",
+                "The Open University (Vice-Chancellor David Phoenix and Faculty of Arts and Social Sciences)."
+              ],
+              [
+                "What was alleged",
+                "UKLFI complained about the phrase “ancient Palestine” in a 2018 Open University textbook and video referring to the birthplace of the Virgin Mary, claiming it “feeds into recent efforts by anti-Israel activists to spread disinformation that ‘Jesus was Palestinian’”."
+              ],
+              [
+                "Legal basis",
+                "Equality Act 2010 — UKLFI argued that using “ancient Palestine” could harass Jewish or Israeli students by creating “an intimidating, hostile, degrading, humiliating or offensive environment”."
+              ],
+              [
+                "What the institution did",
+                "On 18 December 2025 (18 days later), faculty head Adrienne Scullion wrote to UKLFI — while noting the term was “academically appropriate” — committing that “We will not use the term ‘ancient Palestine’ in any future course materials, and we will explain and contextualise its use in existing materials for current learners” (revealed via an FOI request by the OU’s Palestine Solidarity Group). After UK and Israeli press coverage and an open letter signed by more than 600 academics and public figures demanding a public retraction, the OU reversed course in March 2026."
+              ],
+              [
+                "Final outcome",
+                "Reversed / U-turn: an Open University spokesperson told Novara Media (3 March 2026) that academics “are free to use the term ‘ancient Palestine’ where scholarly appropriate in teaching and learning materials”, that the contextual note applied only to one current module, and that no contextual note is required unless academics deem it appropriate."
+              ],
+              [
+                "UKLFI’s response",
+                "On 20 December 2025 UKLFI celebrated the initial letter as an achievement, with director Caroline Turner stating: “We welcome the Open University’s decision to stop using the term ‘ancient Palestine’ in its future teaching materials.”"
+              ],
+              [
+                "Sources",
+                "Novara Media (3 March 2026); UKLFI 2025 Achievements (20 December 2025)."
+              ],
+              [
+                "Last checked",
+                "2026-12-25"
+              ]
+            ],
+            "caption": "The Open University — “ancient Palestine” commitment and March 2026 reversal"
+          },
+          "paragraphs": [
+            {
+              "text": "Novara Media reported that when pressed on the broad wording of Scullion’s 18 December 2025 letter, the Open University spokesperson claimed it referred only to a single unit scheduled for replacement — an explanation an anonymous OU staff member told Novara Media stood in “clear contradiction” to the FOI-disclosed text.",
+              "sources": [
+                {
+                  "id": "novara-ou-2026",
+                  "locator": "3 March 2026 report"
+                },
+                {
+                  "id": "uklfi-2025-achievements",
+                  "locator": "20 December 2025 entry"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "british-museum-gallery-labels",
+          "title": "The British Museum — Ancient Levant gallery labels (disputed causation; edits predated letter)",
+          "kind": "Case register entry",
+          "date": "2026-03-19",
+          "table": {
+            "columns": [
+              "Field",
+              "Record"
+            ],
+            "rows": [
+              [
+                "Date",
+                "6 February 2026 (UKLFI letter) – 14 February 2026 (UKLFI post) – 3 March 2026 (museum statement) – 10 March 2026 (open letter) – 19 March 2026 (The Art Newspaper investigation)."
+              ],
+              [
+                "Target",
+                "The British Museum (director Nicholas Cullinan), concerning Ancient Levant (7500 BC – 332 BC) and Egyptian gallery displays."
+              ],
+              [
+                "What was alleged",
+                "UKLFI’s 6 February 2026 letter argued that several maps and descriptions retroactively applied “Palestine” to ancient periods in which no such entity existed, risking obscuring Jewish and Israelite history, and requested revisions using terms such as Canaan, the Kingdoms of Israel and Judah, or Judea."
+              ],
+              [
+                "Legal basis",
+                "Historical-accuracy and curatorial terminology representations (not a cited statutory breach in UKLFI’s public summary)."
+              ],
+              [
+                "What the institution did",
+                "In a February reply seen by The Art Newspaper, the museum said it reviews panels on a case-by-case basis following audience testing. On 3 March 2026 the British Museum publicly stated: “It has been reported that the British Museum has removed the term Palestine from displays. It is simply not true. We continue to use Palestine across a series of galleries, both contemporary and historic.”"
+              ],
+              [
+                "Final outcome",
+                "Disputed causation — UKLFI’s letter did not cause the Ancient Levant label edits. The Art Newspaper (19 March 2026) investigated the timeline and corroborated that the gallery label changes were made a year prior to UKLFI’s 6 February 2026 letter, though scholars interviewed by the paper separately questioned the new wording and more than 200 cultural figures signed a 10 March open letter criticising the museum."
+              ],
+              [
+                "UKLFI’s response",
+                "On 14 February 2026 UKLFI published a post highlighting the museum’s confirmation that it was reviewing and updating gallery panels after audience testing, following UKLFI’s concerns."
+              ],
+              [
+                "Sources",
+                "The Art Newspaper (19 March 2026); UKLFI (14 February 2026)."
+              ],
+              [
+                "Last checked",
+                "2026-12-25"
+              ]
+            ],
+            "caption": "The British Museum — Ancient Levant gallery labels (disputed causation; edits predated letter)"
+          },
+          "paragraphs": [
+            {
+              "text": "The Art Newspaper’s 19 March 2026 investigation is critical for accuracy: although Daily Telegraph reporting and a 10 March 2026 open letter linked the label changes to UKLFI’s campaign, The Art Newspaper corroborated museum sources showing the edits had taken place a year before UKLFI’s 6 February 2026 letter to director Nicholas Cullinan.",
+              "sources": [
+                {
+                  "id": "artnewspaper-bm-2026",
+                  "locator": "19 March 2026 investigation"
+                },
+                {
+                  "id": "uklfi-bm-2026",
+                  "locator": "14 February 2026 post"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medical-regulators",
+      "title": "Medical regulator cases (GMC and MPTS)",
+      "intro": "Two verified cases before the General Medical Council (GMC) and the Medical Practitioners Tribunal Service (MPTS) in which UKLFI submitted complaints or evidence.",
+      "entries": [
+        {
+          "id": "dr-rahmeh-aladwan-gmc",
+          "title": "Dr Rahmeh Aladwan — GMC submissions and 15-month interim suspension",
+          "kind": "Case register entry",
+          "date": "2025-11-26",
+          "table": {
+            "columns": [
+              "Field",
+              "Record"
+            ],
+            "rows": [
+              [
+                "Date",
+                "Early 2024 (first UKLFI submission) – February 2025 (GMC advice) – 30 March 2025 (further UKLFI evidence) – 25 September 2025 (no interim order) – 26 November 2025 (15-month interim suspension)."
+              ],
+              [
+                "Target",
+                "Dr Rahmeh Aladwan (Trauma and Orthopaedics trainee), via complaints to the General Medical Council (GMC)."
+              ],
+              [
+                "What was alleged",
+                "UKLFI states it raised concerns in early 2024 over repeated Holocaust analogies and allegedly antisemitic social media posts, and submitted further evidence on 30 March 2025 involving posts using Hamas symbolism and references to “Jewish supremacy”. UKLFI notes that multiple members of the public and other organisations also submitted complaints."
+              ],
+              [
+                "Legal basis",
+                "GMC fitness-to-practise and Good Medical Practice social media standards; interim orders under section 41A of the Medical Act 1983."
+              ],
+              [
+                "What the institution did",
+                "According to UKLFI, the GMC issued advice to Dr Aladwan in February 2025 and opened a fresh investigation after the 30 March 2025 material (which UKLFI says the GMC’s Assistant Registrar described as a “departure in tone”). An Interim Orders Tribunal declined to impose restrictions on 25 September 2025, but after the GMC re-referred the case following further posts, an Interim Orders Tribunal imposed a 15-month interim suspension on 26 November 2025."
+              ],
+              [
+                "Final outcome",
+                "15-month interim suspension imposed on 26 November 2025 (an interim order is not a finding of fact or misconduct). Dr Aladwan separately faces six criminal charges (all denied, trial listed for 15 March 2027); see the Independent Tribunal’s dedicated Dr Rahmeh Aladwan page."
+              ],
+              [
+                "UKLFI’s response",
+                "UKLFI published a 26 November 2025 post welcoming the 15-month interim suspension and listed the outcome in its 2025 Achievements."
+              ],
+              [
+                "Sources",
+                "UKLFI (26 November 2025); UKLFI 2025 Achievements; Independent Tribunal page /research/rahmeh-aladwan/."
+              ],
+              [
+                "Last checked",
+                "2026-12-25"
+              ]
+            ],
+            "caption": "Dr Rahmeh Aladwan — GMC submissions and 15-month interim suspension"
+          },
+          "paragraphs": [
+            {
+              "text": "UKLFI’s own account confirms it was one of multiple complainants alongside members of the public. For the full sourced chronology of Dr Aladwan’s five arrests, six criminal charges (all denied), and GMC/MPTS interim orders proceedings, see the Independent Tribunal’s standalone page on Dr Rahmeh Aladwan (/research/rahmeh-aladwan/).",
+              "sources": [
+                {
+                  "id": "uklfi-aladwan-2025",
+                  "locator": "26 November 2025 post"
+                },
+                {
+                  "id": "uklfi-2025-achievements",
+                  "locator": "2025 Achievements listing"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dr-ghassan-abu-sittah-gmc",
+          "title": "Dr Ghassan Abu-Sittah — MPTS clearance (January 2026) and GMC High Court appeal",
+          "kind": "Case register entry",
+          "date": "2026-03-04",
+          "table": {
+            "columns": [
+              "Field",
+              "Record"
+            ],
+            "rows": [
+              [
+                "Date",
+                "9 January 2026 (MPTS clearance) – 1 February 2026 (UKLFI submission to PSA) – 5 February 2026 (GMC High Court appeal lodged; reported 4 March 2026)."
+              ],
+              [
+                "Target",
+                "Professor Dr Ghassan Soleiman Abu-Sittah (reconstructive plastic surgeon and Rector of the University of Glasgow; GMC ref. 4066600)."
+              ],
+              [
+                "What was alleged",
+                "Following a UKLFI complaint to the GMC, allegations were brought concerning a Lebanese newspaper article (Al Akhbar) and two X/Twitter reposts (one congratulating Hamas and the PFLP on their anniversary; another referring to PFLP “martyrs”), alleging antisemitism and support for terrorism or violence impairing fitness to practise."
+              ],
+              [
+                "Legal basis",
+                "GMC fitness-to-practise misconduct jurisdiction; subsequent UKLFI challenge to the Professional Standards Authority (PSA) invoked section 29 of the National Health Service Reform and Health Care Professions Act 2002."
+              ],
+              [
+                "What the institution did",
+                "An earlier Interim Orders Tribunal rejected the GMC’s application for interim restrictions, finding no evidence of risk of discrimination against Jewish or Israeli patients. On 9 January 2026, after a three-day hearing in Manchester, a three-person Medical Practitioners Tribunal Service panel chaired by Ian Comfort dismissed all misconduct allegations, finding nothing in the article (read in full) or the undated pre-2023 reposts that was antisemitic or supportive of terrorism or violence. On 5 February 2026 (published 16 February 2026), the GMC lodged a High Court appeal."
+              ],
+              [
+                "Final outcome",
+                "Rejected by MPTS on 9 January 2026 (cleared of all misconduct). GMC High Court appeal pending — no High Court decision was listed as concluded on the GMC’s published appeal-decisions page as of 25 December 2026."
+              ],
+              [
+                "UKLFI’s response",
+                "On 1 February 2026 UKLFI urged the PSA to refer the MPTS decision to the High Court under section 29, alleging the GMC committed serious evidential and procedural failures by omitting most of the material UKLFI had supplied and failing to establish dates of posts."
+              ],
+              [
+                "Sources",
+                "MPTS public record PDF (9 January 2026); The Guardian (9 January 2026); UKLFI (1 February 2026); GMC recent appeal decisions (published 16 February 2026); Bindmans (4 March 2026)."
+              ],
+              [
+                "Last checked",
+                "2026-12-25"
+              ]
+            ],
+            "caption": "Dr Ghassan Abu-Sittah — MPTS clearance (January 2026) and GMC High Court appeal"
+          },
+          "paragraphs": [
+            {
+              "text": "Bindmans, acting for Professor Abu-Sittah, confirmed that the underlying complaint to the GMC had been submitted by UKLFI and criticised the GMC’s decision to appeal a comprehensive clearance by an independent Medical Practitioners Tribunal Service panel.",
+              "sources": [
+                {
+                  "id": "mpts-abusittah-2026",
+                  "locator": "9 January 2026 public record"
+                },
+                {
+                  "id": "guardian-abusittah-2026",
+                  "locator": "9 January 2026 report"
+                },
+                {
+                  "id": "uklfi-abusittah-2026",
+                  "locator": "1 February 2026 post"
+                },
+                {
+                  "id": "bindmans-abusittah-2026",
+                  "locator": "4 March 2026 statement"
+                },
+                {
+                  "id": "gmc-recent-appeals",
+                  "locator": "February 2026 appeal listing"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "regulatory-complaints",
+      "title": "Regulatory complaints involving UKLFI, UKLFI Charitable Trust and UKLFI patrons",
+      "intro": "Three verified complaints filed with UK regulators concerning UKLFI Charitable Trust, UKLFI Limited / director Caroline Turner, and three barristers listed as UKLFI patrons. None has resulted in a published regulatory finding against UKLFI as of 25 December 2026.",
+      "entries": [
+        {
+          "id": "charity-commission-uklfi-trust",
+          "title": "Charity Commission — active case into UKLFI Charitable Trust (no published outcome)",
+          "kind": "Regulatory complaint",
+          "date": "2025-07-25",
+          "table": {
+            "columns": [
+              "Field",
+              "Record"
+            ],
+            "rows": [
+              [
+                "Date",
+                "Confirmed active by the Charity Commission on 25 July 2025; register checked 25 December 2026."
+              ],
+              [
+                "Target",
+                "UKLFI Charitable Trust (registered charity no. 1169041; CIO CE008714) — strictly distinct from UKLFI Limited (company no. 07396781), which is not a charity and falls outside the Charity Commission’s remit."
+              ],
+              [
+                "What was alleged",
+                "Concerns raised with the Charity Commission that some activities of UKLFI Charitable Trust may fall outside its registered charitable objects, focusing on the relationship between the registered charity and the separate non-charity company UKLFI Limited."
+              ],
+              [
+                "Legal basis",
+                "Charity Commission regulatory oversight of charitable objects, governance, and independence between a registered charity and an associated non-charitable advocacy company."
+              ],
+              [
+                "What the institution did",
+                "On 25 July 2025 a Charity Commission spokesperson confirmed to Middle East Eye: “We can confirm that we already have an active case open into UKLFI Charitable Trust. Further concerns have been raised with us about the charity, which we will assess as part of the case to determine what, if any, role there is for us as regulator.”"
+              ],
+              [
+                "Final outcome",
+                "No published outcome found as of 25 December 2026. The Charity Commission’s public register entry for charity no. 1169041 shows charity reporting up to date and lists no published statutory inquiry report or regulatory finding."
+              ],
+              [
+                "UKLFI’s response",
+                "UKLFI’s website states that UKLFI Charitable Trust is a separate entity established in September 2016 that conducts activities within its charitable objects (legal education on Israel and antisemitism and legal support to victims), while UKLFI Limited continues separate operations."
+              ],
+              [
+                "Sources",
+                "Middle East Eye (25 July 2025); Charity Commission register (no. 1169041); Companies House (no. 07396781); UKLFI Charitable Trust page."
+              ],
+              [
+                "Last checked",
+                "2026-12-25"
+              ]
+            ],
+            "caption": "Charity Commission — active case into UKLFI Charitable Trust (no published outcome)"
+          },
+          "paragraphs": [
+            {
+              "text": "The Charity Commission’s active case concerns only UKLFI Charitable Trust (charity no. 1169041) and its governance relationship with the separate non-charitable company UKLFI Limited (company no. 07396781). No published regulatory outcome or statutory inquiry report appeared on the public register as of 25 December 2026.",
+              "sources": [
+                {
+                  "id": "mee-cc-2025",
+                  "locator": "25 July 2025 report"
+                },
+                {
+                  "id": "cc-uklfi-trust",
+                  "locator": "Charity register no. 1169041"
+                },
+                {
+                  "id": "ch-uklfi-ltd",
+                  "locator": "Companies House no. 07396781"
+                },
+                {
+                  "id": "uklfi-trust-page",
+                  "locator": "Entity distinction statement"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sra-complaint-pilc-elsc",
+          "title": "Solicitors Regulation Authority (SRA) — PILC and ELSC complaint (under investigation; not a finding)",
+          "kind": "Regulatory complaint",
+          "date": "2025-08-21",
+          "table": {
+            "columns": [
+              "Field",
+              "Record"
+            ],
+            "rows": [
+              [
+                "Date",
+                "14 August 2025 (complaint announced) – 15 August 2025 (UKLFI response) – 21 August 2025 (SRA confirmed investigation)."
+              ],
+              [
+                "Target",
+                "UKLFI Limited and director Caroline Turner (complaint submitted to the Solicitors Regulation Authority)."
+              ],
+              [
+                "What was alleged",
+                "A joint complaint by the Public Interest Law Centre (PILC) and the European Legal Support Center (ELSC) cited eight letters sent by UKLFI between January 2022 and May 2025 — including letters to the Scottish Storytelling Centre in Edinburgh (over a Palestinian film festival) and to the Cornelius Cardew Concerts Trust (over a London college concert, which the college cancelled) — alleging “a seeming pattern of vexatious and legally baseless correspondence”, use of SLAPPs to chill Palestine solidarity, and misleading reliance on regulated lawyers’ names despite UKLFI being an unregulated entity."
+              ],
+              [
+                "Legal basis",
+                "Alleged breaches of SRA Principle 2 (upholding public trust), SRA Code of Conduct 8.8 (accuracy in publicity), SRA SLAPP guidance, and requests that the SRA suspend Caroline Turner and regulate UKLFI as a law firm."
+              ],
+              [
+                "What the institution did",
+                "On 21 August 2025 an SRA spokesperson told The Guardian: “We have had a complaint and are investigating before deciding on next steps.”"
+              ],
+              [
+                "Final outcome",
+                "Complaint / investigation only — NOT a regulatory finding. No published SRA decision or disciplinary outcome was found as of 25 December 2026."
+              ],
+              [
+                "UKLFI’s response",
+                "On 15 August 2025 UKLFI rejected the allegations as unfounded, stating it responds to hundreds of genuine requests for help every year from Jewish members of the public, that its legal analyses are “justified and well substantiated” and “neither vexatious nor legally baseless”, and explicitly denying any SLAPP conduct: “UKLFI has not conducted any activity that can be described as a SLAPP.”"
+              ],
+              [
+                "Sources",
+                "Law Society Gazette (14 August 2025); PILC (August 2025); UKLFI (15 August 2025); The Guardian (21 August 2025)."
+              ],
+              [
+                "Last checked",
+                "2026-12-25"
+              ]
+            ],
+            "caption": "Solicitors Regulation Authority (SRA) — PILC and ELSC complaint (under investigation; not a finding)"
+          },
+          "paragraphs": [
+            {
+              "text": "This entry records a pending regulatory complaint and investigation, not an established breach. Both the complainants’ allegations and UKLFI’s full denial — including its explicit denial that any of its activities constitute a SLAPP — are attributed directly to their published statements.",
+              "sources": [
+                {
+                  "id": "lawgazette-sra-2025",
+                  "locator": "14 August 2025 report"
+                },
+                {
+                  "id": "pilc-sra-2025",
+                  "locator": "PILC complaint announcement"
+                },
+                {
+                  "id": "uklfi-sra-response-2025",
+                  "locator": "15 August 2025 statement"
+                },
+                {
+                  "id": "guardian-sra-2025",
+                  "locator": "21 August 2025 report"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bsb-complaint-uklfi-patrons",
+          "title": "Bar Standards Board (BSB) — complaints against three UKLFI patrons (declined to investigate)",
+          "kind": "Regulatory complaint",
+          "date": "2026-10-05",
+          "table": {
+            "columns": [
+              "Field",
+              "Record"
+            ],
+            "rows": [
+              [
+                "Date",
+                "5 October 2026 (BSB refusal to investigate reported by PILC)."
+              ],
+              [
+                "Target",
+                "Three senior King’s Counsel listed as patrons of UKLFI: Lord David Pannick KC, Lord Anthony Grabiner KC, and Stephen Hockman KC (complaints submitted to the Bar Standards Board)."
+              ],
+              [
+                "What was alleged",
+                "Joint complaints by PILC and ELSC on behalf of charities and solidarity groups argued that the continued use of the three barristers’ names and professional status on UKLFI correspondence lent authority to legal threats and contributed to suppressing lawful Palestine solidarity activity."
+              ],
+              [
+                "Legal basis",
+                "Bar Standards Board professional-conduct rules concerning barristers’ association with correspondence sent by an unregulated campaigning organisation."
+              ],
+              [
+                "What the institution did",
+                "The Bar Standards Board declined to open a formal investigation into any of the three complaints, stating that although each barrister is a named patron of UKLFI, there was insufficient evidence that they authored, approved, or had direct involvement in the correspondence."
+              ],
+              [
+                "Final outcome",
+                "Declined to investigate by the Bar Standards Board (reported 5 October 2026). PILC and ELSC announced their intention to request a review of the decision."
+              ],
+              [
+                "UKLFI’s response",
+                "No separate UKLFI statement on the 5 October 2026 BSB decision was located during the 25 December 2026 check."
+              ],
+              [
+                "Sources",
+                "PILC (5 October 2026)."
+              ],
+              [
+                "Last checked",
+                "2026-12-25"
+              ]
+            ],
+            "caption": "Bar Standards Board (BSB) — complaints against three UKLFI patrons (declined to investigate)"
+          },
+          "paragraphs": [
+            {
+              "text": "PILC reported on 5 October 2026 that the Bar Standards Board declined to open a formal investigation into Lord Pannick KC, Lord Grabiner KC, or Stephen Hockman KC due to insufficient evidence that they authored, approved, or had direct involvement in UKLFI’s correspondence; PILC and ELSC stated they intended to request a review.",
+              "sources": [
+                {
+                  "id": "pilc-bsb-2026",
+                  "locator": "5 October 2026 statement"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "context-and-limits",
+      "title": "Related Independent Tribunal pages and limits of this page",
+      "entries": [
+        {
+          "id": "cross-links",
+          "title": "Related pages on the Independent Tribunal and sister site",
+          "kind": "Cross-reference",
+          "date": "2026-12-25",
+          "paragraphs": [
+            {
+              "text": "On the Independent Tribunal, Dr Rahmeh Aladwan’s full arrest, charging, and GMC/MPTS chronology is documented at /research/rahmeh-aladwan/. The broader legal mechanics of pre-action threats and institutional risk-aversion are analysed in Someone will sue (/research/someone-will-sue/). Separate UK film-screening and broadcast cancellations not attributed to UKLFI are recorded in Cancelled screenings and broadcasts (/research/cancelled-screenings-and-broadcasts/), and UK criminal speech prosecutions are tracked in the Speech offences register (/research/speech-offences/).",
+              "sources": [
+                {
+                  "id": "uklfi-aladwan-2025",
+                  "locator": "UKLFI GMC submissions on Dr Aladwan"
+                },
+                {
+                  "id": "guardian-sra-2025",
+                  "locator": "SRA complaint on pre-action correspondence"
+                }
+              ]
+            },
+            {
+              "text": "For the separate dossier on UKLFI’s reported Israeli government contacts and International Criminal Court interventions, see warcrimes.planetarycouncil.org/uklfi/.",
+              "sources": [
+                {
+                  "id": "warcrimes-uklfi",
+                  "locator": "Sister site P12 dossier"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "limits-note",
+          "title": "Limits of this page",
+          "kind": "Methodological note",
+          "date": "2026-12-25",
+          "paragraphs": [
+            {
+              "text": "Primary letters and confidential regulatory files not seen: most underlying letters sent by UKLFI to British institutions — and the institutions’ internal legal advice or full correspondence with the Charity Commission, Solicitors Regulation Authority, Bar Standards Board, and General Medical Council — are not published in full. Where an entry quotes a letter or regulatory communication, it relies on published excerpts in reputable reporting, FOI disclosures, or the parties’ own public statements, and attributes every quote accordingly.",
+              "sources": [
+                {
+                  "id": "novara-barts-2025",
+                  "locator": "Published excerpts of March 2025 Barts letter"
+                },
+                {
+                  "id": "novara-ou-2026",
+                  "locator": "FOI-disclosed Open University letter"
+                }
+              ]
+            },
+            {
+              "text": "Selective scope and live status: UKLFI publishes dozens of short case summaries each year on its own website; this register does not attempt to list every letter UKLFI claims to have sent, and includes only UK domestic cases independently verified from official registers, tribunal records, or reputable UK press reporting. Regulatory cases marked as active or pending (Charity Commission, SRA, and the GMC’s High Court appeal in Dr Abu-Sittah’s case) may have progressed privately without public announcement after the last-checked date of 25 December 2026.",
+              "sources": [
+                {
+                  "id": "uklfi-2025-achievements",
+                  "locator": "UKLFI self-published case index"
+                },
+                {
+                  "id": "cc-uklfi-trust",
+                  "locator": "Charity Commission public register checked 25 Dec 2026"
+                },
+                {
+                  "id": "gmc-recent-appeals",
+                  "locator": "GMC appeals page checked 25 Dec 2026"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "intro": "Cross-references to related Independent Tribunal pages and an explicit statement of the primary records seen and not seen."
+    }
+  ],
+  "sources": [
+    {
+      "id": "ch-uklfi-ltd",
+      "title": "UKLFI LIMITED — Company overview (no. 07396781)",
+      "publisher": "Companies House · GOV.UK",
+      "type": "key source",
+      "url": "https://find-and-update.company-information.service.gov.uk/company/07396781",
+      "date": "2026-10-05",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "cc-uklfi-trust",
+      "title": "UKLFI CHARITABLE TRUST — Register of Charities (no. 1169041)",
+      "publisher": "Charity Commission for England and Wales · GOV.UK",
+      "type": "key source",
+      "url": "https://register-of-charities.charitycommission.gov.uk/en/charity-search/-/charity-details/5079553",
+      "date": "2025-12-31",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "uklfi-trust-page",
+      "title": "UKLFI Charitable Trust (distinguishing UKLFI Limited and UKLFI Charitable Trust)",
+      "publisher": "UK Lawyers for Israel",
+      "type": "key source",
+      "url": "https://www.uklfi.com/uklfi-charitable-trust",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "warcrimes-uklfi",
+      "title": "P12 UK Lawyers for Israel (UKLFI): legal warfare by letter, and the leaked files on its Israeli government contacts",
+      "publisher": "Planetary Council · warcrimes.planetarycouncil.org",
+      "type": "key source",
+      "url": "https://warcrimes.planetarycouncil.org/uklfi/",
+      "date": "2026-12-25",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "guardian-chelsea-2023",
+      "title": "London hospital takes down artwork by Gaza schoolchildren after complaint",
+      "publisher": "The Guardian",
+      "type": "key source",
+      "url": "https://www.theguardian.com/uk-news/2023/feb/27/artwork-gaza-schoolchildren-removed-chelsea-and-westminster-hospital",
+      "date": "2023-02-27",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "uklfi-chelsea-2023",
+      "title": "Hospital removes Gaza artwork from hospital corridor",
+      "publisher": "UK Lawyers for Israel",
+      "type": "key source",
+      "url": "https://www.uklfi.com/hospital-removes-gaza-artwork-from-hospital-corridor",
+      "date": "2023-02-14",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "thirdsector-rio-2024",
+      "title": "Regulator examines cinema charity after it cancels Eurovision screening",
+      "publisher": "Third Sector",
+      "type": "key source",
+      "url": "https://www.thirdsector.co.uk/regulator-examines-cinema-charity-cancels-eurovision-screening/governance/article/1867371",
+      "date": "2024-04-03",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "uklfi-rio-2024",
+      "title": "Rio Cinema Trustees reprimanded by Charity Commission following cancellation of Eurovision Final Screening",
+      "publisher": "UK Lawyers for Israel",
+      "type": "key source",
+      "url": "https://www.uklfi.com/rio-cinema-trustees-reprimanded-by-charity-commission-following-cancellation-of-eurovision-final-screening",
+      "date": "2024-11-15",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "novara-barts-2025",
+      "title": "Revealed: How Pro-Israel Lawyers Threatened NHS Over Palestine Badges",
+      "publisher": "Novara Media",
+      "type": "key source",
+      "url": "https://novaramedia.com/2025/07/11/revealed-how-pro-israel-lawyers-threatened-nhs-over-palestine-badges/",
+      "date": "2025-07-11",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "uklfi-barts-2025",
+      "title": "Barts Health NHS Trust introduces No Political Symbols staff dress code following multiple sightings of pro-Palestine badges",
+      "publisher": "UK Lawyers for Israel",
+      "type": "key source",
+      "url": "https://www.uklfi.com/barts-health-nhs-trust-introduces-no-political-symbols-staff-dress-code-following-multiple-sightings-of-pro-palestine-badges",
+      "date": "2025-03-10",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "uklfi-coop-2025",
+      "title": "Co Op motion to boycott Israeli goods does not comply with Co-Op rules",
+      "publisher": "UK Lawyers for Israel",
+      "type": "key source",
+      "url": "https://www.uklfi.com/co-op-motion-to-boycott-israeli-goods-does-not-comply-with-co-op-rules",
+      "date": "2025-05-03",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "guardian-coop-obesity-2025",
+      "title": "UK Lawyers for Israel condemned over claim war may reduce obesity in Gaza",
+      "publisher": "The Guardian",
+      "type": "key source",
+      "url": "https://www.theguardian.com/world/2025/may/10/uk-lawyers-for-israel-condemned-over-claim-war-may-reduce-obesity-in-gaza",
+      "date": "2025-05-10",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "guardian-coop-ban-2025",
+      "title": "Co-op to stop sourcing goods from Israel, Iran and 15 other countries",
+      "publisher": "The Guardian",
+      "type": "key source",
+      "url": "https://www.theguardian.com/business/2025/jun/24/co-op-to-stop-sourcing-products-from-countries-that-violate-human-rights",
+      "date": "2025-06-24",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "novara-ou-2026",
+      "title": "Open University U-Turns on ‘Ancient Palestine’ Ban",
+      "publisher": "Novara Media",
+      "type": "key source",
+      "url": "https://novaramedia.com/2026/03/03/open-university-u-turns-on-ancient-palestine-ban/",
+      "date": "2026-03-03",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "uklfi-2025-achievements",
+      "title": "2025 Achievements",
+      "publisher": "UK Lawyers for Israel",
+      "type": "key source",
+      "url": "https://www.uklfi.com/our-work/2025-achievements",
+      "date": "2025-12-22",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "artnewspaper-bm-2026",
+      "title": "British Museum did not remove Palestine from labels due to pressure campaign, museum sources say—as backlash continues",
+      "publisher": "The Art Newspaper",
+      "type": "key source",
+      "url": "https://www.theartnewspaper.com/2026/03/19/british-museum-did-not-remove-palestine-from-labels-due-to-pressure-campaign-museum-sources-say-as-backlash-continues",
+      "date": "2026-03-19",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "uklfi-bm-2026",
+      "title": "British Museum Reviewing Palestine Terminology in Galleries after Audience Testing",
+      "publisher": "UK Lawyers for Israel",
+      "type": "key source",
+      "url": "https://www.uklfi.com/british-museum-reviewing-palestine-terminology-in-galleries-after-audience-testing",
+      "date": "2026-02-14",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "uklfi-aladwan-2025",
+      "title": "Dr Rahmeh Aladwan Suspended",
+      "publisher": "UK Lawyers for Israel",
+      "type": "key source",
+      "url": "https://www.uklfi.com/dr-rahmeh-aladwan-suspended",
+      "date": "2025-11-26",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "mpts-abusittah-2026",
+      "title": "Record of Determinations: Dr Ghassan Abu-Sitta (9 January 2026)",
+      "publisher": "Medical Practitioners Tribunal Service (MPTS)",
+      "type": "judgment",
+      "url": "https://www.mpts-uk.org/-/media/mpts-rod-files/dr-ghassan-abu-sitta-09-jan-26.pdf",
+      "date": "2026-01-09",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "guardian-abusittah-2026",
+      "title": "University of Glasgow rector cleared by medical watchdog over alleged antisemitism",
+      "publisher": "The Guardian",
+      "type": "key source",
+      "url": "https://www.theguardian.com/uk-news/2026/jan/09/university-glasgow-rector-ghassan-abu-sitta-cleared-misconduct-medical-watchdog-alleged-antisemitism",
+      "date": "2026-01-09",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "uklfi-abusittah-2026",
+      "title": "Tribunal Decision challenged in Dr Abu-Sitta Case",
+      "publisher": "UK Lawyers for Israel",
+      "type": "key source",
+      "url": "https://www.uklfi.com/tribunal-decision-challenged-in-dr-abu-sitta-case",
+      "date": "2026-02-01",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "gmc-recent-appeals",
+      "title": "Recent appeal decisions involving doctors (Dr Ghassan Soleiman Abu-Sitta, ref. 4066600)",
+      "publisher": "General Medical Council",
+      "type": "key source",
+      "url": "https://www.gmc-uk.org/concerns/hearings-and-decisions/recent-appeal-decisions",
+      "date": "2026-02-16",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "bindmans-abusittah-2026",
+      "title": "General Medical Council appeals decision clearing Professor Ghassan Abu-Sittah",
+      "publisher": "Bindmans LLP",
+      "type": "key source",
+      "url": "https://www.bindmans.com/news-insights/cases/general-medical-council-appeals-decision-clearing-professor-ghassan-abu-sittah/",
+      "date": "2026-03-04",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "mee-cc-2025",
+      "title": "Charity watchdog investigating UK Lawyers for Israel's charitable trust",
+      "publisher": "Middle East Eye",
+      "type": "key source",
+      "url": "https://www.middleeasteye.net/news/charity-commission-launches-investigation-uk-lawyers-israels-charitable-trust-0",
+      "date": "2025-07-25",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "lawgazette-sra-2025",
+      "title": "Law centre complains to SRA about UK Lawyers for Israel",
+      "publisher": "The Law Society Gazette",
+      "type": "key source",
+      "url": "https://www.lawgazette.co.uk/news/law-centre-complains-to-sra-about-uk-lawyers-for-israel/5124227.article",
+      "date": "2025-08-14",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "pilc-sra-2025",
+      "title": "SRA complaint filed against UK Lawyers For Israel for “intimidation dressed up as law”",
+      "publisher": "Public Interest Law Centre (PILC)",
+      "type": "key source",
+      "url": "https://www.pilc.org.uk/post/sra-complaint-filed-against-uk-lawyers-for-israel-for-intimidation-dressed-up-as-law",
+      "date": "2025-08-14",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "uklfi-sra-response-2025",
+      "title": "UKLFI’s response to report to the SRA by Public Interest Law Centre (PILC) and European Legal Support Center (ELSC)",
+      "publisher": "UK Lawyers for Israel",
+      "type": "key source",
+      "url": "https://www.uklfi.com/uklfis-response-to-report-to-the-sra-by-public-interest-law-centre-pilc-and-european-legal-support-center-elsc",
+      "date": "2025-08-15",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "guardian-sra-2025",
+      "title": "Pro-Israel lawyers investigated over alleged legal threats to suppress support for Palestine",
+      "publisher": "The Guardian",
+      "type": "key source",
+      "url": "https://www.theguardian.com/law/2025/aug/21/pro-israel-lawyers-investigated-over-alleged-legal-threats-to-suppress-support-for-palestine",
+      "date": "2025-08-21",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "pilc-bsb-2026",
+      "title": "Bar Standards Board Declines to Investigate UKLFI Patrons: PILC and ELSC to Request Review",
+      "publisher": "Public Interest Law Centre (PILC)",
+      "type": "key source",
+      "url": "https://www.pilc.org.uk/post/bar-standards-board-declines-to-investigate-uklfi-patrons-pilc-and-elsc-to-request-a-review-of-this-flawed-decision",
+      "date": "2026-10-05",
+      "checked": "2026-12-25"
+    }
+  ]
+}
