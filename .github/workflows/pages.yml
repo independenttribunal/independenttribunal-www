@@ -21,7 +21,10 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      # Latest changes is the last 100 commits. A shallow checkout would publish one line.
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -37,6 +40,8 @@ jobs:
           node --test tests/share-and-metadata.test.mjs
           test -s dist/client/about.html
           test -s dist/client/llms.txt
+          test -s dist/client/latest-changes/index.html
+          test -s dist/client/data/changelog.json
           test -s dist/client/search-index.json
           test -s dist/client/search.js
           test -s dist/client/data/index.json

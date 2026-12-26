@@ -17,6 +17,14 @@ Everything in the Legal affairs hub starts here. Edit these files (by hand or wi
 
 Generated for agents: `/llms.txt`, `/llms-full.txt`, `/data/index.json`, `/sitemap.xml`, `/robots.txt`.
 
+## Latest changes
+
+`/latest-changes/` is the last 100 commits on the commit being built. `scripts/changelog.mjs` writes it on every `npm run data`, and the publish workflow checks out the full history so the page does not collapse to one line. Do not edit `public/latest-changes/` or `public/data/changelog.json`. Do not paste the list into the README.
+
+The public line is the commit subject. Write that subject as a sentence a reader can follow: name the page and say what changed. The build leaves out merge commits, and subjects that start with `WIP:`, because a later commit usually carries the public line.
+
+`changelog-notes.json` is for a subject that is already committed and reads badly. Key it by the full hash. `subject` replaces the line. `hide: true` omits the commit. `show: true` keeps a WIP commit. `pages` replaces the links inferred from the files. A note corrects wording. It does not add a fact the commit did not make. The page is a build log, not a fact-check.
+
 ## Adding a reference
 
 ```json

@@ -11,6 +11,7 @@
 //   public/data/tiles.json    the homepage grid (nuances, tribunals, timelines)
 //   public/llms.txt           guide for AI agents (llmstxt.org)
 //   public/llms-full.txt      everything above as plain text, one fetch
+//   public/latest-changes/   the last 100 git commits (see scripts/changelog.mjs)
 //   public/robots.txt, public/sitemap.xml
 //
 // Zero dependencies. Run: node scripts/build-data.mjs  (also runs before dev/build).
@@ -30,11 +31,12 @@ import { shareCards } from "./share-cards.mjs";
 import { pageHead } from "./page-head.mjs";
 import { loadLegalStructures, publishLegalStructures, legalStructurePaths, legalStructureTiles, hubPath as legalStructuresPath } from "./legal-structures.mjs";
 import { loadForensics, publishForensics, forensicTile, forensicText, forensicPath } from "./forensics.mjs";
+import { publishChangelog } from "./changelog.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dataDir = join(root, "data");
 const publicDir = join(root, "public");
-const GENERATED = ["data", "legal", "nuances", "independent-tribunals", "research", "people", "speech-offences", "forensics", "uk-timeline", "new-system", "legal-structures", "llms.txt", "llms-full.txt", "robots.txt", "sitemap.xml"];
+const GENERATED = ["data", "legal", "nuances", "independent-tribunals", "research", "people", "speech-offences", "forensics", "uk-timeline", "new-system", "legal-structures", "latest-changes", "llms.txt", "llms-full.txt", "robots.txt", "sitemap.xml"];
 
 const REFERENCE_TYPES = new Set(["legislation", "judgment", "official", "report", "article", "organisation", "dataset"]);
 const DATE = /^\d{4}(-\d{2}(-\d{2})?)?$/;
@@ -366,7 +368,7 @@ await put("data/policies.json", {
   generated: built,
   policies: policies.map(({ slug, title, summary, updated }) => ({ slug, title, summary, updated, url: abs(`/legal/${slug}/`), markdown: abs(`/legal/${slug}.md`) })),
 });
-await put("data/index.json", {
+const dataIndex = {
   name: site.name,
   url: site.url,
   summary: site.summary,
@@ -389,7 +391,7 @@ await put("data/index.json", {
     { id: "policies", url: abs("/data/policies.json"), count: policies.length, description: "Editorial, moderation, terrorism and privacy policies." },
   ],
   coverage: { entries: allEntries.length, entries_without_sources: unsourced, research_pending_review: research.map((r) => r.id) },
-});
+};
 
 // Timeline page.
 const template = await readFile(join(root, "templates", "uk-timeline.html"), "utf8");
@@ -707,6 +709,17 @@ ${head({ title: "The New System", path: newSystemPath, description: "The New Sys
   siteFooter: renderSiteFooter({ navigation, site }),
 }));
 
+// Latest changes: regenerated from git on every data build. Do not hand-edit the page.
+const changelog = await publishChangelog({ root, put, page: legalPage, escapeHtml, site, built });
+dataIndex.datasets.push({
+  id: "changelog",
+  url: abs("/data/changelog.json"),
+  page: abs("/latest-changes/"),
+  count: changelog.commits.length,
+  description: "The last 100 public commits on this build. Merge commits and WIP subjects are omitted. A replaced subject is marked as wording corrected.",
+});
+await put("data/index.json", dataIndex);
+
 // Agent-facing text.
 const llms = `# ${site.name}
 
@@ -765,6 +778,7 @@ ${researchOut.map((r) => `- [${r.title}](${r.url}): ${r.summary} (historical imp
 ${timelinesOut.map((t) => `- [${t.seo_title}](${t.url})`).join("\n")}
 - [The New System](${abs(newSystemPath)}): minimal viable law from first principles, the method behind the tribunal; part of the Planetary Council
 - [About](${abs("/about")}): origins of the idea and acknowledgements
+- [Latest changes](${abs("/latest-changes/")}): the last ${changelog.commits.length} public commits on this build. Commit subjects are the public lines. Do not treat a subject as a fact-check.
 
 ## Policies
 
@@ -823,6 +837,7 @@ const lastmod = new Map([
   ...legalStructurePaths(legalStructures).map((path) => [path, legalStructures.checked]),
   [forensicPath, forensics.december.checked],
   [palestineActionTile.href, "2026-10-19"],
+  ["/latest-changes/", changelog.commits[0].date],
 ]);
 const under = (prefix) => newest([...lastmod].filter(([path]) => path.startsWith(prefix)).map(([, date]) => date));
 for (const index of ["/research/", "/nuances/", "/independent-tribunals/", "/legal/", "/forensics/"]) lastmod.set(index, under(index));

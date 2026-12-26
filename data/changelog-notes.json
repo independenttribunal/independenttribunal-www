@@ -1,0 +1,14 @@
+{
+  "about": "Public wording for /latest-changes/. scripts/changelog.mjs reads this on every data build. The page lists the last 100 commits on the commit being built, and skips merge commits and subjects that start with WIP:. An entry replaces that commit's subject. Set hide to true to omit one. Set show to true to keep a WIP commit. pages replaces the links inferred from the files the commit touched. A note corrects wording. It does not add a fact the commit did not make. Use the full commit hash.",
+  "commits": {
+    "e5286a06a6eb0a0c2f74529b536a3b88303658a6": {
+      "subject": "Add the Filton 6 reporting-restrictions illustration.",
+      "pages": [
+        {
+          "href": "/research/filton6/",
+          "title": "Filton 6"
+        }
+      ]
+    }
+  }
+}

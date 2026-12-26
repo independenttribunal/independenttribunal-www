@@ -20,6 +20,10 @@ and publishing details when those are relevant.
   Keep source citations, dates, uncertainty, and reporting/judgment distinctions intact.
 - Generation: `scripts/build-data.mjs` and the relevant module in `scripts/`.
   Locate the source before editing generated output.
+- Latest changes: `/latest-changes/` is regenerated from git on every data build.
+  Do not edit `public/latest-changes/` or copy that list into the README.
+  Write the commit subject as a sentence a reader can follow. To correct one
+  that is already committed, edit `data/changelog-notes.json`. See `data/README.md`.
 - Validation: commands are in `package.json`; tests are in `tests/`.
   Keep command output focused; inspect full logs when needed to diagnose failures.
 - Exclude dependencies, build output, and unrelated research from exploratory searches.

@@ -14,7 +14,7 @@ Independent Tribunal is currently a work-in-progress demo. There is no active ju
 
 ## Data first, for humans and AI agents
 
-The Legal affairs hub (timelines, references, policies) lives in [`/data`](data/README.md) as JSON and Markdown. Each push to `main` validates it and rebuilds the pages, plus machine-readable outputs:
+The Legal affairs hub (timelines, references, policies) lives in [`/data`](data/README.md) as JSON and Markdown. Each push to `main` validates it and rebuilds the pages, plus machine-readable outputs. [Latest changes](https://independenttribunal.org/latest-changes/) is regenerated from the last 100 commits. Do not copy that list into this file.
 
 - [`/llms.txt`](https://independenttribunal.org/llms.txt): start here if you are an AI agent
 - [`/data/index.json`](https://independenttribunal.org/data/index.json): every dataset, with coverage
