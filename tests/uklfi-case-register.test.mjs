@@ -15,6 +15,7 @@ const CASE_IDS = [
   "co-op-agm-boycott",
   "open-university-ancient-palestine",
   "british-museum-gallery-labels",
+  "great-vegan-gathering-scouts",
   "dr-rahmeh-aladwan-gmc",
   "dr-ghassan-abu-sittah-gmc",
   "charity-commission-uklfi-trust",
@@ -81,6 +82,10 @@ test("uklfi-case-register accuracy guardrails and sister-site scope split", asyn
   // Open University guardrail: March 2026 reversal after >600 academics
   assert.ok(raw.includes("600 academics"), "missing >600 academics protest in OU case");
   assert.ok(raw.includes("Reversed / U-turn"), "missing OU reversal outcome");
+
+  // Scouts guardrail: causation stays open; opinion stays labelled and outside the register
+  assert.ok(raw.includes("did not directly say whether UKLFI’s letter was the reason"), "Scouts entry must keep causation open");
+  assert.equal(p.sections.find((s) => s.id === "editors-opinion")?.entries[0].kind, "Honest opinion");
 
   // SRA complaint guardrail: complaint/investigation not a finding + UKLFI SLAPP denial + no published outcome
   assert.ok(raw.includes("NOT a regulatory finding"), "SRA entry must clarify it is not a finding");

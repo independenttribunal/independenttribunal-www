@@ -6,9 +6,10 @@
   "disclaimer": "This page draws only on publicly available sources and media reporting.",
   "summary": "This register tracks verified UK domestic cases in which UK Lawyers for Israel (UKLFI) wrote to, complained about, or was itself the subject of complaints before British institutions and regulators between 2023 and 2026. It keeps UKLFI Limited (company no. 07396781, a non-profit company limited by guarantee and not a regulated law firm) strictly distinct from UKLFI Charitable Trust (registered charity no. 1169041, CIO CE008714). Each entry records the date, target, allegation, stated legal basis, institutional action, final outcome, UKLFI’s response, sources, and last-checked date — including cases where institutions complied, reversed course, rejected UKLFI’s position, or disputed causation, alongside pending and declined regulatory complaints. For the separate record of UKLFI’s reported Israeli government contacts and International Criminal Court interventions, see the sister page at warcrimes.planetarycouncil.org/uklfi/.",
   "card": {
-    "takeaway": "Eleven verified UK domestic cases involving UKLFI across NHS trusts, universities, the British Museum, Co-op, arts venues, the GMC/MPTS, Charity Commission, SRA, and BSB — with outcomes, reversals, rejections, and regulatory status."
+    "takeaway": "Twelve verified UK domestic cases involving UKLFI, from NHS trusts, universities and a vegan festival to the GMC, SRA and Charity Commission, with outcomes, reversals and rejections."
   },
   "checked": "2026-12-25",
+  "updated": "2026-12-27",
   "jurisdiction": "United Kingdom (England, Wales and Scotland)",
   "tags": [
     "UKLFI",
@@ -44,8 +45,8 @@
   "highlights": [
     {
       "label": "Cases tracked",
-      "value": "11 UK domestic cases",
-      "detail": "Six UK institutional interventions, two GMC/MPTS medical cases, and three regulatory complaints involving UKLFI, UKLFI Charitable Trust, or UKLFI patrons",
+      "value": "12 UK domestic cases",
+      "detail": "Seven UK institutional interventions, two GMC/MPTS medical cases, and three regulatory complaints involving UKLFI, UKLFI Charitable Trust, or UKLFI patrons",
       "target": "register-summary"
     },
     {
@@ -118,7 +119,7 @@
         },
         {
           "id": "register-summary",
-          "title": "Master summary table (11 verified UK domestic cases)",
+          "title": "Master summary table (12 verified UK domestic cases)",
           "kind": "Case register index",
           "date": "2026-12-25",
           "table": {
@@ -166,6 +167,12 @@
                 "#british-museum-gallery-labels"
               ],
               [
+                "Jul 2026",
+                "The Great Vegan Gathering (Scout Association venue)",
+                "Booking cancelled; Scouts cited their own review",
+                "#great-vegan-gathering-scouts"
+              ],
+              [
                 "2024 – Nov 2025",
                 "Dr Rahmeh Aladwan (GMC / MPTS)",
                 "15-month interim suspension (not a finding)",
@@ -196,11 +203,11 @@
                 "#bsb-complaint-uklfi-patrons"
               ]
             ],
-            "caption": "Master summary table (11 verified UK domestic cases)"
+            "caption": "Master summary table (12 verified UK domestic cases)"
           },
           "paragraphs": [
             {
-              "text": "Summary index of all eleven verified UK domestic cases in this register, ordered by section with their permanent anchor addresses.",
+              "text": "Summary index of all twelve verified UK domestic cases in this register, ordered by section with their permanent anchor addresses.",
               "sources": [
                 {
                   "id": "ch-uklfi-ltd",
@@ -218,8 +225,8 @@
     },
     {
       "id": "uk-institutions",
-      "title": "UK institutions: NHS trusts, universities, museums, retailers and arts venues",
-      "intro": "Six verified cases in which UKLFI wrote to or complained about a British hospital, arts venue, retailer, university, or museum.",
+      "title": "UK institutions: NHS trusts, universities, museums, retailers, arts and event venues",
+      "intro": "Seven verified cases in which UKLFI wrote to or complained about a British hospital, arts venue, retailer, university, museum, or event venue.",
       "entries": [
         {
           "id": "chelsea-and-westminster-hospital",
@@ -620,6 +627,81 @@
               ]
             }
           ]
+        },
+        {
+          "id": "great-vegan-gathering-scouts",
+          "title": "The Great Vegan Gathering — Scouts cancel the Gilwell Park booking",
+          "kind": "Case register entry",
+          "date": "2026-07-30",
+          "table": {
+            "columns": [
+              "Field",
+              "Record"
+            ],
+            "rows": [
+              [
+                "Date",
+                "24 July 2026 (booking cancelled) – 30 July 2026 (UKLFI post and Middle East Eye report). The date of UKLFI’s letter is not given in either."
+              ],
+              [
+                "Target",
+                "The Scout Association, owner of Gilwell Park in Chingford, London, which had been booked for The Great Vegan Gathering on 27–31 August 2026. All proceeds of the festival were to go to animal sanctuaries."
+              ],
+              [
+                "What was alleged",
+                "UKLFI objected to three acts: HAWXX, Active Slaughter, and Millie Manders and the Shutup. It alleged that some of the bands’ material endorsed violence, vilified Israel and Israelis, and risked stirring up racial hatred. It asked the venue to have the acts removed and set conditions for other performers, or to cancel the booking."
+              ],
+              [
+                "Legal basis",
+                "Public Order Act 1986, as reported by Middle East Eye. UKLFI also raised legal, safeguarding and reputational risks to the Scouts as venue owner."
+              ],
+              [
+                "What the institution did",
+                "The Scout Association cancelled the hire of the venue. It said a review had found the organisers’ actions inconsistent with Scout values and its venue hire policies."
+              ],
+              [
+                "Final outcome",
+                "The 2026 festival did not go ahead; the organisers said they planned to reschedule for 2027 at a new venue. The Scouts did not directly say whether UKLFI’s letter was the reason for the cancellation."
+              ],
+              [
+                "UKLFI’s response",
+                "UKLFI welcomed the cancellation on 30 July 2026: “The Scouts have made the responsible decision to withdraw their property from this event.”"
+              ],
+              [
+                "Sources",
+                "UKLFI (30 July 2026); Middle East Eye (30 July 2026); The Canary (3 August 2026)."
+              ],
+              [
+                "Last checked",
+                "2026-12-27"
+              ]
+            ],
+            "caption": "The Great Vegan Gathering — Scouts cancel the Gilwell Park booking"
+          },
+          "paragraphs": [
+            {
+              "text": "All three bands rejected the criticism. JJ Maguire of Active Slaughter, who said his Jewish grandfather escaped Nazi Germany, called the complaint an attack on pro-Palestine free speech. Middle East Eye reviewed the lyrics of the HAWXX song UKLFI had cited, “Resistance Is Justified”, and reported that they do not explicitly endorse violence.",
+              "sources": [
+                {
+                  "id": "mee-vegan-2026",
+                  "locator": "30 July 2026 report, bands’ responses"
+                }
+              ]
+            },
+            {
+              "text": "The Canary asked the Scout Association for more detail about its review and reported receiving no further response.",
+              "sources": [
+                {
+                  "id": "canary-vegan-2026",
+                  "locator": "3 August 2026 report"
+                },
+                {
+                  "id": "uklfi-vegan-2026",
+                  "locator": "30 July 2026 post"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -992,6 +1074,47 @@
       ]
     },
     {
+      "id": "editors-opinion",
+      "title": "The editor’s opinion",
+      "intro": "This section is comment, not part of the register. The entries above record what happened, including UKLFI’s own position. This is what the editor makes of it.",
+      "entries": [
+        {
+          "id": "honest-opinion",
+          "title": "A disgrace to the rule of law",
+          "kind": "Honest opinion",
+          "date": "2026-12-27",
+          "paragraphs": [
+            {
+              "text": "On the cases recorded above, it is my honest opinion that UK Lawyers for Israel is a cancer on society and a disgrace to the rule of law. A hospital took down plates designed by schoolchildren in Gaza after UK Lawyers for Israel complained. The organisation wrote to the Scouts about a festival raising money for animal sanctuaries, and welcomed the cancellation. This is sickening. The world would be a better place if this organisation did not exist.",
+              "sources": [
+                {
+                  "id": "guardian-chelsea-2023",
+                  "locator": "27 February 2023 report"
+                },
+                {
+                  "id": "mee-vegan-2026",
+                  "locator": "30 July 2026 report"
+                },
+                {
+                  "id": "uklfi-vegan-2026",
+                  "locator": "30 July 2026 post"
+                }
+              ]
+            },
+            {
+              "text": "UKLFI sees its work differently. It says its legal analyses are “justified and well substantiated”, and it denies any conduct that can be described as a SLAPP. The opinion above is about the organisation’s work. It is not a finding by any court or regulator.",
+              "sources": [
+                {
+                  "id": "uklfi-sra-response-2025",
+                  "locator": "15 August 2025 statement"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "context-and-limits",
       "title": "Related Independent Tribunal pages and limits of this page",
       "entries": [
@@ -1327,6 +1450,33 @@
       "url": "https://www.pilc.org.uk/post/bar-standards-board-declines-to-investigate-uklfi-patrons-pilc-and-elsc-to-request-a-review-of-this-flawed-decision",
       "date": "2026-10-05",
       "checked": "2026-12-25"
+    },
+    {
+      "id": "uklfi-vegan-2026",
+      "title": "Scouts cancel venue booking for vegan festival after warning over “antisemitic” bands",
+      "publisher": "UK Lawyers for Israel",
+      "type": "key source",
+      "url": "https://www.uklfi.com/scouts-cancel-venue-booking-for-vegan-festival-after-warning-over-antisemitic-bands",
+      "date": "2026-07-30",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "mee-vegan-2026",
+      "title": "Exclusive: Festival supporting rescued animals forced to cancel after UK Lawyers for Israel complaint",
+      "publisher": "Middle East Eye",
+      "type": "key source",
+      "url": "https://www.middleeasteye.net/news/vegan-festival-fundraising-rescued-animals-cancelled-after-uklfi-complaint",
+      "date": "2026-07-30",
+      "checked": "2026-12-27"
+    },
+    {
+      "id": "canary-vegan-2026",
+      "title": "The Canary’s report on the cancelled Great Vegan Gathering",
+      "publisher": "The Canary",
+      "type": "key source",
+      "url": "https://www.thecanary.co/uk/2026/08/03/uklfi-great-vegan-festival/",
+      "date": "2026-08-03",
+      "checked": "2026-12-27"
     }
   ]
 }
