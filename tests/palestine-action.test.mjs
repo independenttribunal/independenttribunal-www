@@ -24,7 +24,7 @@ test("source downloads are lossless and derived data carries provenance", async 
   assert.equal(await read("public/data/collections/palestine-action/original-supplement.txt"), collection.rawSupplement);
   const data = JSON.parse(await read("public/data/collections/palestine-action.json"));
   assert.equal(data.verification, "source-accounts-with-targeted-editorial-corrections");
-  assert.equal(data.legal_status_checked, "2026-10-19");
+  assert.equal(data.legal_status_checked, "2026-12-27");
   assert.equal(data.schema, "independent-tribunal/palestine-action-collection/2.0");
   assert.equal(data.cases.length, 52);
   assert.equal(data.supplementary_cases, undefined);
@@ -93,4 +93,19 @@ test("reader-feedback checks correct AI citation and chronology without certifyi
   assert.match(html, /targeted checks do not certify every imported claim/);
   const data = JSON.parse(await read("public/data/collections/palestine-action.json"));
   assert.deepEqual(data.corrections.legal_checks, collection.corrections.legal_checks);
+});
+
+test("the opening note is labelled opinion, keeps its caveats and points to the two films", async () => {
+  const html = await read("public/research/palestine-action/index.html");
+  const note = html.slice(html.indexOf('id="does-it-blip"'), html.indexOf('class="pa-jump"'));
+  assert.match(note, /Opinion · Independent Tribunal/);
+  assert.match(note, /What cuts against us/);
+  assert.match(note, /not support for a proscribed organisation/);
+  assert.match(note, /116 123/);
+  // Deaths in protest: no names, no method, no link to a list (Samaritans media guidelines).
+  assert.doesNotMatch(note, /immolat|Bushnell|set (?:him|her|them)sel|fire/i);
+  const films = html.slice(html.indexOf('id="films"'), html.indexOf('class="pa-questions"'));
+  assert.match(films, /likely to constitute an offence/);
+  assert.match(films, /did not tell the Quad to cancel/);
+  assert.match(html, /Supreme Court heard a further appeal on 4 and 5 November 2026/);
 });

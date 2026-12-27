@@ -51,3 +51,9 @@ section[id] { scroll-margin-top:1rem; }a:focus-visible,summary:focus-visible,inp
   .pa-table th,.pa-table td { padding:.5rem .35rem; }
   .pa-table thead th { font-size:.64rem; }
 }
+/* Opening opinion note (December 2026) */
+.pa-note { margin:2.4rem 0; padding:1.6rem 1.8rem; background:var(--it-paper-2); border:1px solid var(--it-ink); }
+.pa-note h2 { margin:.6rem 0 1rem; text-wrap:balance; }
+.pa-note p { max-width:70ch; }
+.pa-note p:last-child { margin-bottom:0; }
+@media(max-width:650px) { .pa-note { padding:1.2rem; } }
