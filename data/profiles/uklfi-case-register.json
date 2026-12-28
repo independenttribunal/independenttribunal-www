@@ -1126,7 +1126,7 @@
               ]
             },
             {
-              "text": "I think this type of behaviour should be prosecuted. I also think the Charity Commission’s compliance department should be investigated for letting it go on for so long. The Commission confirmed an open case into UKLFI Charitable Trust on 25 July 2025. Seventeen months later we have found no published outcome. The Commission regulates only the charity, not the separate company, UKLFI Limited.",
+              "text": "I think this type of behaviour should be prosecuted. I also think the Charity Commission’s compliance department should be investigated for letting it go on for so long. The Commission confirmed an open case into UKLFI Charitable Trust on 25 July 2025. Seventeen months later we have found no published outcome. MPs found the Commission in contempt of Parliament this year, over other cases. The Commission regulates only the charity, not the separate company, UKLFI Limited.",
               "sources": [
                 {
                   "id": "mee-cc-2025",
@@ -1227,6 +1227,255 @@
             {
               "text": "This is about what an organisation does. Please do not abuse or threaten the people who work there. The rabbit will not visit you in prison.",
               "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "who-regulates",
+      "title": "Who regulates the regulator?",
+      "intro": "UKLFI Charitable Trust answers to the Charity Commission. This section explains who the Commission answers to, what its own rules say about a charity and a company that share a name, and how to ask it for documents.",
+      "entries": [
+        {
+          "id": "parliament",
+          "title": "Parliament does",
+          "kind": "Explainer",
+          "date": "2026-12-28",
+          "table": {
+            "caption": "Where to take a complaint about the Charity Commission",
+            "columns": [
+              "Go to",
+              "What they can do",
+              "Limits"
+            ],
+            "rows": [
+              [
+                "The Commission’s own complaints team",
+                "Look at delay, or how you were treated",
+                "Within three months. It will not reopen a regulatory decision."
+              ],
+              [
+                "Your MP",
+                "Ask the Commission questions. Pass your complaint to the Ombudsman.",
+                "An MP cannot order the Commission to decide a case one way."
+              ],
+              [
+                "The Public Service Ombudsman",
+                "Investigate bad handling",
+                "You go through your MP, after the Commission’s own process. It cannot overturn decisions."
+              ],
+              [
+                "The courts",
+                "Rule on whether a decision was lawful",
+                "Slow, expensive, and with short deadlines. Get legal advice first."
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "The Charity Commission is a government department without a minister in charge. It describes itself as independent and “accountable to Parliament”.",
+              "sources": [
+                {
+                  "id": "cc-about",
+                  "locator": "Who we are"
+                },
+                {
+                  "id": "cc-complaints",
+                  "locator": "Complaints procedure"
+                }
+              ]
+            },
+            {
+              "text": "MPs have used that power. The Ombudsman upheld complaints from two people about how the Commission had handled their reports of sexual abuse and exploitation linked to charities. The Commission then went to court to stop the Ombudsman’s reports reaching Parliament. The High Court refused permission. In July 2026 the Commons Committee of Privileges found the Commission in contempt of Parliament. The Commission said: “We accept the committee’s report in full and apologise unreservedly.” Those cases had nothing to do with UKLFI.",
+              "sources": [
+                {
+                  "id": "cs-contempt-2026",
+                  "locator": "15 July 2026 report"
+                },
+                {
+                  "id": "rozenberg-2026",
+                  "locator": "Background and court ruling"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "same-name",
+          "title": "One name, two organisations",
+          "kind": "Explainer",
+          "date": "2026-12-28",
+          "table": {
+            "caption": "What the Commission’s guidance tells a charity that shares its name with a non-charity",
+            "columns": [
+              "How strong",
+              "The rule"
+            ],
+            "rows": [
+              [
+                "Must",
+                "Keep the two organisations’ finances separate"
+              ],
+              [
+                "Must",
+                "When asking for money, say which organisation is asking"
+              ],
+              [
+                "Must",
+                "Make sure donations meant for the charity do not go to the other organisation"
+              ],
+              [
+                "Must",
+                "Pay no more than the market rate for the other organisation’s staff or services"
+              ],
+              [
+                "Must",
+                "Have a proper agreement when sharing staff, services or a name"
+              ],
+              [
+                "Should",
+                "Explain on the website that the charity is separate and independent"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "UK Lawyers for Israel is a company, UKLFI Limited. UKLFI Charitable Trust is a charity. The Commission regulates only the charity, and its open case is about the relationship between the two.",
+              "sources": [
+                {
+                  "id": "mee-cc-2025",
+                  "locator": "25 July 2025 report"
+                },
+                {
+                  "id": "ch-uklfi-ltd",
+                  "locator": "Company no. 07396781"
+                },
+                {
+                  "id": "cc-uklfi-trust",
+                  "locator": "Charity no. 1169041"
+                }
+              ]
+            },
+            {
+              "text": "Sharing a name is allowed. The Commission’s guidance says a charity can do it if that is in the charity’s best interests. But donors “must be able to tell which organisation undertakes which activities”, and the trustees should be able to show that they have looked at the risk of people mixing the two up.",
+              "sources": [
+                {
+                  "id": "cc-non-charity",
+                  "locator": "Part 5: Maintain your charity’s separate identity"
+                }
+              ]
+            },
+            {
+              "text": "The Commission can also order a charity to change its name if it thinks the name is likely to mislead the public about the charity’s purposes or activities.",
+              "sources": [
+                {
+                  "id": "ca-s42",
+                  "locator": "Section 42(1) and (2)(b)"
+                }
+              ]
+            },
+            {
+              "text": "UKLFI’s website does say that the two are separate. We have found no published decision on whether the charity follows this guidance. That is the question to ask.",
+              "sources": [
+                {
+                  "id": "uklfi-trust-page",
+                  "locator": "UKLFI Charitable Trust description"
+                },
+                {
+                  "id": "cc-non-charity",
+                  "locator": "What the Commission expects"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "foi-request",
+          "title": "Ask for the documents",
+          "kind": "Explainer",
+          "date": "2026-12-28",
+          "table": {
+            "caption": "A freedom of information request you can copy",
+            "columns": [
+              "Part",
+              "Text"
+            ],
+            "rows": [
+              [
+                "Opening",
+                "This is a request under the Freedom of Information Act 2000. Please treat each question separately. If you refuse one, please still answer the others."
+              ],
+              [
+                "1. Policy",
+                "Please send any internal policy, checklist or staff guidance on charities that share a name, website, staff or premises with a non-charity, beyond your published “Guidance for charities with a connection to a non-charity”."
+              ],
+              [
+                "2. Numbers",
+                "Since 1 January 2023, how many cases have you opened about a charity’s connection to a non-charity? How many ended in no action, advice, an action plan, an official warning or a statutory inquiry?"
+              ],
+              [
+                "3. Names",
+                "Since 1 January 2023, how many times have you ordered a charity to change its name under section 42 of the Charities Act 2011?"
+              ],
+              [
+                "4. This case",
+                "Is your case into UKLFI Charitable Trust (no. 1169041), confirmed to the press in July 2025, still open? On what date did it open and, if it has closed, on what date did it close and what was the outcome?"
+              ],
+              [
+                "5. Publishing",
+                "What is your policy on telling the public how a case ended, when you have already confirmed to the press that it exists?"
+              ],
+              [
+                "Closing",
+                "If answering would cost too much, please tell me how to narrow the request. Please reply by email."
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "Yes, the Charity Commission is covered by the Freedom of Information Act, like other government departments. Anyone can ask. Email FOIRequests@charitycommission.gov.uk with your name and an address for the reply. It must answer promptly, and within 20 working days at most.",
+              "sources": [
+                {
+                  "id": "cc-publication",
+                  "locator": "Where to send a request"
+                },
+                {
+                  "id": "foia-s10",
+                  "locator": "Section 10(1)"
+                },
+                {
+                  "id": "govuk-foi",
+                  "locator": "What to include"
+                }
+              ]
+            },
+            {
+              "text": "Expect a refusal if you ask for the case file. The law lets a regulator hold back information if releasing it would be likely to harm its work, unless the public interest in releasing it is stronger. So this request asks mostly for policies, numbers and dates, which are harder to refuse.",
+              "sources": [
+                {
+                  "id": "foia-s31",
+                  "locator": "Section 31(1)(g) and (2)"
+                }
+              ]
+            },
+            {
+              "text": "If the answer is no, ask the Commission for an internal review. After that you can complain to the Information Commissioner, who enforces freedom of information law. So this is one more regulator of the regulator.",
+              "sources": [
+                {
+                  "id": "foia-s50",
+                  "locator": "Section 50"
+                }
+              ]
+            },
+            {
+              "text": "The charity and the company are not public authorities, so you cannot send them a freedom of information request.",
+              "sources": [
+                {
+                  "id": "foia-sch1",
+                  "locator": "Schedule 1, Part I"
+                }
+              ]
             }
           ]
         }
@@ -1661,6 +1910,103 @@
       "type": "key source",
       "url": "https://amp.cbc.ca/news/canada/montreal/middle-finger-god-given-right-quebec-judge-1.6772056",
       "date": "2023-03-08",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "cc-about",
+      "title": "About us",
+      "publisher": "The Charity Commission",
+      "type": "key source",
+      "url": "https://www.gov.uk/government/organisations/charity-commission/about",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "cc-complaints",
+      "title": "Complaints procedure",
+      "publisher": "The Charity Commission",
+      "type": "key source",
+      "url": "https://www.gov.uk/government/organisations/charity-commission/about/complaints-procedure",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "cs-contempt-2026",
+      "title": "Commission apologises ‘unreservedly’ after being found in contempt of parliament",
+      "publisher": "Civil Society",
+      "type": "key source",
+      "url": "https://www.civilsociety.co.uk/news/commission-apologises-unreservedly-after-being-found-in-contempt-of-parliament.html",
+      "date": "2026-07-15",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "rozenberg-2026",
+      "title": "Don’t mess with parliament",
+      "publisher": "A Lawyer Writes, by Joshua Rozenberg",
+      "type": "key source",
+      "url": "https://rozenberg.substack.com/p/dont-mess-with-parliament",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "cc-non-charity",
+      "title": "Guidance for charities with a connection to a non-charity",
+      "publisher": "The Charity Commission",
+      "type": "key source",
+      "url": "https://www.gov.uk/guidance/guidance-for-charities-with-a-connection-to-a-non-charity",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "ca-s42",
+      "title": "Charities Act 2011, section 42: power to require a name to be changed",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2011/25/section/42",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "cc-publication",
+      "title": "Publication scheme and how to request information",
+      "publisher": "The Charity Commission",
+      "type": "key source",
+      "url": "https://www.gov.uk/government/organisations/charity-commission/about/publication-scheme",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "govuk-foi",
+      "title": "How to make a freedom of information request",
+      "publisher": "GOV.UK",
+      "type": "key source",
+      "url": "https://www.gov.uk/make-a-freedom-of-information-request/how-to-make-an-foi-request",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "foia-s10",
+      "title": "Freedom of Information Act 2000, section 10: time for compliance",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/36/section/10",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "foia-s31",
+      "title": "Freedom of Information Act 2000, section 31: law enforcement",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/36/section/31",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "foia-s50",
+      "title": "Freedom of Information Act 2000, section 50: application for decision by the Commissioner",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/36/section/50",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "foia-sch1",
+      "title": "Freedom of Information Act 2000, Schedule 1: public authorities",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/36/schedule/1",
       "checked": "2026-12-28"
     }
   ]
