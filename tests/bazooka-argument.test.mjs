@@ -15,7 +15,8 @@ test("the bazooka page quotes the official record and corrects the meme", async 
   // Later she did say there were pending investigations. Leaving that out would be unfair.
   assert.match(text("the-real-answer"), /We have pending investigations in our office/);
   assert.match(text("fair-hearing"), /three million pages/);
-  assert.match(text("origin"), /primary school in Poland/);
+  assert.match(text("origin"), /primary school friend from Poland, nickname Thunder/);
+  assert.match(text("origin"), /higherdimensional shapeshifter/);
   // The original write-up is credited, and its second example stays careful.
   assert.match(text("origin"), /first written up on War Crimes Safari on 24 December 2026/);
   assert.match(text("near-the-hospital"), /organ claim is not proven/);

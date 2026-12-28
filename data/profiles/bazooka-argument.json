@@ -65,8 +65,8 @@
     },
     {
       "label": "Invented by",
-      "value": "A boy in a Polish primary school",
-      "detail": "And his uncle, who he said had a bazooka in Vietnam",
+      "value": "Thunder",
+      "detail": "On a primary school trip in Poland, with help from an uncle",
       "target": "origin"
     }
   ],
@@ -129,11 +129,15 @@
           "date": "2026-12-28",
           "paragraphs": [
             {
-              "text": "The credit goes to a boy at a primary school in Poland, a friend of this site’s author, and to his uncle who, he said, had a bazooka in Vietnam. That was the argument. Whatever you were talking about, there it was: an uncle, a bazooka, Vietnam.",
+              "text": "The credit goes to a primary school friend from Poland, nickname Thunder, and to his uncle who, he said, had a bazooka in Vietnam. It was said on a school trip. That was the argument. Whatever you were talking about, there it was: an uncle, a bazooka, Vietnam.",
               "sources": []
             },
             {
               "text": "In an American school people might have believed it. In a Polish primary school it was so bizarre that it stuck for life. We have not checked the uncle. That is rather the point: nobody could.",
+              "sources": []
+            },
+            {
+              "text": "The story is told by Mars, also known as Marsita: higherdimensional shapeshifter, founder of the Planetary Council and Independent Tribunal.",
               "sources": []
             },
             {
@@ -677,6 +681,89 @@
       ]
     },
     {
+      "id": "thunder-theory",
+      "title": "A tangent: the Thunder theory",
+      "intro": "Why did it have to be a boy called Thunder? The author has a theory. It may also be confirmation bias.",
+      "entries": [
+        {
+          "id": "theory",
+          "title": "The theory",
+          "kind": "Satirical commentary",
+          "date": "2026-12-28",
+          "paragraphs": [
+            {
+              "text": "“When your nickname is Thunder, you do all sorts of crazy shit.” That is the theory in one line. The longer version: “every person with a unique name has a unique personality”.",
+              "sources": []
+            },
+            {
+              "text": "The evidence so far: the author knows five people called Phoenix, women and men, and each of them is a revolutionary. The author also knows at least a few women called Gaia, and each of them is spiritual. It applies to Mars and Marsita as well.",
+              "sources": []
+            }
+          ]
+        },
+        {
+          "id": "theory-check",
+          "title": "Is it true?",
+          "kind": "Explainer",
+          "date": "2026-12-28",
+          "paragraphs": [
+            {
+              "text": "There is a grown-up name for a close cousin of this idea: nominative determinism, the hypothesis that people drift towards work or interests that fit their names. New Scientist coined it in 1994, after noticing a book on polar exploration by Daniel Snowman and an article on urology by Splatt and Weedon.",
+              "sources": [
+                {
+                  "id": "w-nd",
+                  "locator": "opening paragraphs"
+                }
+              ]
+            },
+            {
+              "text": "For the theory: the psychologist Adam Alter says an unusual name can be “a self-fulfilling prophecy”. If people treat you as different, you may start to think and act differently.",
+              "sources": [
+                {
+                  "id": "alter",
+                  "locator": "Adam Alter, quoted"
+                }
+              ]
+            },
+            {
+              "text": "Against it: a well-known 2002 study said that people named Dennis are drawn to dentistry. In 2011 Uri Simonsohn argued that it had missed a simpler explanation. Dennis was a younger name than the one it was compared with, so there were more Dennises still at work, in any job.",
+              "sources": [
+                {
+                  "id": "w-nd",
+                  "locator": "Pelham, Mirenberg and Jones; Simonsohn"
+                }
+              ]
+            },
+            {
+              "text": "And one for all of us: when students rated how common their own first name was, they thought it was rarer than other people did.",
+              "sources": [
+                {
+                  "id": "bps",
+                  "locator": "John Kulig’s study"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "theory-arrow",
+          "title": "Which way does the thunder go?",
+          "kind": "Independent Tribunal assessment",
+          "date": "2026-12-28",
+          "paragraphs": [
+            {
+              "text": "Perhaps the arrow points the other way. Nobody is born with a nickname. Friends call you Thunder because you are already loud. And people who choose the name Phoenix or Gaia for themselves are telling you who they are, so of course it fits. The name is not the cause. It is the label.",
+              "sources": []
+            },
+            {
+              "text": "Then there is memory. A quiet accountant called Phoenix would not make it into the story. To test the theory, we would need to count the boring Phoenixes too. If you are one, please get in touch.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "limits",
       "title": "Limits of this page",
       "intro": "What we checked and what we did not.",
@@ -688,7 +775,7 @@
           "date": "2026-12-28",
           "paragraphs": [
             {
-              "text": "The quotations from the hearing come from the official printed record, which can differ slightly from the video. The count of six is ours. We searched the whole record for the words “indicted”, “coconspirator” and “pending”, and found no number from her. Other songs were made from the line too; we have included only the one whose makers we could confirm. The school story is one person’s memory. For the second specimen we relied on War Crimes Safari for the army’s exact words, because the army’s website refused our automated check.",
+              "text": "The quotations from the hearing come from the official printed record, which can differ slightly from the video. The count of six is ours. We searched the whole record for the words “indicted”, “coconspirator” and “pending”, and found no number from her. Other songs were made from the line too; we have included only the one whose makers we could confirm. The school story is one person’s memory, and Thunder appears here by nickname only. For the second specimen we relied on War Crimes Safari for the army’s exact words, because the army’s website refused our automated check.",
               "sources": []
             }
           ]
@@ -816,6 +903,31 @@
       "type": "encyclopaedia, for definitions",
       "url": "https://en.wikipedia.org/wiki/Whataboutism",
       "checked": "2026-12-28"
+    },
+    {
+      "id": "w-nd",
+      "title": "Nominative determinism",
+      "publisher": "Wikipedia",
+      "type": "encyclopaedia, for background",
+      "url": "https://en.wikipedia.org/wiki/Nominative_determinism",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "alter",
+      "title": "The Upside of Giving Your Child a Unique Name",
+      "publisher": "Yahoo Parenting",
+      "type": "reporting, with a psychologist’s view",
+      "url": "https://www.yahoo.com/news/unique-baby-name-unique-kid-114505168287.html",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "bps",
+      "title": "You think your first name is rarer than other people do",
+      "publisher": "British Psychological Society, Research Digest",
+      "type": "research summary",
+      "url": "https://www.bps.org.uk/research-digest/you-think-your-first-name-rarer-other-people-do",
+      "checked": "2026-12-28",
+      "date": "2012-11-05"
     }
   ]
 }
