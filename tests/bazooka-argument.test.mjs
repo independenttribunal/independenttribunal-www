@@ -16,7 +16,11 @@ test("the bazooka page quotes the official record and corrects the meme", async 
   assert.match(text("the-real-answer"), /We have pending investigations in our office/);
   assert.match(text("fair-hearing"), /three million pages/);
   assert.match(text("origin"), /primary school in Poland/);
+  // The original write-up is credited, and its second example stays careful.
+  assert.match(text("origin"), /first written up on War Crimes Safari on 24 December 2026/);
+  assert.match(text("near-the-hospital"), /organ claim is not proven/);
   const html = await read("public/research/bazooka-argument/index.html");
   assert.ok(html.includes('href="/research/darvo/"'));
   assert.ok(html.includes("CHRG-119hhrg62874.pdf"));
+  assert.ok(html.includes("/images/bazooka-argument-satire.webp"));
 });

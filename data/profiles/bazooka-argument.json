@@ -24,7 +24,7 @@
     "red herring",
     "the Dow is over 50000"
   ],
-  "scope": "One way of not answering a question, shown through one public hearing. It is about the answer, not a finding that anyone broke the law.",
+  "scope": "One way of not answering a question, shown through one public hearing and one army statement. It is about the answers, not a finding that anyone broke the law.",
   "status_note": "Status as of 28 December 2026. Pam Bondi left the office of Attorney General in April 2026.",
   "related": [
     {
@@ -70,6 +70,21 @@
       "target": "origin"
     }
   ],
+  "artworks": [
+    {
+      "src": "/images/bazooka-argument-satire.webp",
+      "width": 1254,
+      "height": 1254,
+      "after_entry": "origin",
+      "alt": "Cartoon titled “The ‘my uncle had a bazooka in Vietnam’ argument”. At a table, a worried person in glasses holds up a document with one line highlighted and asks, “What about this factual point?” A smiling man with a moustache holds up a gold-framed portrait of a soldier carrying a bazooka and replies, “My uncle had a bazooka in Vietnam.”",
+      "caption": "Satire: artwork, not evidence. Planetary Council, Ministry of Memes and Better Propaganda.",
+      "transcript": "THE “MY UNCLE HAD A BAZOOKA IN VIETNAM” ARGUMENT.\nWhat about this factual point?\nMy uncle had a bazooka in Vietnam.\nMinistry of Memes and Better Propaganda.",
+      "link": {
+        "text": "The original article on War Crimes Safari",
+        "url": "https://warcrimes.planetarycouncil.org/my-uncle-had-a-bazooka-in-vietnam-argument-anatomy-of-an-excuse/"
+      }
+    }
+  ],
   "sections": [
     {
       "id": "what-it-is",
@@ -82,6 +97,21 @@
           "kind": "Independent Tribunal assessment",
           "date": "2026-12-28",
           "paragraphs": [
+            {
+              "text": "The original version, from War Crimes Safari: “Someone asks you about a fact. You reply, with great confidence, about something else.” Its full name is the “my uncle had a bazooka in Vietnam” argument.",
+              "sources": [
+                {
+                  "id": "wcs",
+                  "locator": "“What is the bazooka argument?”"
+                }
+              ],
+              "links": [
+                {
+                  "text": "War Crimes Safari",
+                  "url": "https://warcrimes.planetarycouncil.org/my-uncle-had-a-bazooka-in-vietnam-argument-anatomy-of-an-excuse/"
+                }
+              ]
+            },
             {
               "text": "A bazooka argument is an answer so big and so far off the subject that everyone forgets the question. It does not have to be false. It only has to be louder than what was asked.",
               "sources": []
@@ -107,8 +137,19 @@
               "sources": []
             },
             {
-              "text": "We looked for “bazooka argument” as an existing name for this trick and did not find one. As far as we know, he got there first.",
-              "sources": []
+              "text": "The argument was first written up on War Crimes Safari on 24 December 2026, with the cartoon below and a different example. That site and this one are both projects of the Planetary Council.",
+              "sources": [
+                {
+                  "id": "wcs",
+                  "locator": "article and publication date"
+                }
+              ],
+              "links": [
+                {
+                  "text": "written up on War Crimes Safari",
+                  "url": "https://warcrimes.planetarycouncil.org/my-uncle-had-a-bazooka-in-vietnam-argument-anatomy-of-an-excuse/"
+                }
+              ]
             }
           ]
         }
@@ -371,6 +412,67 @@
       ]
     },
     {
+      "id": "second-specimen",
+      "title": "A second specimen",
+      "intro": "The same trick, on a much darker subject. This is the short version. The full one, with sources, is on War Crimes Safari.",
+      "entries": [
+        {
+          "id": "near-the-hospital",
+          "title": "Who was near the hospital?",
+          "kind": "Explainer",
+          "date": "2026-12-28",
+          "paragraphs": [
+            {
+              "text": "In February 2026 Jeremy Corbyn read out a claim, which he said came from the director of al-Shifa Hospital in Gaza: that Israel had sent back boxes of skulls, and bodies with organs missing. Israeli officials and Jewish organisations rejected it and called it a blood libel.",
+              "sources": [
+                {
+                  "id": "jpost",
+                  "locator": "reported claim and responses"
+                },
+                {
+                  "id": "wcs",
+                  "locator": "“What was claimed”"
+                }
+              ]
+            },
+            {
+              "text": "Part of the Israeli army’s reply was: “IDF soldiers haven’t been anywhere near the Shifa hospital in months!” But the Red Cross had taken the bodies there. Where the soldiers were says nothing about what was in the bags.",
+              "sources": [
+                {
+                  "id": "wcs",
+                  "locator": "“The army’s answer, line by line”"
+                }
+              ]
+            },
+            {
+              "text": "Two things matter here. The organ claim is not proven, and repeating it as fact would be wrong. And the army did also deny it plainly. The bazooka was only the hospital line.",
+              "sources": [
+                {
+                  "id": "wcs",
+                  "locator": "“In fairness to the army”"
+                }
+              ]
+            },
+            {
+              "text": "Read the whole thing: War Crimes Safari, anatomy of an excuse.",
+              "sources": [
+                {
+                  "id": "wcs",
+                  "locator": "full article"
+                }
+              ],
+              "links": [
+                {
+                  "text": "War Crimes Safari, anatomy of an excuse",
+                  "url": "https://warcrimes.planetarycouncil.org/my-uncle-had-a-bazooka-in-vietnam-argument-anatomy-of-an-excuse/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "family",
       "title": "Its relatives",
       "intro": "The bazooka belongs to a big family of ways not to answer.",
@@ -448,6 +550,32 @@
       "intro": "It is a beautiful argument to debate, once you know the trick.",
       "entries": [
         {
+          "id": "the-test",
+          "title": "The test",
+          "kind": "Explainer",
+          "date": "2026-12-28",
+          "paragraphs": [
+            {
+              "text": "War Crimes Safari has a neat test. Write the question in one line. Write the answer in one line. Then ask: “if the answer is completely true, is the question settled?” If not, “admire the uncle, and ask again”.",
+              "sources": [
+                {
+                  "id": "wcs",
+                  "locator": "“How to spot a bazooka”"
+                }
+              ]
+            },
+            {
+              "text": "Try it. Question: how many have you indicted? Answer: the Dow is over 50,000. The Dow really was over 50,000. How many has she indicted?",
+              "sources": [
+                {
+                  "id": "record",
+                  "locator": "pages 21 and 23"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "id": "what-to-do",
           "title": "Five things to do",
           "kind": "Independent Tribunal assessment",
@@ -501,7 +629,7 @@
           "date": "2026-12-28",
           "paragraphs": [
             {
-              "text": "The quotations from the hearing come from the official printed record, which can differ slightly from the video. The count of six is ours. We searched the whole record for the words “indicted”, “coconspirator” and “pending”, and found no number from her. We saw reports of songs made from the line, but could not confirm who made them, so we have not named anyone. If you know, tell us and we will add the credit. The school story is one person’s memory.",
+              "text": "The quotations from the hearing come from the official printed record, which can differ slightly from the video. The count of six is ours. We searched the whole record for the words “indicted”, “coconspirator” and “pending”, and found no number from her. We saw reports of songs made from the line, but could not confirm who made them, so we have not named anyone. If you know, tell us and we will add the credit. The school story is one person’s memory. For the second specimen we relied on War Crimes Safari for the army’s exact words, because the army’s website refused our automated check.",
               "sources": []
             }
           ]
@@ -510,6 +638,15 @@
     }
   ],
   "sources": [
+    {
+      "id": "wcs",
+      "title": "The “my uncle had a bazooka in Vietnam” argument: anatomy of an excuse",
+      "publisher": "War Crimes Safari (Planetary Council)",
+      "type": "related project, not independent corroboration",
+      "url": "https://warcrimes.planetarycouncil.org/my-uncle-had-a-bazooka-in-vietnam-argument-anatomy-of-an-excuse/",
+      "checked": "2026-12-28",
+      "date": "2026-12-24"
+    },
     {
       "id": "record",
       "title": "Oversight of the U.S. Department of Justice: official hearing record, 11 February 2026, GPO print 62–874",
@@ -571,6 +708,15 @@
       "url": "https://www.npr.org/2026/04/02/g-s1-115077/trump-bondi-attorney-general-departure",
       "checked": "2026-12-28",
       "date": "2026-04-02"
+    },
+    {
+      "id": "jpost",
+      "title": "Jeremy Corbyn repeats claim Israel ‘harvested organs’ of Gazans",
+      "publisher": "The Jerusalem Post",
+      "type": "reporting",
+      "url": "https://www.jpost.com/diaspora/antisemitism/article-888080",
+      "checked": "2026-12-28",
+      "date": "2026-02-26"
     },
     {
       "id": "w-red",
