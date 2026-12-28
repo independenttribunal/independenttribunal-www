@@ -19,6 +19,8 @@ test("publishes the latest changes page from git history", async () => {
   assert.match(html, /<h1>Latest changes<\/h1>/);
   assert.match(html, /<title>Latest changes — Independent Tribunal<\/title>/);
   assert.equal(log.commits.length, 100);
+  const dates = log.commits.map((commit) => commit.date);
+  assert.deepEqual(dates, [...dates].sort((a, b) => b.localeCompare(a)));
   assert.equal(html.match(/<li id="/g).length, 100);
   assert.ok(log.commits.every((commit) => /^[0-9a-f]{40}$/.test(commit.hash) && commit.subject && commit.date));
   assert.ok(!log.commits.some((commit) => /^WIP:/i.test(commit.subject) || /^Merge pull request /.test(commit.subject) || /^Merge remote-tracking /.test(commit.subject)));

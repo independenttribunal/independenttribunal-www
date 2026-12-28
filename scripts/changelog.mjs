@@ -167,6 +167,9 @@ export async function loadChangelog({ root, rev = "HEAD", limit = LIMIT } = {}) 
     if (commits.length === limit) break;
   }
   if (!commits.length) throw new Error("changelog: git history produced no public commits.");
+  // A rebased commit keeps its original author date, so git order can put an
+  // older date above a newer one. The page is read by day, newest day first.
+  commits.sort((a, b) => b.date.localeCompare(a.date));
   return { rev: resolved, commits };
 }
 
