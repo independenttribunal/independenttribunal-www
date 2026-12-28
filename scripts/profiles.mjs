@@ -206,6 +206,21 @@ export async function loadProfiles(dataDir, fail) {
   return profiles;
 }
 
+// Written-out addresses become links: https://…, a site path such as /research/x/, or a domain
+// with a path. A bare domain (legislation.gov.uk) stays text, so naming a site never links to it.
+const ADDRESS = /https:\/\/[^\s<>"“”’]+|(?<![\w./-])\/(?:research|legal|terrorism|nuances|people|petitions|tribunals|uk-complicity|freedom-of-speech)\/[\w/#-]*|(?<![\w./@-])(?:[a-z0-9-]+\.)+(?:org|com|uk|net|au)\/[\w./?=&%#@-]+/g;
+export function autolink(text, escapeHtml) {
+  let html = "", cursor = 0;
+  for (const m of text.matchAll(ADDRESS)) {
+    const shown = m[0].replace(/[.,;:!?)\]]+$/, "");
+    const external = !shown.startsWith("/");
+    const url = external && !shown.startsWith("https://") ? `https://${shown}` : shown;
+    html += `${escapeHtml(text.slice(cursor, m.index))}<a href="${escapeHtml(url)}"${external ? ' target="_blank" rel="noopener noreferrer"' : ""}>${escapeHtml(shown)}</a>`;
+    cursor = m.index + shown.length;
+  }
+  return html + escapeHtml(text.slice(cursor));
+}
+
 export function profileText(p) {
   const sources = new Map(p.sources.map((s) => [s.id, s]));
   return [
@@ -266,7 +281,7 @@ export async function publishProfiles({ profiles, petitions = [], put, page, esc
     const evidenceImage = p.evidence_image ? `<figure class="profile-evidence"><a href="${e(p.evidence_image.src)}" target="_blank" rel="noopener noreferrer" aria-label="Open image at full size (opens in a new tab)"><img src="${e(p.evidence_image.src)}" alt="${e(p.evidence_image.alt)}" width="${p.evidence_image.width}" height="${p.evidence_image.height}"></a><figcaption>${e(p.evidence_image.caption)}</figcaption></figure>` : "";
     const paragraphHtml = (para) => {
       const links = para.links ?? [];
-      if (!links.length) return e(para.text);
+      if (!links.length) return autolink(para.text, e);
       const hits = [];
       for (const link of links) {
         let from = 0;
@@ -283,17 +298,20 @@ export async function publishProfiles({ profiles, petitions = [], put, page, esc
       let html = "";
       let cursor = 0;
       for (const h of hits) {
-        html += e(para.text.slice(cursor, h.start));
+        html += autolink(para.text.slice(cursor, h.start), e);
         const external = /^https:\/\//.test(h.url);
         html += external
           ? `<a href="${e(h.url)}" target="_blank" rel="noopener noreferrer">${e(h.text)}</a>`
           : `<a href="${e(h.url)}">${e(h.text)}</a>`;
         cursor = h.end;
       }
-      return html + e(para.text.slice(cursor));
+      return html + autolink(para.text.slice(cursor), e);
     };
+    // A table cell that is only "#anchor" links to that entry on the page.
+    const anchors = new Set(p.sections.flatMap((s) => [s.id, ...s.entries.map((x) => x.id)]));
+    const cellHtml = (cell) => /^#[\w-]+$/.test(cell) && anchors.has(cell.slice(1)) ? `<a href="${e(cell)}">${e(cell)}</a>` : autolink(cell, e);
     const linkedText = (text, links) => {
-      if (!links?.length) return e(text);
+      if (!links?.length) return autolink(text, e);
       const hits = [];
       for (const link of links) {
         let from = 0;
@@ -357,7 +375,7 @@ export async function publishProfiles({ profiles, petitions = [], put, page, esc
       const heading = s.group && s.title === s.group.title ? "" : (s.group ? `<h3>${e(s.title)}</h3>` : `<h2>${e(s.title)}</h2>`);
       const entryTag = s.group ? "h4" : "h3";
       const wrap = (inner) => s.collapsed && heading ? `<details class="profile-collapse"><summary>${heading}<span class="profile-collapse-hint">Show this section</span></summary>${inner}</details>` : `${heading}${inner}`;
-      return `${groupHeading}<section class="profile-section${s.group ? " profile-section-grouped" : ""}${s.collapsed ? " profile-section-collapsible" : ""}" id="${s.id}">${wrap(`<p class="attributed">${e(s.intro)}</p>${s.entries.map((entry) => `<article class="profile-entry" id="${entry.id}"><p class="meta">${e(entry.kind)}${entry.date ? ` · <time datetime="${entry.date}">${e(entry.date)}</time>` : ""}</p><${entryTag}>${e(entry.title)}</${entryTag}>${entry.citation ? `<p><strong>${e(entry.citation)}</strong></p>` : ""}${entry.table ? `<div class="profile-table-wrap" role="region" aria-label="${e(entry.table.caption)}" tabindex="0"><table class="profile-table" role="table"><caption>${e(entry.table.caption)}</caption><thead role="rowgroup"><tr role="row">${entry.table.columns.map((c) => `<th scope="col" role="columnheader">${e(c)}</th>`).join("")}</tr></thead><tbody role="rowgroup">${entry.table.rows.map((row) => `<tr role="row">${row.map((cell, i) => i === 0 ? `<th scope="row" role="rowheader">${e(cell)}</th>` : `<td role="cell" data-label="${e(entry.table.columns[i])}">${e(cell)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : ""}${entry.paragraphs.map((para) => para.embargo ? embargo(`<p>${paragraphHtml(para)}</p>${citations(para.sources, para.evidence)}`) : para.withheld ? withheld(`<p>${paragraphHtml(para)}</p>${citations(para.sources, para.evidence)}`) : `${para.quote ? `<blockquote class="profile-quotation" cite="${e(sources.get(para.sources[0].id).url)}"><p>${paragraphHtml(para)}</p></blockquote>` : `<p>${paragraphHtml(para)}</p>`}${citations(para.sources, para.evidence)}`).join("")}${entry.video ? videoMarkup(entry.video) : ""}${entry.tweet ? tweetEmbedHtml(entry.tweet, e) : ""}${entry.instagram ? instagramEmbedHtml(entry.instagram, e) : ""}${entry.owl ? wiseOwlHtml(entry.owl, e) : ""}${entry.petition_cta ? `<div class="petition-cta">${petitionSign(pet)}</div>` : ""}</article>${(p.artworks ?? []).filter((image) => image.after_entry === entry.id).map(artworkMarkup).join("")}`).join("")}${p.evidence_image?.after_section === s.id ? evidenceImage : ""}${(p.artworks ?? []).filter((image) => image.after_section === s.id).map(artworkMarkup).join("")}${p.interactive?.after_section === s.id ? `<div class="profile-interactive" id="${p.interactive.id}"><p>${e(p.interactive.fallback)}</p></div><script src="${p.interactive.script}" defer></script>` : ""}`)}</section>`;
+      return `${groupHeading}<section class="profile-section${s.group ? " profile-section-grouped" : ""}${s.collapsed ? " profile-section-collapsible" : ""}" id="${s.id}">${wrap(`<p class="attributed">${e(s.intro)}</p>${s.entries.map((entry) => `<article class="profile-entry" id="${entry.id}"><p class="meta">${e(entry.kind)}${entry.date ? ` · <time datetime="${entry.date}">${e(entry.date)}</time>` : ""}</p><${entryTag}>${e(entry.title)}</${entryTag}>${entry.citation ? `<p><strong>${e(entry.citation)}</strong></p>` : ""}${entry.table ? `<div class="profile-table-wrap" role="region" aria-label="${e(entry.table.caption)}" tabindex="0"><table class="profile-table" role="table"><caption>${e(entry.table.caption)}</caption><thead role="rowgroup"><tr role="row">${entry.table.columns.map((c) => `<th scope="col" role="columnheader">${e(c)}</th>`).join("")}</tr></thead><tbody role="rowgroup">${entry.table.rows.map((row) => `<tr role="row">${row.map((cell, i) => i === 0 ? `<th scope="row" role="rowheader">${cellHtml(cell)}</th>` : `<td role="cell" data-label="${e(entry.table.columns[i])}">${cellHtml(cell)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>` : ""}${entry.paragraphs.map((para) => para.embargo ? embargo(`<p>${paragraphHtml(para)}</p>${citations(para.sources, para.evidence)}`) : para.withheld ? withheld(`<p>${paragraphHtml(para)}</p>${citations(para.sources, para.evidence)}`) : `${para.quote ? `<blockquote class="profile-quotation" cite="${e(sources.get(para.sources[0].id).url)}"><p>${paragraphHtml(para)}</p></blockquote>` : `<p>${paragraphHtml(para)}</p>`}${citations(para.sources, para.evidence)}`).join("")}${entry.video ? videoMarkup(entry.video) : ""}${entry.tweet ? tweetEmbedHtml(entry.tweet, e) : ""}${entry.instagram ? instagramEmbedHtml(entry.instagram, e) : ""}${entry.owl ? wiseOwlHtml(entry.owl, e) : ""}${entry.petition_cta ? `<div class="petition-cta">${petitionSign(pet)}</div>` : ""}</article>${(p.artworks ?? []).filter((image) => image.after_entry === entry.id).map(artworkMarkup).join("")}`).join("")}${p.evidence_image?.after_section === s.id ? evidenceImage : ""}${(p.artworks ?? []).filter((image) => image.after_section === s.id).map(artworkMarkup).join("")}${p.interactive?.after_section === s.id ? `<div class="profile-interactive" id="${p.interactive.id}"><p>${e(p.interactive.fallback)}</p></div><script src="${p.interactive.script}" defer></script>` : ""}`)}</section>`;
     };
     await put(`${profilePath(p).replace(/^\/|\/$/g, "")}/index.html`, page({
       title: p.title, description: p.summary, path: profilePath(p),
@@ -502,9 +520,9 @@ ${wiseOwlCss}
       <div class="profile-hero"><a href="${p.path ? "/petitions/" : "/research/"}" class="kicker">Independent Tribunal · ${p.path ? "Petitions" : "Research"}</a><h1>${e(p.title)}</h1><p class="lede">${linkedText(p.subtitle, p.summary_links)}</p>${p.disclaimer ? `<aside class="profile-disclaimer" role="note"><p>${e(p.disclaimer)}</p></aside>` : ""}${p.evidence_image?.after_section ? "" : evidenceImage}<p>${linkedText(p.summary, p.summary_links)}</p><p class="meta">${e(p.jurisdiction)} · Sources reviewed <time datetime="${p.checked}">${e(p.checked)}</time>${p.updated && p.updated !== p.checked ? ` · Updated <time datetime="${p.updated}">${e(p.updated)}</time>` : ""}</p></div>
       ${petitionBox}
       ${isBiography(p) && !p.petition_id ? '<p><a href="/people/">People &amp; public records →</a></p>' : ""}
-      <aside class="profile-scope">${e(p.scope)}</aside>
+      <aside class="profile-scope">${autolink(p.scope, e)}</aside>
       <div class="profile-status">${p.highlights.map((h) => `<a href="#${h.target}"><small>${e(h.label)}</small><strong>${e(h.value)}</strong><small>${e(h.detail)}</small></a>`).join("")}</div>
-      <p class="attributed">${e(p.status_note)}</p>
+      <p class="attributed">${autolink(p.status_note, e)}</p>
       ${featured ? `<p><a href="${e(featured.url)}" target="_blank" rel="noopener noreferrer">${/legislation\.gov\.uk/.test(featured.url) ? "Read the legislation on" : /caselaw\.nationalarchives|bailii\.org|supremecourt\.uk/.test(featured.url) ? "Read the judgment on" : "Read the key source from"} ${e(featured.publisher)} ↗</a> <span class="meta">(opens in a new tab)</span></p>` : ""}
       <nav class="profile-nav" aria-label="On this page">${navItems.join("")}<a href="#sources">Source register</a><a href="#related">Related</a>${endSections.map((s) => `<a href="#${s.id}">${e(s.title)}</a>`).join("")}${hasSatireClause(p) ? '<a href="#satire-clause">Satire clause</a>' : ""}</nav>
       ${mainSections.map(sectionBlock).join("")}

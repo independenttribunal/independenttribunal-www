@@ -134,3 +134,20 @@ test("uklfi-case-register built HTML, category listing, cross-links and homepage
   const home = await read("data/home-sections.json");
   assert.ok(!home.includes(slug), "must NOT be pinned to data/home-sections.json");
 });
+
+test("written-out addresses become links and the White Rabbit stays satire", async () => {
+  const { autolink } = await import("../scripts/profiles.mjs");
+  const same = (x) => x;
+  assert.equal(autolink("See (/research/x/).", same), 'See (<a href="/research/x/">/research/x/</a>).');
+  assert.match(autolink("at a.example.org/uklfi/.", same), /href="https:\/\/a\.example\.org\/uklfi\/"[^>]*>a\.example\.org\/uklfi\/<\/a>\.$/);
+  // Naming a bare domain must not link to it (the Czech Elbit page relies on this).
+  assert.equal(autolink("the address: czechelbit10.org.", same), "the address: czechelbit10.org.");
+
+  const html = await read(`public/research/${slug}/index.html`);
+  for (const id of CASE_IDS) assert.ok(html.includes(`<a href="#${id}">#${id}</a>`), `summary table must link to ${id}`);
+  const p = await json(`data/profiles/${slug}.json`);
+  const rabbit = p.sections.find((s) => s.id === "editors-opinion").entries.find((e) => e.id === "white-rabbit");
+  assert.equal(rabbit.kind, "Satirical commentary");
+  assert.match(rabbit.paragraphs[0].text, /not a provider of regulated legal advice/);
+  assert.match(html, /none of the sources on this page records a finding that UKLFI broke the law/);
+});

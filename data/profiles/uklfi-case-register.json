@@ -9,7 +9,7 @@
     "takeaway": "Twelve verified UK domestic cases involving UKLFI, from NHS trusts, universities and a vegan festival to the GMC, SRA and Charity Commission, with outcomes, reversals and rejections."
   },
   "checked": "2026-12-25",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "jurisdiction": "United Kingdom (England, Wales and Scotland)",
   "tags": [
     "UKLFI",
@@ -66,6 +66,17 @@
       "value": "SRA & Charity Commission",
       "detail": "SRA confirmed investigation into PILC/ELSC complaint (Aug 2025) and Charity Commission confirmed active case into UKLFI Charitable Trust (Jul 2025); no published outcome found for either",
       "target": "sra-complaint-pilc-elsc"
+    }
+  ],
+  "artworks": [
+    {
+      "src": "/images/white-rabbit-non-legal-advice.webp",
+      "width": 1254,
+      "height": 1254,
+      "after_entry": "white-rabbit",
+      "alt": "A stern white rabbit in a barrister’s wig, gown, white bands and gold half-moon glasses, raising a middle finger. The text reads: “To call them ‘motherfuckers’ would probably be lawful too.”",
+      "caption": "The White Rabbit. Satire, supplied by the author. Not legal advice, not a barrister, and not a real rabbit.",
+      "transcript": "To call them “motherfuckers” would probably be lawful too. Not legal advice. The rabbit is not a regulated provider of legal services."
     }
   ],
   "sections": [
@@ -1082,7 +1093,7 @@
           "id": "honest-opinion",
           "title": "A disgrace to the rule of law",
           "kind": "Honest opinion",
-          "date": "2026-12-27",
+          "date": "2026-12-28",
           "paragraphs": [
             {
               "text": "On the cases recorded above, it is my honest opinion that UK Lawyers for Israel is a cancer on society and a disgrace to the rule of law. A hospital took down plates designed by schoolchildren in Gaza after UK Lawyers for Israel complained. The organisation wrote to the Scouts about a festival raising money for animal sanctuaries, and welcomed the cancellation. This is sickening. The world would be a better place if this organisation did not exist.",
@@ -1102,13 +1113,120 @@
               ]
             },
             {
-              "text": "UKLFI sees its work differently. It says its legal analyses are “justified and well substantiated”, and it denies any conduct that can be described as a SLAPP. The opinion above is about the organisation’s work. It is not a finding by any court or regulator.",
+              "text": "I think this is lawfare: using the law, and the fear of the law, to make people go quiet. I think it is an abuse of the rule of law. I think it helps a regime that I believe is complicit in war crimes: in November 2024 the International Criminal Court issued arrest warrants for Israel’s prime minister, Benjamin Netanyahu, and its former defence minister, Yoav Gallant. Warrants are not convictions, and Israel rejects the case. In my opinion, what UKLFI does is morally and ethically wrong.",
+              "sources": [
+                {
+                  "id": "icc-warrants-2024",
+                  "locator": "21 November 2024 press release"
+                },
+                {
+                  "id": "pilc-sra-2025",
+                  "locator": "The complainants’ case that this is lawfare"
+                }
+              ]
+            },
+            {
+              "text": "I think this type of behaviour should be prosecuted. I also think the Charity Commission’s compliance department should be investigated for letting it go on for so long. The Commission confirmed an open case into UKLFI Charitable Trust on 25 July 2025. Seventeen months later we have found no published outcome. The Commission regulates only the charity, not the separate company, UKLFI Limited.",
+              "sources": [
+                {
+                  "id": "mee-cc-2025",
+                  "locator": "25 July 2025 report"
+                },
+                {
+                  "id": "cc-uklfi-trust",
+                  "locator": "Charity register no. 1169041"
+                }
+              ]
+            },
+            {
+              "text": "UKLFI sees its work differently. It says its legal analyses are “justified and well substantiated”, and it denies any conduct that can be described as a SLAPP. The opinion above is about the organisation’s work, not about anyone’s religion or nationality. It is not a finding by any court or regulator, and none of the sources on this page records a finding that UKLFI broke the law.",
               "sources": [
                 {
                   "id": "uklfi-sra-response-2025",
                   "locator": "15 August 2025 statement"
                 }
               ]
+            }
+          ]
+        },
+        {
+          "id": "white-rabbit",
+          "title": "The White Rabbit’s non-legal advice",
+          "kind": "Satirical commentary",
+          "date": "2026-12-28",
+          "table": {
+            "caption": "What the rabbit reckons (England and Wales)",
+            "columns": [
+              "You do this",
+              "Probably lawful?",
+              "When the rabbit stops smiling"
+            ],
+            "rows": [
+              [
+                "Call an organisation “motherfuckers” on a web page, as your opinion of its work",
+                "Probably yes",
+                "If the message is grossly offensive, menacing or a threat: section 127 of the Communications Act 2003"
+              ],
+              [
+                "Swear in the street",
+                "Often yes",
+                "If it is threatening or abusive and someone nearby is likely to be harassed, alarmed or distressed: section 5 of the Public Order Act 1986"
+              ],
+              [
+                "Show the middle finger",
+                "Same rules as swearing",
+                "If you mean to cause harassment, alarm or distress, and you do: section 4A of the same Act"
+              ],
+              [
+                "Say “I think they should be prosecuted”",
+                "Probably yes, if it is clearly your opinion, you give your reasons and you mean it",
+                "If you state as fact that they committed a crime and cannot prove it: that is defamation country"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "The White Rabbit is not a provider of regulated legal advice. The White Rabbit is a rabbit.",
+              "sources": []
+            },
+            {
+              "text": "According to our provisional estimates, calling an organisation “motherfuckers” is not inherently illegal. Showing it the middle finger is not inherently illegal either. Both can reflect a genuine, authentic, honestly held belief, such as the one above. For the record, that is the word the editor would use.",
+              "sources": []
+            },
+            {
+              "text": "Swearing is not a free pass. In Harvey v DPP (2011) a man swore at police officers who were searching him. The High Court accepted that the words were abusive or insulting, but quashed his conviction, because there was no evidence that anyone was likely to be harassed, alarmed or distressed. Same words, different listener, different result.",
+              "sources": [
+                {
+                  "id": "ukhrb-harvey",
+                  "locator": "Summary of Harvey v DPP"
+                },
+                {
+                  "id": "poa-s5",
+                  "locator": "Section 5(1)"
+                }
+              ]
+            },
+            {
+              "text": "For an opinion, the defence is called honest opinion. It must be recognisable as opinion, it must show what it is based on, and an honest person could hold it on those facts. It fails if you do not really believe it.",
+              "sources": [
+                {
+                  "id": "da-s3",
+                  "locator": "Section 3(2)–(5)"
+                }
+              ]
+            },
+            {
+              "text": "In Canada a judge went further: “Flipping the proverbial bird is a God-given, Charter-enshrined right that belongs to every red-blooded Canadian.” That does not bind any court here. The rabbit just likes it.",
+              "sources": [
+                {
+                  "id": "cbc-finger-2023",
+                  "locator": "8 March 2023 report"
+                }
+              ]
+            },
+            {
+              "text": "This is about what an organisation does. Please do not abuse or threaten the people who work there. The rabbit will not visit you in prison.",
+              "sources": []
             }
           ]
         }
@@ -1122,10 +1240,10 @@
           "id": "cross-links",
           "title": "Related pages on the Independent Tribunal and sister site",
           "kind": "Cross-reference",
-          "date": "2026-12-25",
+          "date": "2026-12-28",
           "paragraphs": [
             {
-              "text": "On the Independent Tribunal, Dr Rahmeh Aladwan’s full arrest, charging, and GMC/MPTS chronology is documented at /research/rahmeh-aladwan/. The broader legal mechanics of pre-action threats and institutional risk-aversion are analysed in Someone will sue (/research/someone-will-sue/). Separate UK film-screening and broadcast cancellations not attributed to UKLFI are recorded in Cancelled screenings and broadcasts (/research/cancelled-screenings-and-broadcasts/), and UK criminal speech prosecutions are tracked in the Speech offences register (/research/speech-offences/).",
+              "text": "Dr Rahmeh Aladwan’s arrests, charges and medical-regulator case have their own page. How legal threats make institutions back down is covered in Someone will sue. Film screenings and broadcasts cancelled for reasons not linked to UKLFI are in Cancelled screenings and broadcasts. Prosecutions over words are in the Speech offences register.",
               "sources": [
                 {
                   "id": "uklfi-aladwan-2025",
@@ -1135,14 +1253,38 @@
                   "id": "guardian-sra-2025",
                   "locator": "SRA complaint on pre-action correspondence"
                 }
+              ],
+              "links": [
+                {
+                  "text": "their own page",
+                  "url": "/research/rahmeh-aladwan/"
+                },
+                {
+                  "text": "Someone will sue",
+                  "url": "/research/someone-will-sue/"
+                },
+                {
+                  "text": "Cancelled screenings and broadcasts",
+                  "url": "/research/cancelled-screenings-and-broadcasts/"
+                },
+                {
+                  "text": "Speech offences register",
+                  "url": "/research/speech-offences/"
+                }
               ]
             },
             {
-              "text": "For the separate dossier on UKLFI’s reported Israeli government contacts and International Criminal Court interventions, see warcrimes.planetarycouncil.org/uklfi/.",
+              "text": "UKLFI’s reported contacts with the Israeli government, and its interventions at the International Criminal Court, are in a separate dossier on our sister site, War Crimes Safari.",
               "sources": [
                 {
                   "id": "warcrimes-uklfi",
                   "locator": "Sister site P12 dossier"
+                }
+              ],
+              "links": [
+                {
+                  "text": "separate dossier",
+                  "url": "https://warcrimes.planetarycouncil.org/uklfi/"
                 }
               ]
             }
@@ -1477,6 +1619,49 @@
       "url": "https://www.thecanary.co/uk/2026/08/03/uklfi-great-vegan-festival/",
       "date": "2026-08-03",
       "checked": "2026-12-27"
+    },
+    {
+      "id": "icc-warrants-2024",
+      "title": "Situation in the State of Palestine: ICC Pre-Trial Chamber I issues warrants of arrest for Benjamin Netanyahu and Yoav Gallant",
+      "publisher": "International Criminal Court",
+      "type": "key source",
+      "url": "https://www.icc-cpi.int/news/situation-state-palestine-icc-pre-trial-chamber-i-rejects-state-israels-challenges",
+      "date": "2024-11-21",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "poa-s5",
+      "title": "Public Order Act 1986, section 5",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1986/64/section/5",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "da-s3",
+      "title": "Defamation Act 2013, section 3: honest opinion",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2013/26/section/3",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "ukhrb-harvey",
+      "title": "What the police swearing judgment really says (Harvey v DPP)",
+      "publisher": "UK Human Rights Blog",
+      "type": "key source",
+      "url": "https://ukhumanrightsblog.com/2011/12/01/would-judges-like-to-be-told-to-eff-off-in-court-what-the-police-swearing-judgment-really-says/",
+      "date": "2011-12-01",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "cbc-finger-2023",
+      "title": "Giving the middle finger is a ‘God-given right,’ says Quebec judge",
+      "publisher": "The Canadian Press, via CBC News",
+      "type": "key source",
+      "url": "https://amp.cbc.ca/news/canada/montreal/middle-finger-god-given-right-quebec-judge-1.6772056",
+      "date": "2023-03-08",
+      "checked": "2026-12-28"
     }
   ]
 }
