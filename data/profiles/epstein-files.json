@@ -3,12 +3,12 @@
   "title": "Jeffrey Epstein: the Epstein Files",
   "subtitle": "Favourite evidence and most interesting papers: what each document shows and what it does not",
   "disclaimer": "This page draws on published reporting about the US Justice Department’s release. We have not opened the original files.",
-  "summary": "Three widely shared items from the Epstein Files: an FBI informant’s claim that Epstein was trained as a spy, the “I loved the torture video” email, and the order for six drums of sulfuric acid dated the day the FBI opened its New York case. Each is set out with what the document says, the suspicion it raises, the best innocent explanation and what would settle it.",
+  "summary": "Four widely shared items from the Epstein Files: an FBI informant’s claim that Epstein was trained as a spy, the “I loved the torture video” email, the order for six drums of sulfuric acid dated the day the FBI opened its New York case, and the “Khashoggi connects to Epstein” email about 9/11. Each is set out with what the document says, the suspicion it raises, the best innocent explanation and what would settle it.",
   "scope": "A selection of evidence, not a verdict and not a full biography. “Favourite” means the items we find most worth examining, not the most proven. Being named in the files is not evidence of a crime.",
-  "status_note": "Reporting reviewed on 24 December 2026. The Justice Department originals sit behind an age check and were not inspected here, so document wording is given as reported.",
+  "status_note": "Reporting reviewed on 24 December 2026; the Khashoggi item was added on 28 December 2026. The Justice Department originals sit behind an age check and were not inspected here, so document wording is given as reported.",
   "jurisdiction": "United States · US Virgin Islands",
   "card": {
-    "takeaway": "Three famous Epstein documents, tested: an informant’s spy claim, an unexplained “torture video” email, and acid with a documented water-plant use."
+    "takeaway": "Four famous Epstein documents, tested: a spy claim, a “torture video” email, acid with a water-plant use, and a 9/11 “internal email” that was really a forwarded tip."
   },
   "checked": "2026-12-24",
   "tags": [
@@ -45,6 +45,12 @@
       "value": "6 drums",
       "detail": "Same day the FBI case opened; paperwork points to the water plant",
       "target": "acid-drums"
+    },
+    {
+      "label": "The 9/11 email, February 2020",
+      "value": "A forwarded tip",
+      "detail": "Prosecutors did not write the famous line; they passed it on",
+      "target": "khashoggi-tip"
     }
   ],
   "sections": [
@@ -209,7 +215,7 @@
               ]
             },
             {
-              "text": "What it does not show: we found no reported evidence that the acid was used on a body, or that whoever placed the order knew about the investigation that day. The date is real; the body-disposal theory is speculation. On current evidence this is the weakest of the three as proof of a crime.",
+              "text": "What it does not show: we found no reported evidence that the acid was used on a body, or that whoever placed the order knew about the investigation that day. The date is real; the body-disposal theory is speculation. On current evidence this is weak as proof of a crime.",
               "sources": [
                 {
                   "id": "snopes-acid",
@@ -223,6 +229,133 @@
                 {
                   "id": "snopes-acid",
                   "locator": "documents located so far; the test proposed here is this page’s own analysis"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "khashoggi-tip",
+          "kind": "Tip in the released files",
+          "title": "“Khashoggi connects to Epstein”: the 9/11 email",
+          "date": "2020-02-05",
+          "paragraphs": [
+            {
+              "text": "What people share: an Instagram post by VLTRA Society says prosecutors in New York were sending each other “internal emails” called “Khashoggi connects to Epstein”. It quotes the line “If there is a Grand Jury on 9/11/01 and Epstein, then Berman knows they connect.” Geoffrey Berman was the chief federal prosecutor in Manhattan. The next day, the post says, his office moved to kill a 9/11 case.",
+              "links": [
+                {
+                  "text": "Instagram post by VLTRA Society",
+                  "url": "https://www.instagram.com/p/DhRGJLNAbad/"
+                }
+              ],
+              "sources": [
+                {
+                  "id": "vltra-post",
+                  "locator": "caption and slides, 22 December 2026"
+                }
+              ],
+              "evidence": "asserted"
+            },
+            {
+              "text": "What the document shows: the post’s own second slide tells a different story. The famous line is not from a prosecutor. It is in a long, rambling message dated 5 February 2020 that starts “Dear Ms.” and reads like a tip from someone outside. The sender’s name is blacked out. The next day it was forwarded to the prosecutors’ office. The only words the staff added were “I am passing this on” and “Received – thank you.”",
+              "sources": [
+                {
+                  "id": "vltra-post",
+                  "locator": "slide 2: pages numbered EFTA00104025 and EFTA00104026"
+                }
+              ],
+              "evidence": "supported"
+            },
+            {
+              "text": "So “internal emails” is true only in the way that your complaint becomes an internal email when the receptionist forwards it. Nobody in the email chain says the tip is right.",
+              "sources": [
+                {
+                  "id": "vltra-post",
+                  "locator": "slide 2"
+                }
+              ]
+            },
+            {
+              "text": "Which Khashoggi? The tip mentions his yacht, so this looks like Adnan Khashoggi, the Saudi arms dealer who died in 2017. He was a cousin of Jamal Khashoggi, the journalist murdered in 2018. A link between Epstein and Adnan has been reported before: he is said to have been one of Epstein’s clients in the 1980s. That is about money, not about 9/11.",
+              "sources": [
+                {
+                  "id": "yahoo-khashoggi",
+                  "locator": "the cousins and the yacht"
+                },
+                {
+                  "id": "wiki-epstein",
+                  "locator": "early career: reported client, citing press reports"
+                }
+              ]
+            },
+            {
+              "text": "Why it raises suspicion: the dates are real. The tip was forwarded on 6 February 2020. On 7 February the same office wrote to a judge, asking to discuss throwing out a lawsuit by the Lawyers’ Committee for 9/11 Inquiry. The group wanted its claims about explosives at the World Trade Center put before a grand jury (a group of citizens who decide in secret whether there is enough evidence to charge someone).",
+              "links": [
+                {
+                  "text": "wrote to a judge",
+                  "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.522404/gov.uscourts.nysd.522404.13.0.pdf"
+                }
+              ],
+              "sources": [
+                {
+                  "id": "sdny-doc13",
+                  "locator": "page 1"
+                }
+              ]
+            },
+            {
+              "text": "The innocent explanation is strong. The group itself said the government was served with the lawsuit on 5 December 2019 and had 60 days to answer. By our count that ran out on 3 February 2020. A reply was due that week whatever arrived in the inbox. The letter came four days after that date, and we have not seen the court’s full list of filings, so we cannot say if extra time was agreed. The letter argues about who is allowed to sue. It does not mention Epstein or Khashoggi.",
+              "sources": [
+                {
+                  "id": "ae911-update",
+                  "locator": "case 1:19-cv-08312, service date and 60 days"
+                },
+                {
+                  "id": "sdny-doc13",
+                  "locator": "pages 1 to 6"
+                }
+              ]
+            },
+            {
+              "text": "The interesting nuance is somewhere else. In November 2018 the prosecutors told the group in writing that they would follow the law on passing such evidence to a grand jury. When asked later whether they had done it, they would not say. In the 7 February letter, a footnote says they “take no position as to whether they have or have not presented” it, because grand juries are secret. A judge dismissed the case in March 2021 without settling that question, an appeal court agreed in 2022, and the Supreme Court refused to hear it in January 2023.",
+              "sources": [
+                {
+                  "id": "sdny-doc33",
+                  "locator": "pages 2 to 3 and 24"
+                },
+                {
+                  "id": "sdny-doc13",
+                  "locator": "footnote 1"
+                },
+                {
+                  "id": "legalnews-ca2",
+                  "locator": "appeal decision"
+                },
+                {
+                  "id": "scotus-22-433",
+                  "locator": "9 January 2023: petition denied"
+                }
+              ]
+            },
+            {
+              "text": "What it does not show: that Epstein was connected to 9/11, that Berman believed he was, or that the tip and the court letter had anything to do with each other. The explosives claim is a separate argument. The US government’s own investigators said they found “no corroborating evidence” that the towers were brought down by explosives. The group disputes that.",
+              "sources": [
+                {
+                  "id": "nist-towers",
+                  "locator": "question 28"
+                },
+                {
+                  "id": "sdny-doc13",
+                  "locator": "page 1, the group’s claim"
+                }
+              ]
+            },
+            {
+              "text": "What would settle it: the name and basis of knowledge of the person who sent the tip, any record that someone followed it up, or proof that whoever wrote the court letter had read it.",
+              "sources": [
+                {
+                  "id": "vltra-post",
+                  "locator": "slide 2; the test proposed here is this page’s own analysis"
                 }
               ]
             }
@@ -393,6 +526,53 @@
               ]
             }
           ]
+        },
+        {
+          "id": "paper-khashoggi-tip",
+          "kind": "Justice Department file",
+          "title": "The “Khashoggi connects to Epstein” tip",
+          "date": "2020-02-05",
+          "paragraphs": [
+            {
+              "text": "Two pages. Look at who wrote which part: the tip is at the bottom, the staff’s replies are at the top. The tip names private people with no evidence offered, so we do not repeat those names. The link is our best guess at the address, from the page number and the files around it. We have not opened it. Open the original: EFTA00104025.",
+              "links": [
+                {
+                  "text": "EFTA00104025",
+                  "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00104025.pdf"
+                }
+              ],
+              "sources": [
+                {
+                  "id": "vltra-post",
+                  "locator": "slide 2 shows the page numbers"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "paper-911-letter",
+          "kind": "Court filing",
+          "title": "The 9/11 lawsuit letter, 7 February 2020",
+          "date": "2020-02-07",
+          "paragraphs": [
+            {
+              "text": "Six pages, and the one document here that we have read in full. Start with footnote 1. Open the original: Document 13.",
+              "links": [
+                {
+                  "text": "Document 13",
+                  "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.522404/gov.uscourts.nysd.522404.13.0.pdf"
+                }
+              ],
+              "sources": [
+                {
+                  "id": "sdny-doc13",
+                  "locator": "pages 1 to 6"
+                }
+              ],
+              "evidence": "checked"
+            }
+          ]
         }
       ]
     },
@@ -407,7 +587,7 @@
           "title": "Reported, not inspected",
           "paragraphs": [
             {
-              "text": "We relied on published reporting for the wording of all three documents. The spy memo’s remaining pages and the earlier reports it refers to were not reviewed. If you have a primary document that changes any assessment here, send it and we will correct the page.",
+              "text": "We relied on published reporting for the wording of the first three documents, and on a screenshot in an Instagram post for the fourth. The spy memo’s remaining pages and the earlier reports it refers to were not reviewed. If you have a primary document that changes any assessment here, send it and we will correct the page.",
               "sources": []
             }
           ]
@@ -496,6 +676,83 @@
       "url": "https://www.wionews.com/world/epstein-files-330-gallons-sulfuric-acid-little-st-james-doj-ro-plant-1770873317929",
       "checked": "2026-12-24",
       "date": "2026-02-12"
+    },
+    {
+      "id": "vltra-post",
+      "title": "Internal emails from February 5-6, 2020 (Instagram post)",
+      "publisher": "VLTRA Society, Instagram",
+      "type": "social media post",
+      "url": "https://www.instagram.com/p/DhRGJLNAbad/",
+      "checked": "2026-12-28",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "sdny-doc13",
+      "title": "Letter to Judge Gardephe, Lawyers’ Committee for 9/11 Inquiry v. Barr, 19 Civ. 8312, Document 13",
+      "publisher": "US Attorney, Southern District of New York / CourtListener",
+      "type": "court filing",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.522404/gov.uscourts.nysd.522404.13.0.pdf",
+      "checked": "2026-12-28",
+      "date": "2020-02-07"
+    },
+    {
+      "id": "sdny-doc33",
+      "title": "Memorandum opinion and order, 19 Civ. 8312, Document 33",
+      "publisher": "US District Court, Southern District of New York / CourtListener",
+      "type": "court decision",
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.522404/gov.uscourts.nysd.522404.33.0.pdf",
+      "checked": "2026-12-28",
+      "date": "2021-03-24"
+    },
+    {
+      "id": "ae911-update",
+      "title": "On the Road to 9/11 Justice: a year-end update from the Lawyers’ Committee for 9/11 Inquiry",
+      "publisher": "Architects & Engineers for 9/11 Truth",
+      "type": "campaign group statement",
+      "url": "https://www.ae911truth.org/news/629-on-the-road-to-9-11-justice-a-year-end-update-from-the-lawyers-committee-for-9-11-inquiry",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "legalnews-ca2",
+      "title": "Lawsuit over 9/11 attack dismissed",
+      "publisher": "Legal News",
+      "type": "reporting",
+      "url": "https://legalnews.com/macomb/1514475",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "scotus-22-433",
+      "title": "Docket No. 22-433",
+      "publisher": "Supreme Court of the United States",
+      "type": "court record",
+      "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/22-433.html",
+      "checked": "2026-12-28",
+      "date": "2023-01-09"
+    },
+    {
+      "id": "nist-towers",
+      "title": "Questions and answers about the World Trade Center towers investigation",
+      "publisher": "US National Institute of Standards and Technology",
+      "type": "official source",
+      "url": "https://www.nist.gov/world-trade-center-investigation/study-faqs/wtc-towers-investigation",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "yahoo-khashoggi",
+      "title": "Arms, harems and a Trump-owned yacht: How the Khashoggi family helped mold the U.S.-Saudi relationship",
+      "publisher": "Yahoo News",
+      "type": "reporting",
+      "url": "https://news.yahoo.com/arms-harems-and-a-trump-owned-yacht-how-the-khashoggi-family-helped-mold-the-us-saudi-relationship-090007017.html",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "wiki-epstein",
+      "title": "Jeffrey Epstein",
+      "publisher": "Wikipedia",
+      "type": "encyclopaedia, used for a pointer to press reports",
+      "url": "https://en.wikipedia.org/wiki/Jeffrey_Epstein",
+      "checked": "2026-12-28"
     }
-  ]
+  ],
+  "updated": "2026-12-28"
 }
