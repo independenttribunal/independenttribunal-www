@@ -19,6 +19,7 @@ test("the bazooka page quotes the official record and corrects the meme", async 
   // The original write-up is credited, and its second example stays careful.
   assert.match(text("origin"), /first written up on War Crimes Safari on 24 December 2026/);
   assert.match(text("near-the-hospital"), /organ claim is not proven/);
+  assert.equal(entry("the-song").video.id, "_vGonMV2oWU");
   const html = await read("public/research/bazooka-argument/index.html");
   assert.ok(html.includes('href="/research/darvo/"'));
   assert.ok(html.includes("CHRG-119hhrg62874.pdf"));

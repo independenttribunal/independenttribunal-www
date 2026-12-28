@@ -408,6 +408,65 @@
               ]
             }
           ]
+        },
+        {
+          "id": "the-song",
+          "title": "The song: “How Is The Dow”",
+          "kind": "Satirical commentary",
+          "date": "2026-12-28",
+          "paragraphs": [
+            {
+              "text": "The Gregory Brothers, who post on YouTube as schmoyoho and have been auto-tuning the news since 2009, turned the hearing into a song. Its title is a question that nobody on the committee asked.",
+              "sources": [
+                {
+                  "id": "song",
+                  "locator": "title and channel"
+                },
+                {
+                  "id": "w-song",
+                  "locator": "opening paragraph"
+                }
+              ]
+            },
+            {
+              "text": "The best line was written by the witness. She would answer the question “the way I want to answer the question”. The song now does exactly that, on repeat if you like.",
+              "sources": [
+                {
+                  "id": "record",
+                  "locator": "page 21"
+                }
+              ]
+            }
+          ],
+          "video": {
+            "provider": "youtube",
+            "id": "_vGonMV2oWU",
+            "title": "How Is The Dow: Auto-Tune the Pam Bondi hearing",
+            "url": "https://www.youtube.com/watch?v=_vGonMV2oWU",
+            "channel": "schmoyoho (The Gregory Brothers)",
+            "orientation": "portrait"
+          }
+        },
+        {
+          "id": "how-is-the-dow",
+          "title": "So, how is the Dow?",
+          "kind": "Satirical commentary",
+          "date": "2026-12-28",
+          "paragraphs": [
+            {
+              "text": "Very well, thank you for asking. It closed at 50,539 on 24 December 2026, after dipping under 48,000 earlier in the month.",
+              "sources": [
+                {
+                  "id": "dji",
+                  "locator": "closes for 15, 16 and 24 December 2026"
+                }
+              ]
+            },
+            {
+              "text": "And how many co-conspirators has she indicted? You see, it works on us too.",
+              "sources": []
+            }
+          ]
         }
       ]
     },
@@ -629,7 +688,7 @@
           "date": "2026-12-28",
           "paragraphs": [
             {
-              "text": "The quotations from the hearing come from the official printed record, which can differ slightly from the video. The count of six is ours. We searched the whole record for the words “indicted”, “coconspirator” and “pending”, and found no number from her. We saw reports of songs made from the line, but could not confirm who made them, so we have not named anyone. If you know, tell us and we will add the credit. The school story is one person’s memory. For the second specimen we relied on War Crimes Safari for the army’s exact words, because the army’s website refused our automated check.",
+              "text": "The quotations from the hearing come from the official printed record, which can differ slightly from the video. The count of six is ours. We searched the whole record for the words “indicted”, “coconspirator” and “pending”, and found no number from her. Other songs were made from the line too; we have included only the one whose makers we could confirm. The school story is one person’s memory. For the second specimen we relied on War Crimes Safari for the army’s exact words, because the army’s website refused our automated check.",
               "sources": []
             }
           ]
@@ -708,6 +767,30 @@
       "url": "https://www.npr.org/2026/04/02/g-s1-115077/trump-bondi-attorney-general-departure",
       "checked": "2026-12-28",
       "date": "2026-04-02"
+    },
+    {
+      "id": "song",
+      "title": "How Is The Dow: Auto-Tune the Pam Bondi hearing",
+      "publisher": "schmoyoho / The Gregory Brothers, YouTube",
+      "type": "satirical song",
+      "url": "https://www.youtube.com/watch?v=_vGonMV2oWU",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "w-song",
+      "title": "Songify the News",
+      "publisher": "Wikipedia",
+      "type": "encyclopaedia, for background",
+      "url": "https://en.wikipedia.org/wiki/Songify_the_News",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "dji",
+      "title": "Dow Jones Industrial Average (^DJI), daily closing prices",
+      "publisher": "Yahoo Finance",
+      "type": "market data",
+      "url": "https://finance.yahoo.com/quote/%5EDJI/history/",
+      "checked": "2026-12-28"
     },
     {
       "id": "jpost",
