@@ -1,0 +1,659 @@
+{
+  "id": "plainly-wrong-obviously-wrong",
+  "category": "legal-study",
+  "title": "Wrong, plainly wrong, obviously wrong: how wrong is wrong enough?",
+  "subtitle": "A court can think a decision was wrong and still have to leave it alone. The words that decide this, including Wednesbury unreasonableness, explained in plain English.",
+  "disclaimer": "This page draws only on publicly available sources. It is general information, not legal advice.",
+  "summary": "Judges use a ladder of phrases to decide when to step in: wrong, plainly wrong, obviously wrong, and so unreasonable that no reasonable authority could have done it. Each belongs to a different kind of case. This page says what each one means, who it applies to, and why even Supreme Court justices have asked what “plainly” adds to “wrong”.",
+  "card": {
+    "takeaway": "A court can think a judge got the facts wrong and still have to leave the decision alone.",
+    "facts": [
+      0,
+      1,
+      2
+    ]
+  },
+  "checked": "2026-12-28",
+  "jurisdiction": "England and Wales",
+  "tags": [
+    "uk",
+    "plainly wrong",
+    "obviously wrong",
+    "Wednesbury",
+    "unreasonableness",
+    "appeals",
+    "judicial review",
+    "arbitration"
+  ],
+  "scope": "The main phrases courts in England and Wales use to decide whether to overturn a decision, with one comparison from the United States. For who can appeal and the time limits, see /research/gatekeeping-appeals/.",
+  "status_note": "Status as of 28 December 2026.",
+  "related": [
+    {
+      "id": "gatekeeping-appeals",
+      "title": "Gatekeeping appeals: who gets to say the judge got it wrong?"
+    },
+    {
+      "id": "judicial-epistemic-integrity",
+      "title": "Judicial Integrity: When a Judgment Contradicts Reality"
+    },
+    {
+      "id": "criminal-appeals-england-wales",
+      "title": "Criminal appeals in England and Wales"
+    },
+    {
+      "id": "absurdity-paradox",
+      "title": "The absurdity paradox"
+    },
+    {
+      "id": "who-decides-the-defence",
+      "title": "Could, Not Would: Who Decides Whether a Defence Reaches the Jury"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "Plainly wrong",
+      "value": "No reasonable judge",
+      "detail": "For a judge’s findings of fact",
+      "target": "plainly-meaning"
+    },
+    {
+      "label": "Obviously wrong",
+      "value": "The arbitration test",
+      "detail": "For points of law, Arbitration Act 1996",
+      "target": "obviously-meaning"
+    },
+    {
+      "label": "Wednesbury",
+      "value": "“Something overwhelming”",
+      "detail": "For public bodies, not judges",
+      "target": "wednesbury-case"
+    },
+    {
+      "label": "The rules just say",
+      "value": "“Wrong”",
+      "detail": "Judges added “plainly”",
+      "target": "justices-doubt"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ladder",
+      "title": "The ladder of wrong",
+      "intro": "The words sound alike. They are not interchangeable.",
+      "entries": [
+        {
+          "id": "ladder-table",
+          "title": "Which word goes where",
+          "kind": "Explainer",
+          "date": "2026-12-28",
+          "table": {
+            "caption": "Which word goes where",
+            "columns": [
+              "The words",
+              "Whose decision",
+              "About what",
+              "The question"
+            ],
+            "rows": [
+              [
+                "Wrong",
+                "A civil judge",
+                "Law, and human rights balancing",
+                "Is it wrong?"
+              ],
+              [
+                "Plainly wrong",
+                "A trial judge",
+                "Findings of fact",
+                "Could any reasonable judge have found this?"
+              ],
+              [
+                "Outside the generous ambit",
+                "A judge with a real choice",
+                "Discretion",
+                "Is this beyond what reasonable people could disagree about?"
+              ],
+              [
+                "Obviously wrong",
+                "A private arbitrator",
+                "A point of law",
+                "Is the mistake an obvious one?"
+              ],
+              [
+                "Open to serious doubt",
+                "A private arbitrator",
+                "A point of law that matters to the public",
+                "Is there serious doubt?"
+              ],
+              [
+                "Wednesbury unreasonable",
+                "A public body",
+                "A choice Parliament gave it",
+                "Could any reasonable authority have done this?"
+              ],
+              [
+                "Unsafe",
+                "A jury in the Crown Court",
+                "A conviction",
+                "Is the conviction unsafe? See /research/criminal-appeals-england-wales/"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "“Wrong” is the word in the civil appeal rules. There is no “plainly” in them.",
+              "sources": [
+                {
+                  "id": "cpr52",
+                  "locator": "Rule 52.21(3)"
+                }
+              ]
+            },
+            {
+              "text": "“Plainly wrong” is what judges ask before they disturb another judge’s findings of fact.",
+              "sources": [
+                {
+                  "id": "volpi",
+                  "locator": "[2](i) and (ii)"
+                }
+              ]
+            },
+            {
+              "text": "The “generous ambit” is the space inside which reasonable judges may disagree. A judge who had a real choice, for example about what is best for a child, is left alone inside it.",
+              "sources": [
+                {
+                  "id": "reb",
+                  "locator": "[44] and [137], and the passage quoting G v G"
+                }
+              ]
+            },
+            {
+              "text": "“Obviously wrong” is in an Act of Parliament. It is one way to get permission to appeal from a private arbitrator on a point of law. The other is a question of general public importance where the decision is “at least open to serious doubt”.",
+              "sources": [
+                {
+                  "id": "arb69",
+                  "locator": "Section 69(3)(c)"
+                }
+              ]
+            },
+            {
+              "text": "Wednesbury unreasonableness is for judicial review of public bodies, such as councils and ministers.",
+              "sources": [
+                {
+                  "id": "wednesbury",
+                  "locator": "Pages 229 to 234"
+                },
+                {
+                  "id": "lawsoc",
+                  "locator": "[98]"
+                }
+              ]
+            },
+            {
+              "text": "We found no separate legal test called “plainly and obviously wrong”. It looks like emphasis. We searched only briefly, so tell us if you know of one.",
+              "sources": [
+                {
+                  "id": "arb69",
+                  "locator": "Section 69(3)(c)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plainly",
+      "title": "Plainly wrong",
+      "intro": "For findings of fact: who did what, when and why.",
+      "entries": [
+        {
+          "id": "plainly-meaning",
+          "title": "What it means",
+          "kind": "Explainer",
+          "date": "2026-12-28",
+          "paragraphs": [
+            {
+              "text": "The adverb ‘plainly’ does not refer to the degree of confidence felt by the appellate court that it would not have reached the same conclusion as the trial judge. … What matters is whether the decision under appeal is one that no reasonable judge could have reached.",
+              "sources": [
+                {
+                  "id": "henderson",
+                  "locator": "[62] (Lord Reed)"
+                }
+              ],
+              "quote": true
+            },
+            {
+              "text": "In other words, the appeal judges can be certain they would have decided differently. That is not enough. If a reasonable judge could have reached the finding, it stays.",
+              "sources": [
+                {
+                  "id": "henderson",
+                  "locator": "[62] and [67]"
+                }
+              ]
+            },
+            {
+              "text": "There are other ways in. The court can also step in where a key finding had no basis in the evidence, or where the judge misunderstood or ignored relevant evidence.",
+              "sources": [
+                {
+                  "id": "henderson",
+                  "locator": "[67]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "justices-doubt",
+          "title": "Even the justices asked what “plainly” adds",
+          "kind": "Explainer",
+          "date": "2026-12-28",
+          "table": {
+            "caption": "Lord Neuberger’s seven shades, for proportionality cases",
+            "columns": [
+              "The appeal judge thinks the decision was…",
+              "What happens to the appeal"
+            ],
+            "rows": [
+              [
+                "1. The only possible view",
+                "Dismissed"
+              ],
+              [
+                "2. Right",
+                "Dismissed"
+              ],
+              [
+                "3. Doubtful, but on balance right",
+                "Dismissed"
+              ],
+              [
+                "4. Impossible to call right or wrong",
+                "Dismissed"
+              ],
+              [
+                "5. Doubtful, but on balance wrong",
+                "Think very carefully about what the trial judge saw and heard. If still wrong, allowed."
+              ],
+              [
+                "6. Wrong",
+                "Allowed"
+              ],
+              [
+                "7. Unsupportable",
+                "Allowed"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "In 2013 the Supreme Court had a case about taking a child into care. Lord Wilson wrote: “it is generally better to allow adjectives to speak for themselves without adverbial support. What does ‘plainly’ add to ‘wrong’?”",
+              "sources": [
+                {
+                  "id": "reb",
+                  "locator": "[44]"
+                }
+              ]
+            },
+            {
+              "text": "Lord Neuberger agreed that, where the question is whether a step was proportionate (no harsher than it needed to be), wrong is enough. He then set out seven things an appeal judge might think. It is the most honest list we have found of how judging works.",
+              "sources": [
+                {
+                  "id": "reb",
+                  "locator": "[91] to [94]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "perry",
+          "title": "A legal scholar’s answer",
+          "kind": "Explainer",
+          "date": "2026-12-28",
+          "paragraphs": [
+            {
+              "text": "The legal scholar Adam Perry asked the same question in an article called “Plainly Wrong”. The puzzle is this. The appeal court believes the trial judge is better placed to find the facts. It also believes the trial judge got this fact wrong. It should not hold on to both beliefs.",
+              "sources": [
+                {
+                  "id": "perry",
+                  "locator": "Abstract and introduction"
+                }
+              ]
+            },
+            {
+              "text": "Perry’s answer is to keep the belief you are surer of. Your doctor knows more about medicine than you do. But if your doctor tells you to take 4,000 pills an hour, you should be surer that the advice is wrong than that the doctor knows best.",
+              "sources": [
+                {
+                  "id": "perry",
+                  "locator": "“Plainness and definiteness”, and the GP example before it"
+                }
+              ]
+            },
+            {
+              "text": "That sounds like the opposite of Lord Reed, who said confidence is not the point. Perry thinks the two fit together. What does not matter is how sure the court is on its own. What matters is the comparison. But Perry also says that explaining “plainly wrong” as “no reasonable judge” only swaps one foggy phrase for another: “paraphrase is not analysis”.",
+              "sources": [
+                {
+                  "id": "perry",
+                  "locator": "“Lord Reed’s dictum”"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "obviously",
+      "title": "Obviously wrong",
+      "intro": "For private arbitrators and points of law.",
+      "entries": [
+        {
+          "id": "obviously-meaning",
+          "title": "What it means",
+          "kind": "Explainer",
+          "date": "2026-12-28",
+          "paragraphs": [
+            {
+              "text": "Arbitration is private judging. The two sides choose the arbitrator and usually agree to live with the result. So Parliament made the way back to court narrow. Unless everyone agrees, a judge must first give permission, and one route is that the arbitrator’s answer on the law is “obviously wrong”.",
+              "sources": [
+                {
+                  "id": "arb69",
+                  "locator": "Section 69(2) and (3)"
+                }
+              ]
+            },
+            {
+              "text": "You will often read that this means “a major intellectual aberration”. It is a wonderful phrase, but it is often quoted for the wrong thing. The judge usually credited with it, in 2008, was discussing a different part of the section: whether it is “just and proper” for the court to step in. Later judges borrowed it as a reminder that the mistake “must be an obvious one”.",
+              "sources": [
+                {
+                  "id": "amec",
+                  "locator": "[27]"
+                },
+                {
+                  "id": "arb69",
+                  "locator": "Section 69(3)(d)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wednesbury",
+      "title": "Wednesbury unreasonableness",
+      "intro": "The most famous phrase in public law comes from a cinema in the West Midlands.",
+      "entries": [
+        {
+          "id": "wednesbury-case",
+          "title": "The cinema case",
+          "kind": "Judgment (Court of Appeal)",
+          "date": "2026-12-28",
+          "paragraphs": [
+            {
+              "text": "Wednesbury council let a cinema open on Sundays on one condition: no children under 15, even with a parent. The cinema went to court. It lost.",
+              "sources": [
+                {
+                  "id": "wednesbury",
+                  "locator": "Pages 223 to 234"
+                }
+              ]
+            },
+            {
+              "text": "Lord Greene said courts can step in if a decision is “so unreasonable that no reasonable authority could ever have come to it”. But proving that “would require something overwhelming”, and this was nowhere near it.",
+              "sources": [
+                {
+                  "id": "wednesbury",
+                  "locator": "Page 230"
+                }
+              ]
+            },
+            {
+              "text": "His example of the overwhelming kind was a teacher dismissed for having red hair.",
+              "sources": [
+                {
+                  "id": "wednesbury",
+                  "locator": "Page 229"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "two-halves",
+          "title": "It has two halves",
+          "kind": "Explainer",
+          "date": "2026-12-28",
+          "paragraphs": [
+            {
+              "text": "Modern courts split it. First, the result: is the decision “outside the range of reasonable decisions open to the decision-maker”? Second, the reasoning: is there “a demonstrable flaw in the reasoning which led to it”?",
+              "sources": [
+                {
+                  "id": "lawsoc",
+                  "locator": "[98]"
+                }
+              ]
+            },
+            {
+              "text": "The second half is often the more useful one. The examples given are relying heavily on something irrelevant, having no evidence for an important step, or making “a serious logical or methodological error”. The Law Society won that case against the Lord Chancellor over legal aid fees, partly because of flawed reasoning.",
+              "sources": [
+                {
+                  "id": "lawsoc",
+                  "locator": "[98] and [142]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "circular",
+          "title": "The problem: it goes round in circles",
+          "kind": "Explainer",
+          "date": "2026-12-28",
+          "paragraphs": [
+            {
+              "text": "In the 1980s Jeffrey Jowell and Anthony Lester pointed out that the test explains itself with itself. They compared it to a law that lets you demolish unfit houses, and then defines “unfit” as the sense that “no fit house could so be”. A Court of Appeal judge was still discussing their criticism in a lecture in March 2026.",
+              "sources": [
+                {
+                  "id": "singh",
+                  "locator": "Paragraphs 1 and 7"
+                }
+              ]
+            },
+            {
+              "text": "Now look back at “plainly wrong”. No reasonable judge. No reasonable authority. It is almost the same sentence, which Perry calls “a little ironic”.",
+              "sources": [
+                {
+                  "id": "perry",
+                  "locator": "“Lord Reed’s dictum”"
+                },
+                {
+                  "id": "henderson",
+                  "locator": "[62]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "abroad",
+      "title": "The American version",
+      "intro": "The United States uses similar words for different jobs.",
+      "entries": [
+        {
+          "id": "usa",
+          "title": "Clearly erroneous, and plain error",
+          "kind": "Explainer",
+          "date": "2026-12-28",
+          "paragraphs": [
+            {
+              "text": "The closest match to “plainly wrong” is “clearly erroneous”. American federal courts must leave a judge’s findings of fact alone unless they meet that test.",
+              "sources": [
+                {
+                  "id": "us52",
+                  "locator": "Rule 52(a)(6)"
+                }
+              ]
+            },
+            {
+              "text": "“Plain error” sounds closer but does another job. It lets a court look at a mistake that nobody raised at the time.",
+              "sources": [
+                {
+                  "id": "us52b",
+                  "locator": "Rule 52(b)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "our-view",
+      "title": "What we think",
+      "intro": "Our opinion, not a statement of the law.",
+      "entries": [
+        {
+          "id": "say-it-plainly",
+          "title": "Say it plainly",
+          "kind": "Independent Tribunal assessment",
+          "date": "2026-12-28",
+          "paragraphs": [
+            {
+              "text": "There is a good reason to trust the person who heard the witnesses. We do not object to that. We object to hiding it inside an adverb.",
+              "sources": []
+            },
+            {
+              "text": "When a court dismisses an appeal, the public hears “the judge was right”. Sometimes the truth is “the judge may well have been wrong, but not wrong enough for us to interfere”. Those are very different sentences. A court that means the second one should say it.",
+              "sources": []
+            },
+            {
+              "text": "Lord Neuberger’s list shows it can be done. Tell people which number they got.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Limits of this page",
+      "intro": "What we did not check.",
+      "entries": [
+        {
+          "id": "limits-note",
+          "title": "What we did not check",
+          "kind": "Coverage limitation",
+          "date": "2026-12-28",
+          "paragraphs": [
+            {
+              "text": "This is a guide to the main phrases, not every one. Canada, Australia and Scotland use similar words with their own case law, which we have not covered, except that Henderson was itself a Scottish appeal. We read the 1980s Jowell and Lester article through the 2026 lecture, not in the original.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "cpr52",
+      "title": "Civil Procedure Rules, Part 52: Appeals",
+      "publisher": "Ministry of Justice",
+      "type": "legislation",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part52",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "volpi",
+      "title": "Volpi v Volpi [2022] EWCA Civ 464",
+      "publisher": "The National Archives",
+      "type": "Judgment (Court of Appeal)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2022/464",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "reb",
+      "title": "Re B (A Child) [2013] UKSC 33",
+      "publisher": "The National Archives",
+      "type": "Judgment (Supreme Court)",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2013/33",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "arb69",
+      "title": "Arbitration Act 1996, section 69: appeal on point of law",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1996/23/section/69",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "wednesbury",
+      "title": "Associated Provincial Picture Houses Ltd v Wednesbury Corporation [1948] 1 KB 223",
+      "publisher": "Copy published by Wandsworth Council",
+      "type": "Judgment (Court of Appeal)",
+      "url": "https://wandsworth.gov.uk/media/2103/appendix_29_associated_picturehouses_v_wednesbury_corporation.pdf",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "lawsoc",
+      "title": "R (Law Society) v Lord Chancellor [2018] EWHC 2094 (Admin)",
+      "publisher": "Judiciary of England and Wales",
+      "type": "Judgment (High Court)",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2018/08/judgment-co-525-2018-the-law-society-v-the-lord-chancellor.pdf",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "henderson",
+      "title": "Henderson v Foxworth Investments Ltd [2014] UKSC 41",
+      "publisher": "The National Archives",
+      "type": "Judgment (Supreme Court)",
+      "url": "https://caselaw.nationalarchives.gov.uk/uksc/2014/41",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "perry",
+      "title": "Adam Perry, “Plainly Wrong” (2023) 86(1) Modern Law Review 122",
+      "publisher": "Oxford University Research Archive",
+      "type": "key source",
+      "url": "https://ora.ox.ac.uk/objects/uuid:3953541f-473a-4a08-babf-14adef0266a1/files/r4f16c3367",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "amec",
+      "title": "AMEC Group Ltd v Secretary of State for Defence [2013] EWHC 110 (TCC)",
+      "publisher": "The National Archives",
+      "type": "Judgment (High Court)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/tcc/2013/110",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "singh",
+      "title": "Rabinder Singh, “Substantive Principles of Administrative Law”, LSE lecture, 11 March 2026",
+      "publisher": "Judiciary of England and Wales",
+      "type": "key source",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2026/03/11-March-2026-Lecture-Substantive-Principles-of-Administrative-Law.pdf",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "us52",
+      "title": "Federal Rules of Civil Procedure, Rule 52",
+      "publisher": "Legal Information Institute, Cornell",
+      "type": "legislation",
+      "url": "https://www.law.cornell.edu/rules/frcp/rule_52",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "us52b",
+      "title": "Federal Rules of Criminal Procedure, Rule 52",
+      "publisher": "Legal Information Institute, Cornell",
+      "type": "legislation",
+      "url": "https://www.law.cornell.edu/rules/frcrmp/rule_52",
+      "checked": "2026-12-28"
+    }
+  ]
+}

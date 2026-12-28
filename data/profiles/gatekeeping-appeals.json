@@ -1,0 +1,849 @@
+{
+  "id": "gatekeeping-appeals",
+  "category": "legal-study",
+  "title": "Gatekeeping appeals: who gets to say the judge got it wrong?",
+  "subtitle": "Can you only appeal on the law? Sometimes. It depends which door you are standing at, and most doors have a gatekeeper.",
+  "disclaimer": "This page draws only on publicly available sources. It is general information, not legal advice.",
+  "summary": "Many people think you can only appeal if the judge got the law wrong. That is true for some routes and false for others. This page shows what you can argue on each route, the time limits, and the gates you pass before anyone looks at whether the decision was right.",
+  "card": {
+    "takeaway": "On some routes you can only argue about the law. On others the whole case is heard again. Most have a gate first.",
+    "facts": [
+      0,
+      1,
+      2
+    ]
+  },
+  "checked": "2026-12-28",
+  "jurisdiction": "England and Wales",
+  "tags": [
+    "uk",
+    "appeals",
+    "permission to appeal",
+    "error of law",
+    "judicial review",
+    "Supreme Court",
+    "access to justice"
+  ],
+  "scope": "The main ways to challenge a decision in England and Wales, and the filters on each. Special rules exist for family, immigration, planning, extradition and other cases. It is a map, not advice on a case.",
+  "status_note": "Status as of 28 December 2026. A Bill that could change appeals from magistrates’ courts was still in Parliament when we last found news of it.",
+  "related": [
+    {
+      "id": "plainly-wrong-obviously-wrong",
+      "title": "Wrong, plainly wrong, obviously wrong: how wrong is wrong enough?"
+    },
+    {
+      "id": "criminal-appeals-england-wales",
+      "title": "Criminal appeals in England and Wales"
+    },
+    {
+      "id": "judicial-epistemic-integrity",
+      "title": "Judicial Integrity: When a Judgment Contradicts Reality"
+    },
+    {
+      "id": "judge-in-your-own-cause",
+      "title": "Judge in Your Own Cause? Who Decides Whether a Judge Is Biased"
+    },
+    {
+      "id": "administrative-court-guide-2026",
+      "title": "The Rules and the Rule-Keepers: the Administrative Court Guide 2026"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "Only on the law?",
+      "value": "Half true",
+      "detail": "It depends on the route",
+      "target": "routes-table"
+    },
+    {
+      "label": "Civil appeals",
+      "value": "21 days",
+      "detail": "Unless the judge sets a different limit",
+      "target": "routes-table"
+    },
+    {
+      "label": "Refused permission?",
+      "value": "You cannot appeal that",
+      "detail": "Access to Justice Act 1999, section 54(4)",
+      "target": "gates-table"
+    },
+    {
+      "label": "Supreme Court",
+      "value": "About 1 in 5 let in",
+      "detail": "34 of 153 decisions, June 2025 to March 2026, our count",
+      "target": "supreme-court-count"
+    }
+  ],
+  "sections": [
+    {
+      "id": "short-answer",
+      "title": "Can you only appeal on the law?",
+      "intro": "Half true. Some routes are for legal mistakes only. Others let you say the judge got the facts wrong. One still gives you the whole case again.",
+      "entries": [
+        {
+          "id": "routes-table",
+          "title": "Which door are you at?",
+          "kind": "Explainer",
+          "date": "2026-12-28",
+          "table": {
+            "caption": "What you can argue, and how long you have",
+            "columns": [
+              "From and to",
+              "What you can argue",
+              "Permission needed?",
+              "Time limit"
+            ],
+            "rows": [
+              [
+                "Magistrates’ court to Crown Court",
+                "Facts, law and sentence. It can be a rehearing.",
+                "No",
+                "Usually 15 working days from sentence"
+              ],
+              [
+                "Crown Court to Court of Appeal",
+                "That the conviction is “unsafe”, or a challenge to the sentence. See our criminal appeals page: /research/criminal-appeals-england-wales/",
+                "Yes, in almost all cases",
+                "28 days"
+              ],
+              [
+                "County Court or High Court, civil cases",
+                "The decision was “wrong”, or unjust because of a serious irregularity",
+                "Usually yes",
+                "21 days, unless the judge sets another limit"
+              ],
+              [
+                "First-tier Tribunal to Upper Tribunal",
+                "A point of law only",
+                "Yes",
+                "Check your decision letter"
+              ],
+              [
+                "Employment Tribunal to its appeal tribunal",
+                "A legal mistake only",
+                "Check the current rules",
+                "42 days"
+              ],
+              [
+                "Council homelessness review to County Court",
+                "A point of law only",
+                "Not in the section itself",
+                "21 days"
+              ],
+              [
+                "Private arbitrator to High Court",
+                "A point of law only, and tightly limited",
+                "Yes, unless all sides agree",
+                "28 days"
+              ],
+              [
+                "Public body to High Court (judicial review)",
+                "That the decision was unlawful",
+                "Yes",
+                "Promptly, and within 3 months at most. Some cases are shorter."
+              ],
+              [
+                "Court of Appeal to Supreme Court",
+                "A point of law that matters to the public",
+                "Yes",
+                "28 days"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "Magistrates’ court is the generous one. The appeal can be a rehearing, and there is no permission stage. If you pleaded guilty, you can appeal only the sentence.",
+              "sources": [
+                {
+                  "id": "mca108",
+                  "locator": "Section 108(1)"
+                },
+                {
+                  "id": "sca79",
+                  "locator": "Section 79(3)"
+                },
+                {
+                  "id": "gov-mags",
+                  "locator": "7. When to appeal to the Crown Court"
+                }
+              ]
+            },
+            {
+              "text": "Civil appeals are not limited to law. The rules say the appeal court will allow an appeal where the decision was “wrong”, or “unjust because of a serious procedural or other irregularity”. The catch is how judges read “wrong” when the complaint is about facts. That has its own page: how wrong is wrong enough?",
+              "sources": [
+                {
+                  "id": "cpr52",
+                  "locator": "Rules 52.21(3) and 52.12"
+                },
+                {
+                  "id": "aja54",
+                  "locator": "Section 54(1)"
+                }
+              ],
+              "links": [
+                {
+                  "text": "how wrong is wrong enough?",
+                  "url": "/research/plainly-wrong-obviously-wrong/"
+                }
+              ]
+            },
+            {
+              "text": "Law-only routes are common where the first decision came from a specialist body, such as a benefits or employment tribunal, or a council’s homelessness review.",
+              "sources": [
+                {
+                  "id": "tcea11",
+                  "locator": "Section 11(1) to (4)"
+                },
+                {
+                  "id": "gov-eat",
+                  "locator": "Overview and deadline"
+                },
+                {
+                  "id": "ha204",
+                  "locator": "Section 204(1) and (2)"
+                }
+              ]
+            },
+            {
+              "text": "Judicial review is not an appeal. The court asks whether a public body acted lawfully, not whether it made the best choice.",
+              "sources": [
+                {
+                  "id": "cpr54",
+                  "locator": "Rule 54.5"
+                },
+                {
+                  "id": "sca31",
+                  "locator": "Section 31(3)"
+                }
+              ]
+            },
+            {
+              "text": "At the top, the Supreme Court looks for an “arguable point of law of general public importance”. It is choosing questions that matter to everyone, not correcting every mistake.",
+              "sources": [
+                {
+                  "id": "uksc-2026",
+                  "locator": "Reasons given for refusals"
+                },
+                {
+                  "id": "uksc-rules",
+                  "locator": "Rule 13(1)"
+                }
+              ]
+            },
+            {
+              "text": "If two people or companies agreed to use a private arbitrator instead of a court, the way back to a judge is very narrow.",
+              "sources": [
+                {
+                  "id": "arb69",
+                  "locator": "Section 69(2) and (3)"
+                },
+                {
+                  "id": "arb70",
+                  "locator": "Section 70(3)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "back-door",
+          "title": "The back door: when a mistake of fact becomes a mistake of law",
+          "kind": "Explainer",
+          "date": "2026-12-28",
+          "paragraphs": [
+            {
+              "text": "Here is the part most people are never told. A bad enough mistake about the facts counts as a mistake of law.",
+              "sources": [
+                {
+                  "id": "endicott",
+                  "locator": "Edwards v Bairstow"
+                }
+              ]
+            },
+            {
+              "text": "The classic case is Edwards v Bairstow, about a man who bought a spinning plant for £12,000 and sold it at a profit of £18,000. An appeal could only be about the law. The House of Lords still stepped in, because on the facts there was only one reasonable answer. A finding can fall if there was no evidence for it, or if nobody could reasonably have reached it.",
+              "sources": [
+                {
+                  "id": "endicott",
+                  "locator": "Edwards v Bairstow"
+                }
+              ]
+            },
+            {
+              "text": "The government’s own guide to employment appeals lists this as a legal mistake: the employment tribunal “had no evidence to support its decision”.",
+              "sources": [
+                {
+                  "id": "gov-eat",
+                  "locator": "Overview"
+                }
+              ]
+            },
+            {
+              "text": "There is a second version. In 2004 the Court of Appeal said a plain factual mistake can be a legal error if four things are true: the mistake was about an existing fact, the true fact is “uncontentious and objectively verifiable”, it was not your fault or your lawyer’s, and it mattered to the result.",
+              "sources": [
+                {
+                  "id": "e-sshd",
+                  "locator": "[66]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-gates",
+      "title": "The gates",
+      "intro": "Before a judge asks whether the decision was right, you usually have to get through several of these.",
+      "entries": [
+        {
+          "id": "gates-table",
+          "title": "Seven gates",
+          "kind": "Explainer",
+          "date": "2026-12-28",
+          "table": {
+            "caption": "The gates in the way",
+            "columns": [
+              "Gate",
+              "What it does"
+            ],
+            "rows": [
+              [
+                "1. Time",
+                "Miss the deadline and you have to explain why before anyone reads your argument"
+              ],
+              [
+                "2. Type of mistake",
+                "On some routes, only a mistake of law counts"
+              ],
+              [
+                "3. Permission",
+                "A judge decides whether your appeal is worth hearing"
+              ],
+              [
+                "4. Paper only",
+                "That decision is often made without you in the room"
+              ],
+              [
+                "5. Second time round",
+                "A good case is not enough. It must also matter to other people."
+              ],
+              [
+                "6. No appeal from “no”",
+                "A refusal of permission cannot itself be appealed"
+              ],
+              [
+                "7. It would not have mattered",
+                "In judicial review, you can prove a mistake and still lose"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "The permission test for a first civil appeal is a “real prospect of success”, or “some other compelling reason” to hear it.",
+              "sources": [
+                {
+                  "id": "cpr52",
+                  "locator": "Rule 52.6(1)"
+                }
+              ]
+            },
+            {
+              "text": "For a second civil appeal you need more. There must be a real prospect of success and “an important point of principle or practice”, or some other compelling reason. So a second appeal can have a good chance of winning and still be turned away.",
+              "sources": [
+                {
+                  "id": "cpr52",
+                  "locator": "Rule 52.7(2)"
+                }
+              ]
+            },
+            {
+              "text": "The Court of Appeal decides permission “on paper without an oral hearing” unless the judge thinks it cannot be decided fairly that way.",
+              "sources": [
+                {
+                  "id": "cpr52",
+                  "locator": "Rule 52.5(1) and (2)"
+                }
+              ]
+            },
+            {
+              "text": "If a judge marks a case “totally without merit”, you can lose the chance to ask again in person. This applies to judicial review and to some civil appeals.",
+              "sources": [
+                {
+                  "id": "cpr54",
+                  "locator": "Rule 54.12(7)"
+                },
+                {
+                  "id": "cpr52",
+                  "locator": "Rule 52.4(3)"
+                }
+              ]
+            },
+            {
+              "text": "You cannot appeal against being refused permission. The Act says so in one line. You can sometimes ask a second court for permission, if the rules allow it.",
+              "sources": [
+                {
+                  "id": "aja54",
+                  "locator": "Section 54(4)"
+                },
+                {
+                  "id": "cpr52",
+                  "locator": "Rule 52.3(3)"
+                }
+              ]
+            },
+            {
+              "text": "When the Upper Tribunal refuses permission to appeal, Parliament has said the decision is “final, and not liable to be questioned or set aside in any other court”. There are narrow exceptions, such as bad faith or a fundamental breach of natural justice (the basic rules of a fair hearing).",
+              "sources": [
+                {
+                  "id": "tcea11a",
+                  "locator": "Section 11A(2) to (4)"
+                }
+              ]
+            },
+            {
+              "text": "In judicial review the court must refuse if it is “highly likely” the result would have been much the same anyway. It can make an exception for reasons of “exceptional public interest”.",
+              "sources": [
+                {
+                  "id": "sca31",
+                  "locator": "Section 31(2A), (2B), (3D) and (3E)"
+                }
+              ]
+            },
+            {
+              "text": "One small window stays open. A finished appeal can be reopened if that is needed “to avoid real injustice”, the case is exceptional and there is no other remedy.",
+              "sources": [
+                {
+                  "id": "cpr52",
+                  "locator": "Rule 52.30(1)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "supreme-court-count",
+          "title": "How many get through at the top",
+          "kind": "Independent Tribunal assessment",
+          "date": "2026-12-28",
+          "paragraphs": [
+            {
+              "text": "We counted the Supreme Court’s own published lists from June 2025 to March 2026. We found 119 refusals and 34 grants, 10 of them only in part. That is about 22 per cent let in.",
+              "sources": [
+                {
+                  "id": "uksc-2025",
+                  "locator": "Decision table"
+                },
+                {
+                  "id": "uksc-2026",
+                  "locator": "Decision table"
+                }
+              ]
+            },
+            {
+              "text": "Credit where due: the Supreme Court publishes every decision with the judges’ names and a reason. The reason is usually one sentence.",
+              "sources": [
+                {
+                  "id": "uksc-2025",
+                  "locator": "Decision table"
+                },
+                {
+                  "id": "uksc-2026",
+                  "locator": "Decision table"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "jr-count",
+          "title": "Judicial review: a snapshot",
+          "kind": "Explainer",
+          "date": "2026-12-28",
+          "paragraphs": [
+            {
+              "text": "About 1,300 judicial review claims were made in January to March 2026. When the figures were published, 210 had reached the permission stage. Of those, 42 were let through at least in part and 120 were refused. Of the 210, 26 were marked totally without merit. These figures change as cases finish.",
+              "sources": [
+                {
+                  "id": "moj-q1",
+                  "locator": "Section 8, Judicial reviews"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new-gate",
+      "title": "A new gate is being argued over right now",
+      "intro": "Until now, a person convicted by magistrates has not needed permission to appeal to the Crown Court.",
+      "entries": [
+        {
+          "id": "magistrates-bill",
+          "title": "The Courts and Tribunals Bill",
+          "kind": "Explainer",
+          "date": "2026-12-28",
+          "paragraphs": [
+            {
+              "text": "The government’s Bill would replace that automatic right with a permission stage. The new hearing would cover only the issues the judge let through.",
+              "sources": [
+                {
+                  "id": "bill-rs",
+                  "locator": "Principal proposals"
+                }
+              ]
+            },
+            {
+              "text": "The Bar Council, which represents barristers, said the change would remove “a vital safeguard against wrongful summary conviction”.",
+              "sources": [
+                {
+                  "id": "bar",
+                  "locator": "Clause 6: Appeals from magistrates’ courts"
+                }
+              ]
+            },
+            {
+              "text": "On 1 December 2026 the House of Lords voted to keep the automatic right. The Bill then went back to the Commons, which can disagree. We found no report of a final vote as of 28 December 2026.",
+              "sources": [
+                {
+                  "id": "bill-bm",
+                  "locator": "Report stage votes"
+                },
+                {
+                  "id": "bill-3r",
+                  "locator": "What happens next"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "for-and-against",
+      "title": "Is the gatekeeping fair?",
+      "intro": "There is a serious case for gates, and a serious case against these ones.",
+      "entries": [
+        {
+          "id": "case-for",
+          "title": "The case for",
+          "kind": "Explainer",
+          "date": "2026-12-28",
+          "paragraphs": [
+            {
+              "text": "Lord Justice Lewison put it best: “The trial is not a dress rehearsal. It is the first and last night of the show.”",
+              "sources": [
+                {
+                  "id": "fage",
+                  "locator": "[114](ii)"
+                }
+              ]
+            },
+            {
+              "text": "The trial judge heard everything. The appeal court, in the same judgment’s words, “will only be island hopping” across the evidence. Running every trial twice would use up court time, and it “will seldom lead to a different outcome”.",
+              "sources": [
+                {
+                  "id": "fage",
+                  "locator": "[114](iii) and (iv)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "case-against",
+          "title": "The case against, and what we think",
+          "kind": "Independent Tribunal assessment",
+          "date": "2026-12-28",
+          "paragraphs": [
+            {
+              "text": "One more point for the gates: the person who won also needs the case to end.",
+              "sources": []
+            },
+            {
+              "text": "Now the other side. The gate is run by the same system whose mistake you are complaining about. The decision is often made on paper, and you cannot appeal it. If the gatekeeper gets it wrong, almost nobody ever finds out.",
+              "sources": []
+            },
+            {
+              "text": "We do not think the answer is to remove the gates. We think a fair gate does three things: it tells you clearly why you were refused, it gives you one real second look, and it publishes how many people it turns away.",
+              "sources": []
+            },
+            {
+              "text": "Asking “did the judge get the law wrong?” is a good question. It should not be used to avoid the other one: did the judge get it wrong?",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practical",
+      "title": "If you want to appeal",
+      "intro": "General steps, not advice about your case.",
+      "entries": [
+        {
+          "id": "steps",
+          "title": "What to do first",
+          "kind": "Explainer",
+          "date": "2026-12-28",
+          "paragraphs": [
+            {
+              "text": "Write down the date of the decision today. Time limits are short, and some run from the hearing and not from the written reasons.",
+              "sources": [
+                {
+                  "id": "cpr52",
+                  "locator": "Rule 52.12(2)"
+                }
+              ]
+            },
+            {
+              "text": "In a civil case you can ask the judge for permission at the hearing where the decision is made. If the judge says no, you can usually ask the appeal court.",
+              "sources": [
+                {
+                  "id": "cpr52",
+                  "locator": "Rule 52.3(2) and (3)"
+                }
+              ]
+            },
+            {
+              "text": "Name the mistake. “I disagree” rarely works. “The judge applied the wrong test”, “there was no evidence for this finding” or “I was not allowed to answer this point” is something a court can deal with.",
+              "sources": [
+                {
+                  "id": "gov-eat",
+                  "locator": "Overview"
+                },
+                {
+                  "id": "cpr52",
+                  "locator": "Rule 52.21(3)"
+                }
+              ]
+            },
+            {
+              "text": "Get advice early if you can. Losing an appeal can cost you more. In a magistrates’ appeal, the sentence can also change.",
+              "sources": [
+                {
+                  "id": "gov-mags",
+                  "locator": "If you lose your appeal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Limits of this page",
+      "intro": "What we did not check.",
+      "entries": [
+        {
+          "id": "limits-note",
+          "title": "What we did not check",
+          "kind": "Coverage limitation",
+          "date": "2026-12-28",
+          "paragraphs": [
+            {
+              "text": "We did not find a clear published percentage for permission in the Court of Appeal’s civil cases, so we do not give one. We read Edwards v Bairstow through a university textbook’s notes, not the full judgment. The Supreme Court figures are our own count: linked cases are counted separately, and rows with no result shown were left out.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "mca108",
+      "title": "Magistrates’ Courts Act 1980, section 108: right of appeal to the Crown Court",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1980/43/section/108",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "sca79",
+      "title": "Senior Courts Act 1981, section 79: practice and procedure in the Crown Court",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1981/54/section/79",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "gov-mags",
+      "title": "Appeal a magistrates’ court decision",
+      "publisher": "GOV.UK",
+      "type": "key source",
+      "url": "https://www.gov.uk/appeal-magistrates-court-decision/print",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "cpr52",
+      "title": "Civil Procedure Rules, Part 52: Appeals",
+      "publisher": "Ministry of Justice",
+      "type": "legislation",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part52",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "aja54",
+      "title": "Access to Justice Act 1999, section 54: permission to appeal",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1999/22/section/54",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "tcea11",
+      "title": "Tribunals, Courts and Enforcement Act 2007, section 11: right to appeal to the Upper Tribunal",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2007/15/section/11",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "gov-eat",
+      "title": "Appeal to the Employment Appeal Tribunal",
+      "publisher": "GOV.UK",
+      "type": "key source",
+      "url": "https://www.gov.uk/appeal-employment-appeal-tribunal/print",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "ha204",
+      "title": "Housing Act 1996, section 204: right of appeal to county court on point of law",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1996/52/section/204",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "cpr54",
+      "title": "Civil Procedure Rules, Part 54: Judicial Review",
+      "publisher": "Ministry of Justice",
+      "type": "legislation",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part54",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "sca31",
+      "title": "Senior Courts Act 1981, section 31: application for judicial review",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1981/54/section/31",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "uksc-2026",
+      "title": "Permission to Appeal: January 2026 to March 2026",
+      "publisher": "UK Supreme Court",
+      "type": "key source",
+      "url": "https://supremecourt.uk/news/permission-to-appeal-march-2026",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "uksc-rules",
+      "title": "The Supreme Court Rules 2024",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/uksi/2024/949/made",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "arb69",
+      "title": "Arbitration Act 1996, section 69: appeal on point of law",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1996/23/section/69",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "arb70",
+      "title": "Arbitration Act 1996, section 70: supplementary provisions",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1996/23/section/70",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "endicott",
+      "title": "Administrative Law, chapter 9: notes on key cases (Edwards v Bairstow)",
+      "publisher": "Oxford University Press",
+      "type": "key source",
+      "url": "https://learninglink.oup.com/access/content/endicott5e-student-resources/endicott5e-chapter-9-notes-on-key-cases",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "e-sshd",
+      "title": "E v Secretary of State for the Home Department [2004] EWCA Civ 49",
+      "publisher": "The National Archives",
+      "type": "Judgment (Court of Appeal)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2004/49",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "tcea11a",
+      "title": "Tribunals, Courts and Enforcement Act 2007, section 11A: finality of decisions about permission to appeal",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2007/15/section/11A",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "uksc-2025",
+      "title": "Permission to Appeal: June 2025 to December 2025",
+      "publisher": "UK Supreme Court",
+      "type": "key source",
+      "url": "https://supremecourt.uk/news/permission-to-appeal-2025",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "moj-q1",
+      "title": "Civil Justice Statistics Quarterly: January to March 2026",
+      "publisher": "Ministry of Justice",
+      "type": "key source",
+      "url": "https://www.gov.uk/government/statistics/civil-justice-statistics-quarterly-january-to-march-2026/civil-justice-statistics-quarterly-january-to-march-2026",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "bill-rs",
+      "title": "Courts and Tribunals Bill: Lords Agree Key Changes",
+      "publisher": "LawNews (solicitornews.co.uk)",
+      "type": "key source",
+      "url": "https://solicitornews.co.uk/courts-and-tribunals-bill-lords-report-stage/",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "bar",
+      "title": "Briefing: Courts and Tribunals Bill, Lords Report stage",
+      "publisher": "Bar Council",
+      "type": "key source",
+      "url": "https://www.barcouncil.org.uk/static/44186f2b-df36-4a2d-89c887a9983b6a38/Bar-Council-Briefing-Courts-and-Tribunals-Bill-Lords-Report-December-2026.pdf",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "bill-bm",
+      "title": "Lords defeat key Courts and Tribunals Bill measures",
+      "publisher": "The Barrister",
+      "type": "key source",
+      "url": "https://barristermagazine.com/lords-defeat-key-courts-and-tribunals-bill-measures-affecting-jury-rights/",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "bill-3r",
+      "title": "Courts and Tribunals Bill Completes Lords Third Reading",
+      "publisher": "LawNews (solicitornews.co.uk)",
+      "type": "key source",
+      "url": "https://solicitornews.co.uk/courts-and-tribunals-bill-third-reading/",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "fage",
+      "title": "Fage UK Ltd v Chobani UK Ltd [2014] EWCA Civ 5",
+      "publisher": "The National Archives",
+      "type": "Judgment (Court of Appeal)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2014/5",
+      "checked": "2026-12-28"
+    }
+  ]
+}
