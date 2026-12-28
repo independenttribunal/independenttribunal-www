@@ -40,6 +40,10 @@
     {
       "id": "speech-offences",
       "title": "Speech offences: the case register"
+    },
+    {
+      "id": "who-regulates-the-regulators",
+      "title": "Who regulates the regulators?"
     }
   ],
   "highlights": [
@@ -1235,43 +1239,13 @@
     {
       "id": "who-regulates",
       "title": "Who regulates the regulator?",
-      "intro": "UKLFI Charitable Trust answers to the Charity Commission. This section explains who the Commission answers to, what its own rules say about a charity and a company that share a name, and how to ask it for documents.",
+      "intro": "UKLFI Charitable Trust answers to the Charity Commission. This section explains who the Commission answers to, and what its own rules say about a charity and a company that share a name.",
       "entries": [
         {
           "id": "parliament",
           "title": "Parliament does",
           "kind": "Explainer",
           "date": "2026-12-28",
-          "table": {
-            "caption": "Where to take a complaint about the Charity Commission",
-            "columns": [
-              "Go to",
-              "What they can do",
-              "Limits"
-            ],
-            "rows": [
-              [
-                "The Commission’s own complaints team",
-                "Look at delay, or how you were treated",
-                "Within three months. It will not reopen a regulatory decision."
-              ],
-              [
-                "Your MP",
-                "Ask the Commission questions. Pass your complaint to the Ombudsman.",
-                "An MP cannot order the Commission to decide a case one way."
-              ],
-              [
-                "The Public Service Ombudsman",
-                "Investigate bad handling",
-                "You go through your MP, after the Commission’s own process. It cannot overturn decisions."
-              ],
-              [
-                "The courts",
-                "Rule on whether a decision was lawful",
-                "Slow, expensive, and with short deadlines. Get legal advice first."
-              ]
-            ]
-          },
           "paragraphs": [
             {
               "text": "The Charity Commission is a government department without a minister in charge. It describes itself as independent and “accountable to Parliament”.",
@@ -1296,6 +1270,21 @@
                 {
                   "id": "rozenberg-2026",
                   "locator": "Background and court ruling"
+                }
+              ]
+            },
+            {
+              "text": "For the full picture, including the regulators of solicitors, barristers and doctors, see Who regulates the regulators?",
+              "sources": [
+                {
+                  "id": "cc-complaints",
+                  "locator": "Complaints procedure"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Who regulates the regulators?",
+                  "url": "/research/who-regulates-the-regulators/"
                 }
               ]
             }
@@ -1392,79 +1381,26 @@
         },
         {
           "id": "foi-request",
-          "title": "Ask for the documents",
+          "title": "Ask the questions",
           "kind": "Explainer",
           "date": "2026-12-28",
-          "table": {
-            "caption": "A freedom of information request you can copy",
-            "columns": [
-              "Part",
-              "Text"
-            ],
-            "rows": [
-              [
-                "Opening",
-                "This is a request under the Freedom of Information Act 2000. Please treat each question separately. If you refuse one, please still answer the others."
-              ],
-              [
-                "1. Policy",
-                "Please send any internal policy, checklist or staff guidance on charities that share a name, website, staff or premises with a non-charity, beyond your published “Guidance for charities with a connection to a non-charity”."
-              ],
-              [
-                "2. Numbers",
-                "Since 1 January 2023, how many cases have you opened about a charity’s connection to a non-charity? How many ended in no action, advice, an action plan, an official warning or a statutory inquiry?"
-              ],
-              [
-                "3. Names",
-                "Since 1 January 2023, how many times have you ordered a charity to change its name under section 42 of the Charities Act 2011?"
-              ],
-              [
-                "4. This case",
-                "Is your case into UKLFI Charitable Trust (no. 1169041), confirmed to the press in July 2025, still open? On what date did it open and, if it has closed, on what date did it close and what was the outcome?"
-              ],
-              [
-                "5. Publishing",
-                "What is your policy on telling the public how a case ended, when you have already confirmed to the press that it exists?"
-              ],
-              [
-                "Closing",
-                "If answering would cost too much, please tell me how to narrow the request. Please reply by email."
-              ]
-            ]
-          },
           "paragraphs": [
             {
-              "text": "Yes, the Charity Commission is covered by the Freedom of Information Act, like other government departments. Anyone can ask. Email FOIRequests@charitycommission.gov.uk with your name and an address for the reply. It must answer promptly, and within 20 working days at most.",
+              "text": "You can ask your MP, and you can send the Charity Commission a freedom of information request. The questions are ready to copy: three for your MP and five for the Commission.",
               "sources": [
                 {
                   "id": "cc-publication",
                   "locator": "Where to send a request"
+                }
+              ],
+              "links": [
+                {
+                  "text": "three for your MP",
+                  "url": "/research/who-regulates-the-regulators/#mp-questions"
                 },
                 {
-                  "id": "foia-s10",
-                  "locator": "Section 10(1)"
-                },
-                {
-                  "id": "govuk-foi",
-                  "locator": "What to include"
-                }
-              ]
-            },
-            {
-              "text": "Expect a refusal if you ask for the case file. The law lets a regulator hold back information if releasing it would be likely to harm its work, unless the public interest in releasing it is stronger. So this request asks mostly for policies, numbers and dates, which are harder to refuse.",
-              "sources": [
-                {
-                  "id": "foia-s31",
-                  "locator": "Section 31(1)(g) and (2)"
-                }
-              ]
-            },
-            {
-              "text": "If the answer is no, ask the Commission for an internal review. After that you can complain to the Information Commissioner, who enforces freedom of information law. So this is one more regulator of the regulator.",
-              "sources": [
-                {
-                  "id": "foia-s50",
-                  "locator": "Section 50"
+                  "text": "five for the Commission",
+                  "url": "/research/who-regulates-the-regulators/#foi-request"
                 }
               ]
             },
@@ -1967,38 +1903,6 @@
       "publisher": "The Charity Commission",
       "type": "key source",
       "url": "https://www.gov.uk/government/organisations/charity-commission/about/publication-scheme",
-      "checked": "2026-12-28"
-    },
-    {
-      "id": "govuk-foi",
-      "title": "How to make a freedom of information request",
-      "publisher": "GOV.UK",
-      "type": "key source",
-      "url": "https://www.gov.uk/make-a-freedom-of-information-request/how-to-make-an-foi-request",
-      "checked": "2026-12-28"
-    },
-    {
-      "id": "foia-s10",
-      "title": "Freedom of Information Act 2000, section 10: time for compliance",
-      "publisher": "legislation.gov.uk",
-      "type": "legislation",
-      "url": "https://www.legislation.gov.uk/ukpga/2000/36/section/10",
-      "checked": "2026-12-28"
-    },
-    {
-      "id": "foia-s31",
-      "title": "Freedom of Information Act 2000, section 31: law enforcement",
-      "publisher": "legislation.gov.uk",
-      "type": "legislation",
-      "url": "https://www.legislation.gov.uk/ukpga/2000/36/section/31",
-      "checked": "2026-12-28"
-    },
-    {
-      "id": "foia-s50",
-      "title": "Freedom of Information Act 2000, section 50: application for decision by the Commissioner",
-      "publisher": "legislation.gov.uk",
-      "type": "legislation",
-      "url": "https://www.legislation.gov.uk/ukpga/2000/36/section/50",
       "checked": "2026-12-28"
     },
     {

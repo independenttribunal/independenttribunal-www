@@ -1,0 +1,681 @@
+{
+  "id": "who-regulates-the-regulators",
+  "category": "legal-study",
+  "title": "Who regulates the regulators?",
+  "subtitle": "The Charity Commission, the solicitors’ and barristers’ regulators and the doctors’ regulator all answer to someone. Here is who, how to complain, and the questions to ask.",
+  "disclaimer": "This page draws only on publicly available sources and media reporting.",
+  "summary": "Most British regulators have a regulator of their own, and every chain ends in Parliament. In 2026 MPs found the Charity Commission in contempt of Parliament, and the Legal Services Board publicly censured the Solicitors Regulation Authority. This page shows who watches whom, where to complain, and which questions to put to your MP and to the Charity Commission about a case that has had no published outcome for 17 months.",
+  "card": {
+    "takeaway": "Parliament does, at the end of every chain. This year it found the Charity Commission in contempt.",
+    "facts": [
+      0,
+      1,
+      2
+    ]
+  },
+  "checked": "2026-12-28",
+  "jurisdiction": "United Kingdom (mainly England and Wales)",
+  "tags": [
+    "uk",
+    "regulators",
+    "Charity Commission",
+    "SRA",
+    "GMC",
+    "ombudsman",
+    "freedom of information",
+    "Parliament"
+  ],
+  "scope": "Who oversees five UK regulators and complaint bodies, what that oversight has done recently, and how a member of the public can use it. It does not judge any open case.",
+  "status_note": "Status as of 28 December 2026. We found no published outcome in the Charity Commission’s case into UKLFI Charitable Trust. Nobody named was contacted.",
+  "related": [
+    {
+      "id": "uklfi-case-register",
+      "title": "UK Lawyers for Israel (UKLFI): UK domestic case register"
+    },
+    {
+      "id": "judge-in-your-own-cause",
+      "title": "Judge in Your Own Cause? Who Decides Whether a Judge Is Biased"
+    },
+    {
+      "id": "someone-will-sue",
+      "title": "Someone will sue"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "Charity Commission",
+      "value": "In contempt of Parliament",
+      "detail": "Committee of Privileges, July 2026 · it apologised “unreservedly”",
+      "target": "charity-contempt"
+    },
+    {
+      "label": "Solicitors’ regulator",
+      "value": "Publicly censured",
+      "detail": "By the Legal Services Board, March 2026",
+      "target": "sra-censure"
+    },
+    {
+      "label": "UKLFI charity case",
+      "value": "17 months, no outcome",
+      "detail": "Confirmed July 2025 · nothing published that we could find",
+      "target": "the-questions"
+    },
+    {
+      "label": "Your way in",
+      "value": "Your MP",
+      "detail": "Can ask questions and pass complaints to the Ombudsman",
+      "target": "where-to-complain"
+    }
+  ],
+  "sections": [
+    {
+      "id": "the-chain",
+      "title": "Who watches whom",
+      "intro": "The short answer is that most regulators have a regulator, and every chain ends in Parliament.",
+      "entries": [
+        {
+          "id": "chain-table",
+          "title": "The chain",
+          "kind": "Explainer",
+          "date": "2026-12-28",
+          "table": {
+            "caption": "Who regulates the regulators",
+            "columns": [
+              "Regulator",
+              "Who it regulates",
+              "Who watches it",
+              "And above that"
+            ],
+            "rows": [
+              [
+                "Charity Commission",
+                "Charities in England and Wales",
+                "Parliament. The Public Service Ombudsman looks at bad handling.",
+                "Voters"
+              ],
+              [
+                "Solicitors Regulation Authority (SRA)",
+                "Solicitors and law firms in England and Wales",
+                "Legal Services Board",
+                "Parliament, through the Lord Chancellor"
+              ],
+              [
+                "Bar Standards Board (BSB)",
+                "Barristers in England and Wales",
+                "Legal Services Board",
+                "Parliament, through the Lord Chancellor"
+              ],
+              [
+                "General Medical Council (GMC)",
+                "Doctors in the UK",
+                "Professional Standards Authority",
+                "Parliament and the devolved parliaments, which get its yearly report"
+              ],
+              [
+                "Public Service Ombudsman",
+                "Government departments, and the NHS in England",
+                "A committee of MPs examines its reports",
+                "Voters"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "The courts sit beside all of this. A judge can rule that a regulator broke the law. That is slow and expensive, and you need legal advice first.",
+              "sources": [
+                {
+                  "id": "cc-complaints",
+                  "locator": "What the Ombudsman cannot do"
+                }
+              ]
+            },
+            {
+              "text": "The overseers do not take over your case. The Legal Services Board says it does not provide services directly to the public. The Professional Standards Authority says it cannot handle complaints about individual health workers, but it does want to hear what a regulator was like to deal with.",
+              "sources": [
+                {
+                  "id": "lsb-enquiries",
+                  "locator": "Enquiries from the public"
+                },
+                {
+                  "id": "psa-involved",
+                  "locator": "Give feedback on a regulator"
+                },
+                {
+                  "id": "lsb-framework",
+                  "locator": "Accountability to Parliament"
+                },
+                {
+                  "id": "psa-law",
+                  "locator": "Schedule 7: reports to Parliament"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "does-it-work",
+      "title": "Does anyone actually check?",
+      "intro": "Sometimes, yes. Here are three results from the past year or so.",
+      "entries": [
+        {
+          "id": "charity-contempt",
+          "title": "The Charity Commission: in contempt of Parliament",
+          "kind": "Public record",
+          "date": "2026-07-15",
+          "paragraphs": [
+            {
+              "text": "The Ombudsman upheld complaints from two people about how the Commission had handled their reports of sexual abuse and exploitation linked to charities. The Commission went to court to stop the Ombudsman’s reports reaching Parliament. The High Court refused permission.",
+              "sources": [
+                {
+                  "id": "rozenberg-2026",
+                  "locator": "Background and court ruling"
+                }
+              ]
+            },
+            {
+              "text": "In July 2026 the Commons Committee of Privileges found that the Commission had committed a contempt of Parliament. In September MPs endorsed that finding. The Commission’s chair said: “We accept the committee’s report in full and apologise unreservedly.”",
+              "sources": [
+                {
+                  "id": "cs-contempt-2026",
+                  "locator": "15 July 2026 report"
+                },
+                {
+                  "id": "rozenberg-2026",
+                  "locator": "14 September vote"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sra-censure",
+          "title": "The solicitors’ regulator: publicly censured",
+          "kind": "Public record",
+          "paragraphs": [
+            {
+              "text": "The Legal Services Board has used its legal powers against the SRA three times: formal directions in 2025, after the law firm Axiom Ince collapsed and £60 million of clients’ money was lost, then performance targets and a public censure over another firm. It has since announced further enforcement action.",
+              "sources": [
+                {
+                  "id": "lsb-sra-2026",
+                  "locator": "Statement on further action"
+                },
+                {
+                  "id": "lsb-who",
+                  "locator": "How it uses its powers"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gmc-review",
+          "title": "The doctors’ regulator: full marks",
+          "kind": "Public record",
+          "date": "2025-12-16",
+          "paragraphs": [
+            {
+              "text": "The Professional Standards Authority found that the GMC met all 18 of its standards for 2024/25. Oversight does not always find a problem. You can still ask whether the standards test the right things.",
+              "sources": [
+                {
+                  "id": "psa-gmc-2025",
+                  "locator": "Review of 2024/25"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-questions",
+      "title": "The questions to ask",
+      "intro": "Three questions that have already been put to an MP, and five we would put to the Charity Commission ourselves. They start from one open case: UKLFI Charitable Trust, the charity linked to UK Lawyers for Israel.",
+      "entries": [
+        {
+          "id": "mp-questions",
+          "title": "For your MP",
+          "kind": "Explainer",
+          "date": "2026-12-28",
+          "table": {
+            "caption": "Three questions from a published letter, and a version that is harder to dodge",
+            "columns": [
+              "About",
+              "As asked in the letter",
+              "Our version"
+            ],
+            "rows": [
+              [
+                "The outcome",
+                "What has the case into UKLFI Charitable Trust found, and when will the Commission say so publicly?",
+                "Is the case still open? If so, when will it finish? If not, when did it close, and will the outcome be published?"
+              ],
+              [
+                "The complaints",
+                "How many complaints has the Commission received from UK Lawyers for Israel since October 2023, how many led to action, and how does it treat a complaint whose evidence is a foreign government’s claim?",
+                "How does the Commission check a complaint that relies on a foreign government’s claims? Can it count how many complaints come from the same organisation? If not, why not?"
+              ],
+              [
+                "The same test",
+                "Does it apply the same test to a charity that promotes the Israeli state’s case as to the charities linked to Iran that it is investigating?",
+                "Is there one written test for a charity’s independence from a foreign government, whichever government it is? Please publish it."
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "The middle column shortens a letter that a constituent sent to an MP in October 2026 and then published. It appears to follow a campaign by NewsCord. The letter’s description of the charity is the writer’s own. UKLFI says its contacts with Israeli officials do not compromise its independence. We link to the letter for the questions and the reply, not to back everything in it.",
+              "sources": [
+                {
+                  "id": "mp-letter-2026",
+                  "locator": "Letter of 28 October 2026"
+                },
+                {
+                  "id": "newscord-action",
+                  "locator": "Campaign page"
+                },
+                {
+                  "id": "warcrimes-uklfi",
+                  "locator": "UKLFI’s position on independence"
+                }
+              ]
+            },
+            {
+              "text": "The MP said no: “I do not think it is appropriate for me to intervene in the Charity Commission’s investigation; they need to do their work without political pressure.”",
+              "sources": [
+                {
+                  "id": "mp-letter-2026",
+                  "locator": "Reply of 17 November 2026"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "foi-request",
+          "title": "For the Charity Commission",
+          "kind": "Explainer",
+          "date": "2026-12-28",
+          "table": {
+            "caption": "A freedom of information request you can copy",
+            "columns": [
+              "Part",
+              "Text"
+            ],
+            "rows": [
+              [
+                "Opening",
+                "This is a request under the Freedom of Information Act 2000. Please treat each question separately. If you refuse one, please still answer the others."
+              ],
+              [
+                "1. Policy",
+                "Please send any internal policy, checklist or staff guidance on charities that share a name, website, staff or premises with a non-charity, beyond your published “Guidance for charities with a connection to a non-charity”."
+              ],
+              [
+                "2. Numbers",
+                "Since 1 January 2023, how many cases have you opened about a charity’s connection to a non-charity? How many ended in no action, advice, an action plan, an official warning or a statutory inquiry? If that would cost too much, please answer for the last financial year only."
+              ],
+              [
+                "3. Names",
+                "Since 1 January 2023, how many times have you ordered a charity to change its name under section 42 of the Charities Act 2011?"
+              ],
+              [
+                "4. This case",
+                "Is your case into UKLFI Charitable Trust (no. 1169041), confirmed to the press in July 2025, still open? On what date did it open and, if it has closed, on what date did it close and what was the outcome?"
+              ],
+              [
+                "5. Publishing",
+                "What is your policy on telling the public how a case ended, when you have already confirmed to the press that it exists?"
+              ],
+              [
+                "Closing",
+                "If answering would cost too much, please tell me how to narrow the request. Please reply by email."
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "Email it to FOIRequests@charitycommission.gov.uk with your name. The Commission must answer promptly, and within 20 working days at most.",
+              "sources": [
+                {
+                  "id": "cc-publication",
+                  "locator": "Where to send a request"
+                },
+                {
+                  "id": "foia-s10",
+                  "locator": "Section 10(1)"
+                }
+              ]
+            },
+            {
+              "text": "Ask for policies, numbers and dates, not the case file. The law lets a regulator hold back information if releasing it would be likely to harm its work, unless the public interest in releasing it is stronger. NewsCord reports that two requests for the number of UKLFI complaints were refused on cost, because the Commission’s systems have “no specific marker” to search for. That is why question 2 offers a cheaper option.",
+              "sources": [
+                {
+                  "id": "foia-s31",
+                  "locator": "Section 31(1)(g) and (2)"
+                },
+                {
+                  "id": "newscord-editorial",
+                  "locator": "Refused requests"
+                }
+              ]
+            },
+            {
+              "text": "If the answer is no, ask for an internal review. After that, complain to the Information Commission, which used to be called the Information Commissioner’s Office.",
+              "sources": [
+                {
+                  "id": "foia-s50",
+                  "locator": "Section 50"
+                },
+                {
+                  "id": "info-commission",
+                  "locator": "New name"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "where-to-complain",
+      "title": "Where to complain",
+      "intro": "Start with the regulator itself. The next body up will usually ask whether you did.",
+      "entries": [
+        {
+          "id": "routes",
+          "title": "Step by step",
+          "kind": "Explainer",
+          "date": "2026-12-28",
+          "table": {
+            "caption": "How to complain about a regulator",
+            "columns": [
+              "About",
+              "First",
+              "Then",
+              "Watch out"
+            ],
+            "rows": [
+              [
+                "Charity Commission",
+                "Its own complaints team",
+                "Your MP, who can pass it to the Public Service Ombudsman",
+                "Three-month limit. Nobody on this route can overturn a decision."
+              ],
+              [
+                "SRA",
+                "Its own complaints team",
+                "The Independent Reviewer of Complaints, within 20 working days of the SRA’s reply",
+                "Six-month limit. Service only, not decisions."
+              ],
+              [
+                "GMC",
+                "Its own complaints process",
+                "Tell the Professional Standards Authority how it went",
+                "The Authority will not take up your case. It uses what you say in its reviews."
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "Complain about how you were treated, such as delay, silence or bias. If your complaint is only that the decision was wrong, all of these routes will send you away.",
+              "sources": [
+                {
+                  "id": "cc-complaints",
+                  "locator": "Where we can’t help"
+                },
+                {
+                  "id": "sra-complaints",
+                  "locator": "Independent review"
+                },
+                {
+                  "id": "psa-involved",
+                  "locator": "Feedback on a regulator"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "our-view",
+      "title": "What we think",
+      "intro": "This section is comment.",
+      "entries": [
+        {
+          "id": "when-not-how",
+          "title": "Ask when, not how",
+          "kind": "Independent Tribunal assessment",
+          "date": "2026-12-28",
+          "paragraphs": [
+            {
+              "text": "The MP who said no has a point. Nobody should want politicians deciding who gets investigated. But asking when a case will end is not the same as asking how it should end. MPs can ask the first question without touching the second. That is why our version of the questions asks about dates, rules and publication.",
+              "sources": []
+            }
+          ]
+        },
+        {
+          "id": "silence",
+          "title": "Silence is a decision too",
+          "kind": "Independent Tribunal assessment",
+          "date": "2026-12-28",
+          "paragraphs": [
+            {
+              "text": "A regulator that confirms a case to the press and then says nothing for 17 months leaves everyone worse off. The people who complained do not know if they were heard. The charity stays under suspicion with no way to clear its name. The public learns nothing.",
+              "sources": [
+                {
+                  "id": "mee-cc-2025",
+                  "locator": "Case confirmed 25 July 2025"
+                }
+              ]
+            },
+            {
+              "text": "So here is a simple rule we would like to see. If a regulator tells the public that a case is open, it should tell the public when the case closes, and why.",
+              "sources": []
+            },
+            {
+              "text": "Who regulates the regulators? On paper, Parliament. In practice, whoever keeps asking.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "title": "Limits of this page",
+      "intro": "What we did not check.",
+      "entries": [
+        {
+          "id": "limits-note",
+          "title": "What is missing",
+          "kind": "Coverage limitation",
+          "date": "2026-12-28",
+          "paragraphs": [
+            {
+              "text": "This page covers five bodies, mostly for England and Wales. Scotland and Northern Ireland have their own charity regulators. We could not open some pages of the BSB, the GMC and the Legal Services Board, so there is no complaint route here for the BSB. We have not seen any regulator’s case file. No published outcome does not mean nothing was done. This is information, not legal advice.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "cc-complaints",
+      "title": "Complaints procedure",
+      "publisher": "The Charity Commission",
+      "type": "key source",
+      "url": "https://www.gov.uk/government/organisations/charity-commission/about/complaints-procedure",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "cs-contempt-2026",
+      "title": "Commission apologises ‘unreservedly’ after being found in contempt of parliament",
+      "publisher": "Civil Society",
+      "type": "key source",
+      "url": "https://www.civilsociety.co.uk/news/commission-apologises-unreservedly-after-being-found-in-contempt-of-parliament.html",
+      "date": "2026-07-15",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "rozenberg-2026",
+      "title": "Don’t mess with parliament",
+      "publisher": "A Lawyer Writes, by Joshua Rozenberg",
+      "type": "key source",
+      "url": "https://rozenberg.substack.com/p/dont-mess-with-parliament",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "cc-publication",
+      "title": "Publication scheme and how to request information",
+      "publisher": "The Charity Commission",
+      "type": "key source",
+      "url": "https://www.gov.uk/government/organisations/charity-commission/about/publication-scheme",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "foia-s10",
+      "title": "Freedom of Information Act 2000, section 10: time for compliance",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/36/section/10",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "foia-s31",
+      "title": "Freedom of Information Act 2000, section 31: law enforcement",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/36/section/31",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "foia-s50",
+      "title": "Freedom of Information Act 2000, section 50: application for decision by the Commissioner",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/36/section/50",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "mee-cc-2025",
+      "title": "Charity watchdog investigating UK Lawyers for Israel's charitable trust",
+      "publisher": "Middle East Eye",
+      "type": "key source",
+      "url": "https://www.middleeasteye.net/news/charity-commission-launches-investigation-uk-lawyers-israels-charitable-trust-0",
+      "date": "2025-07-25",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "warcrimes-uklfi",
+      "title": "P12 UK Lawyers for Israel (UKLFI): legal warfare by letter, and the leaked files on its Israeli government contacts",
+      "publisher": "Planetary Council · warcrimes.planetarycouncil.org",
+      "type": "key source",
+      "url": "https://warcrimes.planetarycouncil.org/uklfi/",
+      "date": "2026-12-25",
+      "checked": "2026-12-25"
+    },
+    {
+      "id": "lsb-enquiries",
+      "title": "Enquiries from the public",
+      "publisher": "Legal Services Board",
+      "type": "key source",
+      "url": "https://legalservicesboard.org.uk/enquiries",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "lsb-who",
+      "title": "Who we are",
+      "publisher": "Legal Services Board",
+      "type": "key source",
+      "url": "https://legalservicesboard.org.uk/about-us/who-we-are",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "lsb-sra-2026",
+      "title": "LSB intensifies action to improve SRA performance and protect consumers",
+      "publisher": "Legal Services Board",
+      "type": "key source",
+      "url": "https://legalservicesboard.org.uk/news/lsb-intensifies-action-to-improve-sra-performance-and-protect-consumers",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "lsb-framework",
+      "title": "LSB framework document",
+      "publisher": "Legal Services Board and Ministry of Justice",
+      "type": "key source",
+      "url": "https://legalservicesboard.org.uk/our-relationships/lsb-framework-document",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "psa-involved",
+      "title": "Get involved",
+      "publisher": "Professional Standards Authority",
+      "type": "key source",
+      "url": "https://www.professionalstandards.org.uk/about-us/get-involved",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "psa-gmc-2025",
+      "title": "PSA publishes its review of the General Medical Council performance for 2024/25",
+      "publisher": "Professional Standards Authority",
+      "type": "key source",
+      "url": "https://www.professionalstandards.org.uk/node/1746",
+      "date": "2025-12-16",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "psa-law",
+      "title": "National Health Service Reform and Health Care Professions Act 2002, Schedule 7",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2002/17/schedule/7",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "sra-complaints",
+      "title": "Complaints about our service",
+      "publisher": "Solicitors Regulation Authority",
+      "type": "key source",
+      "url": "https://www.sra.org.uk/sra/complaints-service/",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "mp-letter-2026",
+      "title": "A letter to my MP about UK Lawyers for Israel, with the MP’s reply",
+      "publisher": "Pete Gregson, on Substack",
+      "type": "key source",
+      "url": "https://petegregson.substack.com/p/a-letter-to-my-mp-about-uk-lawyers",
+      "date": "2026-11-18",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "newscord-action",
+      "title": "Campaign page on UKLFI’s charity",
+      "publisher": "NewsCord",
+      "type": "key source",
+      "url": "https://newscord.org/action/uklfi-charity-case",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "newscord-editorial",
+      "title": "UK Lawyers for Israel keeps crying wolf",
+      "publisher": "NewsCord",
+      "type": "key source",
+      "url": "https://newscord.org/editorials/uk-lawyers-for-israel-gaza-aid-charities",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "info-commission",
+      "title": "Information Commissioner’s Office is now called Information Commission",
+      "publisher": "GOV.UK",
+      "type": "key source",
+      "url": "https://www.gov.uk/government/organisations/information-commissioner-s-office",
+      "checked": "2026-12-28"
+    }
+  ]
+}

@@ -152,11 +152,12 @@ test("written-out addresses become links and the White Rabbit stays satire", asy
   assert.match(html, /none of the sources on this page records a finding that UKLFI broke the law/);
 });
 
-test("the regulator section keeps the contempt finding apart from UKLFI and the request asks about policy", async () => {
+test("the regulator section keeps the contempt finding apart from UKLFI and the questions live on their own page", async () => {
   const p = await json(`data/profiles/${slug}.json`);
   const s = p.sections.find((x) => x.id === "who-regulates");
   assert.deepEqual(s.entries.map((e) => e.id), ["parliament", "same-name", "foi-request"]);
   assert.match(s.entries[0].paragraphs[1].text, /Those cases had nothing to do with UKLFI/);
   assert.match(s.entries[1].paragraphs.at(-1).text, /no published decision on whether the charity follows this guidance/);
-  assert.equal(s.entries[2].table.rows.length, 7);
+  const html = await read(`public/research/${slug}/index.html`);
+  assert.ok(html.includes('href="/research/who-regulates-the-regulators/#foi-request"'));
 });
