@@ -9,7 +9,7 @@
     "takeaway": "Twelve verified UK domestic cases involving UKLFI, from NHS trusts, universities and a vegan festival to the GMC, SRA and Charity Commission, with outcomes, reversals and rejections."
   },
   "checked": "2026-12-25",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "jurisdiction": "United Kingdom (England, Wales and Scotland)",
   "tags": [
     "UKLFI",
@@ -1237,6 +1237,146 @@
       ]
     },
     {
+      "id": "evidence-first",
+      "title": "Strike first, evidence later?",
+      "intro": "This is not one of the register’s cases. It is one post on X about the American strike on Cuba, by a lawyer from UKLFI Charitable Trust, set beside what the law says about who has to bring the evidence.",
+      "entries": [
+        {
+          "id": "cuba-strike-post",
+          "title": "Who has to bring the evidence?",
+          "kind": "Explainer",
+          "date": "2026-12-29",
+          "paragraphs": [
+            {
+              "text": "On 28 December 2026 the United States struck a naval shipyard in Havana. The same day Natasha Hausdorff, a barrister and legal director of UK Lawyers for Israel Charitable Trust, posted this on her own X account:",
+              "sources": [
+                {
+                  "id": "ap-cuba-2026",
+                  "locator": "28 December 2026 report"
+                },
+                {
+                  "id": "jlf-hausdorff",
+                  "locator": "Speaker profile"
+                }
+              ]
+            },
+            {
+              "text": "I hear the usual chorus this morning: \"illegality\". Not an invasion. Not a large-scale campaign. Secretary Rubio describes a \"targeted and successful\" strike on Cuba's drone programme. Those rushing to declare it unlawful should wait for evidence of the threat it was meant to address.",
+              "quote": true,
+              "sources": [
+                {
+                  "id": "hausdorff-x-2026",
+                  "locator": "Full post"
+                }
+              ]
+            },
+            {
+              "text": "To be fair to the post, it does not say that the strike was lawful, and it does not call for war. Asking for evidence before a verdict is a good rule. The question is who has to bring it. In law, that is the side that fired.",
+              "sources": [
+                {
+                  "id": "hausdorff-x-2026",
+                  "locator": "Full post"
+                },
+                {
+                  "id": "icj-oil-platforms",
+                  "locator": "Paragraph 57"
+                }
+              ]
+            },
+            {
+              "text": "The International Court of Justice said so in 2003, in a case about American strikes on Iranian oil platforms. The United States had to show that it was the victim of an armed attack, and “the burden of proof of the facts showing the existence of such an attack rests on the United States”. The Court found that the strikes could not be justified that way. It also rejected Iran’s own claim that they broke a treaty between the two countries.",
+              "sources": [
+                {
+                  "id": "icj-oil-platforms",
+                  "locator": "Paragraphs 57, 61 and 125(1)"
+                }
+              ]
+            },
+            {
+              "text": "The American government says the drones were a “direct threat”. The Associated Press reported that it had offered little evidence, and that experts thought the strike almost certainly broke international law. No court has ruled on it.",
+              "sources": [
+                {
+                  "id": "aj-cuba-2026",
+                  "locator": "Marco Rubio’s defence of the strike"
+                },
+                {
+                  "id": "ap-cuba-2026",
+                  "locator": "28 December 2026 report"
+                }
+              ]
+            },
+            {
+              "text": "The next day the British Foreign Secretary, Ed Miliband, looked at the same gap and drew the opposite conclusion: “We haven't seen the evidence that would justify this military action in international law, and that's why we can't support it as a government.” He would not say whether the strike was illegal.",
+              "sources": [
+                {
+                  "id": "yahoo-uk-cuba-2026",
+                  "locator": "Ed Miliband’s comments, 29 December 2026"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "post-beside-law",
+          "title": "The post beside the law",
+          "kind": "Explainer",
+          "date": "2026-12-29",
+          "table": {
+            "caption": "Three phrases from the post, and the rule for each",
+            "columns": [
+              "The post",
+              "What the law says"
+            ],
+            "rows": [
+              [
+                "“Not an invasion”",
+                "The UN Charter bans “the threat or use of force” against another state. The text has no exception for small or targeted strikes: Article 2(4)"
+              ],
+              [
+                "“The threat”",
+                "The Charter allows self-defence “if an armed attack occurs”: Article 51. Some lawyers include an attack that is about to happen. Owning weapons is not enough, an expert told the Associated Press"
+              ],
+              [
+                "“Wait for evidence”",
+                "The country claiming self-defence has to prove it, and must report to the Security Council “immediately”"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "The first two rows come from the UN Charter, and so does the duty to report. The rule about proof comes from the 2003 judgment.",
+              "sources": [
+                {
+                  "id": "un-charter",
+                  "locator": "Articles 2(4) and 51"
+                },
+                {
+                  "id": "icj-oil-platforms",
+                  "locator": "Paragraph 57"
+                },
+                {
+                  "id": "ap-cuba-2026",
+                  "locator": "What international law says about preemptive strikes"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "rabbit-waits",
+          "title": "The White Rabbit waits",
+          "kind": "Satirical commentary",
+          "date": "2026-12-29",
+          "paragraphs": [
+            {
+              "text": "The White Rabbit is happy to wait for the evidence. It would have liked the missile to wait too.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "who-regulates",
       "title": "Who regulates the regulator?",
       "intro": "UKLFI Charitable Trust answers to the Charity Commission. This section explains who the Commission answers to, and what its own rules say about a charity and a company that share a name.",
@@ -1912,6 +2052,68 @@
       "type": "legislation",
       "url": "https://www.legislation.gov.uk/ukpga/2000/36/schedule/1",
       "checked": "2026-12-28"
+    },
+    {
+      "id": "hausdorff-x-2026",
+      "title": "Post on X about the United States strike on Cuba",
+      "publisher": "Natasha Hausdorff (@HausdorffMedia) on X",
+      "type": "key source",
+      "url": "https://x.com/HausdorffMedia/status/2137478901785874686",
+      "date": "2026-12-28",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "jlf-hausdorff",
+      "title": "Natasha Hausdorff: speaker profile",
+      "publisher": "Jewish Literary Foundation",
+      "type": "key source",
+      "url": "https://jewishliteraryfoundation.co.uk/speaker/natasha-hausdorff",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ap-cuba-2026",
+      "title": "The U.S. strike on Cuba was almost certainly a violation of international law, experts say",
+      "publisher": "The Associated Press, via CTV News",
+      "type": "key source",
+      "url": "https://www.ctvnews.ca/world/article/the-us-strike-on-cuba-was-almost-certainly-a-violation-of-international-law-experts-say/",
+      "date": "2026-12-28",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "aj-cuba-2026",
+      "title": "Experts say US strike on Cuba violates domestic and international law",
+      "publisher": "Al Jazeera",
+      "type": "key source",
+      "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law",
+      "date": "2026-12-28",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "yahoo-uk-cuba-2026",
+      "title": "US-Cuba strikes latest: UK says it does not support Trump’s attack as we ‘haven’t seen evidence’ to justify it",
+      "publisher": "Yahoo News UK",
+      "type": "key source",
+      "url": "https://uk.news.yahoo.com/us-cuba-strikes-latest-trump-072256677.html",
+      "date": "2026-12-29",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "icj-oil-platforms",
+      "title": "Oil Platforms (Islamic Republic of Iran v. United States of America), judgment of 6 November 2003",
+      "publisher": "International Court of Justice, text hosted by lagen.nu",
+      "type": "key source",
+      "url": "https://lagen.nu/icj/090-20031106-JUD-01-00",
+      "date": "2003-11-06",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "un-charter",
+      "title": "Charter of the United Nations, Articles 2(4) and 51",
+      "publisher": "The Avalon Project, Yale Law School",
+      "type": "legislation",
+      "url": "https://avalon.law.yale.edu/20th_century/unchart.asp",
+      "date": "1945-06-26",
+      "checked": "2026-12-29"
     }
   ]
 }

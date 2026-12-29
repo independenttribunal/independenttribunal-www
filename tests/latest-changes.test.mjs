@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
 import { classifyCommit, publicSubject } from "../scripts/changelog.mjs";
@@ -24,11 +25,24 @@ test("publishes the latest changes page from git history", async () => {
   assert.equal(html.match(/<li id="/g).length, 100);
   assert.ok(log.commits.every((commit) => /^[0-9a-f]{40}$/.test(commit.hash) && commit.subject && commit.date));
   assert.ok(!log.commits.some((commit) => /^WIP:/i.test(commit.subject) || /^Merge pull request /.test(commit.subject) || /^Merge remote-tracking /.test(commit.subject)));
-  const stitch = log.commits.find((commit) => commit.short === "3846efd");
-  assert.ok(stitch, "the stitch-up commit is inside the last 100 on this checkout");
-  assert.ok(stitch.pages.some((page) => page.href === "/research/palestine-action-stitch-up/"));
-  assert.match(html, /href="\/research\/palestine-action-stitch-up\/"/);
-  assert.match(html, /href="https:\/\/github.com\/independenttribunal\/independenttribunal-www\/commit\/3846efd/);
+  // Every listed commit links to GitHub and to its pages. No single commit is
+  // named here: each one leaves the list after 100 more.
+  const linked = log.commits.filter((commit) => commit.pages.length);
+  assert.ok(linked.length > 0, "at least one listed commit links to a page");
+  for (const commit of log.commits) {
+    assert.ok(html.includes(`href="https://github.com/independenttribunal/independenttribunal-www/commit/${commit.short}`), `${commit.short} links to GitHub`);
+    for (const page of commit.pages) assert.ok(html.includes(`href="${page.href}"`), `${commit.short} links to ${page.href}`);
+  }
+  // A commit that adds a research profile links to that profile's page.
+  let added = 0;
+  for (const commit of linked.filter((item) => !item.noted)) {
+    const files = execFileSync("git", ["diff-tree", "--no-commit-id", "--name-status", "-r", "-M", commit.hash], { cwd: new URL("..", import.meta.url), encoding: "utf8" });
+    for (const [, id] of files.matchAll(/^A\tdata\/profiles\/([a-z0-9-]+)\.json$/gm)) {
+      added += 1;
+      assert.ok(commit.pages.some((page) => page.href === `/research/${id}/`), `${commit.short} links to the page it added: ${id}`);
+    }
+  }
+  assert.ok(added > 0, "the last 100 commits include a new research page");
   assert.match(await read("sitemap.xml"), /\/latest-changes\/</);
   assert.match(await read("llms.txt"), /\/latest-changes\//);
   const index = JSON.parse(await read("data/index.json"));
