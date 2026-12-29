@@ -1,108 +1,644 @@
 {
-  "id":"hamas-deproscription",
-  "category":"legal-study",
-  "title":"Hamas deproscription",
-  "subtitle":"Fahad Ansari, Riverway Law and the challenge to UK proscription",
-  "summary":"The application to remove Hamas from the UK’s proscribed list: who brought it, the reported appeal history, the legal route and the documents still needed to establish progress.",
-  "card": {"takeaway": "Hamas remains a banned organisation in the UK. A tribunal heard the Home Secretary’s bid to strike out its appeal on 15–16 December 2026; no ruling has been reported."},
-  "updated": "2026-12-22",
-  "checked":"2026-10-19",
-  "jurisdiction":"United Kingdom · proscription and POAC proceedings",
-  "tags":["uk","proscription","legal-process","courts","research"],
-  "scope":"Legal-process reporting, not endorsement of Hamas or its violence. Hamas remains a proscribed terrorist organisation in the UK. An application to change that status is not a decision changing it.",
-  "status_note":"Checked 22 December 2026: the Home Office list still includes Hamas. The Home Secretary refused the application in July 2025 and an appeal was filed in August 2025. POAC heard the Home Secretary’s application to strike the appeal out on 15–16 December 2026; press reports say the hearing ended without a ruling. No POAC determination or deproscription order has been located.",
-  "related": [{"id": "terrorist-connection-add-on", "title": "Terrorist connection add-on"},{"id": "acquittal-legal-certainty-paradox", "title": "The acquittal–legal certainty paradox"},{"id": "muslim-league-poland-egypt", "title": "A foreign terrorist listing is a separate legal act"},{"id": "poac-structural-dependence", "title": "POAC: structural dependence, not independence"}, {"id": "fahad-ansari", "title": "Fahad Ansari"}],
-  "research_links":[{"id":"proscription-litigation","title":"Palestine Action proscription litigation — a separate case"},{"id":"terrorist-connection","title":"Section 69 in Parliament: the 2021 Hansard record"}],
-  "highlights":[
-    {"label":"Present UK status","value":"Still proscribed","detail":"Home Office list · checked 22 December 2026","target":"current-status"},
-    {"label":"Application announced","value":"9 April 2025","detail":"Fahad Ansari · Riverway Law","target":"application-team"},
-    {"label":"Progress record","value":"Appeal reported","detail":"Strike-out hearing held 15–16 December 2026; no ruling reported","target":"reported-appeal"}
+  "id": "hamas-deproscription",
+  "category": "legal-study",
+  "title": "Hamas deproscription",
+  "subtitle": "Fahad Ansari, Riverway Law and the challenge to UK proscription",
+  "summary": "The application to remove Hamas from the UK’s proscribed list: who brought it, the reported appeal history, the legal route and the documents still needed to establish progress.",
+  "card": {
+    "takeaway": "Hamas remains a banned organisation in the UK. A tribunal heard the Home Secretary’s bid to strike out its appeal on 15–16 December 2026; no ruling has been reported."
+  },
+  "updated": "2026-12-29",
+  "checked": "2026-10-19",
+  "jurisdiction": "United Kingdom · proscription and POAC proceedings",
+  "tags": [
+    "uk",
+    "proscription",
+    "legal-process",
+    "courts",
+    "research"
   ],
-  "sections":[
-    {"id":"status","title":"Start with the legal position","intro":"The application and the organisation’s current designation are separate facts.","entries":[
-      {"id":"current-status","title":"Hamas remains proscribed in the UK","kind":"Official legal status","paragraphs":[
-        {"text":"Hamas remains on the Home Office’s list of proscribed terrorist organisations. The UK extended proscription to the whole organisation on 26 November 2021; its military wing had been proscribed since March 2001. Filing an application or appeal does not itself remove a group from that list.","sources":[{"id":"home-office","locator":"Hamas entry and deproscription procedure"},{"id":"2021-order","locator":"26 November 2021 announcement"}]}
-      ]},
-      {"id":"legal-route","title":"Application → refusal → appeal → implementation","kind":"Official procedure","paragraphs":[
-        {"text":"Home Office guidance describes a written application under section 4 of the Terrorism Act 2000, normally to be determined within 90 days. Following refusal, the applicant may appeal to the Proscribed Organisations Appeals Commission (POAC), which applies judicial-review principles. A successful challenge and the steps implementing removal must be recorded separately.","sources":[{"id":"home-office","locator":"Deproscription"}]}
-      ]}
-    ]},
-    {"id":"people-and-application","title":"Fahad Ansari and Riverway Law","intro":"Identify the lawyers and their procedural role without equating legal representation with the client’s conduct.","entries":[
-      {"id":"application-team","title":"9 April 2025 · the application is announced","kind":"Legal team’s announcement","date":"2025-04-09","paragraphs":[
-        {"text":"Riverway Law’s press release identifies solicitor Fahad Ansari as its director and announces a section 4 application submitted that day on behalf of Mousa Abu Marzouk, a Hamas political-bureau official. It names instructed barristers Franck Magennis and Daniel Grütters. This establishes the team’s public account of the application, not acceptance of its arguments by a court.","sources":[{"id":"launch","locator":"Pages 1–3"}]},
-        {"text":"The application argues that proscription conflicts with international-law obligations and disproportionately restricts speech, assembly and political discussion. These are the applicant’s legal arguments. The Home Office’s position remains that Hamas is a single organisation concerned in terrorism, rather than separable political and military entities.","sources":[{"id":"launch","locator":"Summary of grounds"},{"id":"home-office","locator":"Government’s Hamas assessment"}]}
-      ]},
-      {"id":"riverway-name","title":"Why later sources use a different Riverway name","kind":"Dated organisational reporting","date":"2025-07-07","paragraphs":[
-        {"text":"Legal Futures reported that Riverway Law ceased trading in its existing form on 29 June 2025 and announced a restructuring associated with Riverway to the Sea. This page retains “Riverway Law” for the original application and Fahad Ansari’s documented role; it does not infer a present solicitor-of-record or regulatory status from a later brand name.","sources":[{"id":"riverway-change","locator":"Closure and proposed restructuring"}]}
-      ]}
-    ]},
-    {"id":"progress","title":"Progress and the limits of the public record","intro":"The following sequence is attributed to the deproscription campaign’s update. The underlying refusal letter and procedural orders have not been independently inspected for this page.","entries":[
-      {"id":"reported-appeal","title":"July–August 2025 · refusal and appeal reported","kind":"Campaign-reported procedural history","paragraphs":[
-        {"text":"The Deproscribe campaign reports that the Home Secretary refused the Riverway application in July 2025 and that Hamas submitted seven appeal grounds to POAC in August. It also describes a separate CAGE application in June 2025. Those applications should not be conflated.","sources":[{"id":"campaign-update","locator":"2025 sequence"}]}
-      ]},
-      {"id":"reported-directions","title":"January–March 2026 · further procedural steps reported","kind":"Campaign account, not an inspected order","paragraphs":[
-        {"text":"The same update reports a January 2026 strike-out application by the Home Secretary involving closed material, followed by March directions concerning evidence. This is the campaign’s description; no conclusion about the merits or content of undisclosed material can be drawn from it.","sources":[{"id":"campaign-update","locator":"2026 sequence"}]}
-      ]},
-      {"id":"reported-timetable","title":"May–July 2026 · a timetable, not confirmation of compliance","kind":"Reported deadlines","paragraphs":[
-        {"text":"The update lists 20 May for the Home Secretary’s reasons, 26 June for Hamas’s response, and 31 July for further government statements and evidence. Those dates have passed, but this review has not obtained the filings or a later determination. Scheduled dates are not evidence that documents were filed or that an appeal succeeded.","sources":[{"id":"campaign-update","locator":"Published timetable"}]}
-      ]},
-      {"id":"strike-out-hearing","title":"15–16 December 2026 · strike-out application heard, no ruling yet","kind":"Announced by the appellant’s lawyers","paragraphs":[
-        {"text":"POAC heard the Home Secretary’s application to strike the appeal out on 15 and 16 December 2026. Press reports say the hearing concluded on 16 December without a ruling. Riverway, the appellants’ law firm (now called Riverway to the Sea), says a successful strike-out would end the appeal without the evidence being assessed. A government spokesperson told Al Jazeera that the decision to proscribe Hamas was “lawful and proportionate”. Planetary Council, a project affiliated with Independent Tribunal, published the hearing details in advance. We have not seen an order. For why even a win would not end the ban, see POAC: structural dependence, not independence.","sources":[{"id": "aj-dec15", "locator": "hearing under way; government statement"},{"id": "wol-dec16", "locator": "two-day hearing concluded on Wednesday without a ruling; firm’s new name"},{"id":"pc-hamas"},{"id":"riverway-x"}],"links":[{"text":"POAC: structural dependence, not independence","url":"/research/poac-structural-dependence/"}]}
-      ]}
-    ]},
-    {"id":"ansari-disclosure","title":"Ansari’s separate Schedule 7 case","intro":"A challenge to a police stop and the handling of his phone, not a ruling on Hamas deproscription.","entries":[
-      {"id":"ansari-2026","title":"4 March 2026 · closed material and disclosure","kind":"Published procedural judgment","date":"2026-03-04","citation":"R (Ansari) v Chief Constable of North Wales Police [2026] EWHC 472 (Admin)","paragraphs":[
-        {"text":"Chamberlain J describes Ansari’s August 2025 Schedule 7 stop at Holyhead and the downloading, retention and inspection of his work phone. A closed-material procedure had been authorised. The special advocate secured agreement to disclose substantial material openly; other disclosure remained disputed. The OPEN hearing was on 21 January 2026 and the CLOSED hearing on 27 January, not the same day.","sources":[{"id":"ansari-judgment","locator":"Paragraphs 1–7"}]},
-        {"text":"The court held that the AF (No 3) minimum-disclosure standard (telling a person at least the gist of the secret case against them) did not apply in these proceedings, so material damaging to national security need not be disclosed. The judgment also records safeguards for legally privileged material. This is a procedural disclosure ruling, not a final determination that the stop was lawful, nor a finding that Ansari supported or belonged to Hamas.","sources":[{"id":"ansari-judgment","locator":"Paragraphs 69–78"}]}
-      ]},
-      {"id":"special-advocate","title":"What the special advocate can do","kind":"Civil Procedure Rules","paragraphs":[
-        {"text":"Under CPR Part 82, a special advocate can test evidence and make submissions in closed proceedings. Communication with the excluded party becomes restricted after access to sensitive material, but it is not an absolute, exceptionless ban: the rules provide for court directions and specified communications. The court must consider a summary when permitting non-disclosure, subject to national-security protection.","sources":[{"id":"cpr-82","locator":"Rules 82.10, 82.11 and 82.14"}]}
-      ]}
-    ]},
-    {"id":"statutory-safeguards","title":"The route exists; its safeguards have limits","intro":"Access to a legal challenge, evidential protection and financial sanctions are separate questions.","entries":[
-      {"id":"affected-person","title":"An organisation or a person affected","kind":"Statutory procedure","paragraphs":[
-        {"text":"Section 4 permits an application by the proscribed organisation or a person affected by its proscription. Sections 5 and 6 provide the POAC route and a further appeal on a point of law. Standing to apply does not itself change the organisation’s status or determine the merits.","sources":[{"id":"tact-procedure","locator":"Sections 4–6"}]}
-      ]},
-      {"id":"section-ten","title":"Section 10 is an evidence rule, not blanket immunity","kind":"Statutory safeguard","paragraphs":[
-        {"text":"Section 10 restricts using specified acts and documents from deproscription applications and related proceedings as prosecution evidence for listed offences, including sections 11–13, 15–19 and 56; the accused may adduce that evidence. It does not provide general permission for support, fundraising or conduct outside those proceedings.","sources":[{"id":"tact-procedure","locator":"Section 10"}]}
-      ]},
-      {"id":"legal-fees","title":"Representation and payment are different issues","kind":"Separate regulatory regimes","paragraphs":[
-        {"text":"Financial-sanctions rules have their own prohibitions, exceptions and licensing framework. A deproscription application, or a person’s standing to bring it, does not establish that a particular payment is permitted. Legal costs must be assessed under the applicable regime and current permissions; this page does not certify a funding arrangement.","sources":[{"id":"sanctions-guidance","locator":"Financial sanctions; exceptions and licences"}]}
-      ]}
-    ]},
-    {"id":"research-next","title":"What we need to establish next","intro":"Independent Tribunal research priorities: document the progress without manufacturing certainty.","entries":[
-      {"id":"missing-documents","title":"The next additions to the record","kind":"Research method","paragraphs":[
-        {"text":"Seek the refusal decision, appeal number and filed grounds, public procedural orders, any open reasons concerning closed material, and the latest hearing notice or judgment. Record an event date, publication date, source type and outcome for each addition. A refusal, a procedural appeal and final removal from the list must remain distinct.","sources":[]},
-        {"text":"This page is a dated research starting point, not an automated monitoring service. It concerns a separate organisation and separate proceedings from Palestine Action’s proscription challenge. Findings in one case should not be transferred to the other.","sources":[]}
-      ]}
-    ]},
-    {"id":"related-documentation","title":"Related documentation","intro":"Hamas’s documented violence, and the legal process for challenging its UK designation, are separate records. Neither is a substitute for the other. Linking to them is not an endorsement of Hamas or of any party to the conflict.","entries":[
-      {"id":"warcrimes-documentation","title":"A sourced record of reported war crimes, including Hamas’s","kind":"Related public documentation, not a court finding","paragraphs":[
-        {"text":"Planetary Council maintains the War Crimes Safari, a sourced documentation site of reported war crimes and related repression in Gaza and the West Bank. Its Hamas section records the 7 October 2023 attack, the terrorist designations and material-support laws that still apply, and the lawful UK and US routes to challenge a designation. That site is a separate public record from this page’s account of the deproscription application.","sources":[{"id":"warcrimes-safari","locator":"Documentation site, Hamas section"},{"id":"warcrimes-oct7","locator":"7 October 2023 Hamas-led attack"},{"id":"warcrimes-designations","locator":"Hamas terrorist designations and material-support laws"},{"id":"warcrimes-deproscription","locator":"Deproscription: the lawful route"}]}
-      ]},
-      {"id":"sinwar-memo-record","title":"The 2022 Sinwar memo: what is reported, what is not known","kind":"Related documentation; reporting distinguished from verification","paragraphs":[
-        {"text":"The same site has a page on a six-page handwritten Arabic memo dated 24 August 2022, attributed to Hamas Gaza leader Yahya Sinwar and published by Israel in October 2025 as setting out the plan for the 7 October attack. That page separates what has been reported from what has not been independently verified, and states that it does not question that the attack happened or that atrocities were committed in it. Those are questions of evidence, not of this tribunal.","sources":[{"id":"warcrimes-sinwar-memo","locator":"The 2022 Sinwar memo: what is reported, what we don’t know"}]}
-      ]}
-    ]}
+  "scope": "Legal-process reporting, not endorsement of Hamas or its violence. Hamas remains a proscribed terrorist organisation in the UK. An application to change that status is not a decision changing it.",
+  "status_note": "Checked 22 December 2026: the Home Office list still includes Hamas. The Home Secretary refused the application in July 2025 and an appeal was filed in August 2025. POAC heard the Home Secretary’s application to strike the appeal out on 15–16 December 2026; press reports say the hearing ended without a ruling. No POAC determination or deproscription order has been located.",
+  "related": [
+    {
+      "id": "terrorist-connection-add-on",
+      "title": "Terrorist connection add-on"
+    },
+    {
+      "id": "acquittal-legal-certainty-paradox",
+      "title": "The acquittal–legal certainty paradox"
+    },
+    {
+      "id": "muslim-league-poland-egypt",
+      "title": "A foreign terrorist listing is a separate legal act"
+    },
+    {
+      "id": "poac-structural-dependence",
+      "title": "POAC: structural dependence, not independence"
+    },
+    {
+      "id": "fahad-ansari",
+      "title": "Fahad Ansari"
+    }
   ],
-  "sources":[
-    {"id": "wol-dec16", "title": "Hamas lawyers appeal against terror designation in UK, condemn ‘barbaric’ label", "publisher": "World Online", "type": "News report, partly relaying the Jewish Chronicle", "date": "2026-12-16", "url": "https://www.wol.com/2026/12/16/hamas-lawyers-appeal-against-terror-designation-in-uk-condemn-barbaric-label/", "checked": "2026-12-22"},
-    {"id": "aj-dec15", "title": "UK battles Hamas in court over ‘terror group’ designation", "publisher": "Al Jazeera, syndicated by Yahoo News", "type": "News report", "date": "2026-12-15", "url": "https://www.yahoo.com/news/world/articles/uk-battles-hamas-court-over-134949812.html", "checked": "2026-12-22"},
-    {"id":"ansari-judgment","title":"R (Ansari) v Chief Constable of North Wales Police [2026] EWHC 472 (Admin)","publisher":"The National Archives · Find Case Law","type":"Published judgment","url":"https://caselaw.nationalarchives.gov.uk/ewhc/admin/2026/472","date":"2026-03-04","checked":"2026-10-19"},
-    {"id":"cpr-82","title":"Civil Procedure Rules, Part 82 — Closed Material Procedure","publisher":"Ministry of Justice","type":"Procedure rules","url":"https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part-82-closed-material-procedure","checked":"2026-10-19"},
-    {"id":"tact-procedure","title":"Terrorism Act 2000 — deproscription and evidence provisions","publisher":"legislation.gov.uk","type":"Legislation","url":"https://www.legislation.gov.uk/ukpga/2000/11/data.html","checked":"2026-10-19"},
-    {"id":"sanctions-guidance","title":"Counter-terrorism sanctions: statutory guidance","publisher":"UK Government","type":"Official guidance","url":"https://www.gov.uk/government/publications/counter-terrorism-sanctions-guidance/counter-terrorism-sanctions-eu-exit-regulations-2019-guidance","checked":"2026-10-19"},
-    {"id":"home-office","title":"Proscribed terrorist groups or organisations — Hamas entry and deproscription procedure","publisher":"Home Office","type":"Official list and procedural guidance","url":"https://www.gov.uk/government/publications/proscribed-terror-groups-or-organisations--2/proscribed-terrorist-groups-or-organisations-accessible-version","checked":"2026-10-19"},
-    {"id":"2021-order","title":"Islamist terrorist group Hamas banned in the UK","publisher":"Home Office","type":"Official announcement","url":"https://www.gov.uk/government/news/islamist-terrorist-group-hamas-banned-in-the-uk","date":"2021-11-26","checked":"2026-10-19"},
-    {"id":"launch","title":"Legal challenge to end UK ban on Hamas launched","publisher":"Riverway Law · copy hosted by Islam21c","type":"Legal team’s press release, not a judgment","url":"https://www.islam21c.com/wp-content/uploads/Hamas-Deproscription-Press-Release.pdf","date":"2025-04-09","checked":"2026-10-19"},
-    {"id":"riverway-change","title":"Solicitor acting for Hamas ditches traditional law firm model","publisher":"Legal Futures · Neil Rose","type":"Professional news reporting","url":"https://www.legalfutures.co.uk/latest-news/solicitor-acting-for-hamas-ditches-traditional-law-firm-model","date":"2025-07-07","checked":"2026-10-19"},
-    {"id":"campaign-update","title":"Updates in the legal applications for deproscription","publisher":"Deproscribe campaign","type":"Campaign account; underlying orders not inspected; numeric publication date ambiguous","url":"https://deproscribe.com/updates-in-the-legal-applications-for-de-proscription","checked":"2026-10-19"},
-    {"id":"warcrimes-safari","title":"The War Crimes Safari — documented war crimes and related repression","publisher":"Planetary Council","type":"Documentation site","url":"https://warcrimes.planetarycouncil.org/","checked":"2026-11-12"},
-    {"id":"warcrimes-oct7","title":"7 October 2023 Hamas-led attack on Israel","publisher":"Planetary Council · War Crimes Safari","type":"Documentation page","url":"https://warcrimes.planetarycouncil.org/hamas-oct7/","checked":"2026-11-12"},
-    {"id":"warcrimes-designations","title":"Hamas terrorist designations and material-support laws","publisher":"Planetary Council · War Crimes Safari","type":"Documentation page","url":"https://warcrimes.planetarycouncil.org/hamas-designations/","checked":"2026-11-12"},
-    {"id":"warcrimes-deproscription","title":"Deproscription: the lawful route to challenge a terrorist designation","publisher":"Planetary Council · War Crimes Safari","type":"Documentation page","url":"https://warcrimes.planetarycouncil.org/deproscription/","checked":"2026-11-12"},
-    {"id":"warcrimes-sinwar-memo","title":"The 2022 Sinwar memo: what is reported, what we don’t know","publisher":"Planetary Council · War Crimes Safari","type":"Documentation page","url":"https://warcrimes.planetarycouncil.org/2022-sinwar-memo-handwritten-october-7-plan-what-we-dont-know/","checked":"2026-11-12"},
-    {"id":"pc-hamas","title":"Hamas deproscription: POAC, 15–16 December 2026","publisher":"Planetary Council","type":"Affiliated project page","url":"https://planetarycouncil.org/publications/hamas-deproscription.html","checked":"2026-12-11","date":"2026-12-09"},
-    {"id":"riverway-x","title":"Riverway to the Sea on X, 9 December 2026","publisher":"Riverway Law (appellant’s lawyers)","type":"Party statement","url":"https://x.com/riverwaylaw/status/2130755619573354699","checked":"2026-12-11","date":"2026-12-09"}
+  "research_links": [
+    {
+      "id": "proscription-litigation",
+      "title": "Palestine Action proscription litigation — a separate case"
+    },
+    {
+      "id": "terrorist-connection",
+      "title": "Section 69 in Parliament: the 2021 Hansard record"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "Present UK status",
+      "value": "Still proscribed",
+      "detail": "Home Office list · checked 22 December 2026",
+      "target": "current-status"
+    },
+    {
+      "label": "Application announced",
+      "value": "9 April 2025",
+      "detail": "Fahad Ansari · Riverway Law",
+      "target": "application-team"
+    },
+    {
+      "label": "Progress record",
+      "value": "Appeal reported",
+      "detail": "Strike-out hearing held 15–16 December 2026; no ruling reported",
+      "target": "reported-appeal"
+    }
+  ],
+  "sections": [
+    {
+      "id": "status",
+      "title": "Start with the legal position",
+      "intro": "The application and the organisation’s current designation are separate facts.",
+      "entries": [
+        {
+          "id": "current-status",
+          "title": "Hamas remains proscribed in the UK",
+          "kind": "Official legal status",
+          "paragraphs": [
+            {
+              "text": "Hamas remains on the Home Office’s list of proscribed terrorist organisations. The UK extended proscription to the whole organisation on 26 November 2021; its military wing had been proscribed since March 2001. Filing an application or appeal does not itself remove a group from that list.",
+              "sources": [
+                {
+                  "id": "home-office",
+                  "locator": "Hamas entry and deproscription procedure"
+                },
+                {
+                  "id": "2021-order",
+                  "locator": "26 November 2021 announcement"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "legal-route",
+          "title": "Application → refusal → appeal → implementation",
+          "kind": "Official procedure",
+          "paragraphs": [
+            {
+              "text": "Home Office guidance describes a written application under section 4 of the Terrorism Act 2000, normally to be determined within 90 days. Following refusal, the applicant may appeal to the Proscribed Organisations Appeals Commission (POAC), which applies judicial-review principles. A successful challenge and the steps implementing removal must be recorded separately.",
+              "sources": [
+                {
+                  "id": "home-office",
+                  "locator": "Deproscription"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "people-and-application",
+      "title": "Fahad Ansari and Riverway Law",
+      "intro": "Identify the lawyers and their procedural role without equating legal representation with the client’s conduct.",
+      "entries": [
+        {
+          "id": "application-team",
+          "title": "9 April 2025 · the application is announced",
+          "kind": "Legal team’s announcement",
+          "date": "2025-04-09",
+          "paragraphs": [
+            {
+              "text": "Riverway Law’s press release identifies solicitor Fahad Ansari as its director and announces a section 4 application submitted that day on behalf of Mousa Abu Marzouk, a Hamas political-bureau official. It names instructed barristers Franck Magennis and Daniel Grütters. This establishes the team’s public account of the application, not acceptance of its arguments by a court.",
+              "sources": [
+                {
+                  "id": "launch",
+                  "locator": "Pages 1–3"
+                }
+              ]
+            },
+            {
+              "text": "The application argues that proscription conflicts with international-law obligations and disproportionately restricts speech, assembly and political discussion. These are the applicant’s legal arguments. The Home Office’s position remains that Hamas is a single organisation concerned in terrorism, rather than separable political and military entities.",
+              "sources": [
+                {
+                  "id": "launch",
+                  "locator": "Summary of grounds"
+                },
+                {
+                  "id": "home-office",
+                  "locator": "Government’s Hamas assessment"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "riverway-name",
+          "title": "Why later sources use a different Riverway name",
+          "kind": "Dated organisational reporting",
+          "date": "2025-07-07",
+          "paragraphs": [
+            {
+              "text": "Legal Futures reported that Riverway Law ceased trading in its existing form on 29 June 2025 and announced a restructuring associated with Riverway to the Sea. This page retains “Riverway Law” for the original application and Fahad Ansari’s documented role; it does not infer a present solicitor-of-record or regulatory status from a later brand name.",
+              "sources": [
+                {
+                  "id": "riverway-change",
+                  "locator": "Closure and proposed restructuring"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "progress",
+      "title": "Progress and the limits of the public record",
+      "intro": "The following sequence is attributed to the deproscription campaign’s update. The underlying refusal letter and procedural orders have not been independently inspected for this page.",
+      "entries": [
+        {
+          "id": "reported-appeal",
+          "title": "July–August 2025 · refusal and appeal reported",
+          "kind": "Campaign-reported procedural history",
+          "paragraphs": [
+            {
+              "text": "The Deproscribe campaign reports that the Home Secretary refused the Riverway application in July 2025 and that Hamas submitted seven appeal grounds to POAC in August. It also describes a separate CAGE application in June 2025. Those applications should not be conflated.",
+              "sources": [
+                {
+                  "id": "campaign-update",
+                  "locator": "2025 sequence"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reported-directions",
+          "title": "January–March 2026 · further procedural steps reported",
+          "kind": "Campaign account, not an inspected order",
+          "paragraphs": [
+            {
+              "text": "The same update reports a January 2026 strike-out application by the Home Secretary involving closed material, followed by March directions concerning evidence. This is the campaign’s description; no conclusion about the merits or content of undisclosed material can be drawn from it.",
+              "sources": [
+                {
+                  "id": "campaign-update",
+                  "locator": "2026 sequence"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "reported-timetable",
+          "title": "May–July 2026 · a timetable, not confirmation of compliance",
+          "kind": "Reported deadlines",
+          "paragraphs": [
+            {
+              "text": "The update lists 20 May for the Home Secretary’s reasons, 26 June for Hamas’s response, and 31 July for further government statements and evidence. Those dates have passed, but this review has not obtained the filings or a later determination. Scheduled dates are not evidence that documents were filed or that an appeal succeeded.",
+              "sources": [
+                {
+                  "id": "campaign-update",
+                  "locator": "Published timetable"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "strike-out-hearing",
+          "title": "15–16 December 2026 · strike-out application heard, no ruling yet",
+          "kind": "Announced by the appellant’s lawyers",
+          "paragraphs": [
+            {
+              "text": "POAC heard the Home Secretary’s application to strike the appeal out on 15 and 16 December 2026. Press reports say the hearing concluded on 16 December without a ruling. Riverway, the appellants’ law firm (now called Riverway to the Sea), says a successful strike-out would end the appeal without the evidence being assessed. A government spokesperson told Al Jazeera that the decision to proscribe Hamas was “lawful and proportionate”. Planetary Council, a project affiliated with Independent Tribunal, published the hearing details in advance. We have not seen an order. For why even a win would not end the ban, see POAC: structural dependence, not independence.",
+              "sources": [
+                {
+                  "id": "aj-dec15",
+                  "locator": "hearing under way; government statement"
+                },
+                {
+                  "id": "wol-dec16",
+                  "locator": "two-day hearing concluded on Wednesday without a ruling; firm’s new name"
+                },
+                {
+                  "id": "pc-hamas"
+                },
+                {
+                  "id": "riverway-x"
+                }
+              ],
+              "links": [
+                {
+                  "text": "POAC: structural dependence, not independence",
+                  "url": "/research/poac-structural-dependence/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ansari-disclosure",
+      "title": "Ansari’s separate Schedule 7 case",
+      "intro": "A challenge to a police stop and the handling of his phone, not a ruling on Hamas deproscription.",
+      "entries": [
+        {
+          "id": "ansari-2026",
+          "title": "4 March 2026 · closed material and disclosure",
+          "kind": "Published procedural judgment",
+          "date": "2026-03-04",
+          "citation": "R (Ansari) v Chief Constable of North Wales Police [2026] EWHC 472 (Admin)",
+          "paragraphs": [
+            {
+              "text": "Chamberlain J describes Ansari’s August 2025 Schedule 7 stop at Holyhead and the downloading, retention and inspection of his work phone. A closed-material procedure had been authorised. The special advocate secured agreement to disclose substantial material openly; other disclosure remained disputed. The OPEN hearing was on 21 January 2026 and the CLOSED hearing on 27 January, not the same day.",
+              "sources": [
+                {
+                  "id": "ansari-judgment",
+                  "locator": "Paragraphs 1–7"
+                }
+              ]
+            },
+            {
+              "text": "The court held that the AF (No 3) minimum-disclosure standard (telling a person at least the gist of the secret case against them) did not apply in these proceedings, so material damaging to national security need not be disclosed. The judgment also records safeguards for legally privileged material. This is a procedural disclosure ruling, not a final determination that the stop was lawful, nor a finding that Ansari supported or belonged to Hamas.",
+              "sources": [
+                {
+                  "id": "ansari-judgment",
+                  "locator": "Paragraphs 69–78"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "special-advocate",
+          "title": "What the special advocate can do",
+          "kind": "Civil Procedure Rules",
+          "paragraphs": [
+            {
+              "text": "Under CPR Part 82, a special advocate can test evidence and make submissions in closed proceedings. Communication with the excluded party becomes restricted after access to sensitive material, but it is not an absolute, exceptionless ban: the rules provide for court directions and specified communications. The court must consider a summary when permitting non-disclosure, subject to national-security protection.",
+              "sources": [
+                {
+                  "id": "cpr-82",
+                  "locator": "Rules 82.10, 82.11 and 82.14"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "statutory-safeguards",
+      "title": "The route exists; its safeguards have limits",
+      "intro": "Access to a legal challenge, evidential protection and financial sanctions are separate questions.",
+      "entries": [
+        {
+          "id": "affected-person",
+          "title": "An organisation or a person affected",
+          "kind": "Statutory procedure",
+          "paragraphs": [
+            {
+              "text": "Section 4 permits an application by the proscribed organisation or a person affected by its proscription. Sections 5 and 6 provide the POAC route and a further appeal on a point of law. Standing to apply does not itself change the organisation’s status or determine the merits.",
+              "sources": [
+                {
+                  "id": "tact-procedure",
+                  "locator": "Sections 4–6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "section-ten",
+          "title": "Section 10 is an evidence rule, not blanket immunity",
+          "kind": "Statutory safeguard",
+          "paragraphs": [
+            {
+              "text": "Section 10 restricts using specified acts and documents from deproscription applications and related proceedings as prosecution evidence for listed offences, including sections 11–13, 15–19 and 56; the accused may adduce that evidence. It does not provide general permission for support, fundraising or conduct outside those proceedings.",
+              "sources": [
+                {
+                  "id": "tact-procedure",
+                  "locator": "Section 10"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "legal-fees",
+          "title": "Representation and payment are different issues",
+          "kind": "Separate regulatory regimes",
+          "paragraphs": [
+            {
+              "text": "Financial-sanctions rules have their own prohibitions, exceptions and licensing framework. A deproscription application, or a person’s standing to bring it, does not establish that a particular payment is permitted. Legal costs must be assessed under the applicable regime and current permissions; this page does not certify a funding arrangement.",
+              "sources": [
+                {
+                  "id": "sanctions-guidance",
+                  "locator": "Financial sanctions; exceptions and licences"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "research-next",
+      "title": "What we need to establish next",
+      "intro": "Independent Tribunal research priorities: document the progress without manufacturing certainty.",
+      "entries": [
+        {
+          "id": "our-foi-requests",
+          "title": "What we have asked for so far",
+          "kind": "Independent Tribunal assessment",
+          "date": "2026-12-01",
+          "paragraphs": [
+            {
+              "text": "The editor of this site has sent two Freedom of Information requests. One went to the Home Office on 30 November 2026. It is about the evidence behind the 2021 ban, how the decision was made, and its announcement at a foreign think tank. The other went to the Foreign, Commonwealth and Development Office on 1 December 2026. It is about contact with Israel and the United States before the ban was extended to Hamas’s political wing.",
+              "sources": [
+                {
+                  "id": "foi-home-office",
+                  "locator": "Request title"
+                },
+                {
+                  "id": "foi-fcdo",
+                  "locator": "Request title"
+                },
+                {
+                  "id": "pc-hamas",
+                  "locator": "The two requests"
+                }
+              ]
+            },
+            {
+              "text": "These ask for records. They are not an application to lift the ban, and we have not made one. The application described on this page was made by Riverway Law.",
+              "sources": [
+                {
+                  "id": "pc-hamas",
+                  "locator": "“The substance of that work so far”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "missing-documents",
+          "title": "The next additions to the record",
+          "kind": "Research method",
+          "paragraphs": [
+            {
+              "text": "Seek the refusal decision, appeal number and filed grounds, public procedural orders, any open reasons concerning closed material, and the latest hearing notice or judgment. Record an event date, publication date, source type and outcome for each addition. A refusal, a procedural appeal and final removal from the list must remain distinct.",
+              "sources": []
+            },
+            {
+              "text": "This page is a dated research starting point, not an automated monitoring service. It concerns a separate organisation and separate proceedings from Palestine Action’s proscription challenge. Findings in one case should not be transferred to the other.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "related-documentation",
+      "title": "Related documentation",
+      "intro": "Hamas’s documented violence, and the legal process for challenging its UK designation, are separate records. Neither is a substitute for the other. Linking to them is not an endorsement of Hamas or of any party to the conflict.",
+      "entries": [
+        {
+          "id": "warcrimes-documentation",
+          "title": "A sourced record of reported war crimes, including Hamas’s",
+          "kind": "Related public documentation, not a court finding",
+          "paragraphs": [
+            {
+              "text": "Planetary Council maintains the War Crimes Safari, a sourced documentation site of reported war crimes and related repression in Gaza and the West Bank. Its Hamas section records the 7 October 2023 attack, the terrorist designations and material-support laws that still apply, and the lawful UK and US routes to challenge a designation. That site is a separate public record from this page’s account of the deproscription application.",
+              "sources": [
+                {
+                  "id": "warcrimes-safari",
+                  "locator": "Documentation site, Hamas section"
+                },
+                {
+                  "id": "warcrimes-oct7",
+                  "locator": "7 October 2023 Hamas-led attack"
+                },
+                {
+                  "id": "warcrimes-designations",
+                  "locator": "Hamas terrorist designations and material-support laws"
+                },
+                {
+                  "id": "warcrimes-deproscription",
+                  "locator": "Deproscription: the lawful route"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sinwar-memo-record",
+          "title": "The 2022 Sinwar memo: what is reported, what is not known",
+          "kind": "Related documentation; reporting distinguished from verification",
+          "paragraphs": [
+            {
+              "text": "The same site has a page on a six-page handwritten Arabic memo dated 24 August 2022, attributed to Hamas Gaza leader Yahya Sinwar and published by Israel in October 2025 as setting out the plan for the 7 October attack. That page separates what has been reported from what has not been independently verified, and states that it does not question that the attack happened or that atrocities were committed in it. Those are questions of evidence, not of this tribunal.",
+              "sources": [
+                {
+                  "id": "warcrimes-sinwar-memo",
+                  "locator": "The 2022 Sinwar memo: what is reported, what we don’t know"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "wol-dec16",
+      "title": "Hamas lawyers appeal against terror designation in UK, condemn ‘barbaric’ label",
+      "publisher": "World Online",
+      "type": "News report, partly relaying the Jewish Chronicle",
+      "date": "2026-12-16",
+      "url": "https://www.wol.com/2026/12/16/hamas-lawyers-appeal-against-terror-designation-in-uk-condemn-barbaric-label/",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "aj-dec15",
+      "title": "UK battles Hamas in court over ‘terror group’ designation",
+      "publisher": "Al Jazeera, syndicated by Yahoo News",
+      "type": "News report",
+      "date": "2026-12-15",
+      "url": "https://www.yahoo.com/news/world/articles/uk-battles-hamas-court-over-134949812.html",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "ansari-judgment",
+      "title": "R (Ansari) v Chief Constable of North Wales Police [2026] EWHC 472 (Admin)",
+      "publisher": "The National Archives · Find Case Law",
+      "type": "Published judgment",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2026/472",
+      "date": "2026-03-04",
+      "checked": "2026-10-19"
+    },
+    {
+      "id": "cpr-82",
+      "title": "Civil Procedure Rules, Part 82 — Closed Material Procedure",
+      "publisher": "Ministry of Justice",
+      "type": "Procedure rules",
+      "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part-82-closed-material-procedure",
+      "checked": "2026-10-19"
+    },
+    {
+      "id": "tact-procedure",
+      "title": "Terrorism Act 2000 — deproscription and evidence provisions",
+      "publisher": "legislation.gov.uk",
+      "type": "Legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/11/data.html",
+      "checked": "2026-10-19"
+    },
+    {
+      "id": "sanctions-guidance",
+      "title": "Counter-terrorism sanctions: statutory guidance",
+      "publisher": "UK Government",
+      "type": "Official guidance",
+      "url": "https://www.gov.uk/government/publications/counter-terrorism-sanctions-guidance/counter-terrorism-sanctions-eu-exit-regulations-2019-guidance",
+      "checked": "2026-10-19"
+    },
+    {
+      "id": "home-office",
+      "title": "Proscribed terrorist groups or organisations — Hamas entry and deproscription procedure",
+      "publisher": "Home Office",
+      "type": "Official list and procedural guidance",
+      "url": "https://www.gov.uk/government/publications/proscribed-terror-groups-or-organisations--2/proscribed-terrorist-groups-or-organisations-accessible-version",
+      "checked": "2026-10-19"
+    },
+    {
+      "id": "2021-order",
+      "title": "Islamist terrorist group Hamas banned in the UK",
+      "publisher": "Home Office",
+      "type": "Official announcement",
+      "url": "https://www.gov.uk/government/news/islamist-terrorist-group-hamas-banned-in-the-uk",
+      "date": "2021-11-26",
+      "checked": "2026-10-19"
+    },
+    {
+      "id": "launch",
+      "title": "Legal challenge to end UK ban on Hamas launched",
+      "publisher": "Riverway Law · copy hosted by Islam21c",
+      "type": "Legal team’s press release, not a judgment",
+      "url": "https://www.islam21c.com/wp-content/uploads/Hamas-Deproscription-Press-Release.pdf",
+      "date": "2025-04-09",
+      "checked": "2026-10-19"
+    },
+    {
+      "id": "riverway-change",
+      "title": "Solicitor acting for Hamas ditches traditional law firm model",
+      "publisher": "Legal Futures · Neil Rose",
+      "type": "Professional news reporting",
+      "url": "https://www.legalfutures.co.uk/latest-news/solicitor-acting-for-hamas-ditches-traditional-law-firm-model",
+      "date": "2025-07-07",
+      "checked": "2026-10-19"
+    },
+    {
+      "id": "campaign-update",
+      "title": "Updates in the legal applications for deproscription",
+      "publisher": "Deproscribe campaign",
+      "type": "Campaign account; underlying orders not inspected; numeric publication date ambiguous",
+      "url": "https://deproscribe.com/updates-in-the-legal-applications-for-de-proscription",
+      "checked": "2026-10-19"
+    },
+    {
+      "id": "warcrimes-safari",
+      "title": "The War Crimes Safari — documented war crimes and related repression",
+      "publisher": "Planetary Council",
+      "type": "Documentation site",
+      "url": "https://warcrimes.planetarycouncil.org/",
+      "checked": "2026-11-12"
+    },
+    {
+      "id": "warcrimes-oct7",
+      "title": "7 October 2023 Hamas-led attack on Israel",
+      "publisher": "Planetary Council · War Crimes Safari",
+      "type": "Documentation page",
+      "url": "https://warcrimes.planetarycouncil.org/hamas-oct7/",
+      "checked": "2026-11-12"
+    },
+    {
+      "id": "warcrimes-designations",
+      "title": "Hamas terrorist designations and material-support laws",
+      "publisher": "Planetary Council · War Crimes Safari",
+      "type": "Documentation page",
+      "url": "https://warcrimes.planetarycouncil.org/hamas-designations/",
+      "checked": "2026-11-12"
+    },
+    {
+      "id": "warcrimes-deproscription",
+      "title": "Deproscription: the lawful route to challenge a terrorist designation",
+      "publisher": "Planetary Council · War Crimes Safari",
+      "type": "Documentation page",
+      "url": "https://warcrimes.planetarycouncil.org/deproscription/",
+      "checked": "2026-11-12"
+    },
+    {
+      "id": "warcrimes-sinwar-memo",
+      "title": "The 2022 Sinwar memo: what is reported, what we don’t know",
+      "publisher": "Planetary Council · War Crimes Safari",
+      "type": "Documentation page",
+      "url": "https://warcrimes.planetarycouncil.org/2022-sinwar-memo-handwritten-october-7-plan-what-we-dont-know/",
+      "checked": "2026-11-12"
+    },
+    {
+      "id": "pc-hamas",
+      "title": "Hamas deproscription: POAC, 15–16 December 2026",
+      "publisher": "Planetary Council",
+      "type": "Affiliated project page",
+      "url": "https://planetarycouncil.org/publications/hamas-deproscription.html",
+      "checked": "2026-12-29",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "riverway-x",
+      "title": "Riverway to the Sea on X, 9 December 2026",
+      "publisher": "Riverway Law (appellant’s lawyers)",
+      "type": "Party statement",
+      "url": "https://x.com/riverwaylaw/status/2130755619573354699",
+      "checked": "2026-12-11",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "foi-home-office",
+      "title": "Hamas Proscription 2021: evidential basis, decision-making process and announcement at a foreign think tank",
+      "publisher": "WhatDoTheyKnow",
+      "type": "Freedom of information request",
+      "url": "https://www.whatdotheyknow.com/request/hamas_proscription_2021_evidenti",
+      "date": "2026-11-30",
+      "checked": "2026-12-03"
+    },
+    {
+      "id": "foi-fcdo",
+      "title": "Hamas proscription: Israel and US diplomatic engagement before extending the ban to its political wing",
+      "publisher": "WhatDoTheyKnow",
+      "type": "Freedom of information request",
+      "url": "https://www.whatdotheyknow.com/request/hamas_proscription_israel_and_us",
+      "date": "2026-12-01",
+      "checked": "2026-12-03"
+    }
   ]
 }

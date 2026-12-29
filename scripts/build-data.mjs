@@ -25,6 +25,7 @@ import { loadCategories, validateCategory, publishCategory, categoryText } from 
 import { loadCommentary, publishCommentary, commentaryText } from "./commentary.mjs";
 import { renderSiteHeader, renderSiteFooter } from "../shared/site-shell.mjs";
 import { tweetEmbedHtml, tweetStatusId } from "../shared/tweet-embed.mjs";
+import { loadCaseMap, validateCaseMap, caseMapFor } from "./case-map.mjs";
 import { loadPalestineAction, publishPalestineAction, palestineActionTile } from "./palestine-action.mjs";
 import { loadNewSystem, newSystemPage, newSystemPath } from "./new-system.mjs";
 import { shareCards } from "./share-cards.mjs";
@@ -270,6 +271,8 @@ linkTargets.set("/independent-tribunals/", new Set());
 for (const path of legalStructurePaths(legalStructures)) linkTargets.set(path, new Set());
 for (const c of categories) linkTargets.set(c.path, new Set());
 for (const c of categories) validateCategory(c, linkTargets, fail);
+const caseMap = await loadCaseMap(dataDir);
+validateCaseMap(caseMap, linkTargets, fail);
 
 if (errors.length) {
   console.error(`✗ data validation failed (${errors.length}):\n  ${errors.join("\n  ")}`);
@@ -543,14 +546,36 @@ ${head({ title, description, path, image, seo: { ...(updated ? { date: updated }
   .nuance-table th { font: 500 11.5px/1.4 var(--it-mono); letter-spacing: .04em; text-transform: uppercase; color: var(--it-muted); border-bottom-color: var(--it-ink); }
   .research-q { margin: 0 0 1.2rem; }
   .research-q h3 { margin-top: 1.2rem; }
+  .case-map { margin: -1.9rem 0 2.2rem; border: 1px solid var(--it-ink); }
+  .case-map summary, .case-map-jump a { display: block; padding: .7rem .9rem; font: 500 12px/1.6 var(--it-mono); color: var(--it-ink); text-decoration: none; cursor: pointer; }
+  .case-map summary::after { content: " +"; }
+  .case-map details[open] > summary::after { content: " –"; }
+  .case-map summary::-webkit-details-marker { display: none; }
+  .case-map summary { list-style: none; }
+  .case-map summary strong, .case-map-jump strong { display: block; font: 700 1rem/1.35 var(--it-sans); }
+  .case-map summary:hover, .case-map-jump a:hover { background: var(--it-mark); color: var(--it-ink); }
+  .case-map summary:focus-visible, .case-map a:focus-visible { outline: 3px solid var(--it-focus); outline-offset: 2px; }
+  .case-map-note { margin: 0; padding: .8rem .9rem; border-top: 1px solid var(--it-line); font-size: .88rem; line-height: 1.5; }
+  .case-map-groups { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem 1.6rem; padding: .3rem .9rem 1.1rem; }
+  .case-map-title { margin: 0 0 .2rem; font: 500 12px/1.5 var(--it-mono); letter-spacing: .05em; text-transform: uppercase; color: var(--it-muted); }
+  .case-map ul { margin: 0; padding: 0; list-style: none; }
+  .case-map li { margin: 0; padding: .3rem 0; font-size: .95rem; line-height: 1.4; }
+  .case-map li span { font: 500 12px/1.4 var(--it-mono); color: var(--it-muted); white-space: nowrap; }
+  .case-map a[aria-current] { background: var(--it-mark); color: var(--it-ink); font-weight: 700; text-decoration: none; }
+  .case-map-open { margin: 3.2rem 0 1.6rem; border: 0; }
+  .case-map-open h2 { margin-top: 0; }
+  .case-map-open .case-map-note { padding: 0 0 1rem; border: 0; }
+  .case-map-open .case-map-groups { padding: 0; }
+  @media (max-width: 560px) { .case-map-groups { grid-template-columns: 1fr; } }
+  @media print { .case-map { display: none; } }
 </style>
 <link rel="stylesheet" href="/site-shell.css">
 </head>
 <body>
 ${renderSiteHeader({ navigation, path })}
 <main id="main-content">
-${body}
-${meta ?? (updated ? `<p class="meta">Last updated ${escapeHtml(updated)} · <a href="/legal/${path.split("/")[2]}.md">Markdown source</a> · <a href="${site.source_repo}/commits/main/data/policies">change history</a></p>` : "")}
+${caseMapFor(caseMap, path, escapeHtml).top}${body}
+${caseMapFor(caseMap, path, escapeHtml).bottom}${meta ?? (updated ? `<p class="meta">Last updated ${escapeHtml(updated)} · <a href="/legal/${path.split("/")[2]}.md">Markdown source</a> · <a href="${site.source_repo}/commits/main/data/policies">change history</a></p>` : "")}
 </main>
 ${renderSiteFooter({ navigation, site })}
 </body>
