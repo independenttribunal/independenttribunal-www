@@ -167,8 +167,10 @@ test("the Cuba post is quoted exactly, read fairly and kept out of the case regi
   const section = p.sections.find((s) => s.id === "evidence-first");
   const text = JSON.stringify(section);
   assert.match(section.intro, /not one of the register’s cases/);
-  assert.match(text, /it does not say that the strike was lawful, and it does not call for war/);
+  assert.match(text, /the post does not say that the strike was lawful, and it does not call for war/);
   assert.match(text, /No court has ruled on it/);
+  assert.equal(section.entries.find((e) => e.id === "editor-reads-post").kind, "Honest opinion");
+  assert.match(text, /52% disapproved, 26% approved and 22% were unsure/);
   const quote = section.entries[0].paragraphs.find((x) => x.quote);
   assert.match(quote.text, /should wait for evidence of the threat it was meant to address\.$/);
 });

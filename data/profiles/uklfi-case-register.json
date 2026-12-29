@@ -1271,7 +1271,7 @@
               ]
             },
             {
-              "text": "To be fair to the post, it does not say that the strike was lawful, and it does not call for war. Asking for evidence before a verdict is a good rule. The question is who has to bring it. In law, that is the side that fired.",
+              "text": "Read exactly, the post does not say that the strike was lawful, and it does not call for war. It does take a side: it repeats the American government’s description and tells only the critics to wait. Asking for evidence before a verdict is a good rule. The question is who has to bring it. In law, that is the side that fired.",
               "sources": [
                 {
                   "id": "hausdorff-x-2026",
@@ -1357,6 +1357,132 @@
                 {
                   "id": "ap-cuba-2026",
                   "locator": "What international law says about preemptive strikes"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "who-backs-it",
+          "title": "Who backs the strike, and who does not",
+          "kind": "Explainer",
+          "date": "2026-12-29",
+          "table": {
+            "caption": "Positions reported on 28 and 29 December 2026",
+            "columns": [
+              "Who",
+              "What they said"
+            ],
+            "rows": [
+              [
+                "Argentina",
+                "For: President Javier Milei replied “excellent” to a post calling for the Cuban government’s destruction"
+              ],
+              [
+                "Colombia",
+                "For: “I applaud the military action”, said President Abelardo de la Espriella"
+              ],
+              [
+                "United Nations",
+                "Against: Secretary-General António Guterres called it a “violation of international law”"
+              ],
+              [
+                "France",
+                "Against: President Emmanuel Macron said it violated international law"
+              ],
+              [
+                "Mexico, Brazil, Russia, China",
+                "Against: all four condemned it or demanded an end to it"
+              ],
+              [
+                "Australia",
+                "Does not support it, and called for diplomacy"
+              ],
+              [
+                "United Kingdom",
+                "Cannot support it, because it has not seen the evidence"
+              ],
+              [
+                "Germany",
+                "Has not seen enough evidence to justify it"
+              ],
+              [
+                "Americans",
+                "52% disapproved, 26% approved and 22% were unsure, in a YouGov poll of 3,891 adults on the day"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "So this is not everyone against one lawyer, but support is the smaller side. In the United States, twice as many people disapproved as approved. The poll was taken on the day of the strike, so opinion may move.",
+              "sources": [
+                {
+                  "id": "antigua-yougov-2026",
+                  "locator": "YouGov results"
+                },
+                {
+                  "id": "aj-world-cuba-2026",
+                  "locator": "Reactions by country"
+                },
+                {
+                  "id": "yahoo-leaders-cuba-2026",
+                  "locator": "Australia, Argentina and Colombia"
+                },
+                {
+                  "id": "yahoo-uk-cuba-2026",
+                  "locator": "Ed Miliband’s comments"
+                },
+                {
+                  "id": "ap-cuba-2026",
+                  "locator": "Countries condemning the strikes"
+                }
+              ]
+            },
+            {
+              "text": "One group sees it very differently. In a Miami Herald poll reported in April 2026, 79% of South Florida Cubans supported some sort of American military intervention in Cuba. Many of them, or their families, left because of its government.",
+              "sources": [
+                {
+                  "id": "wlrn-poll-2026",
+                  "locator": "April 2026 poll"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "editor-reads-post",
+          "title": "The editor’s opinion: very telling",
+          "kind": "Honest opinion",
+          "date": "2026-12-29",
+          "paragraphs": [
+            {
+              "text": "In my opinion, the post reads as a justification of an attack on another country, written in the voice of caution. It is worth noting who is supporting it. It is very telling.",
+              "sources": [
+                {
+                  "id": "hausdorff-x-2026",
+                  "locator": "Full post"
+                }
+              ]
+            },
+            {
+              "text": "Compare Iran. Within days of the American and Israeli strikes on Iran that began on 28 February 2026, Hausdorff had defended them as lawful, on the basis that Iran and Israel had been in “armed conflict” for decades. That is a different legal argument about a different war. But there was no long wait before saying “lawful”. The advice to wait seems to be for people who say “unlawful”.",
+              "sources": [
+                {
+                  "id": "spiked-iran-2026",
+                  "locator": "4 March 2026 article"
+                },
+                {
+                  "id": "hausdorff-iran-video",
+                  "locator": "UKLFI Charitable Trust’s channel"
+                }
+              ]
+            },
+            {
+              "text": "This is my reading of the post. It is not a UKLFI statement, and we have found no UKLFI statement on Cuba. If Hausdorff thinks the strike was unlawful, or changes position when the evidence comes, we will say so here.",
+              "sources": [
+                {
+                  "id": "hausdorff-x-2026",
+                  "locator": "Full post"
                 }
               ]
             }
@@ -2113,6 +2239,59 @@
       "type": "legislation",
       "url": "https://avalon.law.yale.edu/20th_century/unchart.asp",
       "date": "1945-06-26",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "aj-world-cuba-2026",
+      "title": "World reacts to US military attack on Cuba",
+      "publisher": "Al Jazeera",
+      "type": "key source",
+      "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba",
+      "date": "2026-12-28",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "yahoo-leaders-cuba-2026",
+      "title": "Which world leaders support Trump's Cuba strikes as allies condemn attack",
+      "publisher": "Newsweek, via Yahoo News",
+      "type": "key source",
+      "url": "https://www.yahoo.com/news/world/articles/world-leaders-support-trumps-cuba-000259955.html",
+      "date": "2026-12-29",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "antigua-yougov-2026",
+      "title": "Twice as many Americans oppose US strikes on Cuba as support them, poll suggests",
+      "publisher": "Antigua.news, reporting YouGov",
+      "type": "key source",
+      "url": "https://antigua.news/2026/12/29/yougov-poll-americans-us-strikes-cuba-congress",
+      "date": "2026-12-29",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "wlrn-poll-2026",
+      "title": "Majority of South Florida Cubans support a U.S. military strike, poll shows",
+      "publisher": "WLRN",
+      "type": "key source",
+      "url": "https://www.wlrn.org/government-politics/2026-04-16/majority-of-south-florida-cubans-support-a-u-s-military-strike-poll-shows",
+      "date": "2026-04-16",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "spiked-iran-2026",
+      "title": "Starmer can’t keep cowering behind international law",
+      "publisher": "spiked",
+      "type": "key source",
+      "url": "https://www.spiked-online.com/2026/03/04/starmer-cant-keep-cowering-behind-international-law/",
+      "date": "2026-03-04",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "hausdorff-iran-video",
+      "title": "Natasha Hausdorff on legality of military action against Iran",
+      "publisher": "UKLFI Charitable Trust on YouTube",
+      "type": "key source",
+      "url": "https://www.youtube.com/watch?v=4P4BeGBWebc",
       "checked": "2026-12-29"
     }
   ]
