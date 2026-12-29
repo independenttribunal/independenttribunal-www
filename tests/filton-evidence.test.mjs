@@ -23,3 +23,12 @@ test("Filton evidence respects the court orders and warns jurors", () => {
   assert.doesNotMatch(text, /300 pages|kept in the dark|declassifieduk/i);
   assert.ok(page.live_case_record.restrictions_found && page.live_case_record.signed_off);
 });
+
+test("Filton evidence keeps the corrections made after outside review", () => {
+  assert.match(JSON.stringify(entry("collection")), /does not say whether that footage was recovered/);
+  assert.match(JSON.stringify(entry("missing-cameras")), /Camera 24 faced a walkway/);
+  assert.match(JSON.stringify(entry("orders")), /saying that a piece of evidence came from one of those people/);
+  assert.match(JSON.stringify(entry("must-still-exist")), /against sentence, so it does not add time/);
+  assert.equal(page.no_satire_clause, true);
+  assert.ok(!page.related.some((r) => r.id === "sean-middlebrough"));
+});

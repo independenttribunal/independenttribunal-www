@@ -23,11 +23,14 @@ export function profilePath(p) {
 }
 
 // Legal studies carry the satire clause. Records of people killed opt out with
-// no_satire_clause: a joke has no place under a list of the dead.
+// no_satire_clause: a joke has no place under a list of the dead, or under evidence in a live criminal case.
 // A legal study about one person can also be listed under Biography profiles with
 // biography: true. It stays a legal study everywhere else (research library, satire clause).
 export const isBiography = (p) => p.category !== "legal-study" || p.biography === true;
 
+// A dated copy kept by an independent archive, so a source can still be read if the original changes or goes.
+const ARCHIVE_URL = /^https:\/\/(web\.archive\.org\/web\/\d{14}\/https?:\/\/|archive\.(ph|today|is)\/[A-Za-z0-9]+)/;
+const archiveName = (url) => (url.startsWith("https://web.archive.org/") ? "Internet Archive" : "archive.today");
 export const hasSatireClause = (p) => p.category === "legal-study" && !p.no_satire_clause;
 
 export function validateProfile(p, fail) {
@@ -90,6 +93,9 @@ export function validateProfile(p, fail) {
     for (const key of ["title", "publisher", "type"]) if (!s[key]) fail(`source ${s.id}: missing ${key}`);
     if (!/^https:\/\//.test(s.url) || !date.test(s.checked)) fail(`source ${s.id}: HTTPS and checked date required`);
     if (s.date && !date.test(s.date)) fail(`source ${s.id}: invalid event date`);
+    for (const copy of s.archives ?? []) {
+      if (!ARCHIVE_URL.test(copy.url ?? "") || !date.test(copy.captured ?? "")) fail(`source ${s.id}: an archived copy needs a web.archive.org or archive.today snapshot address and its capture date`);
+    }
   }
   const anchorIds = new Set(["sources"]);
   const addAnchor = (id) => {
@@ -245,7 +251,7 @@ export function profileText(p) {
     ...p.sections.map((section) => `### ${section.group && section.title !== section.group.title ? `${section.group.title} · ` : ""}${section.title}\n${section.intro}\n` + section.entries.map((entry) =>
       `#### ${entry.title}\n${entry.kind}${entry.date ? ` · ${entry.date}` : ""}${entry.citation ? ` · ${entry.citation}` : ""}\n` + (entry.video ? `Video: ${entry.video.title}${entry.video.channel ? ` · ${entry.video.channel}` : ""} <${entry.video.url}>\n` : "") + (entry.tweet ? `Post: ${entry.tweet.title} <${entry.tweet.url}>\n` : "") + (entry.instagram ? `Post: ${entry.instagram.title} <${entry.instagram.url}>\n` : "") + (entry.owl ? wiseOwlText(entry.owl) : "") + (entry.table ? `${entry.table.caption}\n${entry.table.rows.map((row) => row.map((cell, i) => `${entry.table.columns[i]}: ${cell}`).join(" · ")).join("\n")}\n\n` : "") + entry.paragraphs.map((para) => `${para.withheld ? "[Marked “This part is not published”. It is published: in law, words are published once a reader sees them.] " : ""}${para.embargo ? "[Not published until the case ends. This describes what is held back; the material itself is not on this site.] " : ""}${para.quote ? "> " : ""}${para.text}${para.evidence ? `\nEvidence level: ${EVIDENCE_LEVELS[para.evidence].label}. ${EVIDENCE_LEVELS[para.evidence].note}` : ""}${para.links?.length ? "\n" + para.links.map((link) => `Link: ${link.text} <${link.url}>`).join("\n") : ""}\n${para.sources.map((ref) => {
         const s = sources.get(ref.id);
-        return `Source: ${s.title} (${s.publisher}; ${s.type}; checked ${s.checked})${ref.locator ? `, ${ref.locator}` : ""} <${s.url}>`;
+        return `Source: ${s.title} (${s.publisher}; ${s.type}; checked ${s.checked})${ref.locator ? `, ${ref.locator}` : ""} <${s.url}>${(s.archives ?? []).map((copy) => ` (archived ${copy.captured}: <${copy.url}>)`).join("")}`;
       }).join("\n")}`).join("\n\n")
     ).join("\n\n")),
     `Related:\n${(p.related?.length || p.research_links?.length ? [...(p.related ?? []), ...(p.research_links ?? [])].map((r) => `- ${r.title} <https://independenttribunal.org${r.href ?? `/research/${r.id}/`}>`) : ["- People & public records <https://independenttribunal.org/people/>", "- Research library <https://independenttribunal.org/research/>"]).join("\n")}`,
@@ -541,7 +547,7 @@ ${wiseOwlCss}
       <nav class="profile-nav" aria-label="On this page">${navItems.join("")}<a href="#sources">Source register</a><a href="#related">Related</a>${endSections.map((s) => `<a href="#${s.id}">${e(s.title)}</a>`).join("")}${hasSatireClause(p) ? '<a href="#satire-clause">Satire clause</a>' : ""}</nav>
       ${mainSections.map(sectionBlock).join("")}
       ${p.sections.some((s) => s.collapsed) ? `<script>(function(){function openTargeted(){var id=decodeURIComponent((location.hash||"").replace(/^#/,""));if(!id)return;var el=document.getElementById(id);if(!el)return;var d=el.tagName==="DETAILS"?el:(el.querySelector("details")||el.closest("details"));if(d)d.open=true;}openTargeted();addEventListener("hashchange",openTargeted);})();</script>` : ""}
-      <section class="profile-section" id="sources"><h2>Source register</h2><p>Sources are numbered in order of first citation; repeated citations keep their number. Source links open in a new tab. A source’s type matters: a campaign statement or personal account is not a judgment. The review date records this page’s source check, not a guarantee of completeness.</p><ol class="profile-sources">${orderedSources.map((s) => `<li id="source-${s.id}"><a href="${e(s.url)}" target="_blank" rel="noopener noreferrer">${e(s.title)}</a><small>${e(s.publisher)} · ${e(s.type)}${s.date ? ` · ${e(s.date)}` : ""}<br>Checked ${e(s.checked)}</small></li>`).join("")}</ol></section>
+      <section class="profile-section" id="sources"><h2>Source register</h2><p>Sources are numbered in order of first citation; repeated citations keep their number. Source links open in a new tab. A source’s type matters: a campaign statement or personal account is not a judgment. The review date records this page’s source check, not a guarantee of completeness.</p><ol class="profile-sources">${orderedSources.map((s) => `<li id="source-${s.id}"><a href="${e(s.url)}" target="_blank" rel="noopener noreferrer">${e(s.title)}</a><small>${e(s.publisher)} · ${e(s.type)}${s.date ? ` · ${e(s.date)}` : ""}<br>Checked ${e(s.checked)}${(s.archives ?? []).map((copy) => ` · <a href="${e(copy.url)}" target="_blank" rel="noopener noreferrer">Archived copy, ${e(copy.captured)}</a> (${archiveName(copy.url)})`).join("")}</small></li>`).join("")}</ol></section>
       <section class="profile-related" id="related"><h2>Related</h2><ul>${p.related?.length || p.research_links?.length ? [...(p.related ?? []), ...(p.research_links ?? [])].map((r) => `<li><a href="${hrefFor(r)}">${e(r.title)}</a></li>`).join("") : '<li><a href="/people/">People &amp; public records</a></li><li><a href="/research/">Research library</a></li>'}</ul></section>
       ${endSections.map(sectionBlock).join("")}
       <p><a href="${site.source_repo}/blob/main/data/profiles/${p.id}.json">View the maintained source</a> · <a href="${site.contact.issues}">Submit a source or correction</a>. Do not post private case material publicly.</p>

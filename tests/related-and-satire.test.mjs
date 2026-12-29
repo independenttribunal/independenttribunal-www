@@ -45,6 +45,8 @@ test("the three companion pages cross-link in a Related block, and Randy Fine ca
 
 // These pages list people who were killed. The clause's vulgar joke does not belong under them.
 const RECORDS_OF_THE_DEAD = ["terrorism-from-first-principles", "rima-hassan-okamoto-post", "northern-ireland-troubles", "algeria-1954-1962", "kashmir-conflict"];
+// This page asks to be read as a fair, accurate account of a live criminal case. Calling it satire would undercut that.
+const LIVE_CASE_EVIDENCE = ["filton-evidence"];
 
 test("every legal study has the shared satire footer, except records of the dead; people profiles do not", async () => {
   const files = (await readdir(new URL("../data/profiles", import.meta.url))).filter((f) => f.endsWith(".json"));
@@ -55,7 +57,7 @@ test("every legal study has the shared satire footer, except records of the dead
     const html = await read(`public${profilePath(p)}index.html`);
     const hasFooter = html.includes('id="satire-clause"') && html.includes("Satire clause");
     if (p.no_satire_clause) {
-      assert.ok(RECORDS_OF_THE_DEAD.includes(p.id), `${p.id}: only records of people killed may drop the satire clause`);
+      assert.ok([...RECORDS_OF_THE_DEAD, ...LIVE_CASE_EVIDENCE].includes(p.id), `${p.id}: only records of people killed, or evidence in a live case, may drop the satire clause`);
       assert.equal(hasFooter, false, p.id);
       assert.doesNotMatch(await read(`public${profilePath(p)}index.md`), /Satire clause/);
     } else if (p.category === "legal-study") {
