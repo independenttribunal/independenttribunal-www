@@ -34,6 +34,12 @@ All six research dossiers, source annotations, Hansard material and the historic
 
 All HTML pages use the same header and footer from `shared/site-shell.mjs`, styled by `public/site-shell.css`. React pages wrap their content in `app/site-frame.tsx`; generated pages call the same renderer. Menu links live in `data/navigation.json`, and community/contact links come from `data/site.json`. Keep page-specific navigation and provenance inside the content, not in separate site headers or footers. Tests compare every generated page and both React pages against the shared renderer.
 
+### Illustrations by default
+
+A long page gets a few drawings, so that a reader can follow it by scrolling. When you write or substantially extend a page, add three to six SVGs of its most striking facts, and mark the best one `og: true` so it also appears in the share preview.
+
+Each drawing is one file in `data/illustrations/`, 720 wide, using the site's colours and fonts through a small set of classes. Place it with `artworks` in the page's data. The build checks it, draws it on the page, and saves a copy at `/illustrations/<name>.svg`. A drawing makes factual claims, so check every number and quotation in it as you would in the text. See [`DESIGN.md`](DESIGN.md) for the drawing rules and [`data/README.md`](data/README.md) for the fields.
+
 Requires Node.js `>=22.13.0`.
 
 ```bash

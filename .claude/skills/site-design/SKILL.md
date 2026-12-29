@@ -28,6 +28,10 @@ The look is: an open court record, marked up with a red pen and a highlighter. W
 - Never name a class `overline`, `underline`, `truncate` or any other Tailwind utility name in `app/`. Tailwind is loaded there, and a matching utility will quietly add styles (the old homepage drew stray lines this way).
 - Keep satire, disclaimers and evidence-level styling legible. Design never hides a caveat.
 
+## Illustrations
+
+A long page gets three to six SVG drawings by default, one of them marked `og: true` for the share preview. Follow "Illustrations" in `DESIGN.md`. Look at each one rendered at 390px, and at the page's card in `public/og/`.
+
 ## Before you finish
 
 1. `npm test` must pass. `tests/design-system.test.mjs` guards tokens, banned fonts and the old palette.

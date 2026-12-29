@@ -2,6 +2,7 @@ import { readFile, readdir } from "node:fs/promises";
 import { join } from "node:path";
 import { tweetEmbedHtml, tweetStatusId } from "../shared/tweet-embed.mjs";
 import { instagramEmbedHtml, instagramPostId } from "../shared/instagram-embed.mjs";
+import { illustrationCss, inlineIllustration } from "./illustrations.mjs";
 import { validOwl, wiseOwlCss, wiseOwlHtml, wiseOwlText } from "../shared/wise-owl.mjs";
 
 // Optional per-paragraph evidence levels: how far a claim has been verified, not whether it is true.
@@ -65,6 +66,11 @@ export function validateProfile(p, fail) {
   if (p.archived && p.pinned) fail("a profile cannot be both pinned and archived");
   if (p.artworks !== undefined && !Array.isArray(p.artworks)) fail("artworks must be an array");
   for (const image of [p.evidence_image, ...(p.artworks ?? [])].filter(Boolean)) {
+    // A drawing from data/illustrations/ carries its own size; loadProfiles checks that it exists.
+    if (image.svg) {
+      if (image.src || !safeId.test(image.svg) || !image.alt?.trim() || !image.caption?.trim()) fail("an svg artwork needs the drawing's file name, alt text and a caption, and no src");
+      continue;
+    }
     if (!/^\/images\/[a-z0-9-]+\.(png|jpg|webp)$/.test(image.src) || !image.alt?.trim() || !image.caption?.trim()) fail("evidence image requires a local image path, alt text and caption");
     if (![image.width, image.height].every((n) => Number.isInteger(n) && n > 0)) fail("evidence image requires positive integer dimensions");
   }
@@ -182,11 +188,16 @@ export function validateProfile(p, fail) {
   }
 }
 
-export async function loadProfiles(dataDir, fail) {
+export async function loadProfiles(dataDir, fail, illustrations = new Map()) {
   const profiles = [];
   for (const file of (await readdir(join(dataDir, "profiles"))).filter((f) => f.endsWith(".json"))) {
     const p = JSON.parse(await readFile(join(dataDir, "profiles", file), "utf8"));
     validateProfile(p, (message) => fail(`profiles/${file}`, message));
+    for (const image of (p.artworks ?? []).filter((x) => x.svg)) {
+      const drawing = illustrations.get(image.svg);
+      if (!drawing) { fail(`profiles/${file}`, `no drawing data/illustrations/${image.svg}.svg`); continue; }
+      Object.assign(image, { src: `/illustrations/${drawing.id}.svg`, width: drawing.width, height: drawing.height });
+    }
     if (file !== `${p.id}.json`) fail(`profiles/${file}`, "file name must match id");
     profiles.push(p);
   }
@@ -255,7 +266,7 @@ const cardFor = (p) => ({
 
 const longDate = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
-export async function publishProfiles({ profiles, petitions = [], put, page, escapeHtml: e, site }) {
+export async function publishProfiles({ profiles, petitions = [], put, page, escapeHtml: e, site, illustrations = new Map() }) {
   const hrefFor = (r) => {
     const other = profiles.find((x) => x.id === r.id);
     return other ? profilePath(other) : `/research/${r.id}/`;
@@ -272,11 +283,13 @@ export async function publishProfiles({ profiles, petitions = [], put, page, esc
     const sources = new Map(orderedSources.map((s, i) => [s.id, { ...s, number: i + 1 }]));
     const featured = sources.get(p.featured_source);
     const artworkMarkup = (image) => {
-      const img = `<a href="${e(image.src)}" target="_blank" rel="noopener noreferrer" aria-label="Open image at full size (opens in a new tab)"><img src="${e(image.src)}" alt="${e(image.alt)}" width="${image.width}" height="${image.height}" loading="lazy"></a>`;
+      const img = image.svg
+        ? inlineIllustration(illustrations.get(image.svg), image.alt, e)
+        : `<a href="${e(image.src)}" target="_blank" rel="noopener noreferrer" aria-label="Open image at full size (opens in a new tab)"><img src="${e(image.src)}" alt="${e(image.alt)}" width="${image.width}" height="${image.height}" loading="lazy"></a>`;
       const media = image.content_warning
         ? `<p class="profile-content-warning-label">Content warning</p><details class="profile-content-warning"><summary>${e(image.content_warning)}</summary>${img}</details>`
         : img;
-      return `<figure class="profile-evidence${image.content_warning ? " profile-sensitive" : ""}">${media}<figcaption>${e(image.caption)}${image.link ? ` <a href="${e(image.link.url)}" target="_blank" rel="noopener noreferrer">${e(image.link.text)} ↗</a>` : ""}</figcaption><details class="profile-transcript"><summary>Read the image text</summary><p>${e(image.transcript)}</p></details></figure>`;
+      return `<figure class="profile-evidence${image.content_warning ? " profile-sensitive" : ""}">${media}<figcaption>${e(image.caption)}${image.link ? ` <a href="${e(image.link.url)}" target="_blank" rel="noopener noreferrer">${e(image.link.text)} ↗</a>` : ""}${image.svg ? ` <a href="${e(image.src)}" target="_blank" rel="noopener noreferrer">Open the drawing on its own ↗</a>` : ""}</figcaption><details class="profile-transcript"><summary>Read the image text</summary><p>${e(image.transcript)}</p></details></figure>`;
     };
     const evidenceImage = p.evidence_image ? `<figure class="profile-evidence"><a href="${e(p.evidence_image.src)}" target="_blank" rel="noopener noreferrer" aria-label="Open image at full size (opens in a new tab)"><img src="${e(p.evidence_image.src)}" alt="${e(p.evidence_image.alt)}" width="${p.evidence_image.width}" height="${p.evidence_image.height}"></a><figcaption>${e(p.evidence_image.caption)}</figcaption></figure>` : "";
     const paragraphHtml = (para) => {
@@ -398,6 +411,7 @@ export async function publishProfiles({ profiles, petitions = [], put, page, esc
         .profile-archived p { margin:0; }
         .profile-hero { padding-top:.4rem; }
         .profile-evidence { margin:1.5rem 0; }
+        ${(p.artworks ?? []).some((image) => image.svg) ? illustrationCss : ""}
         .profile-evidence img { display:block; width:100%; height:auto; border:1px solid var(--line); }
         .profile-evidence figcaption { margin-top:.65rem; color:var(--muted); font:12px/1.6 var(--it-sans); }
         .profile-content-warning-label { margin:0 0 .45rem; font:700 12px/1.5 var(--it-sans); letter-spacing:.06em; text-transform:uppercase; }

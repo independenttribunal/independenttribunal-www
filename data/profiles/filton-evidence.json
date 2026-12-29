@@ -220,6 +220,45 @@
           ]
         },
         {
+          "id": "seventeen-seconds",
+          "title": "One picture every 17 seconds",
+          "kind": "Court reporting",
+          "date": "2026-12-29",
+          "paragraphs": [
+            {
+              "text": "The cameras were set to different speeds. Some took four pictures a second and some took one. One took a single picture every 17 seconds.",
+              "sources": [
+                {
+                  "id": "rm-3",
+                  "locator": "Day eight"
+                }
+              ]
+            },
+            {
+              "text": "The recovery officer said they told the company that the system was not fit for purpose, and to set every camera to 25 pictures a second in future. At that speed, 17 seconds gives 425 pictures instead of one. Police did not try to find out who had chosen the slow settings.",
+              "sources": [
+                {
+                  "id": "rm-3",
+                  "locator": "Days eight and nine"
+                }
+              ]
+            },
+            {
+              "text": "There may be an innocent reason: slow recording takes up less storage. The officer called this one of the most difficult they had ever dealt with, and praised the staff for their help.",
+              "sources": [
+                {
+                  "id": "rm-3",
+                  "locator": "Day eight"
+                },
+                {
+                  "id": "rm-apr",
+                  "locator": "Day two"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "id": "missing-cameras",
           "title": "The cameras with no footage",
           "kind": "Court reporting",
@@ -1468,6 +1507,51 @@
       "url": "https://docs.google.com/document/u/0/d/1m4AVVUyCMoUaZiCvFM8lUdoMQnma64LyXD6wM0z-CdU/mobilebasic",
       "date": "2026-02-04",
       "checked": "2026-12-29"
+    }
+  ],
+  "artworks": [
+    {
+      "svg": "filton-53-cameras",
+      "after_entry": "collection",
+      "og": true,
+      "alt": "A grid of 53 numbered cameras. Twelve are highlighted as downloaded, four are marked as asked for later, and 37 are black.",
+      "caption": "Camera numbers as read out from the officer’s notes at the first trial. Source: Real Media, week three.",
+      "transcript": "53 cameras. 12 downloaded. Downloaded by the specialist officer: cameras 2, 3, 5, 6, 7, 8, 18, 19, 20, 21, 26 and 52. Asked for on a second visit, four more: 4, 15, 16 and 53. Neither: 37."
+    },
+    {
+      "svg": "filton-17-seconds",
+      "after_entry": "seventeen-seconds",
+      "alt": "On the left, a block of 425 small frames. On the right, an empty box with one red frame in the corner.",
+      "caption": "One camera’s speed, against the 25 pictures a second the officer recommended afterwards. The sum is 17 × 25 = 425. Source: Real Media, week three.",
+      "transcript": "17 seconds of a break-in. At 25 a second: 425 pictures. One camera here: 1 picture. That’s it. The company makes military technology. The officer called this camera system one of the most difficult they had ever dealt with."
+    },
+    {
+      "svg": "filton-blind-cameras",
+      "after_entry": "missing-cameras",
+      "alt": "Four dark CCTV screens, for cameras 22, 23, 24 and 28, each stamped No footage.",
+      "caption": "What each camera faced is taken from the camera plan and screenshots shown in court. Sources: Real Media, week three, and the April 2026 retrial.",
+      "transcript": "Four cameras faced the action. Footage from them: 0. Camera 22, the alcove area: no footage. Camera 23, the alcove area: no footage. Camera 24, a busy walkway: no footage. Camera 28, doors and a walkway: no footage. The officer: they showed no movement, because they recorded so slowly. The defence: not possible."
+    },
+    {
+      "svg": "filton-email",
+      "after_entry": "control",
+      "alt": "A redrawn email from a police CCTV officer to the company’s security manager, with the words huge opportunity highlighted.",
+      "caption": "A drawing, not the original document. The wording is from Real Media’s December report; its April report words it slightly differently.",
+      "transcript": "Five days after the break-in, police email the factory. Redrawn from court reports. From: police CCTV officer. To: the company’s security manager. About: CCTV update Saturday. “There’s a huge opportunity for the defence counsel to use the gaps and jumps to their advantage”. The officer’s explanation: the system was so bad, they were worried about future incidents. 11 August 2024. Raised at the trial."
+    },
+    {
+      "svg": "filton-safe",
+      "after_entry": "the-safe",
+      "alt": "An open safe. On the top shelf are two police evidence bags. Below are three envelopes holding USB sticks.",
+      "caption": "A drawing from the guard’s statement and the questions put to the officer, not a photograph. Source: Real Media, week three.",
+      "transcript": "Police evidence bags. In the factory’s safe. 15 months on. First police evidence bag, label: provided to Elbit Systems by the police officer. Second police evidence bag, label: “Data from the D-Drive”, USB stick, 66 files. Three packets: “CCTV Archive of August incident”; a USB stick with a guard’s body-worn video; a USB stick marked “Incident 13th January”. Also two sealed envelopes that felt like cards. The officer could not explain the first bag. They said only files moved to free up space were given back."
+    },
+    {
+      "svg": "filton-usb-sticks",
+      "after_entry": "three-statements",
+      "alt": "Three cards for three dates. The first shows one USB stick, the second shows question marks, the third shows two sticks.",
+      "caption": "The same officer’s three statements, as read to the jury. Source: Real Media, week three.",
+      "transcript": "How many USB sticks? One police officer. Three written statements. 6 August 2024: one. 18 November 2025: some. 20 November 2025: two, and one was jumpy. Later statements often add detail. That is normal. The upload log from the day would settle it."
     }
   ]
 }

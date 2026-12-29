@@ -47,9 +47,19 @@ The legacy names `--navy`, `--gold`, `--cream`, `--text`, `--muted`, `--line`, `
 7. **Fonts are self-hosted** in `public/fonts/`. Do not add Google Fonts or other CDN font links (privacy policy, and one fewer third party).
 8. **Phone first.** Every page must have no horizontal scroll at 390px. The header nav is a single scrollable rail. Do not let it wrap into a second block.
 
+## Illustrations
+
+Long pages carry three to six SVG drawings by default, spread through the page. Files live in `data/illustrations/`; `scripts/illustrations.mjs` checks and draws them.
+
+- **One drawing, one fact.** Lead with the number or contrast that makes people stop. If it needs a paragraph to understand, it is the wrong drawing.
+- **Format:** `viewBox="0 0 720 H"`, with H about 600–800 so it also fits a share preview. Text is at least 22 units, which is about 11px on a phone.
+- **Classes only, no raw colours:** `f-` fills and `s-` strokes with `ink`, `ink-2`, `paper`, `paper-2`, `muted`, `line`, `slab`, `mark`, `red`, `red-dark`, `red-ink`; `none` for no fill. Text is `t-h` (headline), `t-b` (words) or `t-m` (labels), one line per `<text>`.
+- **Be fair inside the drawing.** People share drawings without the page. If someone has an answer to the point, put it in the drawing. Mark a redrawn document as redrawn. Do not draw real people's faces.
+- **Say it in words too:** alt text, a caption with the source, and a full text equivalent.
+
 ## Share previews
 
-Every page has a 1200×630 JPEG in `/og/`, drawn at build time by `scripts/share-cards.mjs` with the same tokens. The card has to be worth reading by itself: title, one finding, up to three facts, and the date checked. A page with its own landscape JPEG keeps it. Set the wording with `card` in the page's data file (see `data/README.md`).
+Every page has a 1200×630 JPEG in `/og/`, drawn at build time by `scripts/share-cards.mjs` with the same tokens. The card has to be worth reading by itself: title, one finding, up to three facts, and the date checked. A page with its own landscape JPEG keeps it. A page with a drawing marked `og: true` shows it beside the title. Set the wording with `card` in the page's data file (see `data/README.md`).
 
 ## Exceptions
 

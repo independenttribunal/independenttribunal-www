@@ -12,6 +12,9 @@ and publishing details when those are relevant.
   changed, context is missing, or verification requires it.
 - Design: read `DESIGN.md` before changing any UI or page CSS; tokens live in
   `public/site-shell.css`. Claude sessions can use the `site-design` skill.
+- Illustrations: a new or substantially extended long page gets three to six SVG drawings
+  by default, one of them in the share preview. Rules are in `DESIGN.md`; files go in
+  `data/illustrations/`. Fact-check the drawings as well as the text.
 - UI: `app/`. Shared header/footer: `shared/site-shell.mjs`, `app/site-frame.tsx`,
   and `public/site-shell.css`. Navigation/contact data: `data/navigation.json` and
   `data/site.json`.

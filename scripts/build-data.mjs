@@ -28,6 +28,7 @@ import { tweetEmbedHtml, tweetStatusId } from "../shared/tweet-embed.mjs";
 import { loadPalestineAction, publishPalestineAction, palestineActionTile } from "./palestine-action.mjs";
 import { loadNewSystem, newSystemPage, newSystemPath } from "./new-system.mjs";
 import { shareCards } from "./share-cards.mjs";
+import { loadIllustrations, outlineIllustration } from "./illustrations.mjs";
 import { pageHead } from "./page-head.mjs";
 import { loadLegalStructures, publishLegalStructures, legalStructurePaths, legalStructureTiles, hubPath as legalStructuresPath } from "./legal-structures.mjs";
 import { loadForensics, publishForensics, forensicTile, forensicText, forensicPath } from "./forensics.mjs";
@@ -36,7 +37,7 @@ import { publishChangelog } from "./changelog.mjs";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dataDir = join(root, "data");
 const publicDir = join(root, "public");
-const GENERATED = ["data", "legal", "nuances", "independent-tribunals", "research", "people", "speech-offences", "forensics", "uk-timeline", "new-system", "legal-structures", "latest-changes", "llms.txt", "llms-full.txt", "robots.txt", "sitemap.xml"];
+const GENERATED = ["illustrations", "data", "legal", "nuances", "independent-tribunals", "research", "people", "speech-offences", "forensics", "uk-timeline", "new-system", "legal-structures", "latest-changes", "llms.txt", "llms-full.txt", "robots.txt", "sitemap.xml"];
 
 const REFERENCE_TYPES = new Set(["legislation", "judgment", "official", "report", "article", "organisation", "dataset"]);
 const DATE = /^\d{4}(-\d{2}(-\d{2})?)?$/;
@@ -216,7 +217,8 @@ policies.sort((a, b) => a.order - b.order);
 
 const research = await loadResearch(dataDir, fail);
 const palestineAction = await loadPalestineAction(dataDir);
-const profiles = await loadProfiles(dataDir, fail);
+const illustrations = await loadIllustrations(dataDir, fail);
+const profiles = await loadProfiles(dataDir, fail, illustrations);
 const forensics = await loadForensics(dataDir);
 const legalStructures = await loadLegalStructures(dataDir, fail);
 const newSystem = await loadNewSystem(dataDir);
@@ -688,7 +690,8 @@ await put("independent-tribunals/index.html", legalPage({
 // Dated research imports, with provenance and status separate from verified references.
 await publishResearch({ records: research, profiles, commentary, categories, put, page: legalPage, escapeHtml, site });
 await publishPalestineAction({ collection: palestineAction, records: research, put, page: legalPage, escapeHtml });
-await publishProfiles({ profiles, petitions, put, page: legalPage, escapeHtml, site });
+for (const drawing of illustrations.values()) await put(`illustrations/${drawing.id}.svg`, await outlineIllustration(drawing, { fontDir: join(root, "scripts/og-fonts"), shellCss: join(publicDir, "site-shell.css") }));
+await publishProfiles({ profiles, petitions, put, page: legalPage, escapeHtml, site, illustrations });
 for (const category of categories) {
   const { file, ...data } = category;
   await put(`data/categories/${category.id}.json`, { generated: built, about: "A research category: ordered chapters linking to sourced pages. It contains no findings of its own.", ...data, url: abs(category.path) });
