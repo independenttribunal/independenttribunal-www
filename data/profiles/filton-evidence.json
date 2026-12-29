@@ -1,0 +1,1473 @@
+{
+  "id": "filton-evidence",
+  "category": "legal-study",
+  "title": "Filton evidence: the cameras, the safe and the questions",
+  "subtitle": "Background to our freedom of information requests on how police collected, stored and returned digital evidence in Operation Recomply.",
+  "summary": "Background to freedom of information requests about police evidence in the Filton case, known as Operation Recomply. It explains which police body is likely to hold which records, what national standards say about CCTV and copies, why the records should still exist, what a force may refuse and how to answer, and which court orders limit publication while trials continue. It sets out what juries were told about missing footage and police evidence bags in a factory safe, with the prosecution’s answers.",
+  "card": {
+    "takeaway": "53 cameras, missing footage and police evidence bags in a factory safe. What the juries heard, what the rules required, and what we are asking."
+  },
+  "checked": "2026-12-29",
+  "updated": "2026-12-29",
+  "jurisdiction": "England and Wales",
+  "tags": [
+    "Filton",
+    "Operation Recomply",
+    "evidence",
+    "chain of custody",
+    "CCTV",
+    "freedom of information",
+    "disclosure"
+  ],
+  "status_note": "Further trials are listed for 2027 and 2028. This page does not suggest that any defendant is guilty or innocent of an undecided charge, and leaves out matters covered by the court orders it describes.",
+  "scope": "England and Wales. Covers what was reported as said in front of the juries at the first Filton trial and its retrial about CCTV and digital evidence, the national standards for such evidence, and freedom of information law. It leaves out hearings held without the jury, hearings before 17 November 2025, the alleged roles of people still to be tried, and evidence from the second and third trials.",
+  "research_links": [
+    {
+      "id": "filton6",
+      "title": "Filton6: the case and the sentences"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "Cameras at the factory",
+      "value": "53",
+      "detail": "Footage from 12 was first downloaded by the specialist officer",
+      "target": "collection"
+    },
+    {
+      "label": "The safe",
+      "value": "Police evidence bags",
+      "detail": "Found at the factory on 22 November 2025, during the first trial",
+      "target": "the-safe"
+    },
+    {
+      "label": "Finding of wrongdoing",
+      "value": "None",
+      "detail": "No court or regulator that we have found has ruled on it",
+      "target": "readings"
+    }
+  ],
+  "live_case_record": {
+    "proceedings": "Operation Recomply, Woolwich Crown Court and the Central Criminal Court. Active: retrials and a fourth trial listed for 2027 and 2028; sentence appeal awaiting judgment.",
+    "addresses": "Evidence reported as given in front of a jury at the first trial and its retrial, and the law.",
+    "restrictions_found": "Crown Court order of 8 May 2026, varied 12 May 2026, quoted in [2026] EWCA Civ 659, paragraphs 10 to 12. The High Court order of 25 November 2025 was discharged in the same judgment. Later orders not checked with the court.",
+    "how_checked": "Read the judgment in full; searched GOV.UK and the web for an Attorney General media advisory notice on this case and found none. The listing office was not asked.",
+    "risk": "Future juries may hear the same evidence. Reduced by using job titles, giving the prosecution’s answers, leaving out restricted matters and the later trials, and a notice to jurors.",
+    "signed_off": "The editor, 29 December 2026"
+  },
+  "related": [
+    {
+      "id": "reporting-limits",
+      "title": "What we can say, and what we can’t: reporting a live trial"
+    },
+    {
+      "id": "sean-middlebrough",
+      "title": "Sean Middlebrough"
+    },
+    {
+      "id": "who-regulates-the-regulators",
+      "title": "Who regulates the regulators?"
+    }
+  ],
+  "sections": [
+    {
+      "id": "in-brief",
+      "title": "The short version",
+      "intro": "Who this page is for: anyone answering, or reading, a freedom of information request about how police handled evidence in the Filton case.",
+      "entries": [
+        {
+          "id": "what-this-is",
+          "title": "What we are asking, and why",
+          "kind": "Summary",
+          "date": "2026-12-29",
+          "paragraphs": [
+            {
+              "text": "In August 2024 people broke into a factory near Bristol run by Elbit Systems UK. The police investigation is called Operation Recomply. Twenty-four people were indicted, and trials are listed into 2028.",
+              "sources": [
+                {
+                  "id": "ewca-659",
+                  "locator": "Paragraph 6"
+                },
+                {
+                  "id": "ff25-dates",
+                  "locator": "Trial list"
+                }
+              ]
+            },
+            {
+              "text": "At the first trial the defence pointed to missing CCTV footage. Jurors also heard that police evidence bags had been found in a safe at the factory. This page sets out what the juries were told, the rules for handling this kind of evidence, the records those rules should have produced, and the questions that would settle it. It does not say that anyone committed an offence.",
+              "sources": [
+                {
+                  "id": "guardian-feb-2026",
+                  "locator": "4 February 2026 report"
+                },
+                {
+                  "id": "rm-3",
+                  "locator": "Day nine"
+                },
+                {
+                  "id": "ho-video",
+                  "locator": "Section on audit trails"
+                }
+              ]
+            },
+            {
+              "text": "If you are a juror in a Filton case, please stop here. Researching the case you are trying is a criminal offence.",
+              "sources": [
+                {
+                  "id": "juries-20a",
+                  "locator": "Section 20A(1)"
+                }
+              ]
+            },
+            {
+              "text": "The principle is simple. Evidence is only as good as the record of who had it, when, and what they did to it. That record is called the chain of custody. If it is complete, the police can show it. If it is not, the public should know.",
+              "sources": [
+                {
+                  "id": "ho-dimp",
+                  "locator": "Audit trail requirements"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-the-jury-heard",
+      "title": "What the jury heard",
+      "intro": "Everything here was reported as said in front of a jury, at the first trial (November 2025 to January 2026) or the retrial (April and May 2026). It comes mainly from one outlet, Real Media. These are court notes, not a transcript. We use job titles, not names.",
+      "entries": [
+        {
+          "id": "collection",
+          "title": "How the CCTV was collected",
+          "kind": "Court reporting",
+          "date": "2026-12-29",
+          "table": {
+            "caption": "From 53 cameras to 12",
+            "columns": [
+              "Cameras",
+              "What they were"
+            ],
+            "rows": [
+              [
+                "53",
+                "All cameras on the system"
+              ],
+              [
+                "9",
+                "Picked out first by the company’s security staff: six outside, three inside"
+              ],
+              [
+                "18",
+                "The intermediate plan. A defence barrister counted 19 on the handwritten list"
+              ],
+              [
+                "12",
+                "Downloaded by the recovery officer: seven outside, five inside"
+              ],
+              [
+                "5",
+                "Named for a further visit, about the fence. One of them, camera 52, was already in the 12"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "The factory’s system had 53 cameras. The first footage reached police on USB sticks handed over by the company’s security staff on the day of the break-in. One held body-worn video and one held CCTV.",
+              "sources": [
+                {
+                  "id": "rm-3",
+                  "locator": "Day nine: statement of the first officer"
+                },
+                {
+                  "id": "rm-apr",
+                  "locator": "Day two"
+                }
+              ]
+            },
+            {
+              "text": "The CCTV would not play properly, so a specialist CCTV recovery officer went to the site. The officer checked the clock, which was about 25 minutes slow, and found recordings going back to 1 January 2024.",
+              "sources": [
+                {
+                  "id": "rm-3",
+                  "locator": "Day eight: evidence of the recovery officer"
+                }
+              ]
+            },
+            {
+              "text": "The original instruction was to collect every camera, for the incident and the four days before. The officer said the system could not cope: copying everything would have taken about 24 days. With people held in custody, the plan shrank to 18 cameras for 90 minutes, then to 12.",
+              "sources": [
+                {
+                  "id": "rm-3",
+                  "locator": "Day eight"
+                },
+                {
+                  "id": "rm-apr",
+                  "locator": "Day two"
+                }
+              ]
+            },
+            {
+              "text": "A technical colleague went to the site too. Real Media reports that this colleague was asked to retrieve more footage, from cameras 4, 15, 16, 52 and 53, about the hole in the fence. So twelve was not the final total. None of the summaries we were given mentioned this.",
+              "sources": [
+                {
+                  "id": "rm-3",
+                  "locator": "Day nine"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "missing-cameras",
+          "title": "The cameras with no footage",
+          "kind": "Court reporting",
+          "date": "2026-12-29",
+          "paragraphs": [
+            {
+              "text": "The plan of the building given to the defence at the start showed five cameras inside, the ones police had footage from. During the trial a new plan showed twelve. Cameras 22 and 23 appeared to cover an alcove where the events were disputed.",
+              "sources": [
+                {
+                  "id": "rm-3",
+                  "locator": "Day nine: cross-examination"
+                }
+              ]
+            },
+            {
+              "text": "The recovery officer said every camera had been checked, and those with movement had been downloaded. The missing cameras would have shown no movement because they recorded so slowly. One camera took a single picture every 17 seconds. The officer denied missing anything, and denied that the company had held anything back.",
+              "sources": [
+                {
+                  "id": "rm-3",
+                  "locator": "Day nine"
+                },
+                {
+                  "id": "rm-apr",
+                  "locator": "Day three"
+                }
+              ]
+            },
+            {
+              "text": "At the retrial a detective was shown the views from cameras 23, 24 and 28. All three faced areas where people were moving, and in one a person could be heard screaming out of shot for about 90 seconds of activity. The detective agreed that there appeared to be no footage from them.",
+              "sources": [
+                {
+                  "id": "rm-apr",
+                  "locator": "Day three: second police witness"
+                }
+              ]
+            },
+            {
+              "text": "The defence answered that even a slow camera would have caught people who were there for minutes, and that camera 21, which was that slow, did.",
+              "sources": [
+                {
+                  "id": "rm-def",
+                  "locator": "Closing speech for the first defendant"
+                }
+              ]
+            },
+            {
+              "text": "The prosecution accepted that the footage did not show everything. It told the jury that police had asked for all of it, gone back when it was jumpy, and had the company’s full cooperation. It also said that one defendant had used a gap in the coverage to explain what happened.",
+              "sources": [
+                {
+                  "id": "rm-6",
+                  "locator": "Prosecution closing speech"
+                }
+              ]
+            },
+            {
+              "text": "Police went back on 22 November 2025. No footage from August 2024 was left on the system. A colleague walked past cameras 22 and 23 as a test, and the playback was smooth. That shows how they worked in November 2025. It does not show how they were set in August 2024.",
+              "sources": [
+                {
+                  "id": "rm-3",
+                  "locator": "Day nine: statement of a security guard"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "control",
+          "title": "Two days, one email and a password",
+          "kind": "Court reporting",
+          "date": "2026-12-29",
+          "paragraphs": [
+            {
+              "text": "The recovery officer agreed that the company had sole control of the system for two days. The officer added that there was no evidence that anything had been edited.",
+              "sources": [
+                {
+                  "id": "rm-3",
+                  "locator": "Day nine"
+                }
+              ]
+            },
+            {
+              "text": "On 11 August 2024 the officer emailed the company’s security manager under the heading “CCTV update Saturday”. Real Media’s December report quotes this line: “There’s a huge opportunity for the defence counsel to use the gaps and jumps to their advantage”. Its April report words it slightly differently, so neither should be treated as the exact text.",
+              "sources": [
+                {
+                  "id": "rm-3",
+                  "locator": "Day nine"
+                },
+                {
+                  "id": "rm-apr",
+                  "locator": "Day three"
+                }
+              ]
+            },
+            {
+              "text": "The officer’s explanation was concern about how bad the system was and about future incidents. The defence asked why police were discussing the defence with the company at all. Both points stand, and the whole email chain would show which is fairer.",
+              "sources": [
+                {
+                  "id": "rm-3",
+                  "locator": "Day nine"
+                },
+                {
+                  "id": "rm-apr",
+                  "locator": "Day three"
+                }
+              ]
+            },
+            {
+              "text": "Nobody produced the password for the system’s settings. The officer said it was not needed to collect the footage. The Home Office guidance says to record which login was used, because another may show different cameras.",
+              "sources": [
+                {
+                  "id": "rm-3",
+                  "locator": "Day nine"
+                },
+                {
+                  "id": "ho-video",
+                  "locator": "Obtain system password, if necessary"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "the-safe",
+          "title": "What was in the safe",
+          "kind": "Court reporting",
+          "date": "2026-12-29",
+          "table": {
+            "caption": "The safe, item by item",
+            "columns": [
+              "Item",
+              "As described to the jury"
+            ],
+            "rows": [
+              [
+                "Police bag 1",
+                "A Metropolitan Police bag linked to the recovery officer. The label reportedly said the contents were provided to Elbit Systems by that officer"
+              ],
+              [
+                "Police bag 2",
+                "A Metropolitan Police bag marked “Data from the D-Drive”, holding a USB stick. 66 files, most from before the break-in. The rest had been given to police at the time or just after"
+              ],
+              [
+                "Plastic envelope",
+                "Marked as a CCTV archive of the August incident. Described as a copy of a USB stick given to the company by the recovery officer on 8 August 2024"
+              ],
+              [
+                "Plastic bag",
+                "A USB stick marked as one guard’s body-worn footage. Writing on it said it had been opened for a detective on 17 November 2025. Not viewed"
+              ],
+              [
+                "Envelope",
+                "A USB stick marked with an incident on 13 January"
+              ],
+              [
+                "Two sealed envelopes",
+                "Contents felt like credit cards"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "When police went back on 22 November 2025, a security guard opened a safe at the factory for a detective. The guard’s written statement was read to the jury. It lists several different things, and later accounts often blur them together.",
+              "sources": [
+                {
+                  "id": "rm-3",
+                  "locator": "Day nine: statement of a security guard"
+                }
+              ]
+            },
+            {
+              "text": "The recovery officer could not explain the bag, said labelling it that way was not normal practice, and said the only material given back was files moved off the system to make space.",
+              "sources": [
+                {
+                  "id": "rm-3",
+                  "locator": "Day nine"
+                }
+              ]
+            },
+            {
+              "text": "The ordinary explanation fits part of this. Most of the 66 files were older than the break-in, which matches files moved to free up space. The open question is the separate copy of the August footage. The defence said nobody had told the jury who made it or when.",
+              "sources": [
+                {
+                  "id": "rm-3",
+                  "locator": "Day nine"
+                },
+                {
+                  "id": "rm-def",
+                  "locator": "Closing speech for the third defendant"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "compilation",
+          "title": "The film the jury watched",
+          "kind": "Court reporting",
+          "date": "2026-12-29",
+          "paragraphs": [
+            {
+              "text": "The jury mostly saw an edited film, not raw footage. A police audio-visual unit made it from a brief, and two detectives acted as viewing managers.",
+              "sources": [
+                {
+                  "id": "rm-3",
+                  "locator": "Day nine: evidence of the viewing managers"
+                }
+              ]
+            },
+            {
+              "text": "The defence showed an unedited clip of a security guard running in with a whip, and asked why it was not in the film. One detective did not know. The other said the technician had some freedom over what went in, and that the omission was not deliberate.",
+              "sources": [
+                {
+                  "id": "rm-3",
+                  "locator": "Day nine"
+                }
+              ]
+            },
+            {
+              "text": "Another officer agreed that police had decided what went into the film. That is normal. The question for the records is whether anyone wrote down what was left out, and why.",
+              "sources": [
+                {
+                  "id": "rm-1",
+                  "locator": "Day four"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "three-statements",
+          "title": "One stick or two",
+          "kind": "Court reporting",
+          "date": "2026-12-29",
+          "paragraphs": [
+            {
+              "text": "The officer who first collected the footage made three statements. On 6 August 2024: one USB stick, uploaded. On 18 November 2025: some USB sticks. On 20 November 2025: two, one with body-worn video and one with CCTV that was jumpy.",
+              "sources": [
+                {
+                  "id": "rm-3",
+                  "locator": "Day nine: statements read to the jury"
+                }
+              ]
+            },
+            {
+              "text": "Later statements often add detail, and that is not suspicious in itself. But the police upload system should have logged the number of files, their sizes and the time, on the day. That log is worth more than anyone’s memory fifteen months later.",
+              "sources": [
+                {
+                  "id": "rm-3",
+                  "locator": "Day nine"
+                },
+                {
+                  "id": "ho-dimp",
+                  "locator": "Audit trail contents"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "both-readings",
+      "title": "Two readings of the same facts",
+      "intro": "Nobody has ruled on which is right. The verdicts do not answer it.",
+      "entries": [
+        {
+          "id": "readings",
+          "title": "Muddle or something worse",
+          "kind": "Independent Tribunal assessment",
+          "date": "2026-12-29",
+          "table": {
+            "caption": "The same facts, read twice",
+            "columns": [
+              "Fact",
+              "Ordinary reading, then the question left open"
+            ],
+            "rows": [
+              [
+                "12 of 53 cameras",
+                "The system was slow and people were in custody. But what was done to preserve the rest before it was overwritten?"
+              ],
+              [
+                "Police bags at the factory",
+                "Files returned in reused bags. But where is the record of the return?"
+              ],
+              [
+                "A copy of the August footage",
+                "The company may hold its own footage. But who made the copy, and when?"
+              ],
+              [
+                "The email",
+                "A blunt warning about a bad system. But what does the rest of the chain say?"
+              ],
+              [
+                "Late plan of cameras",
+                "A mistake found and corrected. But when did police first know the plan was incomplete?"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "Critics including Craig Murray and Jonathan Cook have called this collusion. That is their opinion. No court, regulator or official review that we have found has made that finding.",
+              "sources": [
+                {
+                  "id": "murray-2025",
+                  "locator": "7 December 2025 article"
+                }
+              ]
+            },
+            {
+              "text": "We think the records can settle most of it. A pile of small, dull documents would clear the police, or would not. That is the whole case for asking.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "source-check",
+      "title": "How strong is the evidence?",
+      "intro": "Many articles, one main source.",
+      "entries": [
+        {
+          "id": "one-stream",
+          "title": "Count the sources, not the articles",
+          "kind": "Research method",
+          "date": "2026-12-29",
+          "table": {
+            "caption": "Where the reports disagree",
+            "columns": [
+              "Point",
+              "The difference"
+            ],
+            "rows": [
+              [
+                "Whose name was on the bags",
+                "December: one bag linked to the officer. April: both"
+              ],
+              [
+                "When the safe was opened",
+                "Several accounts say just before the trial. The trial opened on 17 November 2025 and the safe was opened on 22 November, so it was during it"
+              ],
+              [
+                "First visit by the officer",
+                "8 August 2024 in evidence. The officer’s notes, and one closing speech, are dated 7 August"
+              ],
+              [
+                "The technical colleague’s visit",
+                "9 August in one place, 10 August in another"
+              ],
+              [
+                "The officer’s rank",
+                "Constable, detective constable and detective sergeant all appear"
+              ],
+              [
+                "Passwords",
+                "December: no access to the main password. April: staff supplied “most” of those needed"
+              ],
+              [
+                "The email’s wording",
+                "Two versions, one from each trial"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "Almost every account of the bags leads back to Real Media’s notes from court. Craig Murray credits them and quotes them at length. The defence press release repeats the main points. Repetition is not confirmation.",
+              "sources": [
+                {
+                  "id": "murray-2025",
+                  "locator": "7 December 2025 article"
+                },
+                {
+                  "id": "defence-pr",
+                  "locator": "4 February 2026"
+                }
+              ]
+            },
+            {
+              "text": "The Guardian separately reported that the defence “pointed to missing CCTV footage”. We found no mainstream report of the bags.",
+              "sources": [
+                {
+                  "id": "guardian-feb-2026",
+                  "locator": "4 February 2026 report"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "not-shown",
+          "title": "What has not been shown",
+          "kind": "Coverage limitation",
+          "date": "2026-12-29",
+          "paragraphs": [
+            {
+              "text": "Nothing we have read shows that both bags held footage of the break-in, that police gave away their only master copy, that the company altered any recording, or that anyone deliberately hid evidence. We have not seen the guard’s statement, a photograph of the bags, the exhibit register or the full email chain.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "who-holds-what",
+      "title": "Who is likely to hold the records",
+      "intro": "Three police bodies may hold records, and probably different ones. Three identical requests would be a mistake.",
+      "entries": [
+        {
+          "id": "three-forces",
+          "title": "Three requests, three subjects",
+          "kind": "Explainer",
+          "date": "2026-12-29",
+          "table": {
+            "caption": "Where to send which question",
+            "columns": [
+              "Body",
+              "Ask about"
+            ],
+            "rows": [
+              [
+                "Thames Valley Police",
+                "The investigation led by Counter Terrorism Policing South East: decisions on what to collect, video compilation, disclosure and any review"
+              ],
+              [
+                "Metropolitan Police",
+                "The National Digital Exploitation Service: retrieval of digital evidence, exhibit packaging, and returning or copying digital material"
+              ],
+              [
+                "Avon and Somerset Police",
+                "The local first response: what was collected on the day, how it was uploaded, and what was handed over"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "Counter Terrorism Policing South East led the investigation. It is not a force of its own. It is a collaboration of five: Thames Valley, Hampshire and Isle of Wight, Kent, Surrey and Sussex. We have not confirmed which of them answers information requests for it. Thames Valley is the sensible place to start, and the request should ask that it be passed on if another force holds the records.",
+              "sources": [
+                {
+                  "id": "enfield",
+                  "locator": "Statement by its head"
+                },
+                {
+                  "id": "ctpse",
+                  "locator": "Local forces"
+                }
+              ]
+            },
+            {
+              "text": "The National Digital Exploitation Service is the police unit that deals with digital evidence in terrorism cases. It is hosted by Counter Terrorism Policing London, which is part of the Metropolitan Police’s side of the network.",
+              "sources": [
+                {
+                  "id": "ctp-london",
+                  "locator": "National functions"
+                }
+              ]
+            },
+            {
+              "text": "Public authorities must give reasonable advice and assistance to people making requests. So a force that does not hold something should help you find who does.",
+              "sources": [
+                {
+                  "id": "foia-16",
+                  "locator": "Section 16(1)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "search-term",
+          "title": "The search term that matters",
+          "kind": "Explainer",
+          "date": "2026-12-29",
+          "paragraphs": [
+            {
+              "text": "Use the name Operation Recomply. The Court of Appeal confirmed it in a published judgment in May 2026. A named operation makes it harder to say that a request is too vague, and quicker for staff to search.",
+              "sources": [
+                {
+                  "id": "ewca-659",
+                  "locator": "Paragraph 6"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-rules",
+      "title": "The rules, and the records they should create",
+      "intro": "These are national standards that existed before August 2024. For each one there should be a document.",
+      "entries": [
+        {
+          "id": "standards",
+          "title": "From rule to record to question",
+          "kind": "Explainer",
+          "date": "2026-12-29",
+          "table": {
+            "caption": "What should exist on paper",
+            "columns": [
+              "Rule",
+              "The record that should exist"
+            ],
+            "rows": [
+              [
+                "Count the cameras",
+                "A note of the number of cameras, “both recording and relevant”"
+              ],
+              [
+                "Check the clock",
+                "The difference between system time and real time"
+              ],
+              [
+                "Check the overwrite time",
+                "How long the footage would survive on the system, and the deadline for collecting it"
+              ],
+              [
+                "Choose the views",
+                "Which cameras were chosen, and the reasons. A plan of the views is good practice"
+              ],
+              [
+                "Record the login",
+                "Which login was used, because another might show more cameras"
+              ],
+              [
+                "Keep a master copy",
+                "One definitive copy, stored and never altered, with an audit trail for every copy made from it"
+              ],
+              [
+                "Follow every reasonable lead",
+                "What was looked into, whether it pointed towards the suspect or away: paragraph 3.5"
+              ],
+              [
+                "Keep the material",
+                "Everything that may be relevant, at least until the case against the accused ends: paragraph 5.8"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "The first six rows come from Home Office guidance on collecting and storing video evidence. It is guidance, so a departure from it is not automatically unlawful. But a departure should have a reason, and the reason should be written down.",
+              "sources": [
+                {
+                  "id": "ho-video",
+                  "locator": "Sections on retrieval and audit trail"
+                },
+                {
+                  "id": "ho-dimp",
+                  "locator": "Master and Working Copies"
+                }
+              ]
+            },
+            {
+              "text": "The guidance even covers passwords. It warns that a standard password “may provide only limited functionality”, and that different logins “may show different cameras”.",
+              "sources": [
+                {
+                  "id": "ho-video",
+                  "locator": "Obtain system password, if necessary"
+                }
+              ]
+            },
+            {
+              "text": "The last two rows are stronger. The code of practice under the Criminal Procedure and Investigations Act 1996 sets duties for police investigators.",
+              "sources": [
+                {
+                  "id": "cpia-code",
+                  "locator": "Paragraphs 3.5 and 5.8"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "not-seen",
+          "title": "Footage that shows nothing still counts",
+          "kind": "Explainer",
+          "date": "2026-12-29",
+          "paragraphs": [
+            {
+              "text": "Prosecution guidance lists a CCTV camera that did not record the crime, the place or the suspect “in a manner which is consistent with the prosecution case” among the things that may be relevant. An empty frame can be evidence.",
+              "sources": [
+                {
+                  "id": "cps-4",
+                  "locator": "Relevance, negative results"
+                }
+              ]
+            },
+            {
+              "text": "The guidance adds that if something police looked at but did not keep later becomes relevant, the officer should, where practical, try to get it, or make sure that whoever has it keeps it.",
+              "sources": [
+                {
+                  "id": "cps-4",
+                  "locator": "Material not retained"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "must-still-exist",
+          "title": "These records should still exist",
+          "kind": "Explainer",
+          "date": "2026-12-29",
+          "paragraphs": [
+            {
+              "text": "Relevant material must be kept at least until the accused is acquitted or convicted. If someone is jailed, it must be kept at least until release, and longer if an appeal is running. With trials listed into 2028, our reading is that the answer “we no longer have it” should be rare. If a force gives it, ask when the material was destroyed, and who approved it.",
+              "sources": [
+                {
+                  "id": "cpia-code",
+                  "locator": "Paragraphs 5.8 to 5.10"
+                },
+                {
+                  "id": "ff25-dates",
+                  "locator": "Trial list"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "innocent-explanation",
+      "title": "The ordinary explanation",
+      "intro": "A fair request starts with the best case for the police.",
+      "entries": [
+        {
+          "id": "returning-material",
+          "title": "Giving material back can be perfectly proper",
+          "kind": "Explainer",
+          "date": "2026-12-29",
+          "paragraphs": [
+            {
+              "text": "Police cannot keep a seized item for use as evidence, or for examination, if a photograph or copy would do. So originals often go back to their owner.",
+              "sources": [
+                {
+                  "id": "pace-22",
+                  "locator": "Section 22(4)"
+                }
+              ]
+            },
+            {
+              "text": "Prosecution guidance also allows copies to be made for a business, so that it can carry on working. A company holding a copy of its own footage is not suspicious by itself.",
+              "sources": [
+                {
+                  "id": "cps-30",
+                  "locator": "Imaging at the location"
+                }
+              ]
+            },
+            {
+              "text": "What matters is the paperwork. Was it an original or a copy? Who handed it over, to whom, and when? Did the police keep a verified master? Four short answers would do it.",
+              "sources": [
+                {
+                  "id": "ho-dimp",
+                  "locator": "Audit trail contents"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-to-ask",
+      "title": "What to ask, and what they may refuse",
+      "intro": "The law gives you a right to ask. It also gives the police several ways to say no. Plan for them.",
+      "entries": [
+        {
+          "id": "two-requests",
+          "title": "Split it in two",
+          "kind": "Research method",
+          "date": "2026-12-29",
+          "paragraphs": [
+            {
+              "text": "Send general questions about policy separately from questions about Operation Recomply. Then a refusal of one does not sink the other.",
+              "sources": []
+            },
+            {
+              "text": "The general request asks for the policies in force in August 2024 on five things: returning digital material to a witness or complainant; using and reusing evidence bags; preserving footage that is not collected; recording who has had an exhibit; and reviewing a problem when one is found.",
+              "sources": []
+            },
+            {
+              "text": "The Operation Recomply request asks for numbers, dates and categories, not footage or names. How many items of digital material were returned to the company, on what dates, and was each an original, a copy or neither? Was any review carried out, or any referral made to professional standards or the Independent Office for Police Conduct, and with what outcome?",
+              "sources": []
+            }
+          ]
+        },
+        {
+          "id": "exemptions",
+          "title": "The likely refusals",
+          "kind": "Explainer",
+          "date": "2026-12-29",
+          "table": {
+            "caption": "Know the exemption before you meet it",
+            "columns": [
+              "Section",
+              "What it covers, and how to answer"
+            ],
+            "rows": [
+              [
+                "12: cost",
+                "A police force can refuse if finding the information would cost more than £450. That is 18 hours of work at £25 an hour. Ask few, exact questions, and say which matter most"
+              ],
+              [
+                "30: investigations",
+                "Material held for a criminal investigation. Ask for the public interest test in writing"
+              ],
+              [
+                "31: law enforcement",
+                "Disclosure likely to harm law enforcement. Aimed at tactics, so a general policy may be released with parts blacked out"
+              ],
+              [
+                "32: court records",
+                "Documents held only because they were filed or served in court proceedings. No public interest test. Ask for the police’s own records instead"
+              ],
+              [
+                "40: personal data",
+                "Names and details of people. Leave names out of the request"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "Section 30 is the big one. It covers information that has “at any time been held” for a criminal investigation. That is nearly everything in the Operation Recomply file. But it is not absolute: the force must weigh the public interest in keeping it back against the public interest in releasing it.",
+              "sources": [
+                {
+                  "id": "foia-30",
+                  "locator": "Section 30(1)"
+                },
+                {
+                  "id": "foia-2",
+                  "locator": "Section 2(2)"
+                }
+              ]
+            },
+            {
+              "text": "The trials still to come are a real reason for a force to say no for now. That is a reason to ask for policies and totals first. If part of the information is exempt, ask for the rest.",
+              "sources": [
+                {
+                  "id": "foia-30",
+                  "locator": "Section 30(1)"
+                },
+                {
+                  "id": "ff25-dates",
+                  "locator": "Trial list"
+                }
+              ]
+            },
+            {
+              "text": "The cost figures come from the 2004 fees regulations. Section 32 protects documents held only as court records.",
+              "sources": [
+                {
+                  "id": "foia-fees",
+                  "locator": "Regulations 3(3) and 4(4)"
+                },
+                {
+                  "id": "foia-32",
+                  "locator": "Section 32(1)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "if-refused",
+          "title": "If they refuse",
+          "kind": "Explainer",
+          "date": "2026-12-29",
+          "paragraphs": [
+            {
+              "text": "A force must answer promptly, and within 20 working days. If the answer is a refusal, ask the force for an internal review. After that you can complain to the Information Commissioner, who can order the force to respond.",
+              "sources": [
+                {
+                  "id": "foia-10",
+                  "locator": "Section 10(1)"
+                },
+                {
+                  "id": "foia-50",
+                  "locator": "Section 50(1)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "transcripts",
+          "title": "The better source: the court’s own transcript",
+          "kind": "Explainer",
+          "date": "2026-12-29",
+          "paragraphs": [
+            {
+              "text": "Crown Court hearings are always recorded, and you can apply for a transcript of all or part of one with form EX107. The court can refuse. There is a fee, which depends on length. One day’s evidence, chosen well, may answer more than three information requests.",
+              "sources": [
+                {
+                  "id": "ex107",
+                  "locator": "Where hearings are recorded; all or part of a hearing"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "live-case",
+      "title": "The case is still live",
+      "intro": "This limits what anyone can publish, including us.",
+      "entries": [
+        {
+          "id": "trials",
+          "title": "Where the trials stand",
+          "kind": "Explainer",
+          "date": "2026-12-29",
+          "table": {
+            "caption": "Four groups of defendants",
+            "columns": [
+              "Group",
+              "Position on 29 December 2026"
+            ],
+            "rows": [
+              [
+                "First",
+                "Four convicted and sentenced. Appeal against sentence heard on 10 and 11 December. We have found no judgment"
+              ],
+              [
+                "Second",
+                "One conviction for criminal damage. The jury did not agree on the other seven defendants. Retrial listed for June 2028"
+              ],
+              [
+                "Third",
+                "Trial stopped on 4 November 2026. Retrial listed for 17 May 2027"
+              ],
+              [
+                "Fourth",
+                "Trial listed for 28 February 2028"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "In February 2026 the first jury cleared all six defendants of aggravated burglary, and three of them of violent disorder. It could not agree on the other charges. At the retrial, four were convicted of criminal damage, and one of those also of inflicting grievous bodily harm. Two were acquitted.",
+              "sources": [
+                {
+                  "id": "guardian-feb-2026",
+                  "locator": "4 February 2026 report"
+                },
+                {
+                  "id": "ewca-659",
+                  "locator": "Paragraph 6"
+                }
+              ]
+            },
+            {
+              "text": "Sources differ on one date. The campaign’s own news post gives 19 June 2028 for the second group’s retrial. Another page on the campaign’s site still says 31 August 2027.",
+              "sources": [
+                {
+                  "id": "ff25-t2",
+                  "locator": "Retrial date"
+                },
+                {
+                  "id": "ff25-dates",
+                  "locator": "Trial list"
+                }
+              ]
+            },
+            {
+              "text": "For the four who were sentenced, and their appeal, see Filton6.",
+              "sources": [
+                {
+                  "id": "ewca-659",
+                  "locator": "Paragraph 6"
+                }
+              ],
+              "links": [
+                {
+                  "text": "Filton6",
+                  "url": "/research/filton6/"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "orders",
+          "title": "What the court has restricted",
+          "kind": "Explainer",
+          "date": "2026-12-29",
+          "paragraphs": [
+            {
+              "text": "A High Court order once banned publishing almost anything about the police investigation until every trial was over. The Court of Appeal discharged that order in May 2026. It said the order would be “problematic for anyone seeking to comply”.",
+              "sources": [
+                {
+                  "id": "ewca-659",
+                  "locator": "Paragraphs 9, 13, 23 and 28"
+                }
+              ]
+            },
+            {
+              "text": "Narrower Crown Court orders remained in place at that point. They covered hearings before 17 November 2025, the roles of people still to be tried, and hearings held without the jury on 1 and 2 December 2025. Part of one order is itself redacted from the public judgment. We have not seen any order made since.",
+              "sources": [
+                {
+                  "id": "ewca-659",
+                  "locator": "Paragraphs 10 to 12"
+                }
+              ]
+            },
+            {
+              "text": "So we leave those matters out: hearings without the jury, hearings before 17 November 2025, and the roles of people still to be tried. We do not cover the evidence from the second and third trials either. If you copy material from other websites into a request, check it against that list first. Some websites publish requests automatically, and that counts as publishing.",
+              "sources": [
+                {
+                  "id": "ewca-659",
+                  "locator": "Paragraphs 10 to 12"
+                },
+                {
+                  "id": "cca-2",
+                  "locator": "Section 2(1)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "what-we-hold-back",
+          "title": "Why we published this, and why it uses job titles",
+          "kind": "Research method",
+          "date": "2026-12-29",
+          "paragraphs": [
+            {
+              "text": "The question is about systems and records, not about one officer or one guard. So we use job titles, although the names are in the reports we link to.",
+              "sources": []
+            },
+            {
+              "text": "Our own guide, What we can say, and what we can’t, says we will ask the court’s listing office before publishing detail from a live case. We did not wait for that here. The editor decided to publish on 29 December 2026 and takes responsibility for it. The reasons: everything here was reported as said in front of a jury, the reports have been public for months, the prosecution’s answers are included, and the subject is how public bodies keep evidence. If the court tells us that something here is restricted, we will remove it.",
+              "sources": [],
+              "links": [
+                {
+                  "text": "What we can say, and what we can’t",
+                  "url": "/research/reporting-limits/"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "corrections",
+      "title": "What earlier drafts got wrong",
+      "intro": "Four AI systems helped to gather material for this page. We checked it against the originals.",
+      "entries": [
+        {
+          "id": "fixed",
+          "title": "Corrected before publication",
+          "kind": "Coverage limitation",
+          "date": "2026-12-29",
+          "paragraphs": [
+            {
+              "text": "One draft said the second trial ended with no convictions. There was one: a defendant was convicted of criminal damage in August 2026, by a majority.",
+              "sources": [
+                {
+                  "id": "bbc-aug",
+                  "locator": "Outcome of the second trial"
+                }
+              ]
+            },
+            {
+              "text": "Several drafts said the safe was opened before the trial. It was opened five days after the trial began.",
+              "sources": [
+                {
+                  "id": "rm-3",
+                  "locator": "Day nine: statement of a security guard"
+                },
+                {
+                  "id": "ewca-659",
+                  "locator": "Paragraph 6"
+                }
+              ]
+            },
+            {
+              "text": "Several articles were counted as separate confirmations. Most repeat one outlet’s court notes.",
+              "sources": [
+                {
+                  "id": "murray-2025",
+                  "locator": "7 December 2025 article"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "ewca-659",
+      "title": "R (Ammori) v Secretary of State for the Home Department [2026] EWCA Civ 659 (reporting restrictions)",
+      "publisher": "Court of Appeal, on judiciary.uk",
+      "type": "judgment",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2026/05/Reporting-restriction-redacted-jdgt-for-publication.pdf",
+      "date": "2026-05-22",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "guardian-feb-2026",
+      "title": "Palestine Action activists cleared of aggravated burglary at Israeli defence firm site",
+      "publisher": "The Guardian",
+      "type": "key source",
+      "url": "https://www.theguardian.com/uk-news/2026/feb/04/palestine-action-activists-cleared-aggravated-burglary-israeli-defence-firm-elbit-systems-filton",
+      "date": "2026-02-04",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ff25-dates",
+      "title": "The Filton 25 trials: court dates",
+      "publisher": "Free the Filton 25, the defendants’ support campaign",
+      "type": "key source",
+      "url": "https://filtonactionists.com/court-dates-for-upcoming-filton24-trials/",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ff25-t2",
+      "title": "Retrial set for Trial 2: June 19th 2028",
+      "publisher": "Free the Filton 25, the defendants’ support campaign",
+      "type": "key source",
+      "url": "https://filtonactionists.com/retrial-set-for-trial-2-june-19th-2028/",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "bbc-aug",
+      "title": "Single guilty verdict in Palestine Action trial",
+      "publisher": "BBC News",
+      "type": "key source",
+      "url": "https://www.bbc.co.uk/news/articles/c2dk657dky1o",
+      "date": "2026-08-19",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "enfield",
+      "title": "Southgate woman among those charged with violent disorder over attack on Israeli weapons firm",
+      "publisher": "Enfield Dispatch",
+      "type": "key source",
+      "url": "https://enfielddispatch.co.uk/southgate-woman-among-those-charged-with-violent-disorder-over-attack-on-israeli-weapons-firm/",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "juries-20a",
+      "title": "Juries Act 1974, section 20A: offence of research by jurors",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1974/23/section/20A",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ctpse",
+      "title": "Counter Terrorism Policing South East",
+      "publisher": "Counter Terrorism Policing",
+      "type": "key source",
+      "url": "https://www.counterterrorism.police.uk/southeast/",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ctp-london",
+      "title": "Counter Terrorism Policing London: national functions",
+      "publisher": "Counter Terrorism Policing",
+      "type": "key source",
+      "url": "https://www.counterterrorism.police.uk/?p=1492",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ho-video",
+      "title": "Recovery and acquisition of video evidence, version 3.0",
+      "publisher": "Home Office",
+      "type": "key source",
+      "url": "https://www.gov.uk/government/publications/recovery-and-acquisition-of-video-evidence/recovery-and-aquisition-of-video-evidence-v30",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ho-dimp",
+      "title": "Digital imaging and multimedia procedure, version 3.0",
+      "publisher": "Home Office",
+      "type": "key source",
+      "url": "https://www.gov.uk/government/publications/digital-investigations-digital-imaging-and-multimedia-procedure/digital-imaging-and-multimedia-procedure-v30",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "cpia-code",
+      "title": "Criminal Procedure and Investigations Act 1996 (section 23(1)) Code of Practice",
+      "publisher": "Ministry of Justice",
+      "type": "legislation",
+      "url": "https://www.gov.uk/government/publications/criminal-procedure-and-investigations-act-1996-section-231-code-of-practice",
+      "date": "2020-11-23",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "cps-4",
+      "title": "Disclosure Manual, chapter 4: relevance, recording and retention",
+      "publisher": "Crown Prosecution Service",
+      "type": "key source",
+      "url": "https://www.cps.gov.uk/prosecution-guidance/disclosure-manual-chapter-4-relevance-recording-and-retention",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "cps-30",
+      "title": "Disclosure Manual, chapter 30: digital material",
+      "publisher": "Crown Prosecution Service",
+      "type": "key source",
+      "url": "https://www.cps.gov.uk/prosecution-guidance/disclosure-manual-chapter-30-digital-material",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "pace-22",
+      "title": "Police and Criminal Evidence Act 1984, section 22: retention",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1984/60/section/22",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "foia-2",
+      "title": "Freedom of Information Act 2000, section 2: effect of the exemptions",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/36/section/2",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "foia-10",
+      "title": "Freedom of Information Act 2000, section 10: time for compliance",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/36/section/10",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "foia-50",
+      "title": "Freedom of Information Act 2000, section 50: application for a decision",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/36/section/50",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "foia-16",
+      "title": "Freedom of Information Act 2000, section 16: duty to provide advice and assistance",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/36/section/16",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "foia-30",
+      "title": "Freedom of Information Act 2000, section 30: investigations and proceedings",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/36/section/30",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "foia-32",
+      "title": "Freedom of Information Act 2000, section 32: court records",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/36/section/32",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "foia-fees",
+      "title": "Freedom of Information (Appropriate Limit and Fees) Regulations 2004, regulations 3 and 4",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/uksi/2004/3244/regulation/3",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "cca-2",
+      "title": "Contempt of Court Act 1981, section 2",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1981/49/section/2",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "ex107",
+      "title": "Apply for a transcript of a court or tribunal hearing",
+      "publisher": "GOV.UK",
+      "type": "key source",
+      "url": "https://www.gov.uk/apply-transcript-court-tribunal-hearing",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "rm-1",
+      "title": "The Filton trial: week one",
+      "publisher": "Real Media",
+      "type": "key source",
+      "url": "https://realmedia.press/the-filton-trial/",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "rm-3",
+      "title": "The Filton trial: week three",
+      "publisher": "Real Media",
+      "type": "key source",
+      "url": "https://realmedia.press/the-filton-trial-3/",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "rm-6",
+      "title": "The Filton trial: week six (prosecution closing speech)",
+      "publisher": "Real Media",
+      "type": "key source",
+      "url": "https://realmedia.press/the-filton-trial-6/",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "rm-def",
+      "title": "The Filton trial: defence speeches",
+      "publisher": "Real Media",
+      "type": "key source",
+      "url": "https://realmedia.press/the-filton-trial-defence-speeches/",
+      "date": "2026-01-13",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "rm-apr",
+      "title": "The Filton trial: April 2026 retrial",
+      "publisher": "Real Media",
+      "type": "key source",
+      "url": "https://realmedia.press/filton-trial-april/",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "murray-2025",
+      "title": "The Filton Trial",
+      "publisher": "Craig Murray",
+      "type": "key source",
+      "url": "https://www.craigmurray.org.uk/archives/2025/12/the-filton-trial/",
+      "date": "2025-12-07",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "defence-pr",
+      "title": "Post-verdict press release",
+      "publisher": "Defendants’ support campaign",
+      "type": "key source",
+      "url": "https://docs.google.com/document/u/0/d/1m4AVVUyCMoUaZiCvFM8lUdoMQnma64LyXD6wM0z-CdU/mobilebasic",
+      "date": "2026-02-04",
+      "checked": "2026-12-29"
+    }
+  ]
+}
