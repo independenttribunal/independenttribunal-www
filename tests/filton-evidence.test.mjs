@@ -9,7 +9,7 @@ const entry = (id) => page.sections.flatMap((s) => s.entries).find((e) => e.id =
 test("Filton evidence gives both sides and claims no finding of wrongdoing", () => {
   assert.match(JSON.stringify(entry("missing-cameras")), /prosecution accepted that the footage did not show everything/);
   assert.match(JSON.stringify(entry("missing-cameras")), /denied missing anything/);
-  assert.match(JSON.stringify(entry("readings")), /No court, regulator or official review that we have found/);
+  assert.match(JSON.stringify(entry("readings")), /We looked for a court, regulator or official review that agreed, and found none/);
   assert.match(JSON.stringify(entry("not-shown")), /Nothing we have read shows/);
 });
 

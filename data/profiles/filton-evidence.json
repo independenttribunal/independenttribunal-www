@@ -42,8 +42,8 @@
     },
     {
       "label": "Finding of wrongdoing",
-      "value": "None",
-      "detail": "No court or regulator that we have found has ruled on it",
+      "value": "None found",
+      "detail": "We looked for a ruling by a court or regulator, and found none",
       "target": "readings"
     }
   ],
@@ -624,7 +624,7 @@
           },
           "paragraphs": [
             {
-              "text": "Critics including Craig Murray and Jonathan Cook have called this collusion. That is their opinion. No court, regulator or official review that we have found has made that finding.",
+              "text": "Critics including Craig Murray and Jonathan Cook have called this collusion. That is their opinion. We looked for a court, regulator or official review that agreed, and found none.",
               "sources": [
                 {
                   "id": "murray-2025",
