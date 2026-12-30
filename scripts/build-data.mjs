@@ -349,10 +349,18 @@ const commentaryOut = commentary.map((p) => ({ ...p, url: abs(`/research/${p.id}
 await put("data/commentary.json", { generated: built, about: "Labelled commentary and research questions. Preserve satire labels, anecdote provenance, source scopes and unknown values. Not findings of misconduct or clinical assessments.", commentary: commentaryOut });
 for (const p of commentaryOut) await put(`data/commentary/${p.id}.json`, p);
 
+const elbit = {
+  kind: "commentary", id: "elbit-systems", title: "Elbit Systems Ltd. — Shocking Level Three",
+  label: "Personal statement · Mars Robertson", href: "/research/elbit-systems/", uk: true,
+  summary: "Mars Robertson on corporate responsibility, Gaza and the Home Office briefing prepared for a meeting with Elbit UK.",
+  tags: ["uk", "palestine-action", "accountability"],
+};
+const elbitDate = "2026-12-30";
 const tiles = [
   forensicTile(forensics),
   ...petitions.map(({ action, details, status, stage, submitted, signUrl, page, petitionNumber, ...p }) => ({ ...p, kind: "petition", external: page === undefined, uk: p.tags.includes("uk") })),
   palestineActionTile,
+  elbit,
   ...legalStructureTiles(legalStructures),
   ...commentary.map((p) => ({ kind: "commentary", id: p.id, title: p.title, label: p.genre, summary: p.summary, tags: p.tags, href: `/research/${p.id}/`, uk: p.tags.includes("uk") })),
   // A page that belongs to a petition is listed once, as the petition's tile.
@@ -714,6 +722,20 @@ await put("independent-tribunals/index.html", legalPage({
 
 // Dated research imports, with provenance and status separate from verified references.
 await publishResearch({ records: research, profiles, commentary, categories, put, page: legalPage, escapeHtml, site });
+await put("research/elbit-systems/index.html", legalPage({
+  path: elbit.href, title: elbit.title, description: elbit.summary, updated: elbitDate, meta: "",
+  card: { kicker: elbit.label, title: elbit.title, takeaway: "The Home Office briefing used the word “reassure”. Who gets a meeting and who has to file an information request?" },
+  headExtra: `<style>
+.elbit blockquote { margin: 1.6rem 0; border-left: 4px solid var(--it-accent); padding-left: 1rem; font-size: 1.22rem; font-weight: 700; line-height: 1.4; }
+.elbit .levels { list-style: none; padding: 0; }
+.elbit .levels li { border-bottom: 1px solid var(--it-line); padding: .85rem 0; }
+.elbit .levels strong { display: block; color: var(--it-accent-ink); }
+.elbit aside { background: var(--it-paper-2); padding: 1.3rem; margin: 2rem 0; }
+.elbit aside p:last-child { margin-bottom: 0; }
+.elbit aside strong { background: var(--it-mark); }
+</style>`,
+  body: await readFile(join(dataDir, "elbit-systems.html"), "utf8"),
+}));
 await publishPalestineAction({ collection: palestineAction, records: research, put, page: legalPage, escapeHtml });
 for (const drawing of illustrations.values()) await put(`illustrations/${drawing.id}.svg`, await outlineIllustration(drawing, { fontDir: join(root, "scripts/og-fonts"), shellCss: join(publicDir, "site-shell.css") }));
 await publishProfiles({ profiles, petitions, put, page: legalPage, escapeHtml, site, illustrations });
@@ -865,6 +887,7 @@ const lastmod = new Map([
   ...legalStructurePaths(legalStructures).map((path) => [path, legalStructures.checked]),
   [forensicPath, forensics.december.checked],
   [palestineActionTile.href, "2026-10-19"],
+  [elbit.href, elbitDate],
   ["/latest-changes/", changelog.commits[0].date],
 ]);
 const under = (prefix) => newest([...lastmod].filter(([path]) => path.startsWith(prefix)).map(([, date]) => date));

@@ -1,13 +1,13 @@
 {
   "_note": "Homepage index. Featured tiles are listed once under Start here and are not repeated in the sections below. Every other tile in public/data/tiles.json is listed once in a section; tiles not named here appear under 'More from the record', so new pages are never hidden.",
-  "featured": ["robinson-v-murphy", "mcalpine-v-bercow", "grossly-offensive", "speech-offences", "palestine-action", "rajiv-menon-kc"],
+  "featured": ["robinson-v-murphy", "mcalpine-v-bercow", "grossly-offensive", "speech-offences", "palestine-action", "elbit-systems", "rajiv-menon-kc"],
   "sections": [
     {
       "id": "uk-complicity",
       "title": "UK complicity",
       "blurb": "Gaza, Palestine and the British state.",
       "href": "/uk-complicity/",
-      "tiles": ["jeremy-corbyn-gaza-inquiry-letter", "uk-ratchet", "citizens-statement-of-concern", "palestine-action", "hamas-deproscription", "poac-structural-dependence", "proscription-litigation", "barclays5", "filton6", "filton-evidence", "hunger-strikes", "czech-elbit-10", "ulm-5"]
+      "tiles": ["jeremy-corbyn-gaza-inquiry-letter", "uk-ratchet", "citizens-statement-of-concern", "palestine-action", "elbit-systems", "hamas-deproscription", "poac-structural-dependence", "proscription-litigation", "barclays5", "filton6", "filton-evidence", "hunger-strikes", "czech-elbit-10", "ulm-5"]
     },
     {
       "id": "petitions",
