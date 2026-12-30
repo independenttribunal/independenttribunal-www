@@ -58,13 +58,13 @@
     {
       "label": "Civil appeals",
       "value": "21 days",
-      "detail": "Unless the judge sets a different limit",
+      "detail": "Usual deadline under the civil rules",
       "target": "routes-table"
     },
     {
-      "label": "Refused permission?",
-      "value": "You cannot appeal that",
-      "detail": "Access to Justice Act 1999, section 54(4)",
+      "label": "Trial judge said no?",
+      "value": "Check the order",
+      "detail": "You can usually ask the civil appeal court",
       "target": "gates-table"
     },
     {
@@ -104,13 +104,13 @@
                 "Crown Court to Court of Appeal",
                 "That the conviction is “unsafe”, or a challenge to the sentence. See our criminal appeals page: /research/criminal-appeals-england-wales/",
                 "Yes, in almost all cases",
-                "28 days"
+                "Usually 28 days from conviction or sentence respectively"
               ],
               [
                 "County Court or High Court, civil cases",
                 "The decision was “wrong”, or unjust because of a serious irregularity",
                 "Usually yes",
-                "21 days, unless the judge sets another limit"
+                "Usually 21 days from the decision. Check the order and any special rule."
               ],
               [
                 "First-tier Tribunal to Upper Tribunal",
@@ -165,6 +165,15 @@
                 {
                   "id": "gov-mags",
                   "locator": "7. When to appeal to the Crown Court"
+                }
+              ]
+            },
+            {
+              "text": "A conviction on 1 June and sentence on 20 June start two different clocks. For a challenge to the conviction, count from 1 June. Waiting for sentence uses up 19 of the usual 28 days.",
+              "sources": [
+                {
+                  "id": "crown-time",
+                  "locator": "Time limit for applying"
                 }
               ]
             },
@@ -292,6 +301,143 @@
       ]
     },
     {
+      "id": "whose-reason",
+      "title": "Who gets to decide what is reasonable?",
+      "intro": "“I thought my excuse was reasonable.” “I thought the jury would reject it.” Suppose both speakers are sincere. Who gets the final say?",
+      "entries": [
+        {
+          "id": "reasonable-excuse",
+          "title": "Can the judge take the excuse away from the jury?",
+          "kind": "Explainer",
+          "date": "2026-12-30",
+          "paragraphs": [
+            {
+              "text": "Take one specific defence. In R v G and R v J the House of Lords considered possession of material under section 58 of the Terrorism Act 2000. The defendant’s own view of the excuse could not settle whether it was objectively reasonable in the circumstances.",
+              "sources": [
+                {
+                  "id": "g-j",
+                  "locator": "Paragraphs 79–81"
+                }
+              ]
+            },
+            {
+              "text": "At trial, the judge asks whether any reasonable jury could accept the excuse on the evidence. If so, the jury gets to decide. A judge who thinks the excuse will probably fail has still left open the possibility that a reasonable jury could accept it.",
+              "sources": [
+                {
+                  "id": "g-j",
+                  "locator": "Paragraph 81"
+                }
+              ]
+            },
+            {
+              "text": "Suppose the judge takes the defence away and the jury convicts. On an appeal against that conviction, the Court of Appeal asks whether the conviction is unsafe. The argument would explain what evidence the jury could have accepted and how losing that choice affected the safety of the conviction.",
+              "sources": [
+                {
+                  "id": "g-j",
+                  "locator": "Paragraph 81"
+                },
+                {
+                  "id": "unsafe",
+                  "locator": "Section 2(1)"
+                }
+              ]
+            },
+            {
+              "text": "There is no single “manifestly unreasonable” test across these routes. On an ordinary first civil appeal, permission turns on the prospects of success or another compelling reason to hear it. Once through that gate, the court reviews the decision for error or injustice caused by a serious irregularity. Refusing permission does not certify that every step below was correct.",
+              "sources": [
+                {
+                  "id": "cpr52",
+                  "locator": "Rules 52.6 and 52.21(3)"
+                },
+                {
+                  "id": "unsafe",
+                  "locator": "Section 2(1)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "impartiality",
+          "title": "“You’re right. I’m ruling against you out of spite.”",
+          "kind": "Explainer",
+          "date": "2026-12-30",
+          "paragraphs": [
+            {
+              "text": "That line is invented. If a judge seriously said it, the words themselves would be evidence of hostility. Even without an admission, a court can ask whether a fair-minded observer who knew the facts would see a real possibility of bias. Losing the argument alone tells us little about that.",
+              "sources": [
+                {
+                  "id": "al-hasan",
+                  "locator": "Paragraphs 30–31 and 39–41"
+                }
+              ]
+            },
+            {
+              "text": "In Al-Hasan and Carroll, a prison official heard disciplinary charges against two prisoners who had refused a search. He had been present when the search order was confirmed. Lord Brown accepted that he acted in good faith. The problem was that hearing the charges put him in the position of judging an order he appeared to have endorsed.",
+              "sources": [
+                {
+                  "id": "al-hasan",
+                  "locator": "Paragraphs 39–41"
+                }
+              ]
+            },
+            {
+              "text": "The search order was lawful. What difference could a different adjudicator have made? The House of Lords still set the findings aside. The prisoners were entitled to an impartial hearing even if the outcome looked inevitable.",
+              "sources": [
+                {
+                  "id": "al-hasan",
+                  "locator": "Paragraphs 42–46"
+                }
+              ]
+            },
+            {
+              "text": "That 2005 case concerned prison discipline. For a modern judicial review, section 31 separately asks whether it is highly likely that the outcome for the applicant would have been substantially the same. The court generally has to refuse relief if so, subject to the exceptional public interest provision. The 2005 judgment cannot settle how that later statute applies in a particular case.",
+              "sources": [
+                {
+                  "id": "al-hasan",
+                  "locator": "Paragraphs 42–46"
+                },
+                {
+                  "id": "sca31",
+                  "locator": "Section 31(2A)–(2C)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "conduct",
+          "title": "Which result do you want?",
+          "kind": "Explainer",
+          "date": "2026-12-30",
+          "paragraphs": [
+            {
+              "text": "To change a civil decision, identify what went wrong and what order the appeal court should make. It can, for example, order a fresh hearing. Winning that argument can mean a new trial before a different judge. You could still lose.",
+              "sources": [
+                {
+                  "id": "cpr52",
+                  "locator": "Rules 52.20 and 52.21"
+                }
+              ]
+            },
+            {
+              "text": "For a complaint about a judge’s personal conduct, record the exact words, date and context. The Judicial Conduct Investigations Office deals with misconduct and cannot overturn a ruling. Its usual complaint limit is three months from the incident. Keep track of the separate appeal deadline while any complaint is pending.",
+              "sources": [
+                {
+                  "id": "jcio",
+                  "locator": "Scope, time limit and details needed"
+                },
+                {
+                  "id": "cpr52",
+                  "locator": "Rule 52.12"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "the-gates",
       "title": "The gates",
       "intro": "Before a judge asks whether the decision was right, you usually have to get through several of these.",
@@ -325,12 +471,12 @@
                 "That decision is often made without you in the room"
               ],
               [
-                "5. Second time round",
-                "A good case is usually not enough. It must also matter to other people, unless there is another compelling reason."
+                "5. Second civil appeal",
+                "A decision already made on appeal can face a higher permission test"
               ],
               [
-                "6. No appeal from “no”",
-                "A refusal of permission cannot itself be appealed"
+                "6. Who refused?",
+                "A fresh application for permission and an appeal against refusal are different procedures"
               ],
               [
                 "7. It would not have mattered",
@@ -349,7 +495,7 @@
               ]
             },
             {
-              "text": "For a second civil appeal you need more. There must be a real prospect of success and “an important point of principle or practice”, or some other compelling reason. So a second appeal can have a good chance of winning and still be turned away.",
+              "text": "For a second appeal to the Court of Appeal under rule 52.7 you need more. There must be a real prospect of success and “an important point of principle or practice”, or some other compelling reason. So a second appeal can have a good chance of winning and still be turned away.",
               "sources": [
                 {
                   "id": "cpr52",
@@ -358,7 +504,7 @@
               ]
             },
             {
-              "text": "The Court of Appeal decides permission “on paper without an oral hearing” unless the judge thinks it cannot be decided fairly that way.",
+              "text": "In the civil Court of Appeal, a judge usually decides permission on the papers. The judge can order a hearing and must do so if a fair decision requires one.",
               "sources": [
                 {
                   "id": "cpr52",
@@ -380,7 +526,7 @@
               ]
             },
             {
-              "text": "You cannot appeal against being refused permission. The Act says so in one line. You can sometimes ask a second court for permission, if the rules allow it.",
+              "text": "Section 54(4) bars an appeal against a refusal of permission within its scope. If the trial judge refuses, you can usually ask the appeal court for permission to challenge the original decision. Where rule 52.3(3) applies, the refusal order must identify the court and level of judge. Check the original deadline.",
               "sources": [
                 {
                   "id": "aja54",
@@ -389,6 +535,19 @@
                 {
                   "id": "cpr52",
                   "locator": "Rule 52.3(3)"
+                },
+                {
+                  "id": "cpr52",
+                  "locator": "Rule 52.12"
+                }
+              ]
+            },
+            {
+              "text": "If the County Court or High Court itself refuses permission on paper as the appeal court, you can usually ask that court to reconsider at a hearing. The usual limit is seven days from service of the refusal notice. Check for an order barring reconsideration. This procedure does not extend to the Court of Appeal.",
+              "sources": [
+                {
+                  "id": "cpr52",
+                  "locator": "Rules 52.4(1)–(6) and 52.5"
                 }
               ]
             },
@@ -411,11 +570,11 @@
               ]
             },
             {
-              "text": "One small window stays open. A finished appeal can be reopened if that is needed “to avoid real injustice”, the case is exceptional and there is no other remedy.",
+              "text": "The High Court and Court of Appeal can exceptionally reopen a final appeal decision, including a permission decision. You need permission, exceptional circumstances, a real injustice that reopening is necessary to prevent and no other effective remedy. This rule excludes appeals to the County Court.",
               "sources": [
                 {
                   "id": "cpr52",
-                  "locator": "Rule 52.30(1)"
+                  "locator": "Rule 52.30(1)–(4)"
                 }
               ]
             }
@@ -683,7 +842,7 @@
       "publisher": "Ministry of Justice",
       "type": "legislation",
       "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part52",
-      "checked": "2026-12-28"
+      "checked": "2026-12-30"
     },
     {
       "id": "aja54",
@@ -844,6 +1003,47 @@
       "type": "Judgment (Court of Appeal)",
       "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2014/5",
       "checked": "2026-12-28"
+    },
+    {
+      "id": "g-j",
+      "title": "R v G and R v J [2009] UKHL 13",
+      "publisher": "House of Lords",
+      "type": "Judgment",
+      "url": "https://publications.parliament.uk/pa/ld200809/ldjudgmt/jd090304/rgrj.pdf",
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "al-hasan",
+      "title": "Al-Hasan and Carroll [2005] UKHL 13",
+      "publisher": "House of Lords",
+      "type": "Judgment",
+      "url": "https://publications.parliament.uk/pa/ld200405/ldjudgmt/jd050216/carrol.pdf",
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "unsafe",
+      "title": "Criminal Appeal Act 1968, section 2",
+      "publisher": "legislation.gov.uk",
+      "type": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/1968/19/section/2",
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "crown-time",
+      "title": "Appeal a Crown Court decision",
+      "publisher": "GOV.UK",
+      "type": "Guidance",
+      "url": "https://www.gov.uk/appeal-against-crown-court-verdict/appeal-a-crown-court-decision",
+      "checked": "2026-12-30"
+    },
+    {
+      "id": "jcio",
+      "title": "Making a complaint",
+      "publisher": "Judicial Conduct Investigations Office",
+      "type": "Guidance",
+      "url": "https://www.complaints.judicialconduct.gov.uk/makeacomplaint/",
+      "checked": "2026-12-30"
     }
-  ]
+  ],
+  "updated": "2026-12-30"
 }
