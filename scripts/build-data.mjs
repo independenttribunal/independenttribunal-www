@@ -29,7 +29,7 @@ import { loadCaseMap, validateCaseMap, caseMapFor } from "./case-map.mjs";
 import { loadPalestineAction, publishPalestineAction, palestineActionTile } from "./palestine-action.mjs";
 import { loadNewSystem, newSystemPage, newSystemPath } from "./new-system.mjs";
 import { shareCards } from "./share-cards.mjs";
-import { loadIllustrations, outlineIllustration } from "./illustrations.mjs";
+import { loadIllustrations, outlineIllustration, illustrationCss, inlineIllustration } from "./illustrations.mjs";
 import { pageHead } from "./page-head.mjs";
 import { loadLegalStructures, publishLegalStructures, legalStructurePaths, legalStructureTiles, hubPath as legalStructuresPath } from "./legal-structures.mjs";
 import { loadForensics, publishForensics, forensicTile, forensicText, forensicPath } from "./forensics.mjs";
@@ -724,8 +724,25 @@ await put("independent-tribunals/index.html", legalPage({
 await publishResearch({ records: research, profiles, commentary, categories, put, page: legalPage, escapeHtml, site });
 await put("research/elbit-systems/index.html", legalPage({
   path: elbit.href, title: elbit.title, description: elbit.summary, updated: elbitDate, meta: "",
+  image: { src: "/illustrations/elbit-chair.svg", width: 720, height: 608, alt: "The CPS declined to attend. The record lists an Attorney General’s Office attendee." },
   card: { kicker: elbit.label, title: elbit.title, takeaway: "The Home Office briefing used the word “reassure”. Who gets a meeting and who has to file an information request?" },
   headExtra: `<style>
+${illustrationCss}
+.elbit .records { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr)); gap: .55rem; }
+.elbit .records h2 { grid-column:1/-1; margin:1rem 0 .25rem; }
+.elbit .records a { display:flex; align-items:flex-start; gap:.8rem; padding:.85rem; text-decoration:none; border:1px solid var(--it-ink); line-height:1.25; }
+.elbit .records a:hover, .elbit .records a:focus-visible { background:var(--it-mark); color:var(--it-ink); }
+.elbit .records b, .elbit .records small { display:block; }
+.elbit .records b { font-size:1rem; margin:.25rem 0; }
+.elbit .records small { font-size:.83rem; color:var(--it-muted); }
+.elbit .records time, .elbit .doc-type { font:500 .78rem var(--it-mono); text-transform:uppercase; color:var(--it-accent-ink); }
+.elbit .doc-type { position:relative; flex:none; width:2.65rem; text-align:center; padding:1rem 0 .35rem; border:1.5px solid; }
+.elbit .doc-type::after { content:""; position:absolute; top:-1px; right:-1px; border:5px solid; border-color:var(--it-paper) var(--it-paper) currentColor currentColor; }
+.elbit figure { margin:2rem auto; max-width:32rem; }
+.elbit figure > a { display:block; text-decoration:none; }
+.elbit figcaption { margin-top:.55rem; font-size:.9rem; color:var(--it-muted); }
+.elbit :target { scroll-margin-top:6rem; }
+.elbit blockquote p { margin:.6rem 0; }
 .elbit blockquote { margin: 1.6rem 0; border-left: 4px solid var(--it-accent); padding-left: 1rem; font-size: 1.22rem; font-weight: 700; line-height: 1.4; }
 .elbit .levels { list-style: none; padding: 0; }
 .elbit .levels li { border-bottom: 1px solid var(--it-line); padding: .85rem 0; }
@@ -734,7 +751,10 @@ await put("research/elbit-systems/index.html", legalPage({
 .elbit aside p:last-child { margin-bottom: 0; }
 .elbit aside strong { background: var(--it-mark); }
 </style>`,
-  body: await readFile(join(dataDir, "elbit-systems.html"), "utf8"),
+  body: (await readFile(join(dataDir, "elbit-systems.html"), "utf8")).replace(
+    /<!-- drawing:([a-z0-9-]+)\|([^>]+?) -->/g,
+    (_, id, alt) => inlineIllustration(illustrations.get(id), alt, escapeHtml),
+  ),
 }));
 await publishPalestineAction({ collection: palestineAction, records: research, put, page: legalPage, escapeHtml });
 for (const drawing of illustrations.values()) await put(`illustrations/${drawing.id}.svg`, await outlineIllustration(drawing, { fontDir: join(root, "scripts/og-fonts"), shellCss: join(publicDir, "site-shell.css") }));

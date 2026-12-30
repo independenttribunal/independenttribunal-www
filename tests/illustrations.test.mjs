@@ -14,6 +14,10 @@ test("every drawing is used on a page, drawn inline, and saved with outlined tex
     const p = await json(`data/profiles/${file}`);
     for (const a of p.artworks ?? []) if (a.svg) used.set(a.svg, { page: p.path ?? `/research/${p.id}/`, ...a });
   }
+  const statement = await readFile(join(root, "data/elbit-systems.html"), "utf8");
+  for (const [, id] of statement.matchAll(/<!-- drawing:([a-z0-9-]+)\|/g)) {
+    used.set(id, { page: "/research/elbit-systems/" });
+  }
   for (const [id] of await loadIllustrations(join(root, "data"), (where, why) => assert.fail(`${where}: ${why}`))) {
     const a = used.get(id);
     assert.ok(a, `${id} is not placed on any page`);
