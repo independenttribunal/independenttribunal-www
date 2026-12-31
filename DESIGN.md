@@ -64,7 +64,7 @@ Every page has a 1200×630 JPEG in `/og/`, drawn at build time by `scripts/share
 ## Exceptions
 
 - `data/new-system/onepager.html` is synced from the New System repo and keeps its own scoped style. Restyle it there, not here.
-- The legal notice at the top of `/research/palestine-action/` has Broadway lights and a flamingo mariachi band, at the owner's request. The band keeps its own colours and the bulbs use a gradient. The legal text itself follows the normal rules and stays plain.
+- The legal notice at the top of `/research/palestine-action/` has Broadway lights and a flamingo mariachi band, at the owner's request. The band keeps its own colours and the bulbs use a gradient. Since 31 December 2026 the band is drawn in 3D with three.js, ported from `src/band.js` in PlanetaryCouncil/operation-naza-line (source `scripts/flamingo-band-3d.mjs`, bundled to `public/flamingo-band-3d.js`). `public/flamingo-band.js` loads it only when the band nears the screen, keeps the flat SVG band when WebGL is unavailable, and holds the flamingos still for `prefers-reduced-motion`. The legal text itself follows the normal rules and stays plain.
 - `templates/uk-timeline.html` keeps its scroll-driven era colours. Its paper, ink, accent and fonts come from the tokens.
 
 ## Checking a change

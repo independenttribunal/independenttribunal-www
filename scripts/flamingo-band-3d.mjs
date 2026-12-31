@@ -1,0 +1,154 @@
+// The 3D flamingo mariachi band for the legal notice at the top of /research/palestine-action/.
+// Ported from PlanetaryCouncil/operation-naza-line (src/band.js), where the same five flamingos
+// are modelled in three.js from scaled spheres and walk and dance along the briefing button.
+// Here they stand in the five places of the flat SVG band and dance in 3D.
+// Loaded only by flamingo-band.js, and only when the band is near the screen.
+import {
+  Color, DirectionalLight, HemisphereLight, InstancedMesh, Matrix4, MeshStandardMaterial,
+  OrthographicCamera, Quaternion, Scene, SphereGeometry, Vector3, WebGLRenderer,
+} from "three";
+
+// Where each flamingo stands across the band, as a share of the free width (matches space-between in the CSS).
+const SLOTS = [0, 0.25, 0.5, 0.75, 1];
+// The last two look the other way in the SVG band, so all of them face the singer in the middle.
+const FACING = [1, 1, 1, -1, -1];
+
+export function mountFlamingoBand(el) {
+  if (!el || el.dataset.mounted3d) return false;
+  const canvas = document.createElement("canvas");
+  let gl = null;
+  try { gl = canvas.getContext("webgl2", { alpha: true, antialias: true }) || canvas.getContext("webgl", { alpha: true, antialias: true }); } catch { gl = null; }
+  if (!gl) return false; // the flat SVG band stays
+  let renderer;
+  try { renderer = new WebGLRenderer({ canvas, context: gl, alpha: true, antialias: true }); } catch { return false; }
+  el.dataset.mounted3d = "1";
+  canvas.className = "pa-band-3d";
+  canvas.setAttribute("aria-hidden", "true");
+
+  const scene = new Scene(), camera = new OrthographicCamera(0, 1, 112, 0, 0.1, 800);
+  camera.position.z = 400;
+  scene.add(new HemisphereLight(0xfffaff, 0xffbcc8, 2.1));
+  const key = new DirectionalLight(0xfff6de, 2.45);
+  key.position.set(-3, 6, 5); scene.add(key);
+  // One draw call for all five articulated figures. Local +Z faces the audience.
+  const parts = new InstancedMesh(new SphereGeometry(1, 16, 12), new MeshStandardMaterial({ roughness: 0.64 }), 400);
+  parts.frustumCulled = false; scene.add(parts);
+  const matrix = new Matrix4(), size = new Vector3(), up = new Vector3(0, 1, 0), tint = new Color();
+  let count = 0;
+  function put(center, q, w, h, r, color) {
+    matrix.compose(center, q, size.set(w, h, r));
+    parts.setMatrixAt(count, matrix); parts.setColorAt(count++, tint.set(color));
+  }
+  function player(i, t, X) {
+    const pink = 0xff599e, rose = 0xe72775, light = 0xff92ba, black = 0x20152b, gold = 0xffb714;
+    // Dance in place: step on the spot, bob, nod, sway and turn a little towards and away from the audience.
+    const tempo = 5.2 + i * 0.31, phaseT = t * tempo + i * 1.71;
+    const beat = Math.sin(phaseT), swing = Math.sin(t * 12 + i);
+    const yaw = FACING[i] * 1.05 + 0.38 * Math.sin(t * 1.3 + i * 0.9);
+    const rot = new Quaternion().setFromAxisAngle(up, yaw);
+    let yOffset = 0;
+    const at = (x, y, z) => new Vector3(x, y, z).applyQuaternion(rot).add(new Vector3(X, yOffset, 0));
+    const ball = (x, y, z, w, h, r, color) => put(at(x, y, z), rot, w, h, r, color);
+    function rod(a, b, r, color) {
+      const A = at(...a), B = at(...b), diff = B.clone().sub(A), len = diff.length();
+      put(A.lerp(B, 0.5), new Quaternion().setFromUnitVectors(up, diff.normalize()), r, len / 2 + r * 0.68, r, color);
+    }
+    const lift = 1;
+    const phase = (t * tempo) / Math.PI; // two steps per beat cycle, as in the walking band
+    const bob = 1.6 * Math.sin(phase * Math.PI) ** 2 + 0.55 * beat;
+    for (const side of [-1, 1]) {
+      const f = (phase / 2 + (side === 1 ? 0.5 : 0)) % 1;
+      const forward = f < 0.5 ? 0.5 - 2 * f : -0.5 + (1 - Math.cos((f - 0.5) * 2 * Math.PI)) * 0.5;
+      const z = forward * 9 * lift, foot = 2.1 + (f < 0.5 ? 0 : 9 * lift * Math.sin((f - 0.5) * 2 * Math.PI));
+      const x = side * 6, joint = [x, 19 + foot * 0.4, z * 0.48 - 5 - foot * 0.42];
+      rod([x, 41 + bob, 0], joint, 2.15, light); rod(joint, [x, foot, z], 1.85, pink);
+      ball(x, foot, z + 4, 2.7, 2, 6.5, light);
+    }
+    yOffset = bob;
+    ball(0, 46, -17, 8, 6, 12, rose); ball(0, 46, 0, 15, 14, 21, pink);
+    for (const side of [-1, 1]) ball(side * 12, 46, -4, 5, 9, 15, rose);
+    // An S curve in the neck, a hooked bill, and a double gold hat band.
+    const nod = beat * 1.5;
+    for (let k = 0; k <= 14; k++) {
+      const f = k / 14;
+      ball(0, 53 + f * (30 + nod), 10 + 6 * Math.sin(f * 6) + 5 * f, 4.45, 4.5, 4.45, light);
+    }
+    yOffset += nod;
+    ball(0, 84, 15, 10.6, 10.5, 10.6, pink);
+    for (const sign of [-1, 1]) {
+      ball(sign * 7, 85, 21, 4, 4.4, 3.2, 0xfff6df);
+      ball(sign * 7.8, 85, 23, 2.35, 3, 2, black);
+    }
+    ball(0, 82, 27, 5.8, 4.5, 8, 0xffdba6); rod([0, 82, 32], [0, 75, 35], 3.8, black);
+    ball(0, 94, 14, 25, 3.5, 24, black); ball(0, 94, 14, 25.7, 1.65, 24.7, gold);
+    ball(0, 98, 14, 12, 10, 12, black); ball(0, 98, 14, 12.6, 1.9, 12.6, gold);
+    yOffset -= nod;
+    const arm = (s, to) => rod([s * 13, 49, 2], to, 4.3, pink);
+    if (i === 2) {
+      for (const s of [-1, 1]) {
+        const y = 57 + s * 7 * swing;
+        arm(s, [s * 21, y, 10]); rod([s * 21, y, 10], [s * 27, y + 10, 12], 2, black);
+        ball(s * 27, y + 12, 12, 5.6, 7, 5.6, s === 1 ? gold : 0x21d88b);
+      }
+    } else if (i === 0) {
+      rod([0, 76, 34], [0, 67, 44], 2.6, gold); ball(0, 68, 37, 5, 5, 7, gold);
+      ball(0, 67, 44, 9, 9, 3, gold); ball(0, 67, 46, 6.6, 6.6, 1.6, 0xa74b08);
+      for (const s of [-1, 1]) arm(s, [s * 3, 65, 34]);
+    } else {
+      const violin = i === 4, r = violin ? 7 : i === 3 ? 14 : 11;
+      const y = violin ? 61 : 45;
+      rod([-7, y, 21], [26, y + 18, 21], 3.2, 0x6e291c);
+      ball(27, y + 19, 21, 4, 5, 4, black);
+      ball(-8, y, 22, r, r, 5, 0xc15a16); ball(3, y + 5, 22, r * 0.77, r * 0.77, 5, 0xf79c20);
+      ball(-2, y + 3, 27, r * 0.36, r * 0.36, 1, black);
+      arm(1, [18, y + 13, 21]); arm(-1, [-8, y + 4 * swing, 28]);
+      if (violin) rod([-15 + swing * 5, 46 + swing * 8, 30], [7 + swing * 5, 79 + swing * 8, 30], 1.4, 0xffefce);
+    }
+  }
+
+  el.append(canvas);
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)");
+  let last = -100, time = 0.9, width = 0, height = 0, visible = true, frame = 0, still = false;
+  function stop() {
+    cancelAnimationFrame(frame);
+    el.classList.remove("modelled"); canvas.remove(); delete el.dataset.mounted3d;
+    parts.geometry.dispose(); parts.material.dispose(); parts.dispose(); renderer.dispose();
+  }
+  function draw(now) {
+    if (!el.isConnected || gl.isContextLost()) { stop(); return; }
+    frame = requestAnimationFrame(draw);
+    if (!visible || document.hidden || now - last < 32) return;
+    const w = el.clientWidth, h = el.clientHeight;
+    if (!w || !h) return;
+    if (width !== w || height !== h) {
+      width = w; height = h; still = false;
+      const dpr = Math.min(2, window.devicePixelRatio || 1);
+      renderer.setPixelRatio(dpr);
+      renderer.setSize(w, h, false);
+      // The band is 112 units tall, as the SVG viewBox. Leave a margin so hats and bills are not cut off.
+      const unitsTall = 124, unitsWide = unitsTall * w / h;
+      camera.top = 116; camera.bottom = 116 - unitsTall; camera.left = 0; camera.right = unitsWide;
+      camera.updateProjectionMatrix();
+    }
+    if (reduce.matches && still) return;
+    still = reduce.matches;
+    if (!still) time += Math.min(60, now - last) / 1000;
+    last = now;
+    const scaleUnits = (camera.top - camera.bottom) / h; // units per CSS pixel
+    const svg = el.querySelector("svg");
+    const birdUnits = svg ? svg.getBoundingClientRect().width * scaleUnits : 92;
+    const half = Math.max(30, birdUnits / 2 + 4);
+    const span = Math.max(0, camera.right - 2 * half);
+    count = 0;
+    for (let i = 0; i < 5; i++) player(i, time, half + SLOTS[i] * span);
+    parts.count = count; parts.instanceMatrix.needsUpdate = true; parts.instanceColor.needsUpdate = true;
+    renderer.render(scene, camera); el.classList.add("modelled");
+  }
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver((entries) => { visible = entries.some((e) => e.isIntersecting); }).observe(el);
+  }
+  canvas.addEventListener("webglcontextlost", (e) => { e.preventDefault(); stop(); });
+  reduce.addEventListener?.("change", () => { still = false; });
+  frame = requestAnimationFrame(draw);
+  return true;
+}
