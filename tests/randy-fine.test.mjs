@@ -14,7 +14,7 @@ test("Randy Fine profile quotes his Gaza statements, attributes labels, and does
   assert.equal(p.id, id);
   assert.equal(p.category, undefined);
   assert.equal(p.title, "Randy Fine");
-  assert.equal(p.checked, "2026-12-16");
+  assert.equal(p.checked, "2026-12-31");
   assert.match(p.subtitle, /Public statements about Gaza, in his own words/);
   assert.match(p.summary, /not a finding that any crime has been committed/);
   assert.match(p.scope, /not a verdict and not a court/);
