@@ -123,3 +123,29 @@ test("the page opens with an index of headers, and every header leads somewhere"
   // One factory sale is not the headline: it comes after the index, the law, the history and the people.
   for (const id of ["legal-status", "history", "films", "research"]) assert.ok(html.indexOf(`id="${id}"`) < html.indexOf('id="shenstone-sale"'), id);
 });
+
+test("the page opens with the Banksy mural and an attributed framing statement", async () => {
+  const html = await read("public/research/palestine-action/index.html");
+  const hero = html.indexOf('id="banksy-mural"');
+  assert.ok(hero > 0, "hero present");
+  // The mural comes before the legal notice, the title and the index.
+  for (const later of ['class="pa-law"', "<h1>Palestine Action</h1>", 'class="pa-index"']) assert.ok(hero < html.indexOf(later), later);
+  const section = html.slice(hero, html.indexOf('class="pa-law"'));
+  assert.match(section, /src="\/images\/banksy-rcj-mural-2025\.webp"/);
+  assert.match(section, /September 2025/);
+  assert.match(section, /Carey Street/);
+  assert.match(section, /bbc\.com\/news\/articles\/cgrq0r0y878o/);
+  assert.match(section, /bbc\.com\/news\/articles\/cm2z30p033ro/);
+  assert.match(section, /Statement by Mars Robertson and the Independent Tribunal/);
+  assert.match(section, /<h3>The oracle problem<\/h3>/);
+  assert.match(section, /<h3>The “who is a terrorist\?” problem<\/h3>/);
+  assert.match(section, /In Mars Robertson’s view, it is the biggest case of the century/);
+  for (const href of ["/research/bbc-is-complicit/", "/research/palestine-action-stitch-up/", "https://github.com/PlanetaryCouncil/ministry-of-memes-and-better-propaganda", "https://planetarycouncil.org", "https://planetarycouncil.org/publications/claude-constitution-reflections.pdf", "https://www.anthropic.com/constitution"]) assert.ok(section.includes(`href="${href}"`), href);
+  assert.match(section, /not support for Palestine Action or any other proscribed organisation/);
+  // No bare "Tribunal": every mention is "Independent Tribunal".
+  assert.doesNotMatch(section.replaceAll("Independent Tribunal", ""), /\bTribunal\b/);
+  const { stat } = await import("node:fs/promises");
+  assert.ok((await stat(new URL("../public/images/banksy-rcj-mural-2025.webp", import.meta.url))).size < 400_000);
+  assert.match(html, /does not support the organisation and does not ask anyone to/);
+  assert.match(html, /This page draws only on publicly available sources and media reporting\./);
+});
