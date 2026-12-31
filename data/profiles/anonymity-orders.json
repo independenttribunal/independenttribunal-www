@@ -1,7 +1,9 @@
 {
   "category": "legal-study",
-  "card": {"takeaway": "A court hid a claimant’s name and still published its reasons. That is not a super-injunction, which hides the existence of the case itself."},
-  "checked": "2026-10-17",
+  "card": {
+    "takeaway": "A court hid a claimant’s name and still published its reasons. That is not a super-injunction, which hides the existence of the case itself."
+  },
+  "checked": "2026-12-31",
   "tags": [
     "uk",
     "open-justice",
@@ -14,7 +16,7 @@
   "summary": "An order can protect a person’s identity while its own existence becomes news. PPT illustrates the distinction between anonymity, reporting restrictions and secrecy about proceedings.",
   "jurisdiction": "England and Wales · High Court, King’s Bench Division",
   "scope": "PPT remains anonymised here. No names, speculative identities or identifying clues are included. Allegations are not findings of fact.",
-  "status_note": "Status at source review, 17 October 2026: the public judgment addresses anonymity, not the merits of the permanent-injunction claim. It listed the trial for 27–28 October 2026. Those dates have passed, and we have not established the outcome.",
+  "status_note": "Status at source review, 17 October 2026: the public judgment addresses anonymity, not the merits of the permanent-injunction claim. It listed the trial for 27–28 October 2026. Rechecked on 31 December 2026. After that trial, Nicklin J dismissed the claim on 3 November 2026 in [2026] EWHC 2818 (KB). The dismissal was not a finding that the allegations were true. The claimant remained anonymised as PPT. Subject to any further order, the anonymity and reporting restrictions continue until the first publication by either defendant of the allegations which identifies him. This page does not name the claimant.",
   "featured_source": "guardian",
   "highlights": [
     {
@@ -80,7 +82,7 @@
           "kind": "Judgment",
           "paragraphs": [
             {
-              "text": "PPT seeks to restrain proposed media publications and broadly denies the allegations. His claim relies on medical evidence and asserted risks under Articles 2, 3 and, if necessary, 8 ECHR. The defendants resist the claim, relying on Article 10 and public interest. Nicklin J’s public judgment expressly leaves the substantive issues for trial.",
+              "text": "PPT sought to restrain proposed media publications and broadly denied the allegations. His claim relies on medical evidence and asserted risks under Articles 2, 3 and, if necessary, 8 ECHR. The defendants resist the claim, relying on Article 10 and public interest. Nicklin J’s public judgment expressly leaves the substantive issues for trial.",
               "sources": [
                 {
                   "id": "ppt-judgment",
@@ -89,11 +91,15 @@
               ]
             },
             {
-              "text": "The court maintained PPT’s anonymity but refused to hide the media defendants’ identities. It reasoned that some risk of speculation does not make anonymity worthless; each additional restriction needs its own justification. The judgment lists an expedited trial for 27–28 October 2026, not a concluded result.",
+              "text": "The court maintained PPT’s anonymity but refused to hide the media defendants’ identities. It reasoned that some risk of speculation does not make anonymity worthless; each additional restriction needs its own justification. That judgment listed an expedited trial for 27–28 October 2026. After the trial, on 3 November 2026, Nicklin J refused the injunction and dismissed the claim in [2026] EWHC 2818 (KB). The court did not decide whether the allegations were true. PPT remained anonymised. Subject to any further order, the restrictions continue until the first publication by either defendant of the allegations which identifies him.",
               "sources": [
                 {
                   "id": "ppt-judgment",
                   "locator": "§§27–34, 35–49"
+                },
+                {
+                  "id": "ppt-trial-judgment",
+                  "locator": "judgment of 3 November 2026"
                 }
               ]
             }
@@ -204,6 +210,15 @@
       "type": "Procedure rules",
       "url": "https://www.justice.gov.uk/courts/procedure-rules/civil/rules/part39",
       "checked": "2026-10-17"
+    },
+    {
+      "id": "ppt-trial-judgment",
+      "title": "PPT v Independent Television News Limited and Guardian News and Media Limited [2026] EWHC 2818 (KB)",
+      "publisher": "Courts and Tribunals Judiciary",
+      "type": "Judgment",
+      "date": "2026-11-03",
+      "url": "https://www.judiciary.uk/judgments/ppt-v-independent-television-news-limited-and-guardian-news-and-media-limited/",
+      "checked": "2026-12-31"
     }
   ],
   "related": [
@@ -215,5 +230,6 @@
       "id": "jigsaw-identification",
       "title": "Jigsaw identification · Craig Murray"
     }
-  ]
+  ],
+  "disclaimer": "This page draws only on publicly available sources and media reporting."
 }

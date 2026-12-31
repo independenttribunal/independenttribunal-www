@@ -5,11 +5,14 @@
   "subtitle": "Section 69: after a jury convicts of an ordinary offence, a judge alone decides whether it had a terrorist connection.",
   "summary": "Section 69 of the Sentencing Act 2020 lets a judge find, after conviction, that an ordinary offence such as criminal damage had a terrorist connection. The jury is not asked. The finding brings a longer sentence, restricted release and police notification duties. In 2026 one judge found it in the Filton case and another rejected it for the Barclays5. Scotland requires the connection to be charged and proved.",
   "scope": "England and Wales · Sentencing under section 69 of the Sentencing Act 2020, with the Filton and Barclays5 rulings of 2026. Scotland is covered only for comparison. The Czech Elbit 11 case is a separate page.",
-  "status_note": "Court rulings, sentencing remarks, legislation and the Independent Reviewer’s report were checked against primary sources on 25 October 2026, and case status on 22 December 2026. The appeal and sentencing status come from news reports and are labelled. Our analysis is labelled separately. This is a legal study, not legal advice, and does not express support for any proscribed organisation.",
+  "status_note": "Court rulings, sentencing remarks, legislation and the Independent Reviewer’s report were checked against primary sources on 25 October 2026, and case status on 22 December 2026 and 31 December 2026. The appeal and sentencing status come from news reports and are labelled. Our analysis is labelled separately. This is a legal study, not legal advice, and does not express support for any proscribed organisation.",
   "jurisdiction": "England and Wales",
-  "card": {"takeaway": "After a conviction for an ordinary offence, a judge can find a terrorist connection, which counts towards a longer sentence. The jury is not asked.", "title": "Terrorist connection"},
-  "updated": "2026-12-22",
-  "checked": "2026-10-25",
+  "card": {
+    "takeaway": "After a conviction for an ordinary offence, a judge can find a terrorist connection, which counts towards a longer sentence. The jury is not asked.",
+    "title": "Terrorist connection"
+  },
+  "updated": "2026-12-31",
+  "checked": "2026-12-31",
   "tags": [
     "uk",
     "terrorism-law",
@@ -68,7 +71,7 @@
     {
       "label": "Filton, June 2026",
       "value": "Connection found",
-      "detail": "Four special custodial sentences and 15 years of notification. Appeal heard 10–11 December 2026; no decision reported",
+      "detail": "Four special custodial sentences and 15 years of notification. Appeal heard 10–11 December 2026; no decision reported by 31 December 2026",
       "target": "filton"
     },
     {
@@ -771,7 +774,7 @@
     {
       "id": "status",
       "title": "Where things stand",
-      "intro": "As checked on 25 October 2026. These can change quickly.",
+      "intro": "As checked on 25 October 2026 and rechecked on 31 December 2026. These can change quickly.",
       "entries": [
         {
           "id": "filton-appeal",
@@ -780,7 +783,7 @@
           "date": "2026-09-03",
           "paragraphs": [
             {
-              "text": "On 3 September 2026, solicitors for the four said an appeal had been filed against the sentences and the terrorist-connection finding. Reported grounds include that the judge applied the wrong test for serious damage to property, and arguments under Articles 6 and 7 of the Convention. The Court of Appeal heard the case on 10 and 11 December 2026, before Lady Justice May, Mr Justice Calver and Sir Robin Spencer, with Liberty and Amnesty International UK intervening. Novara reports the grounds as: the damage was not “serious” in the statutory sense; the process breached the right to a fair trial; the sentences were manifestly excessive; and the judge relied on an expert instructed by the insurers. No terrorist connection was attached to the separate grievous bodily harm conviction. Real Media’s report of both days writes “section 69 of the Terrorism Act 2020”; the section is section 69 of the Sentencing Act 2020. Its expectation of a ruling early in 2027 is the outlet’s account, not an order. We had found no decision by 22 December 2026.",
+              "text": "On 3 September 2026, solicitors for the four said an appeal had been filed against the sentences and the terrorist-connection finding. Reported grounds include that the judge applied the wrong test for serious damage to property, and arguments under Articles 6 and 7 of the Convention. The Court of Appeal heard the case on 10 and 11 December 2026, before Lady Justice May, Mr Justice Calver and Sir Robin Spencer, with Liberty and Amnesty International UK intervening. Novara reports the grounds as: the damage was not “serious” in the statutory sense; the process breached the right to a fair trial; the sentences were manifestly excessive; and the judge relied on an expert instructed by the insurers. No terrorist connection was attached to the separate grievous bodily harm conviction. Real Media’s report of both days writes “section 69 of the Terrorism Act 2020”; the section is section 69 of the Sentencing Act 2020. Its expectation of a ruling early in 2027 is the outlet’s account, not an order. We had found no decision by 22 December 2026, and none by 31 December 2026.",
               "sources": [
                 {
                   "id": "novara-appeal",
@@ -816,7 +819,7 @@
           "kind": "Judgment and news report",
           "paragraphs": [
             {
-              "text": "The August ruling records that sentence was adjourned to 4 September 2026. Declassified UK reported on 21 August that sentencing was scheduled for 30 October. Brit Brief reported on 31 October that four of the five received suspended prison sentences (two years for one, 20 months each for three, all suspended for 12 months) and that the driver was to be sentenced separately. That is the only report of the sentences we have found.",
+              "text": "The August ruling records that sentence was adjourned to 4 September 2026. Declassified UK reported on 21 August that sentencing was scheduled for 30 October. Brit Brief reported on 31 October that four of the five received suspended prison sentences (two years for one, 20 months each for three, all suspended for 12 months) and that the driver was to be sentenced separately. The Lancashire Telegraph reported on 10 December 2026 that the driver had been sentenced to 16 months’ imprisonment, suspended for 20 months, with 150 hours of unpaid work.",
               "sources": [
                 {
                   "id": "barclays-ruling",
@@ -829,6 +832,10 @@
                 {
                   "id": "britbrief-barclays",
                   "locator": "report of 31 October 2026"
+                },
+                {
+                  "id": "lancashire-driver",
+                  "locator": "report"
                 }
               ]
             }
@@ -840,7 +847,7 @@
           "kind": "Court case record and sentencing remarks",
           "paragraphs": [
             {
-              "text": "The challenge to Palestine Action’s proscription is a separate case. The Supreme Court gave permission to appeal in part on 29 July 2026, and heard it on 4 and 5 November 2026. Its case page still said “Awaiting judgment” on 22 December 2026.",
+              "text": "The challenge to Palestine Action’s proscription is a separate case. The Supreme Court gave permission to appeal in part on 29 July 2026, and heard it on 4 and 5 November 2026. Its case page listed the judgment as scheduled for 6 January 2027. As of 31 December 2026 the judgment had not been handed down.",
               "sources": [
                 {
                   "id": "uksc",
@@ -956,7 +963,7 @@
       "title": "Offences with a terrorist connection: guidance",
       "publisher": "Sentencing Council",
       "type": "Official sentencing guidance",
-      "url": "https://www.sentencingcouncil.org.uk/guidelines/offences-with-a-terrorist-connection-guidance/",
+      "url": "https://sentencingcouncil.org.uk/guidelines/offences-with-a-terrorist-connection-guidance/",
       "checked": "2026-10-25"
     },
     {
@@ -1185,6 +1192,16 @@
       "date": "2026-10-31",
       "url": "https://britbrief.co.uk/crime/sentencing/barclays-vandals-spared-jail-with-suspended-terms.html",
       "checked": "2026-12-22"
+    },
+    {
+      "id": "lancashire-driver",
+      "title": "Activist spared jail over £212,000 Burnley bank attack",
+      "publisher": "Lancashire Telegraph",
+      "type": "News report",
+      "date": "2026-12-10",
+      "url": "https://www.lancashiretelegraph.co.uk/news/26804550.activist-spared-jail-212-000-burnley-bank-attack/",
+      "checked": "2026-12-31"
     }
-  ]
+  ],
+  "disclaimer": "This page draws only on publicly available sources and media reporting."
 }

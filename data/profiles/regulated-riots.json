@@ -5,10 +5,12 @@
   "subtitle": "A riot needs 12 people, a common purpose and violence that would frighten a bystander who need not exist. When rioters damage property, the local police body pays, within strict limits.",
   "summary": "In England and Wales, riot is defined by section 1 of the Public Order Act 1986: 12 or more people using or threatening unlawful violence for a common purpose, in a way that would make a person of reasonable firmness fear for their safety. That person is hypothetical and need not be present. The same definition triggers the Riot Compensation Act 2016, under which the local Police and Crime Commissioner compensates uninsured owners and insurers for direct property damage, up to £1 million per claim. The scheme dates back to the Riot Act 1714, is rarely used outside major disorder, and refuses claimants who took part in or helped cause the riot.",
   "scope": "England and Wales · The criminal definition of riot and police-funded riot compensation under the Riot Compensation Act 2016 and its predecessors. Scotland and Northern Ireland have separate law.",
-  "status_note": "Legislation, judgments, the 2013 Home Office review and Police and Crime Commissioner decisions were checked on 29 October 2026. The section on staged riots is our analysis, not a court finding. This is legal research, not legal advice.",
+  "status_note": "Legislation, judgments, the 2013 Home Office review and Police and Crime Commissioner decisions were checked on 29 October 2026 and rechecked on 31 December 2026. The section on staged riots is our analysis, not a court finding. This is legal research, not legal advice.",
   "jurisdiction": "England and Wales",
-  "card": {"takeaway": "Twelve people, a common purpose, and a bystander who need not exist. That is a riot, and it can trigger compensation of up to £1 million per claim."},
-  "checked": "2026-10-29",
+  "card": {
+    "takeaway": "Twelve people, a common purpose, and a bystander who need not exist. That is a riot, and it can trigger compensation of up to £1 million per claim."
+  },
+  "checked": "2026-12-31",
   "tags": [
     "uk",
     "public-order",
@@ -946,103 +948,10 @@
       ]
     },
     {
-      "id": "fact-check",
-      "title": "Checking the briefs",
-      "intro": "This page began from three research briefs. Several of their statements did not match the primary sources.",
+      "id": "limits-of-sources",
+      "title": "What this page leaves out",
+      "intro": "Some material from the research used for this page could not be checked against a primary source.",
       "entries": [
-        {
-          "id": "corrections",
-          "title": "Corrections",
-          "kind": "Accuracy notes",
-          "table": {
-            "caption": "Statements in the supplied briefs and what the sources show",
-            "columns": [
-              "Brief said",
-              "Sources show"
-            ],
-            "rows": [
-              [
-                "Yarl’s Wood is “Bedfordshire Police Authority v Derek Beaven [2007] EWCA Civ 32”",
-                "The case is Yarl’s Wood Immigration Ltd v Bedfordshire Police Authority [2009] EWCA Civ 1110"
-              ],
-              [
-                "The Yarl’s Wood damage was over £40m and nearly bankrupted the police authority",
-                "The claim was quantified at about £32 million; we found no source for the bankruptcy claim"
-              ],
-              [
-                "The Court of Appeal held the Act applied to prisons",
-                "It held only that the private operators of a detention centre could claim; it decided nothing about prisons"
-              ],
-              [
-                "Insurer claims are subject to a business turnover threshold",
-                "The 2013 review recommended a £2 million turnover limit; neither the Act nor the Regulations contain one"
-              ],
-              [
-                "The 2011 riots produced several hundred claims",
-                "Police authorities received 3,798 claims by August 2013"
-              ],
-              [
-                "4,500–5,000 claims and over £100m paid in London",
-                "Public cost was £35.2 million by 2013; £100 million was a projection"
-              ],
-              [
-                "The Sony warehouse was attacked by 30–40 youths",
-                "The trial judge found about 20 to 25"
-              ],
-              [
-                "The deadlines are 42 and 90 days",
-                "Those are the statutory minimums; the Regulations give 43 and 91 days, counted from the end of the riot"
-              ],
-              [
-                "A staged fight lacks the mental element",
-                "Section 6(1) is satisfied by intending or being aware of violence"
-              ],
-              [
-                "Opposing factions can never form a common purpose",
-                "We found no authority for this as a general rule"
-              ],
-              [
-                "Merseyside claims were about £800,000",
-                "The PCC’s signed decision records £709,874.79 claimed and £272,336.20 paid"
-              ]
-            ]
-          },
-          "paragraphs": [
-            {
-              "text": "Each correction rests on the judgment, statute, official review or decision cited.",
-              "sources": [
-                {
-                  "id": "yarls",
-                  "locator": "paras 1–3, 75"
-                },
-                {
-                  "id": "kinghan",
-                  "locator": "paras 1.2, 3.19, 5.21"
-                },
-                {
-                  "id": "rca",
-                  "locator": "ss 1–3, 8"
-                },
-                {
-                  "id": "regs",
-                  "locator": "regs 6, 16–17"
-                },
-                {
-                  "id": "poa6",
-                  "locator": "s 6(1)"
-                },
-                {
-                  "id": "mitsui-ca",
-                  "locator": "para 68"
-                },
-                {
-                  "id": "merseyside",
-                  "locator": "summary"
-                }
-              ]
-            }
-          ]
-        },
         {
           "id": "omitted",
           "title": "Left out",
@@ -1240,7 +1149,13 @@
       "type": "News report",
       "url": "https://www.itv.com/news/tyne-tees/2024-11-20/almost-400000-in-compensation-claimed-after-summer-riots-on-teesside",
       "checked": "2026-10-29",
-      "date": "2024-11-20"
+      "date": "2024-11-20",
+      "archives": [
+        {
+          "url": "https://web.archive.org/web/20241120133332/https://www.itv.com/news/tyne-tees/2024-11-20/almost-400000-in-compensation-claimed-after-summer-riots-on-teesside",
+          "captured": "2024-11-20"
+        }
+      ]
     },
     {
       "id": "ely",
@@ -1251,5 +1166,6 @@
       "checked": "2026-10-29",
       "date": "2025-01-13"
     }
-  ]
+  ],
+  "disclaimer": "This page draws only on publicly available sources and media reporting."
 }

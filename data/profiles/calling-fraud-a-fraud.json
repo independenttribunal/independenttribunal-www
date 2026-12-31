@@ -5,9 +5,9 @@
   "subtitle": "In England you can call a fraud a fraud. You just have to be able to prove it, or show it was your honest opinion on true facts, or have reasonably believed publishing it was in the public interest. Here is where the line runs, tested on sentences we deliberately put on this page.",
   "summary": "Defamation law does not ban the word “fraud”. It asks what an ordinary reader would take your words to mean, and then whether you can defend that meaning. A bare allegation of dishonesty is normally treated as a statement of fact, so you need proof. Dictionaries, private definitions and a winking “*innocent face*” do not change the meaning. Context, a stated factual basis and an evaluative frame can turn a damning word into protected opinion, as Simon Singh’s “bogus” case shows. Since June 2025, a claim over speech about suspected economic crime, which includes fraud, may be struck out before trial if it meets all four statutory conditions of a SLAPP and the claimant cannot show it is more likely than not to succeed.",
   "scope": "England and Wales · The Defamation Act 2013, the meaning rules and the leading cases, applied to the words “fraud”, “fraudulent”, “scam” and “jail”. It quotes, as specimens, sentences that could be actionable if they were published as allegations, and analyses them. They are not our allegations. Scotland and Northern Ireland have different law.",
-  "status_note": "The legislation and the judgments cited were read from the official text on 30 October 2026. The specimen table, the scoring of risk, the analysis of this page’s own exposure and the house-style proposal are our views, not court findings or current law. Nothing on this page says that any person or company committed fraud, and no court has found that anyone named here did. This is legal research and public education, not legal advice. Before publishing a serious allegation about a real person, get a media lawyer to read it.",
+  "status_note": "The legislation and the judgments cited were read from the official text on 30 October 2026 and rechecked on 31 December 2026. The specimen table, the scoring of risk, the analysis of this page’s own exposure and the house-style proposal are our views, not court findings or current law. Nothing on this page says that any person or company committed fraud, and no court has found that anyone named here did. This is legal research and public education, not legal advice. Before publishing a serious allegation about a real person, get a media lawyer to read it.",
   "jurisdiction": "England and Wales",
-  "checked": "2026-10-30",
+  "checked": "2026-12-31",
   "tags": [
     "uk",
     "defamation",
@@ -853,90 +853,6 @@
       ]
     },
     {
-      "id": "fact-check",
-      "title": "Checking the briefs we were given",
-      "intro": "Three drafts were supplied for this page. Most of their law is right. These points were wrong, overstated or unchecked.",
-      "entries": [
-        {
-          "id": "corrections",
-          "title": "Corrections",
-          "kind": "Our analysis",
-          "table": {
-            "caption": "Claims in the supplied drafts, checked against the judgments and statutes",
-            "columns": [
-              "Draft claim",
-              "What the record shows"
-            ],
-            "rows": [
-              [
-                "“Stockers v Stocker [2019] UKSC 17”",
-                "The case is Stocker v Stocker."
-              ],
-              [
-                "Chase level 3 is “reasonable grounds to investigate”",
-                "Level 3 is “grounds to investigate”. Level 2 is “reasonable grounds to suspect”."
-              ],
-              [
-                "Cadwalladr “ultimately agreed to pay £35,000”",
-                "The Court of Appeal entered judgment for Banks with damages to be assessed. We have not checked the later damages figure."
-              ],
-              [
-                "Accusations of fraud are “almost invariably” treated as fact",
-                "“Normally”, says the Court of Appeal. Singh shows a damning word can be opinion in context."
-              ],
-              [
-                "Invoking prison is “fatal” to any hyperbole argument",
-                "Overstated. It is strong context pointing to guilt, but we found no rule that it is decisive."
-              ],
-              [
-                "The public interest defence requires “standards of responsible journalism”",
-                "Section 4 asks whether the belief was reasonable in all the circumstances, allowing for editorial judgment. It also covers opinion."
-              ],
-              [
-                "Prince Harry’s claims were dismissed in July 2026",
-                "Not checked, and not defamation: those are privacy and unlawful information-gathering claims. Left out."
-              ],
-              [
-                "Derbyshire v Times Newspapers (1993): councils cannot sue",
-                "Correct in principle, but we could not open the judgment text, so it is not relied on here."
-              ]
-            ]
-          },
-          "paragraphs": [
-            {
-              "text": "Checked against the sources listed.",
-              "sources": [
-                {
-                  "id": "stocker",
-                  "locator": "neutral citation"
-                },
-                {
-                  "id": "depp",
-                  "locator": "para 81"
-                },
-                {
-                  "id": "banks",
-                  "locator": "para 71"
-                },
-                {
-                  "id": "riley",
-                  "locator": "para 54"
-                },
-                {
-                  "id": "singh",
-                  "locator": "paras 23, 30"
-                },
-                {
-                  "id": "da-s4",
-                  "locator": "s 4(2), (4), (5)"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "house-style",
       "title": "Our house style for saying it",
       "intro": "How we intend to write about suspected wrongdoing. A proposal and a practice, not legal advice.",
@@ -1198,5 +1114,6 @@
       "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198",
       "checked": "2026-11-13"
     }
-  ]
+  ],
+  "disclaimer": "This page draws only on publicly available sources and media reporting."
 }
