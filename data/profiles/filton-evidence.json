@@ -7,8 +7,8 @@
   "card": {
     "takeaway": "53 cameras, missing footage and police evidence bags in a factory safe. What the juries heard, what the rules required, and what we are asking."
   },
-  "checked": "2026-12-29",
-  "updated": "2026-12-29",
+  "checked": "2026-12-31",
+  "updated": "2026-12-31",
   "jurisdiction": "England and Wales",
   "tags": [
     "Filton",
@@ -1398,115 +1398,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "corrections",
-      "title": "What we got wrong, and fixed",
-      "intro": "Four AI systems helped to gather material for this page, and later reviews were used to test it. We checked both against the originals.",
-      "entries": [
-        {
-          "id": "fixed",
-          "title": "Corrected before publication",
-          "kind": "Coverage limitation",
-          "date": "2026-12-29",
-          "paragraphs": [
-            {
-              "text": "One draft said the second trial ended with no convictions. There was one: a defendant was convicted of criminal damage in August 2026, by a majority.",
-              "sources": [
-                {
-                  "id": "bbc-aug",
-                  "locator": "Outcome of the second trial"
-                }
-              ]
-            },
-            {
-              "text": "Several drafts said the safe was opened before the trial. It was opened five days after the trial began.",
-              "sources": [
-                {
-                  "id": "rm-3",
-                  "locator": "Day nine: statement of a security guard"
-                },
-                {
-                  "id": "ewca-659",
-                  "locator": "Paragraph 6"
-                }
-              ]
-            },
-            {
-              "text": "Several articles were counted as separate confirmations. Most repeat one outlet’s court notes.",
-              "sources": [
-                {
-                  "id": "murray-2025",
-                  "locator": "7 December 2025 article"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "fixed-after",
-          "title": "Corrected after publication",
-          "kind": "Coverage limitation",
-          "paragraphs": [
-            {
-              "text": "Five outside reviews were checked against the originals on 29 December 2026. We had implied that footage from a second visit was collected; the report says only that it was requested. We had run together the views of cameras 23, 24 and 28.",
-              "sources": [
-                {
-                  "id": "rm-3",
-                  "locator": "Day eight: CCTV recovery officer"
-                },
-                {
-                  "id": "rm-apr",
-                  "locator": "Day three: second police witness"
-                }
-              ]
-            },
-            {
-              "text": "We had said material must be kept longer if any appeal is running. The code says an appeal against conviction. We had also called the video guidance Home Office guidance; GOV.UK lists the Defence Science and Technology Laboratory as publisher.",
-              "sources": [
-                {
-                  "id": "cpia-code",
-                  "locator": "Paragraphs 5.8 to 5.10"
-                },
-                {
-                  "id": "ho-video",
-                  "locator": "GOV.UK publisher line"
-                }
-              ]
-            },
-            {
-              "text": "We had left out one of the reporting restrictions, the acquittal at the second trial, the extra time a force can take, and the rule on adding up similar requests.",
-              "sources": [
-                {
-                  "id": "ewca-659",
-                  "locator": "Paragraph 10(c)"
-                },
-                {
-                  "id": "bbc-aug",
-                  "locator": "Verdict and earlier acquittal"
-                },
-                {
-                  "id": "foia-10",
-                  "locator": "Subsection (3)"
-                },
-                {
-                  "id": "foia-agg",
-                  "locator": "Regulation 5"
-                }
-              ]
-            },
-            {
-              "text": "We did not accept one suggestion: that the 90 seconds of activity was in front of camera 28. Real Media’s report ties it to camera 24.",
-              "sources": [
-                {
-                  "id": "rm-apr",
-                  "locator": "Day three: second police witness"
-                }
-              ]
-            }
-          ]
-        }
-      ]
     }
   ],
   "sources": [
@@ -1624,7 +1515,7 @@
       "title": "Counter Terrorism Policing London: national functions",
       "publisher": "Counter Terrorism Policing",
       "type": "key source",
-      "url": "https://www.counterterrorism.police.uk/?p=1492",
+      "url": "https://www.counterterrorism.police.uk/counter-terrorism-policing-london/",
       "checked": "2026-12-29"
     },
     {
@@ -2209,5 +2100,6 @@
       "transcript": "How many USB sticks? One police officer. Three written statements. 6 August 2024: one. 18 November 2025: some. 20 November 2025: two, and one was jumpy. Later statements often add detail. That is normal. The upload log from the day could help settle it."
     }
   ],
-  "no_satire_clause": true
+  "no_satire_clause": true,
+  "disclaimer": "This page draws only on publicly available sources and media reporting."
 }

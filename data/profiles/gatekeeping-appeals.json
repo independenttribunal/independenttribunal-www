@@ -3,7 +3,7 @@
   "category": "legal-study",
   "title": "Gatekeeping appeals: who gets to say the judge got it wrong?",
   "subtitle": "Can you only appeal on the law? Sometimes. It depends which door you are standing at, and most doors have a gatekeeper.",
-  "disclaimer": "This page draws only on publicly available sources. It is general information, not legal advice.",
+  "disclaimer": "This page draws only on publicly available sources and media reporting.",
   "summary": "Many people think you can only appeal if the judge got the law wrong. That is true for some routes and false for others. This page shows what you can argue on each route, the time limits, and the gates you pass before anyone looks at whether the decision was right.",
   "card": {
     "takeaway": "On some routes you can only argue about the law. On others the whole case is heard again. Most have a gate first.",
@@ -13,7 +13,7 @@
       2
     ]
   },
-  "checked": "2026-12-28",
+  "checked": "2026-12-31",
   "jurisdiction": "England and Wales",
   "tags": [
     "uk",
@@ -25,7 +25,7 @@
     "access to justice"
   ],
   "scope": "The main ways to challenge a decision in England and Wales, and the filters on each. Special rules exist for family, immigration, planning, extradition and other cases. It is a map, not advice on a case.",
-  "status_note": "Status as of 28 December 2026. A Bill that could change appeals from magistrates’ courts was still in Parliament when we last found news of it.",
+  "status_note": "Status as of 31 December 2026. The Courts and Tribunals Bill, which could change appeals from magistrates’ courts, is still in Parliament: the Commons is due to consider the Lords amendments on 6 January 2027.",
   "related": [
     {
       "id": "plainly-wrong-obviously-wrong",
@@ -663,7 +663,7 @@
               ]
             },
             {
-              "text": "On 1 December 2026 the House of Lords voted to keep the automatic right. The Bill then went back to the Commons, which can disagree. We found no report of a final vote as of 28 December 2026.",
+              "text": "On 1 December 2026 the House of Lords voted to keep the automatic right. The Lords completed their consideration of the Bill on 7 December 2026, and it returned to the Commons. The Commons is due to consider the Lords amendments on 6 January 2027. As of 31 December 2026 there had been no final vote.",
               "sources": [
                 {
                   "id": "bill-bm",
@@ -672,6 +672,12 @@
                 {
                   "id": "bill-3r",
                   "locator": "What happens next"
+                },
+                {
+                  "id": "bill-commons-stage"
+                },
+                {
+                  "id": "bill-library"
                 }
               ]
             }
@@ -1043,7 +1049,24 @@
       "type": "Guidance",
       "url": "https://www.complaints.judicialconduct.gov.uk/makeacomplaint/",
       "checked": "2026-12-30"
+    },
+    {
+      "id": "bill-commons-stage",
+      "title": "Courts and Tribunals Bill: consideration of Lords amendments, sitting 6 January 2027",
+      "publisher": "UK Parliament",
+      "type": "Parliamentary bill record",
+      "url": "https://bills.parliament.uk/bills/4083/stages/21405",
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "bill-library",
+      "title": "Courts and Tribunals Bill 2026-27: Lords amendments",
+      "publisher": "House of Commons Library",
+      "type": "Parliamentary briefing",
+      "date": "2026-12-18",
+      "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-12420/",
+      "checked": "2026-12-31"
     }
   ],
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
 }

@@ -14,7 +14,7 @@ test("the gatekeeping page keeps its routes, gates and count", async () => {
   assert.equal(entry("routes-table").table.rows.length, 9);
   assert.equal(entry("gates-table").table.rows.length, 7);
   assert.match(text(entry("supreme-court-count")), /119 refusals and 34 grants/);
-  assert.match(text(entry("magistrates-bill")), /no report of a final vote/);
+  assert.match(text(entry("magistrates-bill")), /no final vote/);
   const html = await read("public/research/gatekeeping-appeals/index.html");
   assert.ok(html.includes('href="/research/plainly-wrong-obviously-wrong/"'));
   assert.ok(html.includes('href="/research/criminal-appeals-england-wales/"'));
