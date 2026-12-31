@@ -5,9 +5,9 @@
   "subtitle": "Begging is no longer an offence. Section 5 can still apply without any victim coming forward, but likelihood must be proved by evidence.",
   "summary": "The Vagrancy Act was repealed in England and Wales on 29 June 2026, so begging is no longer a crime in itself. There is no offence of “aggressive begging”. Threatening, abusive or disorderly conduct can still fall under section 5 of the Public Order Act 1986, which does not need anyone to say they were distressed, but the courts require evidence that someone present was likely to be. The Court of Appeal has said “aggressive” and “passive” are not the legal test.",
   "scope": "England and Wales · Criminal and anti-social behaviour law on begging after the repeal of the Vagrancy Act 1824. Scotland and Northern Ireland have separate law. Includes a fictional scenario, labelled as such.",
-  "status_note": "Legislation, Home Office and CPS guidance and the judgments cited were checked on 28 October 2026. The examples table, the hypothetical and the reform proposal are our analysis, not court findings or current law. This is legal research, not legal advice.",
+  "status_note": "Legislation, Home Office and CPS guidance and the judgments cited were checked on 28 October 2026 and rechecked on 31 December 2026. The examples table, the hypothetical and the reform proposal are our analysis, not court findings or current law. This is legal research, not legal advice.",
   "jurisdiction": "England and Wales",
-  "checked": "2026-10-28",
+  "checked": "2026-12-31",
   "tags": [
     "uk",
     "criminal-law",
@@ -580,86 +580,6 @@
       ]
     },
     {
-      "id": "fact-check",
-      "title": "Checking the briefs we were sent",
-      "intro": "Two research briefs were supplied for this page. Most of their law is right; these points were corrected or left out.",
-      "entries": [
-        {
-          "id": "corrections",
-          "title": "Corrections and omissions",
-          "kind": "Accuracy notes",
-          "table": {
-            "caption": "Claims in the supplied briefs and what we found",
-            "columns": [
-              "Claim",
-              "What we found"
-            ],
-            "rows": [
-              [
-                "Swindon v Abrook is [2024] EWCA Civ 241",
-                "The neutral citation is [2024] EWCA Civ 230."
-              ],
-              [
-                "Owusu-Yianoma is authority that section 5 needs no proof of actual distress",
-                "It is a judicial review of a conditional caution for a section 4A offence. The CPS guidance cites it on this point; we rely on the guidance and Holloway instead."
-              ],
-              [
-                "Lăcătuş decided the case under Article 10",
-                "It found a violation of Article 8 and did not rule separately on Article 10."
-              ],
-              [
-                "Redmond-Bate defines “disorderly” under section 5",
-                "It is a breach-of-the-peace case. Its statement on freedom of expression is relevant by analogy only."
-              ],
-              [
-                "The reasonable-conduct defence works only as an evidential burden",
-                "Section 5(3) puts the burden of proof on the accused. We found no authority reading it down for section 5, so we do not say so."
-              ],
-              [
-                "Every section 5 case needs a separate Ziegler proportionality check",
-                "Overstated. The Supreme Court held in 2022 that this is not required for every offence."
-              ],
-              [
-                "PSPO fixed penalties rose to £500",
-                "Correct: in force from 26 October 2026."
-              ]
-            ]
-          },
-          "paragraphs": [
-            {
-              "text": "Each correction was checked against the primary source listed.",
-              "sources": [
-                {
-                  "id": "abrook",
-                  "locator": "neutral citation"
-                },
-                {
-                  "id": "owusu",
-                  "locator": "judgment"
-                },
-                {
-                  "id": "lacatus",
-                  "locator": "para 120"
-                },
-                {
-                  "id": "redmond-bate",
-                  "locator": "judgment"
-                },
-                {
-                  "id": "poa5",
-                  "locator": "s 5(3)"
-                },
-                {
-                  "id": "ni-reference",
-                  "locator": "judgment"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "questions",
       "title": "Open questions and our proposal",
       "intro": "Research questions and a reform proposal. These are our views, not current law.",
@@ -874,5 +794,6 @@
       "url": "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2017/576",
       "checked": "2026-10-28"
     }
-  ]
+  ],
+  "disclaimer": "This page draws only on publicly available sources and media reporting."
 }

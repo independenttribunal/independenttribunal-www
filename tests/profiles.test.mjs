@@ -192,7 +192,7 @@ test("Hallam profile keeps sourced outcomes separate from mentions and biography
   const errors = [];
   validateProfile(p, (error) => errors.push(error));
   assert.deepEqual(errors, []);
-  assert.equal(p.checked, "2026-10-17");
+  assert.equal(p.checked, "2026-12-31");
   assert.match(p.scope, /not an entry in a judges database/);
   assert.match(p.scope, /Not a complete criminal record/);
   const cases = p.sections.find((s) => s.id === "as-a-defendant").entries;

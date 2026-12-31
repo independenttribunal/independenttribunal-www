@@ -14,7 +14,7 @@ test("who is watching the watchdogs: sourced facts, questions not allegations, T
   assert.equal(p.id, id);
   assert.equal(p.category, "legal-study");
   assert.equal(p.title, "Who is watching the watchdogs?");
-  assert.equal(p.checked, "2026-11-12");
+  assert.equal(p.checked, "2026-12-31");
   assert.match(p.subtitle, /questions, not alleged as wrongdoing/);
   assert.match(p.status_note, /not a finding of unlawfulness/);
 
