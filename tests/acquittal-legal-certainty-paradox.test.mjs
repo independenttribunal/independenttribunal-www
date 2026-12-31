@@ -12,7 +12,7 @@ test("acquittal–legal certainty paradox: verified holdings, thought experiment
   validateProfile(p, (message) => assert.fail(message));
   assert.equal(p.category, "legal-study");
   assert.equal(p.title, "The acquittal–legal certainty paradox");
-  assert.equal(p.checked, "2026-11-27");
+  assert.equal(p.checked, "2026-12-31");
   assert.match(p.summary, /without inviting anyone to repeat the words|not inviting anyone to repeat the words/);
   assert.match(p.status_note, /transcripts/i);
   assert.match(p.status_note, /Attorney General/);

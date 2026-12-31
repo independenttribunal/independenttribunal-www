@@ -12,7 +12,7 @@ test("criminal appeals study: unsafe test, routes, diagram, naming and Brand lim
   validateProfile(p, (message) => assert.fail(message));
   assert.equal(p.category, "legal-study");
   assert.equal(p.pinned, undefined);
-  assert.equal(p.disclaimer, "This page draws only on publicly available sources and media reporting. It is not legal advice.");
+  assert.equal(p.disclaimer, "This page draws only on publicly available sources and media reporting.");
   assert.equal(p.interactive.id, "appeal-route-diagram");
   assert.equal(p.interactive.script, "/appeal-route-diagram.js");
   assert.doesNotMatch(JSON.stringify(p), /Review log|Corrections log|utm_source/);
@@ -41,7 +41,7 @@ test("criminal appeals study: unsafe test, routes, diagram, naming and Brand lim
   assert.match(html, /<script src="\/appeal-route-diagram\.js" defer><\/script>/);
   assert.ok(html.includes('href="/research/who-holds-the-conscience/#finality-and-retrials"') || html.includes('href="https://independenttribunal.org/research/who-holds-the-conscience/#finality-and-retrials"'));
   assert.ok(html.includes("https://independenttribunal.org/nuances/more-than-minor/"));
-  assert.match(html, /This page draws only on publicly available sources and media reporting\. It is not legal advice\./);
+  assert.match(html, /This page draws only on publicly available sources and media reporting\./);
   const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] ?? html;
   const bare = main.replace(/Independent Tribunal/g, "").match(/\bTribunal\b/g) ?? [];
   const publisherOnly = (main.match(/Courts and Tribunals Judiciary/g) ?? []).length;
