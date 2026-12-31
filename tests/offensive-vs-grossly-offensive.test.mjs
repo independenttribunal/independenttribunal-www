@@ -9,7 +9,7 @@ const id = "offensive-vs-grossly-offensive";
 test("offensive or grossly offensive: threshold, invented scores, freedom of speech chapter", async () => {
   const p = await json(`data/profiles/${id}.json`);
   assert.equal(p.category, "legal-study");
-  assert.equal(p.checked, "2026-12-08");
+  assert.equal(p.checked, "2026-12-31");
   assert.match(p.status_note, /not legal advice/);
   assert.match(p.summary, /did not remove the word menacing/);
   assert.match(JSON.stringify(p), /section 127\(2\)\(a\) and \(b\)/);

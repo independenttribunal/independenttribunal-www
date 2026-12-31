@@ -1,7 +1,9 @@
 {
   "category": "legal-study",
-  "card": {"takeaway": "Not naming someone is not always enough. If readers can piece the identity together, publishing the pieces can be contempt of court."},
-  "checked": "2026-10-17",
+  "card": {
+    "takeaway": "Not naming someone is not always enough. If readers can piece the identity together, publishing the pieces can be contempt of court."
+  },
+  "checked": "2026-12-31",
   "tags": [
     "uk",
     "open-justice",
@@ -14,7 +16,7 @@
   "summary": "Not naming someone is not always enough. The Murray judgments examine identifying information in context—and distinguish deliberate publication from an intention to break the law.",
   "jurisdiction": "Scotland · High Court of Justiciary and Appeal Court",
   "scope": "A selected case study of contempt and reporting restrictions, not a complete biography or criminal record. No protected complainer is named and no identifying puzzle is reproduced.",
-  "status_note": "The 2022 appeal judgment explicitly rejects a strict-liability description of the offence. The legal explanation below distinguishes the mental element from the objective identification-risk assessment.",
+  "status_note": "The 2022 appeal judgment explicitly rejects a strict-liability description of the offence. The legal explanation below distinguishes the mental element from the objective identification-risk assessment. Rechecked on 31 December 2026.",
   "highlights": [
     {
       "label": "25 March 2021",
@@ -223,5 +225,6 @@
       "id": "anonymity-orders",
       "title": "Anonymity orders · PPT and the publicity paradox"
     }
-  ]
+  ],
+  "disclaimer": "This page draws only on publicly available sources and media reporting."
 }

@@ -6,11 +6,13 @@
   "subtitle": "A rapper, politicians, two broadcasters and an author. One broad phrase let the Home Office keep them all out in 2026, and the travel authorisation system made it fast, quiet and unappealable.",
   "summary": "In 2026 the Home Office kept out Ye, an MEP and other speakers at a far-right rally, the streamers Hasan Piker and Cenk Uygur, a Finnish MEP and, in late October, the Swedish author Andreas Malm, whose exclusion drew an open letter from more than 1,400 academics. Each time the stated reason was that their presence was “not conducive to the public good”. The test needs no conviction. Most of these people were refused or lost an electronic travel authorisation, which has no appeal. Official statistics count only the Home Secretary’s personal exclusions (10 in 2025), not these refusals. The courts accept that free expression is engaged, but they give ministers great weight and have upheld exclusions.",
   "scope": "United Kingdom · Immigration law on refusing or cancelling permission to travel to or enter the UK on “non-conducive” grounds, the Home Secretary’s personal exclusion power, and the leading court cases. Covers cases reported up to 4 November 2026. It does not cover deportation, deprivation of citizenship or temporary exclusion orders against British citizens.",
-  "status_note": "Rules, guidance, official statistics and judgments were checked on 30 October 2026, and the Malm entry was updated on 4 November and 22 December 2026. The 2026 cases rest on news reporting and the people’s own accounts, because the Home Office does not publish reasons. The Malm decision and the academics’ letter are recent and may change. The pattern analysis, the fact-check of the post and artwork, and the reform proposal are our views, not court findings or current law. This is legal research, not legal advice.",
+  "status_note": "Rules, guidance, official statistics and judgments were checked on 30 October 2026, and the Malm entry was updated on 4 November and 22 December 2026. The 2026 cases rest on news reporting and the people’s own accounts, because the Home Office does not publish reasons. The Malm decision and the academics’ letter are recent and may change. The pattern analysis, the fact-check of the post and artwork, and the reform proposal are our views, not court findings or current law. This is legal research, not legal advice. Rechecked on 31 December 2026.",
   "jurisdiction": "United Kingdom",
-  "card": {"takeaway": "The UK keeps people out without any conviction, because their presence is “not conducive to the public good”. Losing a travel authorisation has no appeal."},
-  "updated": "2026-12-22",
-  "checked": "2026-11-04",
+  "card": {
+    "takeaway": "The UK keeps people out without any conviction, because their presence is “not conducive to the public good”. Losing a travel authorisation has no appeal."
+  },
+  "updated": "2026-12-31",
+  "checked": "2026-12-31",
   "tags": [
     "uk",
     "immigration",
@@ -294,7 +296,7 @@
               [
                 "Macklemore, US rapper",
                 "October",
-                "No decision reported. 50 peers asked for his ETA to be cancelled",
+                "No cancellation reported. He performed at Wembley on 30 October 2026",
                 "“Free Palestine” concert at Wembley on 30 October"
               ]
             ]
@@ -507,11 +509,15 @@
           "date": "2026-10-25",
           "paragraphs": [
             {
-              "text": "Fifty peers, in a letter led by Lord Walney, asked the Home Secretary to cancel Macklemore’s ETA before his “Free Palestine” concert at Wembley on 30 October, invoking the same ground. No decision had been reported when this page was checked.",
+              "text": "Fifty peers, in a letter led by Lord Walney, asked the Home Secretary to cancel Macklemore’s ETA before his “Free Palestine” concert at Wembley on 30 October, invoking the same ground. The Standard reported that he performed at the OVO Arena Wembley on 30 October 2026. We have found no report that his ETA was cancelled.",
               "sources": [
                 {
                   "id": "ibtimes-macklemore",
                   "locator": "report"
+                },
+                {
+                  "id": "standard-macklemore",
+                  "locator": "report of 30 October 2026"
                 }
               ]
             }
@@ -993,7 +999,7 @@
       "title": "MEP and far-right influencers barred from UK rally: who are they and what was the reason?",
       "publisher": "Euronews",
       "type": "News report",
-      "url": "https://www.euronews.com/my-europe/2026/05/15/mep-and-far-right-influencers-barred-from-uk-rally-who-are-they-and-what-was-the-reason",
+      "url": "https://www.euronews.com/2026/05/15/mep-and-far-right-influencers-barred-from-uk-rally-who-are-they-and-what-was-the-reason",
       "checked": "2026-10-30",
       "date": "2026-05-15"
     },
@@ -1057,7 +1063,13 @@
       "publisher": "The Magna Carta Project (University of East Anglia)",
       "type": "Historical text and translation",
       "url": "https://magnacarta.cmp.uea.ac.uk/read/magna_carta_1215/Clause_42",
-      "checked": "2026-10-30"
+      "checked": "2026-10-30",
+      "archives": [
+        {
+          "url": "https://web.archive.org/web/20261002193703/https://magnacarta.cmp.uea.ac.uk/read/magna_carta_1215/Clause_42",
+          "captured": "2026-10-02"
+        }
+      ]
     },
     {
       "id": "fullfact-42",
@@ -1101,6 +1113,16 @@
       "type": "Our own page, with its sources",
       "url": "https://independenttribunal.org/research/andreas-malm/",
       "checked": "2026-12-22"
+    },
+    {
+      "id": "standard-macklemore",
+      "title": "Macklemore tells Wembley crowd Gaza children are ‘our children’ during Free Palestine tour",
+      "publisher": "The Standard",
+      "type": "News report",
+      "date": "2026-10-30",
+      "url": "https://www.standard.co.uk/news/london/macklemore-tour-propalestine-message-wembley-london-b1303036.html",
+      "checked": "2026-12-31"
     }
-  ]
+  ],
+  "disclaimer": "This page draws only on publicly available sources and media reporting."
 }

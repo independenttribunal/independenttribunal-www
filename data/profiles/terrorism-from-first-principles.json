@@ -4,7 +4,7 @@
   "no_satire_clause": true,
   "title": "Terrorism from first principles",
   "subtitle": "How ordinary grievance turns into the killing of strangers, and why the label depends on who is telling the story",
-  "disclaimer": "For avoidance of doubt: we are not terrorists, and we support none. We analyse human psychology and game theory. Explaining is not justifying. To explain is to name causes. To justify is to say the act was warranted. We do the first and never the second.",
+  "disclaimer": "This page draws only on publicly available sources and media reporting.",
   "summary": "Nobody hijacks a plane or kills athletes at the Olympics for no reason. Millions of people with the same grievance never do it either. This page looks for what fills that gap. It starts with three attacks from the 1970s, Lod, Munich and Entebbe, then asks what the research says about causes, strategy and whether violence works.",
   "card": {
     "kicker": "Historical research",
@@ -16,9 +16,9 @@
     ]
   },
   "scope": "Attacks on civilians by non-state groups, studied as history. State violence is recorded wherever it is part of the chain of events, and is studied in full in the linked war crimes research. This is a first version covering three attacks. It contains no operational detail, no group symbols and no endorsement of any group.",
-  "status_note": "First version, 23 December 2026. Three attacks are covered from secondary sources. The Algeria, Kashmir and Northern Ireland pages are placeholders. Court files, official inquiries and archives have not yet been read.",
+  "status_note": "First version, 23 December 2026. Three attacks are covered from secondary sources. The Algeria, Kashmir and Northern Ireland pages are placeholders. Court files, official inquiries and archives have not yet been read. Rechecked on 31 December 2026. For avoidance of doubt: we are not terrorists, and we support none. We analyse human psychology and game theory. Explaining is not justifying. To explain is to name causes. To justify is to say the act was warranted. We do the first and never the second.",
   "jurisdiction": "International",
-  "checked": "2026-12-23",
+  "checked": "2026-12-31",
   "tags": [
     "terrorism",
     "history",
@@ -1000,7 +1000,13 @@
       "publisher": "HISTORY",
       "type": "Historical article",
       "url": "https://www.history.com/articles/munich-massacre-olympics",
-      "checked": "2026-12-23"
+      "checked": "2026-12-23",
+      "archives": [
+        {
+          "url": "https://web.archive.org/web/20260906144453/https://www.history.com/articles/munich-massacre-olympics",
+          "captured": "2026-09-06"
+        }
+      ]
     },
     {
       "id": "bacos",

@@ -4,8 +4,10 @@
   "title": "Crossing a UK border with devices",
   "subtitle": "Which laws let officers search your phone, when you must unlock it, and what refusing costs",
   "summary": "A guide to the six legal routes by which officers can examine or demand access to phones and laptops at United Kingdom ports and airports, read from the legislation and the Home Office code of practice, with a crossing checklist built on them.",
-  "card": {"takeaway": "Six legal routes let officers examine or demand access to your phone and laptop at a UK port. This guide says which one applies and what refusing costs."},
-  "checked": "2026-12-11",
+  "card": {
+    "takeaway": "Six legal routes let officers examine or demand access to your phone and laptop at a UK port. This guide says which one applies and what refusing costs."
+  },
+  "checked": "2026-12-31",
   "jurisdiction": "United Kingdom · ports, airports and the Northern Ireland border area",
   "tags": [
     "uk",
@@ -15,7 +17,7 @@
     "research"
   ],
   "scope": "Public legal information, not legal advice. It covers powers over travellers at United Kingdom ports; it does not cover other countries, police powers after arrest in general, or the detail of Scottish and Northern Irish procedure. Independent Tribunal’s own reading is labelled as such.",
-  "status_note": "Checked 11 December 2026 against legislation.gov.uk, the Schedule 7 code of practice dated October 2025, and Home Office guidance on the Border Security, Asylum and Immigration Act 2025. Codes and guidance are revised often: check the current version before relying on this page.",
+  "status_note": "Checked 11 December 2026 against legislation.gov.uk, the Schedule 7 code of practice dated October 2025, and Home Office guidance on the Border Security, Asylum and Immigration Act 2025. Codes and guidance are revised often: check the current version before relying on this page. Rechecked on 31 December 2026.",
   "related": [
     {
       "id": "david-miller",
@@ -498,7 +500,7 @@
       "publisher": "Home Office · GOV.UK",
       "type": "Official guidance",
       "checked": "2026-12-11",
-      "url": "https://www.gov.uk/government/publications/powers-and-operational-procedure/border-security-asylum-and-immigration-act-2025-seizure-of-electronic-devices-policy-guidance-accessible"
+      "url": "https://www.gov.uk/government/publications/powers-and-operational-procedure-caseworker-guidance/border-security-asylum-and-immigration-act-2025-seizure-of-electronic-devices-policy-guidance-accessible"
     },
     {
       "id": "hl-answer",
@@ -515,7 +517,7 @@
       "type": "Court reporting",
       "date": "2017-09-25",
       "checked": "2026-12-04",
-      "url": "https://www.theregister.com/2017/09/25/rabbani_guilty_of_terrorism_charge_for_refusing_to_give_uk_police_iphone_password/"
+      "url": "https://www.theregister.com/security/2017/09/25/brit-broke-anti-terror-law-by-refusing-to-cough-up-passwords-to-cops/1085888"
     },
     {
       "id": "ansari-judgment",
@@ -526,5 +528,6 @@
       "url": "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2026/472",
       "checked": "2026-10-19"
     }
-  ]
+  ],
+  "disclaimer": "This page draws only on publicly available sources and media reporting."
 }

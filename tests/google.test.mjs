@@ -15,7 +15,7 @@ test("the Google page keeps its scale claims and its limits", async () => {
 
 test("the Nimbus section marks leaks as leaks and gives Google's answer", async () => {
   const p = await load("google");
-  assert.match(p.disclaimer, /leaked documents/);
+  assert.match(p.status_note, /leaked documents/);
   assert.match(text(p, "google-says"), /categorically wrong/);
   assert.match(text(p, "the-ministry"), /no evidence Google Cloud technology is being used for targeting/);
   assert.match(text(p, "the-whistleblower"), /cites no specific evidence/);
