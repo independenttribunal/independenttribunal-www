@@ -87,6 +87,7 @@ export default function Home() {
             <a className="home-btn home-btn--violet" href="#new-system">See the new system</a>
             <a className="home-btn home-btn--line" href="/uk-complicity/">UK complicity: the current focus</a>
           </div>
+          <p className="home-together"><strong>We will try to establish who is genociding and who is genocided.</strong> Independent Tribunal is part of the <a href="https://planetarycouncil.org/">Planetary Council</a>. We work together towards global peace. Our part is the law.</p>
           <p className="home-stance">Independent of every government. Not neutral about the evidence.</p>
         </div>
       </section>

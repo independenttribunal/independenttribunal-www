@@ -231,6 +231,9 @@ html { scrollbar-gutter: stable; }
 .home-hero h1 { margin:0; max-width:17ch; font:800 clamp(50px,9vw,132px)/.9 var(--it-sans); letter-spacing:-.05em; color:var(--it-ink); text-wrap:balance; }
 .home-hero h1 em { font-style:normal; background:linear-gradient(transparent 55%,var(--it-mark) 55%,var(--it-mark) 90%,transparent 90%); -webkit-box-decoration-break:clone; box-decoration-break:clone; padding:0 .04em; }
 .home-intro { max-width:42rem; margin:28px 0 0; color:var(--it-ink-2); font-size:clamp(18px,1.6vw,20px); line-height:1.55; }
+.home-together { max-width:42rem; margin:34px 0 0; padding:18px 0 0; border-top:3px solid var(--it-ink); color:var(--it-ink-2); font-size:17px; line-height:1.55; }
+.home-together strong { display:block; margin:0 0 8px; color:var(--it-ink); font:800 clamp(24px,3vw,34px)/1.1 var(--it-sans); letter-spacing:-.025em; text-wrap:balance; }
+.home-together a { color:inherit; text-decoration:underline; text-underline-offset:3px; }
 .home-stance { margin:30px 0 0; color:var(--it-muted); font:500 12.5px/1.5 var(--it-mono); letter-spacing:.05em; text-transform:uppercase; }
 .home-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:34px; }
 .home-btn { display:inline-flex; align-items:center; gap:12px; min-height:50px; padding:0 22px; border-radius:var(--it-r); font-size:16px; font-weight:700; }
