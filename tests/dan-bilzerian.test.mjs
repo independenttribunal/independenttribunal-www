@@ -14,7 +14,7 @@ test("Dan Bilzerian profile is sourced, attributes the insignia reporting, and d
   assert.equal(p.id, id);
   assert.equal(p.category, undefined);
   assert.equal(p.title, "Dan Bilzerian");
-  assert.equal(p.checked, "2026-11-14");
+  assert.equal(p.checked, "2026-12-31");
   assert.match(p.subtitle, /reported insignia/);
   assert.match(p.summary, /not as a finding of this page/);
   assert.match(p.scope, /not a verdict and not a court/);

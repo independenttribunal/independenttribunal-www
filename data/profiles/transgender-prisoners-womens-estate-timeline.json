@@ -5,7 +5,7 @@
   "subtitle": "The rules have moved from legal gender and case boards, to a ministerial exemption for the general women's estate. The Supreme Court has now held that sex in the Equality Act 2010 means biological sex. That is not the same thing as a minister deciding someone's sex.",
   "jurisdiction": "England and Wales; Scotland where stated",
   "card": {"title": "Who decides sex in prison? Transgender prisoner placement in England and Wales", "takeaway": "Who decides where a transgender prisoner is held, what the rules have been, and what the official figures do and do not show."},
-  "checked": "2026-11-27",
+  "checked": "2026-12-31",
   "tags": [
     "uk",
     "prisons",
@@ -16,7 +16,7 @@
   "featured_source": "hmpps-pf-2024",
   "summary": "This page is a sourced timeline of how transgender prisoners have been placed in England and Wales, with a short account of the parallel changes in Scotland. It sets out who decided under each regime, the official figures for the transgender prison population and for sexual assaults in the women's estate, and the Supreme Court's 2025 holding that sex in the Equality Act 2010 means biological sex. As of 1 April 2026, ministers said fewer than five transgender women were held in the general women's estate. The latest published HMPPS framework on this subject was reissued on 14 November 2024. We found no 2026 HMPPS Policy Framework. A minister does not decide a prisoner's legal or biological sex. Under the 2023-24 rules, the Secretary of State for Justice takes the final decision on an exceptional placement in the general women's estate, after a Complex Case Board recommendation and consideration by the HMPPS Director General of Operations.",
   "scope": "England and Wales prison policy is the main subject. Scottish Prison Service policy is included where it explains the 2023 Isla Bryson case, the 2026 Court of Session judgment, and the later confirmation that no biological males remained in the Scottish women's estate. The page does not cover immigration detention, youth custody in detail, or prisons in Northern Ireland.",
-  "status_note": "The 14 November 2024 HMPPS policy framework, the HMPPS Offender Equalities Annual Report 2025-26 published on 26 November 2026, the written answers cited below, For Women Scotland Ltd v The Scottish Ministers [2025] UKSC 16, and the opinion of Lady Ross in For Women Scotland, Petitioner [2026] CSOH 59 were read from the official texts. PSI 07/2011 and the November 2016 review were read from archived official copies. The full text of PSI 17/2016 is no longer hosted on GOV.UK, having been replaced; the account of that instruction is taken from the 2016 review, the 2019/2024 framework's description of what it replaced, and official news. The full text of R (FDJ) v Secretary of State for Justice [2021] EWHC 1746 (Admin) could not be retrieved from BAILII or the judiciary site at the time of writing; quotations from that judgment are taken from contemporaneous BBC reporting of the approved judgment and are attributed as such.",
+  "status_note": "The 14 November 2024 HMPPS policy framework, the HMPPS Offender Equalities Annual Report 2025-26 published on 26 November 2026, the written answers cited below, For Women Scotland Ltd v The Scottish Ministers [2025] UKSC 16, and the opinion of Lady Ross in For Women Scotland, Petitioner [2026] CSOH 59 were read from the official texts. PSI 07/2011 and the November 2016 review were read from archived official copies. The full text of PSI 17/2016 is no longer hosted on GOV.UK, having been replaced; the account of that instruction is taken from the 2016 review, the 2019/2024 framework's description of what it replaced, and official news. The full text of R (FDJ) v Secretary of State for Justice [2021] EWHC 1746 (Admin) could not be retrieved from BAILII or the judiciary site at the time of writing; quotations from that judgment are taken from contemporaneous BBC reporting of the approved judgment and are attributed as such. Rechecked on 31 December 2026.",
   "related": [
     {
       "id": "frameworks-of-truth",
@@ -701,8 +701,8 @@
                 "31 March 2026",
                 "348",
                 "10",
-                "56",
-                "292"
+                "63",
+                "285"
               ]
             ]
           }
@@ -713,7 +713,7 @@
           "kind": "Official statistics and written answers",
           "paragraphs": [
             {
-              "text": "The headline number of transgender prisoners \"in women's establishments\" is easy to misread. In the official tables, that row is made up mostly of trans men: biological females who identify as male, and who are held in the women's estate. On 31 March 2026 there were 56 transgender prisoners in women's establishments, of whom 50 were trans men. The number of trans women — biological males who identify as female — in women's establishments was suppressed. So was the residual \"other\" category. The same suppression was applied for 31 March 2024 and 31 March 2025. The last published exact figure for trans women in women's establishments is five, on 31 March 2023, shortly after the February 2023 change. It was six on 31 March 2022.",
+              "text": "The headline number of transgender prisoners \"in women's establishments\" is easy to misread. In the official tables, that row is made up mostly of trans men: biological females who identify as male, and who are held in the women's estate. On 31 March 2026 there were 63 transgender prisoners in women's establishments, of whom 57 were trans men. The number of trans women — biological males who identify as female — in women's establishments was suppressed. So was the residual \"other\" category. The same suppression was applied for 31 March 2024 and 31 March 2025. The last published exact figure for trans women in women's establishments is five, on 31 March 2023, shortly after the February 2023 change. It was six on 31 March 2022.",
               "sources": [
                 {
                   "id": "trans-tables-2025-26",
@@ -1357,7 +1357,7 @@
       "title": "Tables, Chapter 2: Transgender prisoners, 2025-26",
       "publisher": "Ministry of Justice",
       "type": "dataset",
-      "url": "https://assets.publishing.service.gov.uk/media/6b0718b244b16eb36a9dbf39/Tables_-_Chapter_2_-_Transgender_prisoners_-_2025-26__3_.ods",
+      "url": "https://assets.publishing.service.gov.uk/media/6b09b957c49f083f621bd879/Tables_-_Chapter_2_-_Transgender_prisoners_-_2025-26_v2.ods",
       "checked": "2026-11-27",
       "date": "2026-11-26"
     },
@@ -1438,9 +1438,10 @@
       "title": "New MoJ transgender prisoner policy: Sex Matters' response",
       "publisher": "Sex Matters",
       "type": "article",
-      "url": "https://sex-matters.org/posts/crime/new-moj-transgender-prisoner-policy/",
+      "url": "https://sex-matters.org/latest/new-moj-transgender-prisoner-policy/",
       "checked": "2026-11-27",
       "date": "2023-03-06"
     }
-  ]
+  ],
+  "disclaimer": "This page draws only on publicly available sources and media reporting."
 }

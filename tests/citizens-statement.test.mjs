@@ -13,7 +13,7 @@ test("the citizen’s statement is a formal statement of concern, not a finding,
 
   assert.equal(p.id, id);
   assert.equal(p.category, "legal-study");
-  assert.equal(p.checked, "2026-11-13");
+  assert.equal(p.checked, "2026-12-31");
   assert.equal(p.title, "A citizen’s statement of concern");
   assert.match(p.subtitle, /I refuse to accept “shocking and appalling” as the new normal/);
   assert.match(p.summary, /not a court/);

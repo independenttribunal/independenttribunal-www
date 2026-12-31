@@ -4,7 +4,7 @@
   "subtitle": "The son of a former KGB officer, a free newspaper and the security-vetting controversy",
   "summary": "Evgeny Lebedev’s newspaper proprietorship, crossbench peerage and the dispute over security scrutiny: official testimony, attributed reporting, published denials and the papers still unavailable to the public.",
   "card": {"takeaway": "A newspaper owner and son of a former KGB officer got a peerage in 2020. Some of the papers on the security advice are still not public."},
-  "checked": "2026-11-15",
+  "checked": "2026-12-31",
   "jurisdiction": "United Kingdom · Parliament, media ownership and public accountability",
   "tags": [
     "uk",
@@ -14,7 +14,7 @@
     "transparency"
   ],
   "scope": "Public-interest research and labelled commentary on media ownership and appointment to legislative office. Alexander’s former KGB role is distinguished from Evgeny’s own record. No finding of espionage is made.",
-  "status_note": "21 research sources and four statutory provisions reviewed on 15 November 2026; all 119 supplied leads preserved separately. Ten adversarial challenges are addressed below. Reported early security concerns, HOLAC’s final position and separate agency advice to No. 10 are distinguished.",
+  "status_note": "21 research sources and four statutory provisions reviewed on 15 November 2026; all 119 supplied leads preserved separately. Ten adversarial challenges are addressed below. Reported early security concerns, HOLAC’s final position and separate agency advice to No. 10 are distinguished. Rechecked on 31 December 2026.",
   "publication_status": "published",
   "related": [
     {
@@ -949,7 +949,13 @@
       "checked": "2026-11-15",
       "input_source_id": "S013",
       "verification": "Page or relevant indexed document text opened and checked for the stated proposition; not authentication of underlying classified material.",
-      "date": "2022-03-13"
+      "date": "2022-03-13",
+      "archives": [
+        {
+          "url": "https://web.archive.org/web/20261117051408/https://www.itv.com/news/2022-03-13/m16-warned-pm-about-russian-oligarch-friend-evgeny-lebedev-two-years-ago",
+          "captured": "2026-11-17"
+        }
+      ]
     },
     {
       "id": "s015",
@@ -1038,7 +1044,13 @@
       "checked": "2026-11-15",
       "input_source_id": "S055",
       "verification": "Page or relevant indexed document text opened and checked for the stated proposition; not authentication of underlying classified material.",
-      "date": "2022-03-07"
+      "date": "2022-03-07",
+      "archives": [
+        {
+          "url": "https://web.archive.org/web/20220801093750/https://www.itv.com/news/2022-03-07/pm-denies-intervening-to-secure-peerage-for-evgeny-lebedev",
+          "captured": "2022-08-01"
+        }
+      ]
     },
     {
       "id": "s087",
@@ -2365,5 +2377,6 @@
         ]
       }
     ]
-  }
+  },
+  "disclaimer": "This page draws only on publicly available sources and media reporting."
 }

@@ -13,7 +13,7 @@ test("the defamation game-theory study is sourced, labelled, and names nobody fr
 
   assert.equal(p.id, id);
   assert.equal(p.category, "legal-study");
-  assert.equal(p.checked, "2026-11-13");
+  assert.equal(p.checked, "2026-12-31");
   assert.equal(p.title, "The game theory of suing for defamation");
   assert.match(p.subtitle, /single insult in a small group chat/i);
   assert.match(p.status_note, /not legal advice/i);
@@ -43,7 +43,7 @@ test("the defamation game-theory study is sourced, labelled, and names nobody fr
     assert.equal(sources.get(sid).url, url, sid);
   }
   assert.match(sources.get("si-2024-31").title, /Commencement No\. 3/);
-  assert.equal(sources.get("si-2024-31").url, "https://www.legislation.gov.uk/uksi/2024/31/regulation/2");
+  assert.equal(sources.get("si-2024-31").url, "https://www.legislation.gov.uk/uksi/2024/31/regulation/2/made");
 
   const entries = new Map(p.sections.flatMap((s) => s.entries).map((e) => [e.id, e]));
   const text = (entryId) => entries.get(entryId).paragraphs.map((x) => x.text).join(" ");

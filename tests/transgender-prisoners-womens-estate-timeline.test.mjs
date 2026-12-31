@@ -42,7 +42,7 @@ test("transgender prisoners women's estate timeline: policy chain, official figu
   assert.match(text("the-actual-rule"), /Secretary of State for Justice for a final decision/);
   assert.match(text("not-legal-sex"), /not accurate to say that the minister decides/);
   assert.match(text("womens-estate-composition"), /fewer than five transgender women/);
-  assert.match(text("womens-estate-composition"), /50 were trans men/);
+  assert.match(text("womens-estate-composition"), /57 were trans men/);
   assert.match(text("sexual-assaults-answers"), /122 sexual assaults/);
   assert.match(text("rape-distinction"), /no reported incident of rape or attempted rape/);
   assert.match(text("later-assaults"), /no assaults or sexual assaults committed by transgender women in the general women's estate in the last five years/);
