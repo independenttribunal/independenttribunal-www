@@ -31,7 +31,7 @@ test("Randy Fine profile quotes his Gaza statements, attributes labels, and does
   assert.match(sources.get("house-bio").url, /fine\.house\.gov/);
   assert.match(sources.get("clerk").url, /clerk\.house\.gov\/Members\/F000484/);
   assert.match(sources.get("convention").url, /ohchr\.org/);
-  assert.match(sources.get("usc-1091").url, /uscode\.house\.gov/);
+  assert.match(sources.get("usc-1091").url, /govinfo\.gov/);
 
   const entries = new Map(p.sections.flatMap((s) => s.entries).map((e) => [e.id, e]));
   const text = (entryId) => entries.get(entryId).paragraphs.map((x) => x.text).join(" ");
