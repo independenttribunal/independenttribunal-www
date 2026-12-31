@@ -4,7 +4,7 @@
   "subtitle": "Public statements about Gaza, in his own words",
   "summary": "A sourced public-record profile of U.S. Representative Randy Fine (Republican, Florida’s 6th District), focused on his posts and broadcast remarks about Gaza. His words are quoted with dates and links. Characterisations by commentators, advocacy groups and journalists are attributed to them. This page asks questions; it is not a finding that any crime has been committed.",
   "card": {"takeaway": "A US congressman’s posts and broadcast remarks about Gaza, quoted with dates, sources and his replies.", "facts": [2, 1]},
-  "checked": "2026-12-16",
+  "checked": "2026-12-31",
   "jurisdiction": "United States · Florida’s 6th Congressional District",
   "tags": [
     "united-states",
@@ -15,7 +15,7 @@
     "defamation"
   ],
   "scope": "A public-record profile of a sitting member of Congress, not a verdict and not a court. A post, a broadcast remark, a commentator’s title and a legal characterisation are different things. Screenshots of posts that could not be located as live records are labelled as unverified here. Inclusion is not a judgment of character.",
-  "status_note": "Sources reviewed on 13 November 2026, with additional author’s-disclosure sources checked on 14 November 2026. Posts were checked in X’s full archive for the official account @RepFine and the personal account @VoteRandyFine. Automatic captions were obtained for the 3 April 2025 Owen Jones video; because they are machine-generated, Fine’s words are quoted from the original posts and from reporting of a Fox News interview, not from those captions. This page does not find that any statement is a crime, and it does not adopt commentators’ labels as statements of fact. On 16 December 2026 the 15 February 2026 “dogs and Muslims” post and the 4 June 2021 “Thanks for the pic!” reply were rechecked through X’s public post data, and the 18 August 2026 Republican primary result was rechecked: the primary has been held, and Fine went on to win the 3 November 2026 general election.",
+  "status_note": "Sources reviewed on 13 November 2026, with additional author’s-disclosure sources checked on 14 November 2026. Posts were checked in X’s full archive for the official account @RepFine and the personal account @VoteRandyFine. Automatic captions were obtained for the 3 April 2025 Owen Jones video; because they are machine-generated, Fine’s words are quoted from the original posts and from reporting of a Fox News interview, not from those captions. This page does not find that any statement is a crime, and it does not adopt commentators’ labels as statements of fact. On 16 December 2026 the 15 February 2026 “dogs and Muslims” post and the 4 June 2021 “Thanks for the pic!” reply were rechecked through X’s public post data, and the 18 August 2026 Republican primary result was rechecked: the primary has been held, and Fine went on to win the 3 November 2026 general election. Rechecked on 31 December 2026.",
   "related": [
     {
       "id": "dan-bilzerian",
@@ -1374,7 +1374,7 @@
       "title": "18 U.S.C. § 1091 — Genocide",
       "publisher": "United States Code (Office of the Law Revision Counsel)",
       "type": "Statute",
-      "url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title18-section1091&num=0&edition=prelim",
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title18/html/USCODE-2024-title18-partI-chap50A-sec1091.htm",
       "checked": "2026-11-13"
     },
     {
@@ -1525,6 +1525,12 @@
       "publisher": "Newsmax",
       "type": "Interview report",
       "url": "https://www.newsmax.com/newsmax-tv/randy-fine-dogs-muslims/2026/02/23/id/1247173/",
+      "archives": [
+        {
+          "url": "https://web.archive.org/web/20260317161548/https://www.newsmax.com/newsmax-tv/randy-fine-dogs-muslims/2026/02/23/id/1247173/",
+          "captured": "2026-03-17"
+        }
+      ],
       "date": "2026-02-23",
       "checked": "2026-12-16"
     },
