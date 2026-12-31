@@ -8,7 +8,7 @@ const read = (path) => readFile(new URL(`../${path}`, import.meta.url), "utf8");
 test("the food-in-Gaza page keeps the contract, the email and the judgments apart", async () => {
   const p = JSON.parse(await read("data/profiles/there-is-food-in-gaza.json"));
   validateProfile(p, (message) => assert.fail(message));
-  assert.equal(p.checked, "2026-12-22");
+  assert.equal(p.checked, "2026-12-31");
   const text = JSON.stringify(p.sections);
   assert.match(text, /not a famine-only line item|Not a famine-only line item|not a line item/i);
   assert.match(text, /do not violate our policies/);

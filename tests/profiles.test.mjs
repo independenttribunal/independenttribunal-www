@@ -124,7 +124,7 @@ test("Middlebrough profile distinguishes later reporting, personal statements an
   const errors = [];
   validateProfile(p, (error) => errors.push(error));
   assert.deepEqual(errors, []);
-  assert.equal(p.checked, "2026-12-19");
+  assert.equal(p.checked, "2026-12-31");
   assert.equal(p.sections[0].id, "later-reporting");
   const text = JSON.stringify(p);
   assert.match(text, /convicted Middlebrough of criminal damage in August 2026, in his absence/);

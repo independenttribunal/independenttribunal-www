@@ -5,7 +5,7 @@
   "no_satire_clause": true,
   "title": "Rima Hassan and the Okamoto post",
   "subtitle": "A Member of the European Parliament, one repost about 1972, and a six-month suspended sentence",
-  "summary": "On 30 November 2026 a Paris court convicted the MEP Rima Hassan of publicly defending an act of terrorism. She had reposted an item about Kōzō Okamoto, a gunman in the 1972 Lod Airport massacre, with a quotation attributed to him. The court gave her a six-month suspended sentence and refused to bar her from office. Her lawyer disputes the verdict and has said she intends to appeal.",
+  "summary": "On 30 November 2026 a Paris court convicted the MEP Rima Hassan of publicly defending an act of terrorism. She had reposted an item about Kōzō Okamoto, a gunman in the 1972 Lod Airport massacre, with a quotation attributed to him. The court gave her a six-month suspended sentence and refused to bar her from office. Her lawyer disputes the verdict and and on 10 December 2026 announced that she is appealing.",
   "card": {
     "takeaway": "A Paris court convicted an MEP over one repost quoting a 1972 airport gunman. It objected to the praise it saw in the post. The verdict is not final.",
     "facts": [
@@ -15,9 +15,10 @@
     ]
   },
   "scope": "The March 2026 post, the November 2026 judgment as reported, and the law it was decided under. It does not cover other proceedings involving Rima Hassan.",
-  "status_note": "Checked 23 December 2026. We have read press reports quoting the court’s press release. We have not read the judgment. We found no report confirming that an appeal has been filed or listed.",
+  "status_note": "Checked 23 December 2026. We have read press reports quoting the court’s press release. We have not read the judgment. On 10 December 2026, 20 Minutes reported, with AFP, that her lawyer announced she is contesting the conviction on appeal. No appeal hearing date has been reported. Rechecked on 31 December 2026.",
   "jurisdiction": "France",
-  "checked": "2026-12-23",
+  "checked": "2026-12-31",
+  "disclaimer": "This page draws only on publicly available sources and media reporting.",
   "tags": [
     "freedom-of-speech",
     "terrorism",
@@ -53,7 +54,7 @@
     },
     {
       "label": "Appeal",
-      "value": "Intended",
+      "value": "Announced",
       "detail": "Verdict not final",
       "target": "status"
     },
@@ -193,7 +194,7 @@
               ]
             },
             {
-              "text": "Her defence said an appeal was likely. EUobserver reported that she intends to appeal. The verdict is not final.",
+              "text": "Her defence said an appeal was likely. EUobserver reported that she intends to appeal. On 10 December 2026, 20 Minutes reported, with AFP, that her lawyer announced she is contesting the conviction on appeal. No appeal hearing date has been reported. The verdict is not final.",
               "sources": [
                 {
                   "id": "mee-hassan"
@@ -203,6 +204,9 @@
                 },
                 {
                   "id": "cds-hassan"
+                },
+                {
+                  "id": "minutes-appeal"
                 }
               ]
             }
@@ -435,6 +439,15 @@
       "checked": "2026-12-23"
     },
     {
+      "id": "minutes-appeal",
+      "title": "Rima Hassan : L’eurodéputée LFI fait appel de sa condamnation pour apologie du terrorisme (in French)",
+      "publisher": "20 Minutes with AFP",
+      "type": "News report",
+      "url": "https://www.20minutes.fr/justice/4269291-20261210-rima-hassan-eurodeputee-lfi-fait-appel-condamnation-apologie-terrorisme",
+      "date": "2026-12-10",
+      "checked": "2026-12-31"
+    },
+    {
       "id": "euo-hassan",
       "title": "French-Palestinian MEP Rima Hassan given six-month suspended jail term for ‘glorifying terrorism’",
       "publisher": "EUobserver",
@@ -456,7 +469,7 @@
       "title": "Apologie du terrorisme – Provocation au terrorisme (in French)",
       "publisher": "Service-Public.fr, French government",
       "type": "Official guidance",
-      "url": "https://www.service-public.fr/particuliers/vosdroits/F32512",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32512",
       "date": "2026-08-07",
       "checked": "2026-12-23"
     },
@@ -466,6 +479,12 @@
       "publisher": "Conseil constitutionnel",
       "type": "Judgment",
       "url": "https://www.conseil-constitutionnel.fr/decision/2018/2018706QPC.htm",
+      "archives": [
+        {
+          "url": "https://web.archive.org/web/20250210035452/https://www.conseil-constitutionnel.fr/decision/2018/2018706QPC.htm",
+          "captured": "2025-02-10"
+        }
+      ],
       "date": "2018-05-18",
       "checked": "2026-12-23"
     },

@@ -6,12 +6,13 @@
   "summary": "On 8 September 2026 The Times published, and posted, a headline that stated the allegation: Netanyahu was warned about 7 October by the president of the UAE. The same post’s card now leads with a different sentence: Netanyahu will sue over the claim. A threat to sue can be made whether the report is true or false. It does not decide the report. The same reply was made in May 2026 to a New York Times column about sexual violence against Palestinian detainees. This page separates that reply from a denial of the facts, and from the crime of complicity in genocide.",
   "reader_notice": "This page does not find that the warning call happened, that it did not happen, or that any account of sexual violence is true or false. It does not find that The Times, or anyone else, has committed complicity in genocide. A lawsuit, or a threat of one, is not a judgment.",
   "scope": "Two headline changes and the replies they record. The first is The Times, on 8 and 9 September 2026, reporting a Haaretz account that Sheikh Mohammed bin Zayed warned Binyamin Netanyahu before 7 October 2023. The second is the May 2026 response to Nicholas Kristof’s New York Times column. England and Wales defamation law is mentioned only to say what a threat to sue is not. This is legal research, not legal advice.",
-  "status_note": "The original Times headline and standfirst were read from the Wayback Machine capture of 8 September 2026. The revised headline was read from the card now shown on The Times’s post of that morning. The underlying claim and Netanyahu’s denial were read from the BBC’s report of 10 September 2026. The Kristof opening was read from the Wayback Machine capture of 11 May 2026. The lawsuit threat and Netanyahu’s words about that column were read from Reuters. The dog account is reported by other outlets as part of the column; that paragraph was behind the New York Times access wall and has not been read here. Commentary is labelled as commentary. Reviewed 7 December 2026.",
+  "status_note": "The original Times headline and standfirst were read from the Wayback Machine capture of 8 September 2026. The revised headline was read from the card now shown on The Times’s post of that morning. The underlying claim and Netanyahu’s denial were read from the BBC’s report of 10 September 2026. The Kristof opening was read from the Wayback Machine capture of 11 May 2026. The lawsuit threat and Netanyahu’s words about that column were read from Reuters. The dog account is reported by other outlets as part of the column; that paragraph was behind the New York Times access wall and has not been read here. Commentary is labelled as commentary. Reviewed 7 December 2026. Rechecked on 31 December 2026.",
   "jurisdiction": "The reports are from Israel, the UAE, London and New York. The point about what a threat to sue decides is general.",
   "card": {
     "takeaway": "The Times first led with the allegation about Netanyahu. Then it led with his threat to sue. A threat to sue does not tell you whether a report is true."
   },
-  "checked": "2026-12-07",
+  "checked": "2026-12-31",
+  "disclaimer": "This page draws only on publicly available sources and media reporting.",
   "tags": [
     "press",
     "defamation",
@@ -188,6 +189,32 @@
                 {
                   "id": "bbc",
                   "locator": "the denial of the call"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "suit-filed",
+          "title": "29 September 2026 · the threatened suit is filed",
+          "kind": "News report of a court filing",
+          "date": "2026-09-29",
+          "paragraphs": [
+            {
+              "text": "The Jerusalem Post reported on 29 September 2026 that Netanyahu is seeking NIS 2.6 million in a defamation suit, dated that Tuesday and addressed to the Jerusalem District Court. The defendants it names are Haaretz, Yedioth Ahronot, Ynet News and Channel 12, and six journalists and commentators. The suit concerns two disputed accounts, including the reported warning from the UAE president. It repeats his denial. The Times is not among the defendants named in that report.",
+              "sources": [
+                {
+                  "id": "jpost-suit",
+                  "locator": "29 September 2026"
+                }
+              ]
+            },
+            {
+              "text": "A filed claim is still not a judgment. The defendants can argue that the reporting was true and on a matter of public interest, or made in good faith after responsible journalism, as the Jerusalem Post explains Israeli defamation law. Whether the warning was given is still for a court, if the case is decided.",
+              "sources": [
+                {
+                  "id": "jpost-suit",
+                  "locator": "defences under Israeli defamation law"
                 }
               ]
             }
@@ -389,6 +416,15 @@
       "url": "https://www.bbc.co.uk/news/articles/c1kxwm870g1o",
       "date": "2026-09-10",
       "checked": "2026-12-07"
+    },
+    {
+      "id": "jpost-suit",
+      "title": "Netanyahu seeks NIS 2.6m. from media outlets over reports of UAE's warning about October 7",
+      "publisher": "The Jerusalem Post · Sarah Ben-Nun",
+      "type": "News report of a court filing",
+      "url": "https://www.jpost.com/israel-news/crime-in-israel/article-910114",
+      "date": "2026-09-29",
+      "checked": "2026-12-31"
     },
     {
       "id": "kristof-wayback",
