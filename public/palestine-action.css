@@ -95,6 +95,19 @@ section[id] { scroll-margin-top:1rem; }a:focus-visible,summary:focus-visible,inp
 @keyframes pa-dance { from { transform:rotate(-3deg); } to { transform:rotate(4deg); } }
 @media(max-width:760px) { .pa-index { grid-template-columns:repeat(2,minmax(0,1fr)); }.pa-index a { padding:.85rem .8rem 1rem; }.pa-index strong { font-size:1.12rem; }.pa-index span { font-size:.88rem; }.pa-index .pa-index-all { grid-column:auto; } }
 
+/* On/off switch above the flamingo band */
+.pa-flamingo-control { display:flex; justify-content:flex-end; margin:0 0 .35rem; min-width:0; }
+.pa-flamingo-control[hidden],.pa-band[hidden] { display:none!important; }
+.pa-law.pa-flamingos-off { padding-top:0; margin-top:.6rem; }
+.pa-flamingo-switch { display:flex; align-items:center; gap:.65rem; width:auto; max-width:100%; min-width:0; min-height:36px; margin:0; padding:.25rem .1rem; border:0; border-radius:var(--it-r); background:transparent; color:var(--it-ink-2); font:500 .78rem/1.45 var(--it-mono); text-align:left; cursor:pointer; overflow-wrap:anywhere; }
+.pa-flamingo-switch:hover .pa-flamingo-switch-text { text-decoration:underline; text-underline-offset:.2em; }
+.pa-flamingo-switch:focus-visible { outline:2px solid var(--it-focus); outline-offset:3px; }
+.pa-flamingo-toggle { position:relative; flex:none; box-sizing:border-box; width:38px; height:22px; border:1px solid var(--it-ink); border-radius:var(--it-r); background:var(--it-paper); }
+.pa-flamingo-toggle::after { content:""; position:absolute; top:3px; left:3px; width:14px; height:14px; border-radius:var(--it-r); background:var(--it-ink); }
+.pa-flamingo-switch[aria-pressed="true"] .pa-flamingo-toggle { background:var(--it-ink); }
+.pa-flamingo-switch[aria-pressed="true"] .pa-flamingo-toggle::after { left:19px; background:var(--it-paper); }
+@media(max-width:650px) { .pa-flamingo-control { justify-content:flex-start; } .pa-flamingo-switch { width:100%; justify-content:space-between; min-height:44px; } }
+
 /* Banksy mural hero and attributed framing statement (December 2026). The hero is the first thing on the page, above the connected-pages link. */
 main:has(> .pa-banksy) { display:flex; flex-direction:column; }
 main:has(> .pa-banksy) > * { order:1; }

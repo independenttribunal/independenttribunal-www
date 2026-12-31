@@ -113,12 +113,23 @@ export function mountFlamingoBand(el) {
   el.append(canvas);
   const reduce = matchMedia("(prefers-reduced-motion: reduce)");
   let last = -100, time = 0.9, width = 0, height = 0, ground = 0, visible = true, frame = 0, still = false;
+  let stopped = false, observer = null;
+  const onMotionChange = () => { still = false; };
   function stop() {
+    if (stopped) return;
+    stopped = true;
     cancelAnimationFrame(frame);
+    frame = 0;
+    observer?.disconnect();
+    reduce.removeEventListener?.("change", onMotionChange);
+    canvas.removeEventListener("webglcontextlost", onContextLost);
     el.classList.remove("modelled"); canvas.remove(); delete el.dataset.mounted3d;
     parts.geometry.dispose(); parts.material.dispose(); parts.dispose(); renderer.dispose();
+    renderer.forceContextLoss();
   }
+  function onContextLost(e) { e.preventDefault(); stop(); }
   function draw(now) {
+    if (stopped) return;
     if (!el.isConnected || gl.isContextLost()) { stop(); return; }
     frame = requestAnimationFrame(draw);
     if (!visible || document.hidden || now - last < 32) return;
@@ -159,10 +170,11 @@ export function mountFlamingoBand(el) {
     renderer.render(scene, camera); el.classList.add("modelled");
   }
   if ("IntersectionObserver" in window) {
-    new IntersectionObserver((entries) => { visible = entries.some((e) => e.isIntersecting); }).observe(el);
+    observer = new IntersectionObserver((entries) => { visible = entries.some((e) => e.isIntersecting); });
+    observer.observe(el);
   }
-  canvas.addEventListener("webglcontextlost", (e) => { e.preventDefault(); stop(); });
-  reduce.addEventListener?.("change", () => { still = false; });
+  canvas.addEventListener("webglcontextlost", onContextLost);
+  reduce.addEventListener?.("change", onMotionChange);
   frame = requestAnimationFrame(draw);
-  return true;
+  return { stop };
 }
