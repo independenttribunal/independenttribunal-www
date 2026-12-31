@@ -4,9 +4,16 @@
   "title": "Judicial Integrity: When a Judgment Contradicts Reality",
   "subtitle": "The Court of Appeal said the suffragettes operated “transparently in the open”. The record says otherwise. What should a proven error do to confidence in the rest of a judgment?",
   "summary": "In its June 2026 Palestine Action judgment, the Court of Appeal said the group had “little or nothing in common with the suffragettes”, and described a protest group “like the suffragettes operating transparently in the open”. The suffragettes’ own leader called their 1913 campaign “guerilla warfare”, and the people who bombed the house being built for Lloyd George were never caught. This study quotes the judgment exactly, sets out the historical record on both sides, explains what English law already does about material errors of fact, and puts forward a proposal, by the Independent Tribunal, for a Principle of Judicial Epistemic Integrity. Similar methods do not mean identical legal treatment, and this page does not argue that the historical comparison settles the law of proscription. The comparison is now argued before the Supreme Court, which has reserved judgment.",
-  "card": {"takeaway": "The Court of Appeal said the suffragettes operated “transparently in the open”. Their own leader called their 1913 campaign “guerilla warfare”.", "facts": [2, 3, 4]},
-  "updated": "2026-12-22",
-  "checked": "2026-12-06",
+  "card": {
+    "takeaway": "The Court of Appeal said the suffragettes operated “transparently in the open”. Their own leader called their 1913 campaign “guerilla warfare”.",
+    "facts": [
+      2,
+      3,
+      4
+    ]
+  },
+  "updated": "2026-12-31",
+  "checked": "2026-12-31",
   "jurisdiction": "England and Wales (with the UK Supreme Court)",
   "tags": [
     "uk",
@@ -19,8 +26,8 @@
     "legal-reform"
   ],
   "scope": "A legal study of how English law treats factual errors in judgments, using the Court of Appeal’s comparison with the suffragettes in SSHD v Ammori [2026] EWCA Civ 721 as the case study. It quotes judgments, procedure rules, published Supreme Court submissions, archive records and historical sources, and labels the Independent Tribunal’s own analysis and proposals as such. It is not legal advice, does not predict the Supreme Court’s decision, and does not invite support for any proscribed organisation.",
-  "status_note": "Checked 22 December 2026. As at that date the Supreme Court’s case page for UKSC/2026/0099 still said “Awaiting judgment”; the appeal was heard on 4–5 November 2026 and judgment has not been handed down. Lord Hoffmann’s speech in Jones and Leggatt LJ’s judgment in Cuadrilla are quoted as the Court of Appeal quoted them.",
-  "disclaimer": "This page draws only on publicly available sources and media reporting. It is not legal advice.",
+  "status_note": "Checked 31 December 2026. As at that date the Supreme Court’s case page for UKSC/2026/0099 listed the judgment as scheduled for 6 January 2027; the appeal was heard on 4–5 November 2026 and judgment has not been handed down. Lord Hoffmann’s speech in Jones and Leggatt LJ’s judgment in Cuadrilla are quoted as the Court of Appeal quoted them.",
+  "disclaimer": "This page draws only on publicly available sources and media reporting.",
   "featured_source": "ammori-ca",
   "related": [
     {
@@ -87,8 +94,8 @@
     },
     {
       "label": "Supreme Court",
-      "value": "Awaiting judgment",
-      "detail": "UKSC/2026/0099, heard 4–5 November 2026; as at 22 December 2026, awaiting judgment",
+      "value": "Judgment scheduled",
+      "detail": "UKSC/2026/0099, heard 4–5 November 2026; judgment listed for 6 January 2027",
       "target": "supreme-court"
     }
   ],
@@ -1435,7 +1442,7 @@
     {
       "id": "supreme-court",
       "title": "The argument has reached the Supreme Court",
-      "intro": "The objection to the comparison with the suffragettes is not only outside criticism. Ms Ammori’s lawyers have put it to the Supreme Court in writing and orally, and the Home Secretary has answered it. Status as at 22 December 2026.",
+      "intro": "The objection to the comparison with the suffragettes is not only outside criticism. Ms Ammori’s lawyers have put it to the Supreme Court in writing and orally, and the Home Secretary has answered it. Status as at 31 December 2026.",
       "entries": [
         {
           "id": "permission",
@@ -1528,11 +1535,11 @@
         },
         {
           "id": "status",
-          "title": "Current status: awaiting judgment",
+          "title": "Current status: judgment scheduled for 6 January 2027",
           "kind": "Official court information",
           "paragraphs": [
             {
-              "text": "As at 22 December 2026 the Supreme Court’s official case page for UKSC/2026/0099 still said “Awaiting judgment”. The appeal was heard on 4 and 5 November 2026 and judgment has not been handed down. Palestine Action remains proscribed, and the Court of Appeal’s judgment stands unless and until the Supreme Court decides otherwise. Nothing on this page predicts the outcome.",
+              "text": "As at 31 December 2026 the Supreme Court’s official case page for UKSC/2026/0099 listed the judgment as scheduled, with a judgment date of 6 January 2027. The appeal was heard on 4 and 5 November 2026 and judgment has not been handed down. Palestine Action remains proscribed, and the Court of Appeal’s judgment stands unless and until the Supreme Court decides otherwise. Nothing on this page predicts the outcome.",
               "sources": [
                 {
                   "id": "uksc-case"
@@ -1786,7 +1793,7 @@
           "kind": "Coverage limitation",
           "paragraphs": [
             {
-              "text": "Checked against primary text on 6 December 2026: the open Court of Appeal judgment ([2026] EWCA Civ 721), the judiciary’s approved open judgment PDF (the URL resolves), E v SSHD, Henderson v Foxworth, CPR Part 52, the Supreme Court case page (still marked “Awaiting judgment”), and both parties’ main written cases. The Guardian report of the 4 November 2026 hearing was re-read on the same date. Lord Hoffmann’s speech in Jones and Leggatt LJ’s judgment in Cuadrilla are quoted as the Court of Appeal quoted them. The original reports were not read for this page.",
+              "text": "Checked against primary text on 6 December 2026: the open Court of Appeal judgment ([2026] EWCA Civ 721), the judiciary’s approved open judgment PDF (the URL resolves), E v SSHD, Henderson v Foxworth, CPR Part 52, the Supreme Court case page (judgment listed for 6 January 2027 when rechecked on 31 December 2026), and both parties’ main written cases. The Guardian report of the 4 November 2026 hearing was re-read on the same date. Lord Hoffmann’s speech in Jones and Leggatt LJ’s judgment in Cuadrilla are quoted as the Court of Appeal quoted them. The original reports were not read for this page.",
               "sources": []
             },
             {
@@ -1794,7 +1801,7 @@
               "sources": []
             },
             {
-              "text": "This page draws only on publicly available sources and media reporting. It is not legal advice.",
+              "text": "This page draws only on publicly available sources and media reporting.",
               "sources": []
             }
           ]
@@ -1827,7 +1834,7 @@
       "publisher": "The Supreme Court of the United Kingdom",
       "type": "Official court information",
       "url": "https://www.supremecourt.uk/cases/uksc-2026-0099",
-      "checked": "2026-12-06"
+      "checked": "2026-12-31"
     },
     {
       "id": "awc",

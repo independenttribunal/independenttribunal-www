@@ -5,10 +5,12 @@
   "subtitle": "What Part 5, Chapter 4 of the Crime and Policing Act 2026 actually criminalises, where it applies, and where the participant defences leave a gap.",
   "summary": "From 6 November 2026, England and Wales has three new offences of possessing or publishing certain pornographic images: strangulation or suffocation; penetrative sex between people a reasonable person would think are, or are pretending to be, related; and sexual activity where a reasonable person would think at least one person is, or is pretending to be, under 16. A Scottish strangulation offence remains prospective and, once in force, will be stricter. The new offences largely target third-party possession and publication beyond the participants. They sit inside a wider body of criminal and regulatory law: a defence or exception to one offence is not a declaration that the conduct is lawful. A labelled “cheeky table” at the end tests two edge cases against the statutory scope of the imagery offences. This is legal research, not legal advice, and it is not a guide to producing any image.",
   "scope": "United Kingdom, with the territorial differences set out below. Sections 104, 106 and 107 of the Crime and Policing Act 2026 are in force in England and Wales from 6 November 2026. Section 104 also extends to Northern Ireland but has not been commenced there. Section 105, for Scotland, is not in force. If an image depicts a person who is actually under 18, the Protection of Children Act 1978, section 160 of the Criminal Justice Act 1988 and related offences apply in addition to anything on this page.",
-  "status_note": "The statutes and commencement instruments cited were read from legislation.gov.uk on 23 November 2026. The CPS Obscene Publications guidance was read the same day. This is legal research and commentary, not legal advice.",
+  "status_note": "The statutes and commencement instruments cited were read from legislation.gov.uk on 23 November 2026, and the commencement position was rechecked on 31 December 2026: section 105 remains not in force, and section 98 remains in force only so far as it relates to Schedule 13, paragraph 24. The CPS Obscene Publications guidance was read the same day. This is legal research and commentary, not legal advice.",
   "jurisdiction": "United Kingdom (territorial differences apply)",
-  "card": {"takeaway": "England and Wales has three new offences of possessing or publishing certain pornographic images. Whether something is lawful depends on which one applies."},
-  "checked": "2026-11-23",
+  "card": {
+    "takeaway": "England and Wales has three new offences of possessing or publishing certain pornographic images. Whether something is lawful depends on which one applies."
+  },
+  "checked": "2026-12-31",
   "tags": [
     "uk",
     "criminal-law",
@@ -986,7 +988,7 @@
               ]
             },
             {
-              "text": "Schedule 13, paragraph 2 of the 2026 Act would insert a new section 66AA, “Sharing semen-defaced image”. A person would commit an offence by intentionally sharing a semen-defaced image of another person, without that person’s consent, and without a reasonable belief in consent. A “semen-defaced image” is a photograph or film which shows, or appears to show, that person and which has, or appears to have, semen on it or in its immediate vicinity, or a photograph or film of such an image. There is a reasonable-excuse defence, and an exception where the image had already been publicly shared with consent. It would be a summary-only offence. The offence is the sharing, not a private act between consenting participants. As at 23 November 2026 the provision remains prospective. On 29 June 2026, section 98 was commenced only so far as it relates to Schedule 13, paragraph 24, an Online Safety Act amendment.",
+              "text": "Schedule 13, paragraph 2 of the 2026 Act would insert a new section 66AA, “Sharing semen-defaced image”. A person would commit an offence by intentionally sharing a semen-defaced image of another person, without that person’s consent, and without a reasonable belief in consent. A “semen-defaced image” is a photograph or film which shows, or appears to show, that person and which has, or appears to have, semen on it or in its immediate vicinity, or a photograph or film of such an image. There is a reasonable-excuse defence, and an exception where the image had already been publicly shared with consent. It would be a summary-only offence. The offence is the sharing, not a private act between consenting participants. As at 31 December 2026 the provision remains prospective. On 29 June 2026, section 98 was commenced only so far as it relates to Schedule 13, paragraph 24, an Online Safety Act amendment.",
               "sources": [
                 {
                   "id": "cpa-sch13",
@@ -2365,5 +2367,6 @@
       "date": "2026-09-30",
       "checked": "2026-11-23"
     }
-  ]
+  ],
+  "disclaimer": "This page draws only on publicly available sources and media reporting."
 }

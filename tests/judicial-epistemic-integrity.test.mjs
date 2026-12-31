@@ -26,7 +26,7 @@ test("judicial integrity study: exact quotes, fair record, labelled proposal, cr
   assert.match(text("cpr-52"), /unjust because of a serious procedural or other irregularity/);
   assert.match(text("open-side"), /I have advised, I have incited, I have conspired/);
   assert.match(text("walton-bombing"), /the perpetrators were never caught/);
-  assert.match(text("status"), /Awaiting judgment/);
+  assert.match(text("status"), /judgment as scheduled/);
   assert.match(text("permission"), /Ground 1 only/);
   assert.match(text("unhinged"), /In the Independent Tribunal’s view/);
   assert.match(text("fair-reading"), /does not allege dishonesty/);
@@ -44,7 +44,7 @@ test("judicial integrity study: exact quotes, fair record, labelled proposal, cr
   assert.match(text("multi-factor"), /rarely rest on a single factual sentence/);
   assert.match(text("relitigation-costs"), /closed or national-security material/);
   assert.match(text("four-steps"), /original judgment should remain publicly accessible/);
-  assert.match(text("status"), /22 December 2026/);
+  assert.match(text("status"), /31 December 2026/);
   assert.match(text("primary-sources-list"), /Court of Appeal judgment, 15 June 2026/);
   assert.ok(p.sources.some((s) => s.id === "tna-photos" && s.url === "https://www.nationalarchives.gov.uk/education/resources/suffragettes-on-file/campaign-in-photographs/"));
   assert.match(text("the-judgment"), /Lady Carr of Walton-on-the-Hill/);

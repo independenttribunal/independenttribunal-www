@@ -5,11 +5,13 @@
   "subtitle": "Uncharted waters? Partly. The bottleneck is one subsection, the Supreme Court hears it in February 2027, and a household still has a cash-flow choice to weigh.",
   "summary": "We are building in public. Version 0.3 answers the question this page set itself: what is the best lawful strategy for a Thames Water household that wants accountability for sewage pollution? Our answer remains: do not withhold if your aim is a remedy. Courts have held that sewerage bills are owed under statute, and the real obstacle is section 18(8) of the Water Industry Act, which channels remedies for regulatory breaches to the regulator. A collective claim that already names Thames Water turns on that subsection, and the Supreme Court hears it on 8–9 February 2027. Meanwhile: pay under protest, claim what is certain, use the complaints ladder, gather evidence, and make Ofwat use a reimbursement power it says it has but has never tested. Separately, some households would rather keep the cash and treat an unpaid bill as cheap credit. That is a liquidity choice, not a legal defence, and this version sets out fairly what actually happens if you take it. It is not a recommendation either way.",
   "scope": "England and Wales · Domestic wastewater charges, civil procedure and a proposed reform of judicial discretion.",
-  "status_note": "Version 0.3 · Open research, not legal advice or a filed defence. Sources reviewed 29 November 2026. Ratings and the recommended plan are our analysis. The withholding-for-liquidity section is a trade-off, not a recommendation. No successful domestic sewage-bill withholding precedent has been found; two withholding defences we found failed and one settled. We have not obtained the Wassmer or Stanley judgments themselves. Outcome Delivery Incentive figures for 2025–26 are Ofwat’s draft; the final determination was due by 15 December 2026 and we had not located the Thames Water figure by 22 December. We do not recommend deliberately accruing debt. Corrections and contrary authorities are welcome.",
+  "status_note": "Version 0.3 · Open research, not legal advice or a filed defence. Sources reviewed 29 November 2026 and rechecked on 31 December 2026. Ratings and the recommended plan are our analysis. The withholding-for-liquidity section is a trade-off, not a recommendation. No successful domestic sewage-bill withholding precedent has been found; two withholding defences we found failed and one settled. We have not obtained the Wassmer or Stanley judgments themselves. Ofwat published its final in-period Outcome Delivery Incentive determinations for 2025–26 on 15 December 2026; the Thames Water figures are set out below. We do not recommend deliberately accruing debt. Corrections and contrary authorities are welcome.",
   "jurisdiction": "England and Wales",
-  "card": {"takeaway": "Do not withhold your sewage bill if you want a remedy: courts have held that it is owed. Here is what has a better chance, tested in public."},
-  "updated": "2026-12-22",
-  "checked": "2026-11-29",
+  "card": {
+    "takeaway": "Do not withhold your sewage bill if you want a remedy: courts have held that it is owed. Here is what has a better chance, tested in public."
+  },
+  "updated": "2026-12-31",
+  "checked": "2026-12-31",
   "pinned": true,
   "tags": [
     "uk",
@@ -264,7 +266,7 @@
               ]
             },
             {
-              "text": "2. Take what is certain. Check whether rainwater from your property goes to a public sewer; if it does not, Thames Water’s own guidance says you may get a rebate on the surface water part of the wastewater charge. If sewage floods your home, regulation 17H requires a payment for each incident: the lesser of £2,000 and the greater of £300 or 12 months’ sewerage charges, with higher sums for repeat incidents within 12 months (current figures, from 2 July 2025). If the company could not practicably have identified you, you need to claim within three months. Separately, Ofwat’s draft in-period determination for 2025–26 would return about £45.8 million to Thames Water customers through lower bills in 2027–28, about £7 on the average bill on Ofwat’s estimate, after deferring about £66.7 million of a larger underperformance total to smooth future bills. Those figures are draft. Final determinations were due by 15 December 2026 (we had not located the Thames Water figure by 22 December) and would affect bills from 1 April 2027. You do not apply for that adjustment yourself; it is not the same as the untested section 18 reimbursement power discussed below.",
+              "text": "2. Take what is certain. Check whether rainwater from your property goes to a public sewer; if it does not, Thames Water’s own guidance says you may get a rebate on the surface water part of the wastewater charge. If sewage floods your home, regulation 17H requires a payment for each incident: the lesser of £2,000 and the greater of £300 or 12 months’ sewerage charges, with higher sums for repeat incidents within 12 months (current figures, from 2 July 2025). If the company could not practicably have identified you, you need to claim within three months. Separately, Ofwat’s final in-period determination for 2025–26, published on 15 December 2026, sets Thames Water’s 2025–26 underperformance payments at about £109.9 million. After deferring about £61.3 million to smooth future bills, the adjustment to be applied to customer bills in 2027–28 is about £48.5 million, which Ofwat estimates at about £8 off the average bill. The draft had proposed about £45.8 million, about £7 on the average bill, after deferring about £66.7 million. The adjustment affects bills from April 2027. You do not apply for that adjustment yourself; it is not the same as the untested section 18 reimbursement power discussed below.",
               "sources": [
                 {
                   "id": "swd"
@@ -279,6 +281,9 @@
                 },
                 {
                   "id": "odi-consult"
+                },
+                {
+                  "id": "odi-final"
                 }
               ]
             },
@@ -628,10 +633,13 @@
           "title": "The regulator itself is being redesigned. The bottleneck has not been.",
           "paragraphs": [
             {
-              "text": "In July 2025 the Independent Water Commission, chaired by Sir Jon Cunliffe, recommended a fundamental reset of the water sector, including combining water-industry regulation in England into one body. The government’s White Paper, A new vision for water, updated on 19 February 2026, says it will abolish Ofwat and create a single new regulator bringing together relevant functions of Ofwat, the Drinking Water Inspectorate, the Environment Agency and Natural England, and that it will introduce a water bill this Parliament. It also said a first Transition Plan would be published in 2026. As of 29 November 2026 we have not found a published official Transition Plan. The White Paper is clear that, until a new regulator is legally established, the existing regulators keep their duties in full. A request to Ofwat, or a case that turns on section 18(8), is therefore still aimed at the law and the bodies that exist today. The promised bill is, at most, a possible vehicle for a narrow amendment if the Supreme Court leaves the bottleneck in place.",
+              "text": "In July 2025 the Independent Water Commission, chaired by Sir Jon Cunliffe, recommended a fundamental reset of the water sector, including combining water-industry regulation in England into one body. The government’s White Paper, A new vision for water, updated on 19 February 2026, says it will abolish Ofwat and create a single new regulator bringing together relevant functions of Ofwat, the Drinking Water Inspectorate, the Environment Agency and Natural England, and that it will introduce a water bill this Parliament. It also said a first Transition Plan would be published in 2026. As of 31 December 2026 we have not found a published official Transition Plan. On 14 October 2026 Utility Week reported that Defra’s director of water reform said the promised plan might not materialise. The White Paper is clear that, until a new regulator is legally established, the existing regulators keep their duties in full. A request to Ofwat, or a case that turns on section 18(8), is therefore still aimed at the law and the bodies that exist today. The promised bill is, at most, a possible vehicle for a narrow amendment if the Supreme Court leaves the bottleneck in place.",
               "sources": [
                 {
                   "id": "white-paper"
+                },
+                {
+                  "id": "utility-week-transition"
                 }
               ]
             },
@@ -1061,7 +1069,7 @@
           "kind": "Research method",
           "paragraphs": [
             {
-              "text": "Done in version 0.3: re-read section 18(8), the Roberts Court of Appeal judgment and the Supreme Court listing; read Thames Water’s 2026–27 household charges scheme and its published debt process; verified the complaints ladder after WATRS ended, including CCW and the Dispute Resolution Ombudsman; checked Ofwat’s draft 2025–26 Outcome Delivery Incentive figures and the government’s White Paper and Special Measures Act; replaced press-only restructuring citations with the company’s own announcements, while still attributing the hearing report we have not got in official form. Still to do: the Wassmer judgment, the Stanley judgment itself, Marcic read in full rather than through Manchester Ship Canal, DRO’s current participating-company list and adjudication exclusions in detail, and the Thames Water figure in Ofwat’s final in-period determination, which was due by 15 December 2026 and which we had not located by 22 December.",
+              "text": "Done in version 0.3: re-read section 18(8), the Roberts Court of Appeal judgment and the Supreme Court listing; read Thames Water’s 2026–27 household charges scheme and its published debt process; verified the complaints ladder after WATRS ended, including CCW and the Dispute Resolution Ombudsman; checked Ofwat’s draft 2025–26 Outcome Delivery Incentive figures and the government’s White Paper and Special Measures Act; replaced press-only restructuring citations with the company’s own announcements, while still attributing the hearing report we have not got in official form. Still to do: the Wassmer judgment, the Stanley judgment itself, Marcic read in full rather than through Manchester Ship Canal and DRO’s current participating-company list and adjudication exclusions in detail. Ofwat’s final in-period determination, published on 15 December 2026, has since been read for the Thames Water figures.",
               "sources": []
             },
             {
@@ -1103,7 +1111,13 @@
       "publisher": "ITV News",
       "type": "Court reporting",
       "url": "https://www.itv.com/news/meridian/2026-03-26/court-orders-campaigner-to-pay-unpaid-southern-water-wastewater-bills",
-      "checked": "2026-11-29"
+      "checked": "2026-11-29",
+      "archives": [
+        {
+          "url": "https://web.archive.org/web/20260326193644/https://www.itv.com/news/meridian/2026-03-26/court-orders-campaigner-to-pay-unpaid-southern-water-wastewater-bills",
+          "captured": "2026-03-26"
+        }
+      ]
     },
     {
       "id": "ofwat",
@@ -1589,6 +1603,25 @@
       "date": "2026-12-18",
       "url": "https://www.watermagazine.co.uk/2026/12/18/thames-water-creditors-back-interim-debt-restructuring/",
       "checked": "2026-12-22"
+    },
+    {
+      "id": "odi-final",
+      "title": "Sector overview – Final determinations of 2026 cost change process and 2025-26 in-period outcome delivery incentives",
+      "publisher": "Ofwat",
+      "type": "Regulatory determination",
+      "date": "2026-12-15",
+      "url": "https://www.ofwat.gov.uk/wp-content/uploads/2026/10/SECTOR1.pdf",
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "utility-week-transition",
+      "title": "Defra water reform director casts doubt on publication of sector transition plan",
+      "publisher": "Utility Week",
+      "type": "Trade press report",
+      "date": "2026-10-14",
+      "url": "https://utilityweek.co.uk/water-reform-director-casts-doubt-on-publication-of-sector-transition-plan/",
+      "checked": "2026-12-31"
     }
-  ]
+  ],
+  "disclaimer": "This page draws only on publicly available sources and media reporting."
 }
