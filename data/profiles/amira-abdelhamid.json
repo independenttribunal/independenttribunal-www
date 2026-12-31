@@ -14,7 +14,7 @@
       3
     ]
   },
-  "checked": "2026-12-22",
+  "checked": "2026-12-31",
   "jurisdiction": "England and Wales",
   "tags": [
     "uk",
@@ -28,7 +28,7 @@
     "freedom-of-expression"
   ],
   "scope": "A sourced case study of the university, police, press-regulator and employment proceedings that followed one lecturer’s posts on X in October 2023. It records what the IPSO ruling, the newspaper article complained of, and news and organisational reports say, and how Abdelhamid, the university, the newspaper and the European Legal Support Center put their positions. It takes no view on what the posts meant, on whether any offence was committed, or on whether the referral, the arrest or the investigation should have happened. Nothing on this page supports any proscribed organisation.",
-  "status_note": "Sources read on 22 December 2026. Her posts, her reply to The Jewish Chronicle and the newspaper’s position are taken from IPSO ruling 21943-23, published on 30 May 2024, which quotes them; the live IPSO address redirected to the IPSO homepage when checked, so the ruling was read from the Internet Archive copy of 12 January 2026. The article itself was read from an Internet Archive copy. The arrest, the investigation and the settlement are known from Middle East Eye (15 August 2024 and 21 December 2026), The New Arab (12 December 2026), and accounts by the European Legal Support Center and BRICUP. No police custody record, CPS decision letter, Prevent referral, university investigation report, employment tribunal document or settlement agreement was seen.",
+  "status_note": "Sources read on 22 December 2026. Her posts, her reply to The Jewish Chronicle and the newspaper’s position are taken from IPSO ruling 21943-23, published on 30 May 2024, which quotes them; the live IPSO address redirected to the IPSO homepage when checked, so the ruling was read from the Internet Archive copy of 12 January 2026. The article itself was read from an Internet Archive copy. The arrest, the investigation and the settlement are known from Middle East Eye (15 August 2024 and 21 December 2026), The New Arab (12 December 2026), and accounts by the European Legal Support Center and BRICUP. No police custody record, CPS decision letter, Prevent referral, university investigation report, employment tribunal document or settlement agreement was seen. Rechecked on 31 December 2026.",
   "related": [
     {
       "id": "speech-offences",
@@ -1280,6 +1280,12 @@
       "publisher": "Independent Press Standards Organisation",
       "type": "Press regulator ruling (read from the Internet Archive copy of 12 January 2026)",
       "url": "https://www.ipso.co.uk/rulings/21943-23/",
+      "archives": [
+        {
+          "url": "https://web.archive.org/web/20260112163949/https://www.ipso.co.uk/rulings/21943-23/",
+          "captured": "2026-01-12"
+        }
+      ],
       "date": "2024-05-30",
       "checked": "2026-12-22"
     },
