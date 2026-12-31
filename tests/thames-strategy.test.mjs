@@ -8,7 +8,7 @@ const read = (path) => readFile(new URL(`../${path}`, import.meta.url), "utf8");
 test("Thames Water strategy v0.3: ranked routes, verified bottleneck, labelled advice and liquidity trade-off", async () => {
   const p = JSON.parse(await read("data/profiles/thames-water-legal-strategy.json"));
   validateProfile(p, (message) => assert.fail(message));
-  assert.equal(p.checked, "2026-11-29");
+  assert.equal(p.checked, "2026-12-31");
   assert.match(p.status_note, /Version 0\.3/);
   assert.equal(p.sections[0].id, "verdict");
   const entries = new Map(p.sections.flatMap((s) => s.entries).map((e) => [e.id, e]));

@@ -14,7 +14,7 @@ test("Craig Wright docket: court findings verified, fraud framing tied to the ju
   assert.equal(p.id, id);
   assert.equal(p.category, "legal-study");
   assert.equal(p.title, "The Craig Wright docket");
-  assert.equal(p.checked, "2026-12-10");
+  assert.equal(p.checked, "2026-12-31");
   assert.match(p.subtitle, /court record on his claim to be Satoshi Nakamoto/);
   assert.match(p.status_note, /has not been charged with, or convicted of, a criminal offence of perjury or forgery/);
   assert.match(p.status_note, /Planetary Council/);
@@ -111,7 +111,7 @@ test("Craig Wright docket: court findings verified, fraud framing tied to the ju
   assert.match(text("foi-papers"), /the papers were sent/);
   assert.match(text("foi-papers"), /whether the papers were received/);
   assert.match(text("foi-papers"), /No referral will take place until after the Contempt Hearing/);
-  assert.match(text("foi-papers"), /does not say whether the CPS has replied/);
+  assert.match(text("foi-papers"), /holds no recorded information falling within scope/);
   assert.match(text("foi-papers"), /sent two requests/);
   assert.match(text("foi-papers"), /so that the public record of whether the papers moved is complete/);
   assert.match(text("limits"), /did not re-verify the transactions/);

@@ -32,7 +32,7 @@ test("who decides the defence: verified authorities, grey zone, Wang paradox, tw
   assert.match(blob, /Hutchinson v Newbury Magistrates’ Court/);
   assert.match(blob, /speculative loss of a chance of a perverse acquittal/);
   assert.match(blob, /now applies in Scotland and Northern Ireland/);
-  assert.match(blob, /early 2027/);
+  assert.match(blob, /scheduled for 2027/);
   assert.match(blob, /not a description of any real trial or person/);
 
   const sections = new Map(p.sections.map((s) => [s.id, s]));

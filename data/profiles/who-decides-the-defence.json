@@ -4,7 +4,7 @@
   "title": "Could, Not Would: Who Decides Whether a Defence Reaches the Jury",
   "subtitle": "Withdrawing a defence, the meaning of “no reasonable jury, properly directed, could”, and the paradox of a trial with no directed conviction but no route to acquittal",
   "summary": "In England and Wales a judge may never direct a jury to convict, but may withdraw a defence if no reasonable jury, properly directed, could find it made out. This study asks what “could” means in that test, why the law gives the gatekeeping decision to the judge, where legal irrelevance, evidential insufficiency and weight blur into one another, and what is left when a defendant admits the act and the intent and the only defence is withdrawn. It sets out the authorities from Bushell’s Case to the 2026 Court of Appeal decision in Webster, the protest cases, jury equity, Canadian and American comparisons, how appeal courts police withdrawal, and the lawful routes to change. It makes no finding that any judge in any case was wrong. It also sets out how a defence is identified in a defence statement, how a section 40 ruling is made, and the limited routes for challenging a withdrawal.",
-  "checked": "2026-12-01",
+  "checked": "2026-12-31",
   "jurisdiction": "England and Wales (with comparative notes on Scotland, Canada and the United States)",
   "tags": [
     "uk",
@@ -17,7 +17,7 @@
     "jury-equity"
   ],
   "scope": "A legal study of the boundary between judge and jury over defences in Crown Court trials in England and Wales, with short comparative notes. It relies on judgments, legislation, the Crown Court Compendium, a Law Commission project page and published written evidence. It is not legal advice, does not assess the merits of any individual trial, and does not encourage anyone to invite a jury to disregard the law.",
-  "status_note": "Checked 28 November 2026. The trial rulings and transcripts behind the cases discussed have not been seen, only the appellate judgments that describe them. Reported law report citations for the two Attorney General’s References are not given because they could not be confirmed against the reports; neutral citations are used. Stonehouse, Chandler, Asmeron, Nicholson and Kelleher are described through the later judgments that quote them, not from their own reports. Lord Devlin’s “lamp” line is cited through JUSTICE’s written evidence, not the 1956 book. Procedural, evidence and criminal-damage material from the earlier shorter study Defences removed by the judge has been incorporated here. That page is archived at its original address.",
+  "status_note": "Checked 28 November 2026 and rechecked on 31 December 2026. The trial rulings and transcripts behind the cases discussed have not been seen, only the appellate judgments that describe them. Reported law report citations for the two Attorney General’s References are not given because they could not be confirmed against the reports; neutral citations are used. Stonehouse, Chandler, Asmeron, Nicholson and Kelleher are described through the later judgments that quote them, not from their own reports. Lord Devlin’s “lamp” line is cited through JUSTICE’s written evidence, not the 1956 book. Procedural, evidence and criminal-damage material from the earlier shorter study Defences removed by the judge has been incorporated here. That page is archived at its original address.",
   "featured_source": "ag23",
   "related": [
     {
@@ -113,7 +113,7 @@
     {
       "label": "Routes to change",
       "value": "Appeal, CCRC, Law Commission, Parliament",
-      "detail": "Criminal appeals final report now due early 2027",
+      "detail": "Criminal appeals final report now scheduled for 2027",
       "target": "lawful-routes"
     }
   ],
@@ -1779,7 +1779,7 @@
               ]
             },
             {
-              "text": "The Law Commission: its criminal appeals project, begun in 2022, consulted from 27 February to 27 June 2025. Its final report is now scheduled for early 2027, delayed to consider the Courts and Tribunals Bill. Withdrawal of defences is not listed as a separate topic, but the tests applied by appeal courts and prosecution appeals against adverse trial rulings are.",
+              "text": "The Law Commission: its criminal appeals project, begun in 2022, consulted from 27 February to 27 June 2025. Its final report is now scheduled for 2027, delayed to consider the Courts and Tribunals Bill. In December 2026 the Commission published a stand-alone report on compensation and support for the wrongly convicted. Withdrawal of defences is not listed as a separate topic, but the tests applied by appeal courts and prosecution appeals against adverse trial rulings are.",
               "sources": [
                 {
                   "id": "lawcom",
@@ -2247,5 +2247,6 @@
     "width": 1024,
     "height": 1536,
     "after_section": "procedure"
-  }
+  },
+  "disclaimer": "This page draws only on publicly available sources and media reporting."
 }
