@@ -14,8 +14,8 @@ test("BBC is complicit: headline, labelled opinion first, sourced record after, 
   assert.equal(p.pinned, undefined);
   assert.equal(p.disclaimer, "This page draws only on publicly available sources and media reporting.");
   assert.deepEqual(p.sections.map((s) => s.id), [
-    "assessment", "pompeo", "independent-reporting", "cfmm", "double-down-news", "raffi-berg", "berg-v-jones", "staff-letter",
-    "editorial-bias-2025", "leaked-memo", "gb-news-reports", "bbc-review", "gaza-context", "bbc-article-case-studies", "limits", "satirical-commentary",
+    "assessment", "independent-reporting", "cfmm", "double-down-news", "raffi-berg", "berg-v-jones", "staff-letter",
+    "editorial-bias-2025", "bbc-review", "pompeo", "gaza-context", "bbc-article-case-studies", "limits", "satirical-commentary",
   ]);
   const a = p.sections[0];
   assert.match(a.intro, /opinion/i);
@@ -64,8 +64,10 @@ test("BBC is complicit: CfMM figures are attributed, caveated and paired with th
   assert.match(cfmm, /counting words/);
   assert.match(cfmm, /Muslim Council of Britain/);
   assert.ok(p.sources.some((s) => s.url === "https://cfmm.org.uk/resource/bbc-on-gaza-israel-one-story-double-standards/"));
-  // the CfMM finding is the first study in the sourced record, after the Pompeo clip and the independent reporting links
-  assert.equal(p.sections[3].id, "cfmm");
+  assert.match(cfmm, /almost four times more often/);
+  assert.match(cfmm, /almost 18 times more/);
+  // the CfMM finding is the first study in the sourced record, after the independent reporting links
+  assert.equal(p.sections[2].id, "cfmm");
 });
 
 test("BBC is complicit: Double Down News, then Berg clip and MintPress, then the rest; Berg v Jones is an interim ruling", async () => {
@@ -161,10 +163,12 @@ test("redirect_from is validated: only /research/<slug>/ addresses that do not c
   }
 });
 
-test("BBC is complicit: Pompeo clip sits right after the assessment, with the verified wording and its context", async () => {
+test("BBC is complicit: Pompeo clip sits just before the Gaza context section, with the verified wording and its context", async () => {
   const p = await json(`data/profiles/${id}.json`);
-  assert.equal(p.sections[1].id, "pompeo");
-  const sec = p.sections[1];
+  const ids = p.sections.map((s) => s.id);
+  assert.equal(ids[ids.indexOf("gaza-context") - 1], "pompeo");
+  const sec_ = p.sections.find((s) => s.id === "pompeo");
+  const sec = sec_;
   assert.match(sec.intro, /not evidence about the BBC/);
   const e = sec.entries[0];
   assert.equal(e.video.id, "9vA2e3RLAUM");
@@ -178,8 +182,8 @@ test("BBC is complicit: Pompeo clip sits right after the assessment, with the ve
   assert.ok(!p.sections.some((s) => s.id === "commentary"), "the old commentary section is gone");
   const html = await read(`public/research/${id}/index.html`);
   assert.match(html, /src="https:\/\/www\.youtube-nocookie\.com\/embed\/9vA2e3RLAUM"/);
-  assert.ok(html.indexOf('id="assessment"') < html.indexOf('id="pompeo-clip"'));
-  assert.ok(html.indexOf('id="pompeo-clip"') < html.indexOf('id="independent-reporting"'));
+  assert.ok(html.indexOf('id="bbc-review"') < html.indexOf('id="pompeo-clip"'));
+  assert.ok(html.indexOf('id="pompeo-clip"') < html.indexOf('id="gaza-context"'));
 });
 
 test("BBC is complicit: independent reporting box links the four primary pieces and the Owen Jones page", async () => {
@@ -194,7 +198,8 @@ test("BBC is complicit: independent reporting box links the four primary pieces 
     "https://institute.aljazeera.net/en/ajr/article/3250",
   ]) assert.ok(box.includes(`href="${href}"`), href);
   assert.match(box, /not a finding of the Independent Tribunal/);
-  assert.match(box, /does not claim Berg is a plant/);
+  assert.match(box, /does not claim that Berg or anyone at the BBC is a plant/);
+  assert.match(box, /The headline is MintPress News’s own characterisation/);
 });
 
 test("BBC coverage case studies: category lists the overview and the published case studies, and says the list is in progress", async () => {
@@ -209,7 +214,7 @@ test("BBC coverage case studies: category lists the overview and the published c
   assert.match(hub, /href="\/research\/bbc-ghf-aid-site-crush\/"/);
   const p = await json(`data/profiles/${id}.json`);
   const sec = p.sections.find((s) => s.id === "bbc-article-case-studies");
-  assert.match(JSON.stringify(sec), /in progress/);
+  assert.doesNotMatch(JSON.stringify(sec), /in progress/);
   const html = await read(`public/research/${id}/index.html`);
   assert.match(html, /href="\/bbc-coverage-case-studies\/"/);
   assert.equal(p.pinned, undefined);
@@ -238,4 +243,40 @@ test("BBC is complicit: Al Jazeera Journalism Review letter report is linked and
   assert.match(box, /carries no BBC response/);
   assert.equal(p.pinned, undefined);
   assert.doesNotMatch(JSON.stringify(p), /\bthe Tribunal\b/);
+});
+
+test("BBC is complicit: audit fixes of 31 December 2026", async () => {
+  const p = await json(`data/profiles/${id}.json`);
+  assert.equal(p.checked, "2026-12-31");
+  assert.match(p.card.takeaway, /^Mars Robertson and the Independent Tribunal assess/);
+  assert.doesNotMatch(JSON.stringify(p), /editors of Independent Tribunal/);
+  assert.doesNotMatch(p.reader_notice, /Everything below the assessment is sourced reporting/);
+  assert.match(p.reader_notice, /satirical commentary at the end is labelled separately/);
+  const all = JSON.stringify(p);
+  assert.doesNotMatch(all, /explains and evidences|work in progress|starting point for this page|but they show/);
+  assert.ok(!p.sources.some((s) => /unispal\/wp-content|mObxc3crVhw/.test(s.url)));
+  const urls = Object.fromEntries(p.sources.map((s) => [s.id, s.url]));
+  assert.equal(urls["un-coi-genocide"], "https://docs.un.org/en/A/HRC/60/CRP.3");
+  assert.equal(urls["icj-order-summary"], "https://www.icj-cij.org/sites/default/files/case-related/192/192-20240126-sum-01-00-en.pdf");
+  assert.equal(urls["us-red-sea-spies"], "https://theus.tv/red-sea-spies-raffi-berg-in-conversation-with-rabbi-michael-laitner");
+  assert.ok(p.sources.find((s) => s.id === "caseboard-berg").archives.length >= 1);
+  assert.match(all, /75,009, with 176,849 injured/);
+  assert.match(all, /trial date had been set for 3 May 2027/);
+  assert.match(all, /deposition on 19–20 January 2027/);
+  assert.match(all, /as of 31 December 2026/);
+  assert.match(all, /188 pages/);
+  assert.match(all, /Ofcom found that the programme broke the rule/);
+  assert.match(all, /accept Ofcom’s decision in full/);
+  assert.match(all, /Executive Complaints Unit upheld complaints/);
+  assert.match(all, /Basic journalistic tenets have been lacking/);
+  assert.match(all, /before Easter/);
+  assert.match(all, /thematicreview@bbc\.co\.uk/);
+  assert.ok(!p.sections.some((s) => ["leaked-memo", "gb-news-reports"].includes(s.id)));
+  const eb = p.sections.find((s) => s.id === "editorial-bias-2025");
+  assert.ok(eb.entries.some((e) => e.id === "the-phrase-in-context"));
+  assert.ok(eb.entries.some((e) => e.id === "bbc-response-2025"));
+  const html = await read(`public/research/${id}/index.html`);
+  assert.match(html, /<meta name="description" content="Mars Robertson and the Independent Tribunal assess/);
+  assert.doesNotMatch(html, /editors of Independent Tribunal/);
+  assert.equal(p.pinned, undefined);
 });

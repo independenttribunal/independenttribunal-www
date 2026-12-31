@@ -4,8 +4,16 @@
   "subtitle": "The assessment of Mars Robertson and the Independent Tribunal, set apart from the sourced record that follows: the Centre for Media Monitoring study, Double Down News, the Raffi Berg dispute, the BBC journalists’ open letter and the 2025 bias allegations, each with the BBC’s responses",
   "summary": "Mars Robertson and the Independent Tribunal assess that the BBC is complicit in the harm done in Gaza. That is an opinion, set out first and kept apart from the sourced record. The record that follows is drawn from the Centre for Media Monitoring’s study of nearly 36,000 pieces of BBC content, a Double Down News commentary, the dispute over BBC News online’s Middle East editor Raffi Berg and Owen Jones’s Drop Site News article (including the High Court’s March 2026 ruling in Berg v Jones), the July 2025 open letter signed by BBC journalists, and the 2025 allegations of editorial bias that led to the resignations of the BBC’s director general and head of news. The BBC disputes the accusations, and the opposite accusation, that its coverage favours Hamas, is recorded too. Mars sees that framing as an example of DARVO.",
   "disclaimer": "This page draws only on publicly available sources and media reporting.",
-  "card": {"kicker": "Our assessment", "takeaway": "The editors of Independent Tribunal assess that the BBC is complicit in the harm done in Gaza. That is an opinion, kept apart from the sourced record.", "facts": [1, 2, 3]},
-  "checked": "2026-12-13",
+  "card": {
+    "kicker": "Our assessment",
+    "takeaway": "Mars Robertson and the Independent Tribunal assess that the BBC is complicit in the harm done in Gaza. That is an opinion, kept apart from the sourced record.",
+    "facts": [
+      1,
+      2,
+      3
+    ]
+  },
+  "checked": "2026-12-31",
   "jurisdiction": "United Kingdom (BBC editorial standards and media coverage)",
   "tags": [
     "uk",
@@ -17,7 +25,7 @@
     "research"
   ],
   "scope": "A media-record study with an expressly labelled opinion section. The assessment at the top is the opinion of Mars Robertson and the Independent Tribunal. The sourced sections are not findings about the BBC, its journalists, Sir Robbie Gibb, Raffi Berg, Owen Jones, the Centre for Media Monitoring or any commentator; allegations are attributed to those who made them and set beside the denials and responses on record. A High Court judgment on preliminary issues in Berg v Jones is labelled as such; it did not decide whether the allegations about Raffi Berg are true.",
-  "status_note": "Sources reviewed 13 December 2026. The BBC Board confirmed the Stephens review on 2 December 2026 and estimates it will take about a year. In Berg v Jones the High Court ruled on preliminary issues on 12 March 2026; the claim continues and no trial date or final outcome was found. The BBC’s response to the Centre for Media Monitoring study (16 June 2025) is the only response found.",
+  "status_note": "Sources reviewed 31 December 2026. The BBC Board confirmed the Stephens review on 2 December 2026 and estimates it will take about a year. In Berg v Jones the High Court ruled on preliminary issues on 12 March 2026; the claim continues and no trial date or final outcome was found as of 31 December 2026. The only BBC response found to the Centre for Media Monitoring study is the one it gave when the study was published on 16 June 2025.",
   "highlights": [
     {
       "label": "Independent Tribunal assessment",
@@ -26,10 +34,10 @@
       "target": "assessment"
     },
     {
-      "label": "Pompeo clip",
-      "value": "January 2026",
-      "detail": "“when the history books write this, they don’t write about the victims of Gaza”: commentary, not about the BBC",
-      "target": "pompeo-clip"
+      "label": "CfMM study",
+      "value": "16 June 2025",
+      "detail": "CfMM found the BBC “systematically biased against Palestinians”; the BBC questioned its method",
+      "target": "cfmm-finding"
     },
     {
       "label": "Staff open letter",
@@ -56,7 +64,7 @@
           "kind": "Independent Tribunal assessment",
           "paragraphs": [
             {
-              "text": "Mars Robertson’s assessment, in his words: “BBC is complicit.” He says he wants to start with a conclusion, and that it is an offensive one, because the BBC has institutional trust in the UK and people trust it. His view is that the BBC is “one of the biggest enablers of the genocide”. He accepts that “it may not be a universally agreeable truth”, and says that it is his own assessment, which this page explains and evidences.",
+              "text": "Mars Robertson’s assessment, in his words: “BBC is complicit.” He says he wants to start with a conclusion, and that it is an offensive one, because the BBC has institutional trust in the UK and people trust it. His view is that the BBC is “one of the biggest enablers of the genocide”. He accepts that “it may not be a universally agreeable truth”, and says that it is his own assessment, which this page sets out the basis for.",
               "sources": []
             },
             {
@@ -114,7 +122,7 @@
               ]
             },
             {
-              "text": "The other side of the argument is recorded, in their own words, in the sourced record below. Michael Prescott told MPs that he did not think the BBC is institutionally biased and that he wrote the memo “because I am a strong supporter of the BBC”. The Independent Tribunal’s entry on DARVO is a work in progress.",
+              "text": "The other side of the argument is recorded, in their own words, in the sourced record below. Michael Prescott told MPs that he did not think the BBC is institutionally biased and that he wrote the memo “because I am a strong supporter of the BBC”. See the Independent Tribunal’s entry on DARVO.",
               "sources": [
                 {
                   "id": "bbc-cms-hearing"
@@ -132,62 +140,9 @@
       ]
     },
     {
-      "id": "pompeo",
-      "title": "Mike Pompeo: “they don’t write about the victims of Gaza”",
-      "intro": "Published commentary by a public figure. It is not about the BBC and is not evidence about the BBC, its staff or its review.",
-      "entries": [
-        {
-          "id": "pompeo-clip",
-          "title": "Mike Pompeo: “they don’t write about the victims of Gaza”",
-          "kind": "Published video",
-          "date": "2026-01-14",
-          "video": {
-            "provider": "youtube",
-            "id": "9vA2e3RLAUM",
-            "title": "Former US Secretary of State Mike Pompeo says history should not be written about Gaza’s victims",
-            "url": "https://www.youtube.com/watch?v=9vA2e3RLAUM",
-            "channel": "Anadolu English",
-            "orientation": "portrait"
-          },
-          "paragraphs": [
-            {
-              "text": "The clip is a YouTube Short posted by Anadolu English on 14 January 2026, titled “Former US Secretary of State Mike Pompeo says history should not be written about Gaza’s victims”. The description says he was speaking at the MirYam Institute Israel Security Briefing. Mediaite reported the remarks on 13 January 2026.",
-              "sources": [
-                {
-                  "id": "pompeo-short"
-                },
-                {
-                  "id": "mediaite-pompeo"
-                }
-              ]
-            },
-            {
-              "text": "YouTube’s automatic English captions of the clip, checked against Mediaite’s transcript, record Pompeo saying: “we need to make sure that the story is told properly so that when the history books write this, they don’t write about the victims of Gaza, right?” He then said: “I should be a little more precise. There were victims in Gaza, right? It’s true. Um, there are civilian casualties in every war that’s ever been fought, but the victims were the people of the nation state of Israel. … The aggressor was the Iranian regime in the proxy of Hamas. And we need to make sure that the history books reflect that.” Mediaite reported that he received applause.",
-              "sources": [
-                {
-                  "id": "pompeo-short"
-                },
-                {
-                  "id": "mediaite-pompeo"
-                }
-              ]
-            },
-            {
-              "text": "This clip is included as commentary on how suffering in Gaza is described and remembered. The words are Mr Pompeo’s. The clip is embedded from YouTube and has not been downloaded or edited.",
-              "sources": [
-                {
-                  "id": "pompeo-short"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "independent-reporting",
       "title": "Independent reporting",
-      "intro": "Primary independent pieces on the BBC’s Israel–Gaza coverage, linked here for readers who want to start with the outlets’ own work. Each is that outlet’s reporting, analysis or opinion, not a finding of the Independent Tribunal, and each is discussed with the BBC’s responses further down the page.",
+      "intro": "Independent and alternative media pieces on the BBC’s Israel–Gaza coverage, linked here for readers who want to start with the outlets’ own work. Each is that outlet’s reporting, analysis or opinion, not a finding of the Independent Tribunal, and each is discussed with the BBC’s responses further down the page.",
       "entries": [
         {
           "id": "ir-links",
@@ -209,7 +164,7 @@
               ]
             },
             {
-              "text": "MintPress News, “Raffi Berg: BBC Middle East Editor Exposed as CIA, Mossad Collaborator” (3 January 2025). MintPress News reporting and commentary on Berg’s earlier work at the Foreign Broadcast Information Service and his book on a Mossad operation; the article says it does not claim Berg is a plant.",
+              "text": "MintPress News, “Raffi Berg: BBC Middle East Editor Exposed as CIA, Mossad Collaborator” (3 January 2025). The headline is MintPress News’s own characterisation; the article itself states that it “does not claim that Berg or anyone at the BBC is a plant”. It reports on Berg’s earlier work at the Foreign Broadcast Information Service and his book on a Mossad operation.",
               "sources": [
                 {
                   "id": "mintpress-berg"
@@ -223,7 +178,7 @@
               ]
             },
             {
-              "text": "Drop Site News, “The BBC’s Civil War Over Gaza” (Owen Jones, 19 December 2024). Owen Jones’s investigation, based on interviews with 13 anonymous current and former BBC staff, about BBC online coverage of Gaza and Berg’s role. The Independent Tribunal’s page on Jones is at /research/owen-jones/.",
+              "text": "Drop Site News, “The BBC’s Civil War Over Gaza” (Owen Jones, 19 December 2024). Owen Jones’s investigation, based on interviews with 13 anonymous current and former BBC staff, about BBC online coverage of Gaza and Berg’s role. See the Independent Tribunal’s page on Owen Jones.",
               "sources": [
                 {
                   "id": "dropsite-berg"
@@ -235,7 +190,7 @@
                   "url": "https://www.dropsitenews.com/p/bbc-civil-war-gaza-israel-biased-coverage"
                 },
                 {
-                  "text": "/research/owen-jones/",
+                  "text": "Owen Jones",
                   "url": "/research/owen-jones/"
                 }
               ]
@@ -312,13 +267,16 @@
               ]
             },
             {
-              "text": "Other findings CfMM reported: the BBC used emotive terms four times more often for Israeli victims; it applied “massacre” 18 times more to Israeli casualties; it used “murder” 220 times for Israelis and once for Palestinians; it interviewed 2,350 Israelis and 1,085 Palestinians on TV and radio; its presenters shared the Israeli perspective 2,340 times against 217 for the Palestinian perspective; it pressed 38 interviewees to condemn the 7 October attacks and applied no equivalent questioning to Israel’s actions; and only 0.5 per cent of articles mentioned Israel’s occupation, blockade or actions before 7 October (Middle East Eye).",
+              "text": "Other findings CfMM reported: the BBC used emotive terms almost four times more often for Israeli victims; it applied “massacre” almost 18 times more to Israeli casualties; it used “murder” 220 times for Israelis and once for Palestinians; it interviewed 2,350 Israelis and 1,085 Palestinians on TV and radio; its presenters shared the Israeli perspective 2,340 times against 217 for the Palestinian perspective; it pressed 38 interviewees to condemn the 7 October attacks and applied no equivalent questioning to Israel’s actions; and only 0.5 per cent of articles mentioned Israel’s occupation, blockade or actions before 7 October (Middle East Eye).",
               "sources": [
                 {
                   "id": "cfmm-page"
                 },
                 {
                   "id": "mee-cfmm"
+                },
+                {
+                  "id": "cfmm-report"
                 }
               ]
             },
@@ -597,7 +555,7 @@
           "kind": "Court record and statements",
           "paragraphs": [
             {
-              "text": "The ruling was not a strike-out, summary judgment or final decision, and no court has refused Berg a trial. Whether Jones’s honest opinion defence succeeds would depend on matters not yet decided, including whether an honest person could have held the opinion on the facts available. Caseboard lists amended particulars of claim filed on 24 March 2026 and a Master’s order on 19 May 2026. No trial date, settlement, discontinuance or costs order was found in this review as of 12 December 2026.",
+              "text": "The ruling was not a strike-out, summary judgment or final decision, and no court has refused Berg a trial. Whether Jones’s honest opinion defence succeeds would depend on matters not yet decided, including whether an honest person could have held the opinion on the facts available. Caseboard lists amended particulars of claim filed on 24 March 2026 and a Master’s order on 19 May 2026. No trial date, settlement, discontinuance or costs order was found in this review as of 31 December 2026.",
               "sources": [
                 {
                   "id": "berg-v-jones"
@@ -633,6 +591,22 @@
       "intro": "An open letter written by BBC journalists accused the BBC of the opposite bias to the one alleged in the Prescott memo. The signatories from the BBC are anonymous, and the letter’s claims about internal decisions are theirs.",
       "entries": [
         {
+          "id": "staff-letter-2024",
+          "title": "An earlier letter from BBC staff, November 2024",
+          "kind": "Signed open letter, as reported",
+          "date": "2024-11-02",
+          "paragraphs": [
+            {
+              "text": "On 2 November 2024 Al Jazeera reported, citing The Independent, that more than 100 anonymous BBC staff, together with more than 200 people from the media industry and others, had written to the director general, Tim Davie, and the chief executive of BBC News, Deborah Turness. The letter said: “Basic journalistic tenets have been lacking when it comes to holding Israel to account for its actions.” It said that coverage that “failed to robustly challenge Israeli claims has systematically dehumanised Palestinians”, and called on the BBC to make clear when Israel is the perpetrator in headlines, to include historical context predating October 2023 and to challenge Israeli officials robustly in interviews. These are the signatories’ allegations.",
+              "sources": [
+                {
+                  "id": "staff-letter-2024"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "id": "open-letter",
           "title": "What the letter says",
           "kind": "Signed open letter",
@@ -649,6 +623,9 @@
                 },
                 {
                   "id": "open-letter-doc"
+                },
+                {
+                  "id": "yahoo-telegraph-letter"
                 }
               ]
             },
@@ -698,6 +675,47 @@
           ]
         },
         {
+          "id": "warzone-findings",
+          "title": "The separate documentary: Gaza: How to Survive a Warzone",
+          "kind": "Regulator’s decision and broadcaster’s complaints ruling",
+          "date": "2025-10-17",
+          "paragraphs": [
+            {
+              "text": "The BBC said it had paused Gaza: Doctors Under Attack in April 2025 while a review of a separate Gaza documentary was under way. That documentary was Gaza: How to Survive a Warzone, broadcast on BBC Two in February 2025 and later removed from iPlayer after it emerged that its narrator, a 13-year-old boy, was the son of a deputy minister in the Hamas administration.",
+              "sources": [
+                {
+                  "id": "bbc-medics"
+                },
+                {
+                  "id": "bbc-ofcom-warzone"
+                }
+              ]
+            },
+            {
+              "text": "On 14 July 2025 the BBC’s Executive Complaints Unit upheld complaints about the narrator’s contribution, saying viewers should have been told about his family connection and that the failure to do so breached the BBC’s standards. It did not uphold other complaints, including about the accuracy of translations, duty of care and the editing of sequences. In July 2025 an internal review by Peter Johnston, the BBC’s director of editorial complaints and reviews, found that the programme breached the BBC’s editorial guidelines on accuracy.",
+              "sources": [
+                {
+                  "id": "ecu-warzone"
+                },
+                {
+                  "id": "bbc-ofcom-warzone"
+                }
+              ]
+            },
+            {
+              "text": "On 17 October 2025 Ofcom found that the programme broke the rule that factual programmes must not materially mislead the audience, because it failed to disclose that the narrator’s father held a position in the Hamas-run administration. Ofcom called this a serious breach and directed the BBC to broadcast a statement of its findings on BBC Two. A BBC spokesperson said: “The Ofcom ruling is in line with the findings of Peter Johnston’s review, that there was a significant failing in the documentary in relation to the BBC’s Editorial Guidelines on accuracy, which reflects Rule 2.2 of Ofcom’s Broadcasting Code. We have apologised for this and we accept Ofcom’s decision in full.”",
+              "sources": [
+                {
+                  "id": "ofcom-warzone"
+                },
+                {
+                  "id": "bbc-ofcom-warzone"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "id": "letter-responses",
           "title": "The BBC’s responses",
           "kind": "Broadcaster’s statement",
@@ -723,6 +741,9 @@
               "sources": [
                 {
                   "id": "telegraph-letter"
+                },
+                {
+                  "id": "yahoo-telegraph-letter"
                 }
               ]
             }
@@ -733,7 +754,7 @@
     {
       "id": "editorial-bias-2025",
       "title": "The 2025 BBC editorial bias allegations",
-      "intro": "The 2025 allegations came from the opposite direction to the open letter above. This section follows the Wikipedia overview of the episode, but each point below is checked against the primary news, BBC and parliamentary record.",
+      "intro": "The 2025 allegations came from the opposite direction to the open letter above. This section follows the Wikipedia overview of the episode, but each point below is checked against the primary news, BBC and parliamentary record. The “leaked internal report” at the centre of it is a memo by a former BBC adviser, first reported by The Telegraph. This page has not seen the memo itself and relies on how The Telegraph, BBC News and GB News quoted it.",
       "entries": [
         {
           "id": "eb-allegations",
@@ -742,7 +763,7 @@
           "date": "2025-11-04",
           "paragraphs": [
             {
-              "text": "The Telegraph reported on 4 November 2025 a leaked memo by Michael Prescott, a former external adviser to the BBC’s Editorial Guidelines and Standards Committee. Reuters summarised its key claims: that a Panorama programme, “Trump: A Second Chance?”, spliced together two separate excerpts of a Donald Trump speech so that he appeared to incite the January 2021 Capitol riot; that several contributors to the BBC’s Arabic service had selectively covered stories critical of Israel, and that BBC’s main English-language site published 19 separate articles about the hostages taken by Hamas on 7 October 2023 while BBC Arabic published none; and that stories raising “difficult questions” about transgender issues were often overlooked. Wikipedia’s overview of the episode gives the same outline.",
+              "text": "The Telegraph reported on 4 November 2025 a leaked memo by Michael Prescott, who until June 2025 had been an independent adviser to the BBC’s Editorial Guidelines and Standards Committee. It described the document as a 19-page letter to the BBC Board, sent to all board members and circulating in government departments. BBC News reported that a whistleblower had sent a copy of the 19-page dossier to every member of the BBC Board, and said BBC News had not seen a copy of the memo. Reuters summarised its key claims: that a Panorama programme, “Trump: A Second Chance?”, spliced together two separate excerpts of a Donald Trump speech so that he appeared to incite the January 2021 Capitol riot; that several contributors to the BBC’s Arabic service had selectively covered stories critical of Israel, and that BBC’s main English-language site published 19 separate articles about the hostages taken by Hamas on 7 October 2023 while BBC Arabic published none; and that stories raising “difficult questions” about transgender issues were often overlooked. Wikipedia’s overview of the episode gives the same outline.",
               "sources": [
                 {
                   "id": "reuters-memo"
@@ -752,11 +773,14 @@
                 },
                 {
                   "id": "wikipedia-2025"
+                },
+                {
+                  "id": "bbc-prescott"
                 }
               ]
             },
             {
-              "text": "The Telegraph’s headline put the Gaza allegation as “BBC’s bias ‘pushed Hamas lies around the world’”. Those are the Telegraph’s and the memo’s allegations. The BBC’s spokesperson responded that “where mistakes have been made or errors have occurred we have acknowledged them at the time and taken action” (see the leaked-memo section below).",
+              "text": "The Telegraph’s headline put the Gaza allegation as “BBC’s bias ‘pushed Hamas lies around the world’”. Those are the Telegraph’s and the memo’s allegations. The BBC’s spokesperson responded that “where mistakes have been made or errors have occurred we have acknowledged them at the time and taken action” (see the BBC’s response to the memo below).",
               "sources": [
                 {
                   "id": "telegraph-leak"
@@ -765,6 +789,132 @@
                   "id": "bbc-prescott"
                 }
               ]
+            },
+            {
+              "text": "The earlier GB News article, published on 4 November 2025, carried the headline: “BBC ‘pushed Hamas lies around the world and chose to minimise Israeli suffering’ in Gaza documentary as broadcaster deemed ‘not safe’”. It reported: “The BBC’s Arabic news channel ‘minimised Israeli suffering’ in the war against Gaza in order to ‘paint Israel as the aggressor’, according to a leaked internal report.”",
+              "sources": [
+                {
+                  "id": "gbnews-leak"
+                }
+              ]
+            },
+            {
+              "text": "The phrase “pushed Hamas lies around the world” in that headline comes from the former director of BBC Television, Danny Cohen, speaking to The Telegraph, as GB News reported. It is Cohen’s characterisation, not a finding of any review. GB News also linked the memo to the separate controversy over a BBC Two documentary, “Gaza: How to Survive a Warzone”; that documentary and the findings about it are set out in the section on the BBC journalists’ open letter. The leaked memo and the documentary are separate matters.",
+              "sources": [
+                {
+                  "id": "gbnews-leak"
+                },
+                {
+                  "id": "telegraph-leak"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "the-phrase-in-context",
+          "title": "What the phrase referred to",
+          "kind": "Leaked memo, as reported",
+          "paragraphs": [
+            {
+              "text": "In the Telegraph’s account, the words “minimise Israeli suffering and paint Israel as the aggressor” appear in a passage about one story: a rocket attack on a football game in Majdal Shams in the Israeli-occupied Golan Heights in July 2024, which killed nine children. The Telegraph said the memo found “critically different treatment” of that story by the main BBC news website and BBC Arabic. It said the English-language report included Hezbollah’s denial alongside evidence that Hezbollah had fired rockets at other sites nearby, while BBC Arabic gave greater prominence to Hezbollah’s denial, did not mention the other rocket attacks or the deaths of children, and the next day reported claims that Israel had faked the attack.",
+              "sources": [
+                {
+                  "id": "telegraph-leak"
+                }
+              ],
+              "evidence": "reported_documentary"
+            },
+            {
+              "text": "The Telegraph quoted Mr Prescott: “It is hard to conclude anything other than that BBC Arabic’s story treatment was designed to minimise Israeli suffering and paint Israel as the aggressor.” In this sentence the subject is “BBC Arabic’s story treatment” of the Majdal Shams attack. The Telegraph’s opening paragraph and GB News both use the phrase more broadly, about BBC Arabic’s coverage of “the war in Gaza”.",
+              "sources": [
+                {
+                  "id": "telegraph-leak"
+                },
+                {
+                  "id": "gbnews-leak"
+                },
+                {
+                  "id": "gbnews-review"
+                }
+              ],
+              "evidence": "reported_documentary"
+            },
+            {
+              "text": "The memo also said, according to the Telegraph, that allegations against Israel were “raced to air” without adequate checks, suggesting either carelessness or “a desire always to believe the worst about Israel”, and that the BBC had given “unjustifiable weight” to Hamas’s claims about the death toll in Gaza. The words “which are widely accepted to have been exaggerated for propaganda purposes” that follow in the Telegraph’s sentence are the newspaper’s, not a quotation from the memo.",
+              "sources": [
+                {
+                  "id": "telegraph-leak"
+                }
+              ],
+              "evidence": "reported_documentary"
+            },
+            {
+              "text": "The Telegraph also reported that the memo relied on an internal review by the BBC’s senior editorial adviser, David Grossman, of five months of coverage from May to October 2024 (535 articles on the English-language website and 523 on BBC Arabic). According to the memo, that review found the main BBC website had 19 stories about the Israeli hostages and BBC Arabic none, and found differences in the handling of individual stories, including the rescue of a Yazidi woman from Gaza and a Hamas attack in Jaffa in October 2024 that killed seven Israeli civilians.",
+              "sources": [
+                {
+                  "id": "telegraph-leak"
+                }
+              ],
+              "evidence": "reported_documentary"
+            },
+            {
+              "text": "In the same article GB News wrote that “a leaked internal report claimed BBC News Arabic ‘minimised Israeli suffering’ in its conflict with Gaza to ‘paint Israel as the aggressor’, with claims and allegations against Israel said to have been ‘raced to air’ without appropriate checks.” The article does not name the author of the leaked report.",
+              "sources": [
+                {
+                  "id": "gbnews-review"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bbc-response-2025",
+          "title": "The BBC’s response to the memo",
+          "kind": "Broadcaster’s statement",
+          "date": "2025-11-04",
+          "paragraphs": [
+            {
+              "text": "A BBC spokesperson said: “While we don’t comment on leaked documents, when the BBC receives feedback it takes it seriously and considers it carefully.” The spokesperson added: “With regard to BBC News Arabic, where mistakes have been made or errors have occurred we have acknowledged them at the time and taken action. We have also previously acknowledged that certain contributors should not have been used and have improved our processes to avoid a repeat of this.”",
+              "sources": [
+                {
+                  "id": "bbc-prescott"
+                }
+              ]
+            },
+            {
+              "text": "According to the Telegraph, the memo recorded that Jonathan Munro, senior controller of BBC news content, had responded to the Grossman review by describing BBC Arabic’s reporters as an “unrivalled source of knowledge and editorial content for the wider BBC” who had delivered “exceptional journalism”, and by saying that the prominence given to Hamas statements “helps understanding of what Palestinians in the West Bank and Gaza may be hearing”. That is Mr Munro’s position as reported in the memo.",
+              "sources": [
+                {
+                  "id": "telegraph-leak"
+                }
+              ],
+              "evidence": "reported_documentary"
+            }
+          ]
+        },
+        {
+          "id": "icj-reporting",
+          "title": "The memo’s point about the International Court of Justice",
+          "kind": "Leaked memo, as reported; court order",
+          "paragraphs": [
+            {
+              "text": "The Telegraph reported that the memo criticised the BBC for reporting that the International Court of Justice had found a “plausible case of genocide” in Gaza. It said the former ICJ President, Joan Donoghue, had told the BBC’s HardTalk that the media had widely misinterpreted the Court’s findings.",
+              "sources": [
+                {
+                  "id": "telegraph-leak"
+                }
+              ],
+              "evidence": "reported_documentary"
+            },
+            {
+              "text": "The Court’s own summary of its order of 26 January 2024 says that “at least some of the rights claimed by South Africa and for which it is seeking protection are plausible”, including “the right of the Palestinians in Gaza to be protected from acts of genocide”. The order was on provisional measures; the Court has not decided the merits of South Africa’s case. This page labels the order as a court order, not a report.",
+              "sources": [
+                {
+                  "id": "icj-order-summary"
+                }
+              ],
+              "evidence": "checked"
             }
           ]
         },
@@ -851,205 +1001,19 @@
               ]
             },
             {
-              "text": "Mr Trump sued the BBC for $10 billion over the Panorama edit in a Florida federal court in December 2025. The BBC says there is no basis for a defamation claim. Politico reported on 11 November 2026 that a federal judge rejected the BBC’s motion to dismiss. That is a separate US case about the Panorama edit, not about Gaza.",
+              "text": "Mr Trump sued the BBC for $10 billion over the Panorama edit in a Florida federal court in December 2025. The BBC says there is no basis for a defamation claim. BBC News reported on 11 November 2026 that a federal judge rejected the BBC’s motion to dismiss the defamation claim, while dismissing a separate claim under Florida’s unfair trade practices law. On 15 December 2026 BBC News reported that a trial date had been set for 3 May 2027 in Florida, and that Mr Trump had agreed to give a deposition on 19–20 January 2027. That is a separate US case about the Panorama edit, not about Gaza.",
               "sources": [
                 {
                   "id": "politico-trump-bbc"
                 },
                 {
                   "id": "independent-apology"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "leaked-memo",
-      "title": "The leaked memo: who wrote it and what it said",
-      "intro": "The “leaked internal report” is a memo by a former BBC adviser, first reported by The Telegraph. This page has not seen the memo itself and relies on how The Telegraph, BBC News and GB News quoted it.",
-      "entries": [
-        {
-          "id": "prescott-memo",
-          "title": "Michael Prescott’s memo, November 2025",
-          "kind": "Leaked memo, as reported",
-          "date": "2025-11-04",
-          "paragraphs": [
-            {
-              "text": "The Telegraph reported on 4 November 2025 that the memo was written by Michael Prescott, who until June 2025 had been an independent adviser to the BBC’s Editorial Guidelines and Standards Committee. It described the document as a 19-page letter to the BBC Board, sent to all board members and circulating in government departments. The same memo also raised the editing of Donald Trump’s speech in a Panorama documentary.",
-              "sources": [
-                {
-                  "id": "telegraph-leak"
                 },
                 {
-                  "id": "bbc-prescott"
-                }
-              ],
-              "evidence": "reported_documentary"
-            },
-            {
-              "text": "BBC News reported that a whistleblower had sent a copy of the 19-page dossier to every member of the BBC Board, and said BBC News had not seen a copy of the memo.",
-              "sources": [
-                {
-                  "id": "bbc-prescott"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "the-phrase-in-context",
-          "title": "What the phrase referred to",
-          "kind": "Leaked memo, as reported",
-          "paragraphs": [
-            {
-              "text": "In the Telegraph’s account, the words “minimise Israeli suffering and paint Israel as the aggressor” appear in a passage about one story: a rocket attack on a football game in Majdal Shams in the Israeli-occupied Golan Heights in July 2024, which killed nine children. The Telegraph said the memo found “critically different treatment” of that story by the main BBC news website and BBC Arabic. It said the English-language report included Hezbollah’s denial alongside evidence that Hezbollah had fired rockets at other sites nearby, while BBC Arabic gave greater prominence to Hezbollah’s denial, did not mention the other rocket attacks or the deaths of children, and the next day reported claims that Israel had faked the attack.",
-              "sources": [
-                {
-                  "id": "telegraph-leak"
-                }
-              ],
-              "evidence": "reported_documentary"
-            },
-            {
-              "text": "The Telegraph quoted Mr Prescott: “It is hard to conclude anything other than that BBC Arabic’s story treatment was designed to minimise Israeli suffering and paint Israel as the aggressor.” In this sentence the subject is “BBC Arabic’s story treatment” of the Majdal Shams attack. The Telegraph’s opening paragraph and GB News both use the phrase more broadly, about BBC Arabic’s coverage of “the war in Gaza”.",
-              "sources": [
-                {
-                  "id": "telegraph-leak"
+                  "id": "bbc-trump-ruling"
                 },
                 {
-                  "id": "gbnews-leak"
-                },
-                {
-                  "id": "gbnews-review"
-                }
-              ],
-              "evidence": "reported_documentary"
-            },
-            {
-              "text": "The memo also said, according to the Telegraph, that allegations against Israel were “raced to air” without adequate checks, suggesting either carelessness or “a desire always to believe the worst about Israel”, and that the BBC had given “unjustifiable weight” to Hamas’s claims about the death toll in Gaza. The words “which are widely accepted to have been exaggerated for propaganda purposes” that follow in the Telegraph’s sentence are the newspaper’s, not a quotation from the memo.",
-              "sources": [
-                {
-                  "id": "telegraph-leak"
-                }
-              ],
-              "evidence": "reported_documentary"
-            },
-            {
-              "text": "The Telegraph also reported that the memo relied on an internal review by the BBC’s senior editorial adviser, David Grossman, of five months of coverage from May to October 2024 (535 articles on the English-language website and 523 on BBC Arabic). According to the memo, that review found the main BBC website had 19 stories about the Israeli hostages and BBC Arabic none, and found differences in the handling of individual stories, including the rescue of a Yazidi woman from Gaza and a Hamas attack in Jaffa in October 2024 that killed seven Israeli civilians.",
-              "sources": [
-                {
-                  "id": "telegraph-leak"
-                }
-              ],
-              "evidence": "reported_documentary"
-            }
-          ]
-        },
-        {
-          "id": "bbc-response-2025",
-          "title": "The BBC’s response to the memo",
-          "kind": "Broadcaster’s statement",
-          "date": "2025-11-04",
-          "paragraphs": [
-            {
-              "text": "A BBC spokesperson said: “While we don’t comment on leaked documents, when the BBC receives feedback it takes it seriously and considers it carefully.” The spokesperson added: “With regard to BBC News Arabic, where mistakes have been made or errors have occurred we have acknowledged them at the time and taken action. We have also previously acknowledged that certain contributors should not have been used and have improved our processes to avoid a repeat of this.”",
-              "sources": [
-                {
-                  "id": "bbc-prescott"
-                }
-              ]
-            },
-            {
-              "text": "According to the Telegraph, the memo recorded that Jonathan Munro, senior controller of BBC news content, had responded to the Grossman review by describing BBC Arabic’s reporters as an “unrivalled source of knowledge and editorial content for the wider BBC” who had delivered “exceptional journalism”, and by saying that the prominence given to Hamas statements “helps understanding of what Palestinians in the West Bank and Gaza may be hearing”. That is Mr Munro’s position as reported in the memo.",
-              "sources": [
-                {
-                  "id": "telegraph-leak"
-                }
-              ],
-              "evidence": "reported_documentary"
-            }
-          ]
-        },
-        {
-          "id": "icj-reporting",
-          "title": "The memo’s point about the International Court of Justice",
-          "kind": "Leaked memo, as reported; court order",
-          "paragraphs": [
-            {
-              "text": "The Telegraph reported that the memo criticised the BBC for reporting that the International Court of Justice had found a “plausible case of genocide” in Gaza. It said the former ICJ President, Joan Donoghue, had told the BBC’s HardTalk that the media had widely misinterpreted the Court’s findings.",
-              "sources": [
-                {
-                  "id": "telegraph-leak"
-                }
-              ],
-              "evidence": "reported_documentary"
-            },
-            {
-              "text": "The Court’s own summary of its order of 26 January 2024 says that “at least some of the rights claimed by South Africa and for which it is seeking protection are plausible”, including “the right of the Palestinians in Gaza to be protected from acts of genocide”. The order was on provisional measures; the Court has not decided the merits of South Africa’s case. This page labels the order as a court order, not a report.",
-              "sources": [
-                {
-                  "id": "icj-order-summary"
-                }
-              ],
-              "evidence": "checked"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "gb-news-reports",
-      "title": "What GB News reported",
-      "intro": "Two GB News articles by Ben McCaffrey are the starting point for this page. One is from December 2026. The other, about the leaked memo, is from November 2025.",
-      "entries": [
-        {
-          "id": "gbnews-2026",
-          "title": "GB News, 3 December 2026: the review",
-          "kind": "News report",
-          "date": "2026-12-03",
-          "paragraphs": [
-            {
-              "text": "On 3 December 2026 GB News reported that the BBC had “launched a major review into its coverage of the Israel-Gaza conflict in the Middle East, amid longstanding accusations of bias and antisemitism”. It said the review, led by Sir Jonathan Stephens, would span the two years between immediately before the 7 October 2023 attacks and October 2025, and would include BBC News Arabic.",
-              "sources": [
-                {
-                  "id": "gbnews-review"
-                }
-              ]
-            },
-            {
-              "text": "In the same article GB News wrote that “a leaked internal report claimed BBC News Arabic ‘minimised Israeli suffering’ in its conflict with Gaza to ‘paint Israel as the aggressor’, with claims and allegations against Israel said to have been ‘raced to air’ without appropriate checks.” The article does not name the author of the leaked report.",
-              "sources": [
-                {
-                  "id": "gbnews-review"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "gbnews-2025",
-          "title": "GB News, 4 November 2025: the leaked memo",
-          "kind": "News report",
-          "date": "2025-11-04",
-          "paragraphs": [
-            {
-              "text": "The earlier GB News article, published on 4 November 2025, carried the headline: “BBC ‘pushed Hamas lies around the world and chose to minimise Israeli suffering’ in Gaza documentary as broadcaster deemed ‘not safe’”. It reported: “The BBC’s Arabic news channel ‘minimised Israeli suffering’ in the war against Gaza in order to ‘paint Israel as the aggressor’, according to a leaked internal report.”",
-              "sources": [
-                {
-                  "id": "gbnews-leak"
-                }
-              ]
-            },
-            {
-              "text": "The phrase “pushed Hamas lies around the world” in that headline comes from the former director of BBC Television, Danny Cohen, speaking to The Telegraph, as GB News reported. It is Cohen’s characterisation, not a finding of any review. The article also linked the memo to the separate controversy over a BBC Two documentary, “Gaza: How to Survive a Warzone”, which was narrated by the son of a Hamas official and which Ofcom later found “materially misleading” for failing to disclose that. The leaked memo and the documentary are separate matters.",
-              "sources": [
-                {
-                  "id": "gbnews-leak"
-                },
-                {
-                  "id": "telegraph-leak"
+                  "id": "bbc-trump-trial"
                 }
               ]
             }
@@ -1085,7 +1049,7 @@
               ]
             },
             {
-              "text": "Sir Jonathan said the panel’s focus would be “to see what practical lessons there are for how the BBC upholds accuracy and due impartiality in its future coverage”. BBC Chair Samir Shah said he hoped the review would “provide valuable insights and recommendations to strengthen the BBC’s journalism”.",
+              "text": "Sir Jonathan said the panel’s focus would be “to see what practical lessons there are for how the BBC upholds accuracy and due impartiality in its future coverage”. BBC Chair Samir Shah said he hoped the review would “provide valuable insights and recommendations to strengthen the BBC’s journalism”. The BBC said the panel was seeking input from audiences and stakeholders, and that views could be submitted to thematicreview@bbc.co.uk.",
               "sources": [
                 {
                   "id": "bbc-review-announce"
@@ -1099,6 +1063,14 @@
           "title": "Reactions to the review",
           "kind": "Commentary and campaign statements",
           "paragraphs": [
+            {
+              "text": "On 3 December 2026 GB News reported that the BBC had “launched a major review into its coverage of the Israel-Gaza conflict in the Middle East, amid longstanding accusations of bias and antisemitism”. It said the review, led by Sir Jonathan Stephens, would span the two years between immediately before the 7 October 2023 attacks and October 2025, and would include BBC News Arabic.",
+              "sources": [
+                {
+                  "id": "gbnews-review"
+                }
+              ]
+            },
             {
               "text": "The journalist David Collier told GB News that “any serious scrutiny of the BBC’s coverage is welcome” but that he did not believe the review would amount to serious scrutiny, because it was commissioned by the BBC Board and conducted by “a panel drawn largely from the establishment media and public-service world”. He said the BBC’s “entire supply chain of Middle East news” was, in his view, compromised. That is his opinion.",
               "sources": [
@@ -1133,13 +1105,66 @@
               ]
             },
             {
-              "text": "Separately, the government’s antisemitism adviser, Lord Mann, launched an investigation in November 2026 into allegations of a hostile working environment for Jews at the BBC. The BBC said it takes “any and all allegations of discrimination extremely seriously”, and BBC deputy director general Rhodri Talfan Davies had said earlier in November that “there is no evidence of any systemic issue within the BBC that would merit” an independent inquiry into antisemitism.",
+              "text": "Separately, the government’s antisemitism adviser, Lord Mann, launched an investigation in November 2026 into allegations of a hostile working environment for Jews at the BBC. The BBC said it takes “any and all allegations of discrimination extremely seriously”, and BBC deputy director general Rhodri Talfan Davies had said earlier in November that “there is no evidence of any systemic issue within the BBC that would merit” an independent inquiry into antisemitism. Lord Mann said he planned to have his investigation “totally completed and reported to the BBC and the government before Easter”, that is, in spring 2027.",
               "sources": [
                 {
                   "id": "mann-bbc"
                 },
                 {
                   "id": "gbnews-review"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pompeo",
+      "title": "Mike Pompeo: “they don’t write about the victims of Gaza”",
+      "intro": "Published commentary by a public figure, included here as context for the section that follows on the scale of suffering in Gaza. It is not about the BBC and is not evidence about the BBC, its staff or its review.",
+      "entries": [
+        {
+          "id": "pompeo-clip",
+          "title": "Mike Pompeo: “they don’t write about the victims of Gaza”",
+          "kind": "Published video",
+          "date": "2026-01-14",
+          "video": {
+            "provider": "youtube",
+            "id": "9vA2e3RLAUM",
+            "title": "Former US Secretary of State Mike Pompeo says history should not be written about Gaza’s victims",
+            "url": "https://www.youtube.com/watch?v=9vA2e3RLAUM",
+            "channel": "Anadolu English",
+            "orientation": "portrait"
+          },
+          "paragraphs": [
+            {
+              "text": "The clip is a YouTube Short posted by Anadolu English on 14 January 2026, titled “Former US Secretary of State Mike Pompeo says history should not be written about Gaza’s victims”. The description says he was speaking at the MirYam Institute Israel Security Briefing. Mediaite reported the remarks on 13 January 2026.",
+              "sources": [
+                {
+                  "id": "pompeo-short"
+                },
+                {
+                  "id": "mediaite-pompeo"
+                }
+              ]
+            },
+            {
+              "text": "YouTube’s automatic English captions of the clip, checked against Mediaite’s report and another published transcript of the clip, record Pompeo saying: “we need to make sure that the story is told properly so that when the history books write this, they don’t write about the victims of Gaza, right?” He then said: “I should be a little more precise. There were victims in Gaza, right? It’s true. Um, there are civilian casualties in every war that’s ever been fought, but the victims were the people of the nation state of Israel. … The aggressor was the Iranian regime in the proxy of Hamas. And we need to make sure that the history books reflect that.” Mediaite reported that he received applause.",
+              "sources": [
+                {
+                  "id": "pompeo-short"
+                },
+                {
+                  "id": "mediaite-pompeo"
+                }
+              ]
+            },
+            {
+              "text": "This clip is included as commentary on how suffering in Gaza is described and remembered. The words are Mr Pompeo’s. The clip is embedded from YouTube and has not been downloaded or edited.",
+              "sources": [
+                {
+                  "id": "pompeo-short"
                 }
               ]
             }
@@ -1174,7 +1199,15 @@
               ]
             },
             {
-              "text": "On the Israeli side, Reuters reported in November 2023 that Israel had revised the death toll from the 7 October 2023 Hamas-led attack to around 1,200. This figure is not a measure of the whole of each side’s suffering, but they show the difference in scale between the two recorded death tolls.",
+              "text": "On 31 December 2026 WAFA, citing medical sources, reported that the death toll since 7 October 2023 had risen to 75,009, with 176,849 injured, and that 1,856 people had been killed since the ceasefire took effect on 11 October 2025.",
+              "sources": [
+                {
+                  "id": "wafa-toll-dec31"
+                }
+              ]
+            },
+            {
+              "text": "On the Israeli side, Reuters reported in November 2023 that Israel had revised the death toll from the 7 October 2023 Hamas-led attack to around 1,200. This figure is not a measure of the whole of each side’s suffering, but the two figures show the difference in scale between the recorded death tolls.",
               "sources": [
                 {
                   "id": "reuters-oct7"
@@ -1225,7 +1258,7 @@
     {
       "id": "bbc-article-case-studies",
       "title": "BBC coverage case studies",
-      "intro": "Pages on specific BBC articles and broadcasts, and on how they were allegedly misleading in context. Each sets out the BBC item, the criticism of it, the context and the BBC’s response, attributed to their sources. The list is in progress.",
+      "intro": "Pages on specific BBC articles and broadcasts, and on how they were allegedly misleading in context. Each sets out the BBC item, the criticism of it, the context and the BBC’s response, attributed to their sources.",
       "entries": [
         {
           "id": "case-studies-list",
@@ -1233,7 +1266,7 @@
           "kind": "Research method",
           "paragraphs": [
             {
-              "text": "Published so far: “The lonely death”: the BBC headline on Muhammad Bhar (July 2024), and “Killed in crush”: the BBC on 20 deaths at a GHF aid site (July 2025). More are in progress. The category hub is BBC coverage case studies.",
+              "text": "Published so far: “The lonely death”: the BBC headline on Muhammad Bhar (July 2024), and “Killed in crush”: the BBC on 20 deaths at a GHF aid site (July 2025). The category hub is BBC coverage case studies.",
               "sources": [],
               "links": [
                 {
@@ -1265,7 +1298,7 @@
           "kind": "Coverage limitation",
           "paragraphs": [
             {
-              "text": "This page draws only on publicly available sources and media reporting. The assessment at the top is the opinion of Mars Robertson and the Independent Tribunal; everything else is attributed to its source. Nothing here is a finding about the BBC, BBC News Arabic, Sir Robbie Gibb, Raffi Berg, Owen Jones, Michael Prescott, the Centre for Media Monitoring or any commentator, and the page does not adopt any source’s characterisation. The CfMM figures are taken from CfMM’s published summary and checked against press reports; the full 180-page report has not been read here, so its method is described from CfMM and the press. The leaked memo has not been inspected and is known from newspaper quotation. Wikipedia’s overview of the 2025 allegations was used only as a map, and each point was checked against the primary source cited. Allegations by anonymous BBC staff are known from the open letter and from Drop Site News. Berg v Jones has not been finally decided: the March 2026 judgment determined meaning and whether the words were opinion, not whether the opinion is right. Casualty figures are those published by the named bodies on the dates given. No right of reply was sought for this page; positions are taken from statements already on the public record, as cited.",
+              "text": "This page draws only on publicly available sources and media reporting. The assessment at the top is the opinion of Mars Robertson and the Independent Tribunal; everything else is attributed to its source. Nothing here is a finding about the BBC, BBC News Arabic, Sir Robbie Gibb, Raffi Berg, Owen Jones, Michael Prescott, the Centre for Media Monitoring or any commentator, and the page does not adopt any source’s characterisation. The CfMM figures are taken from CfMM’s published summary and full report (188 pages) and checked against press reports. The leaked memo has not been inspected and is known from newspaper quotation. Wikipedia’s overview of the 2025 allegations was used only as a map, and each point was checked against the primary source cited. Allegations by anonymous BBC staff are known from the open letter and from Drop Site News. Berg v Jones has not been finally decided: the March 2026 judgment determined meaning and whether the words were opinion, not whether the opinion is right. Casualty figures are those published by the named bodies on the dates given. No right of reply was sought for this page; positions are taken from statements already on the public record, as cited.",
               "sources": []
             }
           ]
@@ -1284,7 +1317,7 @@
           "kind": "Satirical commentary",
           "paragraphs": [
             {
-              "text": "The graphic below is satire. It shows a gold “award” trophy topped by a washing machine marked BBC, with the plaque “Propaganda Award” and the caption “for whitewashing war crimes and genocide, and encouraging Israel for even greater impunity”. The washing machine is the joke, a visual pun on “spin” and “whitewashing”. The caption is exaggeration meant to express the opinion in the assessment at the top of this page, in the way a satirical award does.",
+              "text": "The graphic shows a gold “award” trophy topped by a washing machine marked BBC, with the plaque “Propaganda Award” and the caption “for whitewashing war crimes and genocide, and encouraging Israel for even greater impunity”. The washing machine is the joke, a visual pun on “spin” and “whitewashing”. The caption is exaggeration meant to express the opinion in the assessment at the top of this page, in the way a satirical award does.",
               "sources": []
             },
             {
@@ -1439,20 +1472,32 @@
     {
       "id": "icj-order-summary",
       "title": "Summary of the Order of 26 January 2024: Application of the Convention on the Prevention and Punishment of the Crime of Genocide in the Gaza Strip (South Africa v. Israel)",
-      "publisher": "International Court of Justice (via UNISPAL)",
+      "publisher": "International Court of Justice",
       "type": "Court order: official summary",
-      "url": "https://www.un.org/unispal/wp-content/uploads/2024/01/192-20240126-sum-01-00-en.pdf",
+      "url": "https://www.icj-cij.org/sites/default/files/case-related/192/192-20240126-sum-01-00-en.pdf",
       "date": "2024-01-26",
-      "checked": "2026-12-04"
+      "checked": "2026-12-31",
+      "archives": [
+        {
+          "url": "https://web.archive.org/web/20261201134016/https://www.un.org/unispal/wp-content/uploads/2024/01/192-20240126-sum-01-00-en.pdf",
+          "captured": "2026-12-01"
+        }
+      ]
     },
     {
       "id": "un-coi-genocide",
       "title": "Legal analysis of the conduct of Israel in Gaza pursuant to the Convention on the Prevention and Punishment of the Crime of Genocide (A/HRC/60/CRP.3)",
-      "publisher": "UN Independent International Commission of Inquiry on the Occupied Palestinian Territory, including East Jerusalem, and Israel",
+      "publisher": "UN Independent International Commission of Inquiry on the Occupied Palestinian Territory, including East Jerusalem, and Israel (UN Official Document System)",
       "type": "UN commission of inquiry report (conference room paper)",
-      "url": "https://www.un.org/unispal/wp-content/uploads/2025/09/a-hrc-60-crp-3.pdf",
+      "url": "https://docs.un.org/en/A/HRC/60/CRP.3",
       "date": "2025-09-16",
-      "checked": "2026-12-04"
+      "checked": "2026-12-31",
+      "archives": [
+        {
+          "url": "https://web.archive.org/web/20261211013743/https://www.un.org/unispal/wp-content/uploads/2025/09/a-hrc-60-crp-3.pdf",
+          "captured": "2026-12-11"
+        }
+      ]
     },
     {
       "id": "ap-coi",
@@ -1600,11 +1645,11 @@
     {
       "id": "us-red-sea-spies",
       "title": "Red Sea Spies: Raffi Berg in conversation with Rabbi Michael Laitner",
-      "publisher": "United Synagogue (YouTube)",
+      "publisher": "United Synagogue (TheUS.tv)",
       "type": "Published video (book talk)",
-      "url": "https://www.youtube.com/watch?v=mObxc3crVhw",
+      "url": "https://theus.tv/red-sea-spies-raffi-berg-in-conversation-with-rabbi-michael-laitner",
       "date": "2020-06-14",
-      "checked": "2026-12-12"
+      "checked": "2026-12-31"
     },
     {
       "id": "grim-clip",
@@ -1684,7 +1729,13 @@
       "publisher": "Caseboard (court-filings aggregator)",
       "type": "Third-party summary of the court file",
       "url": "https://caseboard.io/cases/5581c61c-4eea-48c8-a5e5-b7d2269b39e2",
-      "checked": "2026-12-12"
+      "checked": "2026-12-12",
+      "archives": [
+        {
+          "url": "https://web.archive.org/web/20260312143418/https://caseboard.io/cases/5581c61c-4eea-48c8-a5e5-b7d2269b39e2",
+          "captured": "2026-03-12"
+        }
+      ]
     },
     {
       "id": "cfmm-page",
@@ -1828,6 +1879,69 @@
       "url": "https://institute.aljazeera.net/en/ajr/article/3250",
       "date": "2025-07-02",
       "checked": "2026-12-16"
+    },
+    {
+      "id": "wafa-toll-dec31",
+      "title": "Death toll from Israeli aggression on Gaza surges to 75,009",
+      "publisher": "WAFA (Palestinian news agency)",
+      "type": "News agency report of Gaza medical sources",
+      "url": "https://english.wafa.ps/Pages/Details/178281",
+      "date": "2026-12-31",
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "bbc-trump-trial",
+      "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+      "publisher": "BBC News (Press Association, Nardine Saad)",
+      "type": "News report of court proceedings",
+      "url": "https://www.bbc.com/news/articles/cqze74l94p3ko",
+      "date": "2026-12-15",
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "bbc-trump-ruling",
+      "title": "Judge allows Trump’s $10bn defamation case against BBC to proceed",
+      "publisher": "BBC News (Sareen Habeshian)",
+      "type": "Broadcaster’s own news report, including its statement",
+      "url": "https://www.bbc.co.uk/news/articles/cm93rpy6lx0do",
+      "date": "2026-11-11",
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "ofcom-warzone",
+      "title": "Ofcom investigation finds BBC Gaza documentary in breach of Broadcasting Code",
+      "publisher": "Ofcom",
+      "type": "Regulator’s decision",
+      "url": "https://www.ofcom.org.uk/tv-radio-and-on-demand/broadcast-standards/ofcom-investigation-finds-bbc-gaza-documentary-in-breach-of-broadcasting-code",
+      "date": "2025-10-17",
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "bbc-ofcom-warzone",
+      "title": "BBC Gaza documentary a ‘serious’ breach of rules, Ofcom says",
+      "publisher": "BBC News (Ian Youngs)",
+      "type": "Broadcaster’s own news report, including its statement",
+      "url": "https://www.bbc.co.uk/news/articles/c629j5m2n01o",
+      "date": "2025-10-17",
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "ecu-warzone",
+      "title": "Gaza: How to Survive a Warzone: ECU Statement",
+      "publisher": "BBC Executive Complaints Unit",
+      "type": "Broadcaster’s complaints ruling",
+      "url": "https://www.bbc.co.uk/contact/ecu/gaza-how-to-survive-a-warzone",
+      "date": "2025-07-14",
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "yahoo-telegraph-letter",
+      "title": "BBC staff accuse corporation of ‘anti-Palestinian racism’ (The Telegraph, syndicated)",
+      "publisher": "Yahoo News (The Telegraph, Anita Singh)",
+      "type": "News report, syndicated copy of the Telegraph article as first published",
+      "url": "https://www.yahoo.com/news/bbc-staff-accuse-corporation-anti-131943203.html",
+      "date": "2025-07-02",
+      "checked": "2026-12-31"
     }
   ],
   "summary_links": [
@@ -1843,7 +1957,7 @@
   "redirect_from": [
     "/research/bbc-israel-coverage-review/"
   ],
-  "reader_notice": "“BBC is complicit” is the opinion of Mars Robertson and the Independent Tribunal. It is not a finding of any court, regulator or inquiry, and it is not a universally agreed conclusion. The BBC rejects allegations of bias. Everything below the assessment is sourced reporting, with the BBC’s, Raffi Berg’s and Sir Robbie Gibb’s responses set beside the allegations.",
+  "reader_notice": "“BBC is complicit” is the opinion of Mars Robertson and the Independent Tribunal. It is not a finding of any court, regulator or inquiry, and it is not a universally agreed conclusion. The BBC rejects allegations of bias. Below the assessment, the allegations are sourced reporting, set beside the BBC’s, Raffi Berg’s and Sir Robbie Gibb’s responses. The satirical commentary at the end is labelled separately.",
   "artworks": [
     {
       "src": "/images/spin-of-the-year-bbc-satire.webp",
@@ -1851,7 +1965,7 @@
       "height": 1024,
       "after_entry": "satire-spin-of-the-year",
       "alt": "Satirical graphic headed “Spin of the Year”. A gold trophy of orbiting rings holds a washing machine with “BBC” on its display, its drum swirling green and yellow, above a sign reading “BBC”. The black base has a brass plaque reading “Propaganda Award”. The caption reads “for whitewashing war crimes and genocide, and encouraging Israel for even greater impunity”, and a small credit in the corner reads “PLANETARY COUNCIL .ORG”.",
-      "caption": "Satire. Satirical award graphic supplied for this page, published as commentary on the BBC as an institution, not as evidence or a finding. The BBC denies bias. Open the image for full size.",
+      "caption": "Satire. Award graphic supplied for this page, published as commentary on the BBC as an institution, not as evidence or a finding. The BBC denies bias. Open the image for full size.",
       "transcript": "SPIN OF THE YEAR\nPROPAGANDA AWARD\nBBC (on a washing machine trophy)\nPLANETARY COUNCIL .ORG\nfor whitewashing war crimes and genocide, and encouraging Israel for even greater impunity"
     }
   ]
