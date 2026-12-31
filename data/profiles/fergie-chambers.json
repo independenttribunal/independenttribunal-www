@@ -5,7 +5,7 @@
   "disclaimer": "This page draws only on publicly available sources and media reporting.",
   "summary": "An individual profile and case record for James Cox Chambers Jr., known as Fergie Chambers: a self-described Marxist-Leninist who, as reported, sold his Cox Enterprises stake in 2023 for at least $250 million and funded left-wing, anti-imperialist and Palestinian causes. He was arrested in Ibiza on 10 July 2026 on a United States extradition request and held for 133 days, until Spain’s Audiencia Nacional released him on conditional bail on 20 November 2026 after the US acknowledged substantial errors in the Spanish translation of its supporting documents. He denies wrongdoing and calls the case political persecution. Independent Tribunal supports him and believes he is innocent; the legal framework, the translation evidence and the case against him are set out so readers can judge for themselves.",
   "card": {"takeaway": "Spain held him for 133 days on a US extradition request, then freed him on bail after the US admitted errors in its translated documents. He denies wrongdoing.", "facts": [2, 4, 5]},
-  "checked": "2026-12-05",
+  "checked": "2026-12-31",
   "jurisdiction": "Spain · United States · Ireland",
   "tags": [
     "extradition",
@@ -16,7 +16,7 @@
     "due-process"
   ],
   "scope": "A public-record profile and case record, not a verdict and not a court. It reports what the US authorities allege, what Chambers and his lawyers say, and what Spanish judges have decided so far, and it sets out Independent Tribunal’s own position in a clearly labelled section. An allegation is not a charge, a charge is not a conviction, and no court has found that Chambers is, or is not, guilty of anything. Reporting his political statements is not endorsing them.",
-  "status_note": "Status as of 5 December 2026. Sources reviewed on that date. The US criminal complaint is sealed, and the Interpol notice, the FBI affidavit, its Spanish translation and the Spanish court orders have not been inspected here: those parts rely on published reporting (see the evidence register). Legislation, the treaty texts and STC 32/2003 were read in the original. Reuters’ site refuses automated reading, so its 20 November report was checked against the identical wire text republished by syndication partners. No right of reply has been sought. This page is not legal advice.",
+  "status_note": "Status as of 5 December 2026. Sources reviewed on that date. The US criminal complaint is sealed, and the Interpol notice, the FBI affidavit, its Spanish translation and the Spanish court orders have not been inspected here: those parts rely on published reporting (see the evidence register). Legislation, the treaty texts and STC 32/2003 were read in the original. Reuters’ site refuses automated reading, so its 20 November report was checked against the identical wire text republished by syndication partners. No right of reply has been sought. This page is not legal advice. On 12 December 2026 Europa Press reported that the Audiencia Nacional would hold a technical hearing, hearing experts on the translation errors, before deciding on extradition; no date had been set, and the defence expected it in January. On 23 December 2026 The Guardian reported that his lawyers had petitioned the Irish High Court to rule the 18 November search of the Dublin house illegal and to have the seized items returned. No extradition decision or asylum decision had been reported by 31 December 2026. Rechecked on 31 December 2026.",
   "research_links": [
     {
       "id": "palestine-action",
@@ -45,7 +45,7 @@
     {
       "label": "Status",
       "value": "Extradition proceedings ongoing",
-      "detail": "No final decision by the Audiencia Nacional or the Spanish cabinet as of 5 December 2026",
+      "detail": "No final decision by the Audiencia Nacional or the Spanish cabinet as of 31 December 2026",
       "target": "extradition-proceedings"
     },
     {
@@ -1297,6 +1297,15 @@
                 }
               ],
               "evidence": "signed"
+            },
+            {
+              "text": "On 23 December 2026 The Guardian reported that Chambers’s lawyers had petitioned the Irish High Court to rule that the 18 November search was illegal, as a violation of the Irish constitution and the European Convention on Human Rights, and to order the return of the items seized. The petition, filed on 21 December, argues that the search did not consider whether communications with his Irish lawyer were among the items taken. His lawyer said FBI agents appear to have taken part, which he called “completely unprecedented”, and that the US request behind the search relied in part on a charge of material support of a terrorist organisation, which is not among the charges in the Spanish extradition case. These are the lawyer’s claims. An Garda Síochána said it had carried out a search in Dublin “acting in support of an international mutual legal aid request from a US Authority” and had no further comment. The Guardian said it contacted the US Department of Justice and the FBI and received no response. No ruling on the petition had been reported.",
+              "sources": [
+                {
+                  "id": "guardian-2026-12-23"
+                }
+              ],
+              "evidence": "signed"
             }
           ]
         },
@@ -1917,6 +1926,14 @@
               [
                 "1 Dec 2026",
                 "Calls for Spain to grant asylum before the government changes"
+              ],
+              [
+                "12 Dec 2026",
+                "Europa Press: the Audiencia Nacional will hold a technical hearing on the translation errors before deciding; no date set"
+              ],
+              [
+                "21 Dec 2026",
+                "Lawyers petition the Irish High Court over the Dublin search"
               ]
             ]
           },
@@ -1959,6 +1976,12 @@
                 },
                 {
                   "id": "murray-2026-11-15"
+                },
+                {
+                  "id": "ep-2026-12-12"
+                },
+                {
+                  "id": "guardian-2026-12-23"
                 }
               ],
               "evidence": "supported"
@@ -2056,7 +2079,7 @@
           "title": "Limits of this page",
           "paragraphs": [
             {
-              "text": "Status as of 5 December 2026: no final extradition decision; conditional release in force; asylum application pending. This page relies on published reporting and public law, not on the case documents, which are sealed or unpublished (see the evidence register). Reported court orders are quoted from press accounts. Craig Murray’s account is that of an observer and advocate. Outlets sometimes differ on detail (for example, whether the arrest came on holiday or during a move to Spain), and those differences are noted where they matter. No one named here has been asked for comment by Independent Tribunal, and no document requests have been sent. Nothing on this page is a court finding of guilt or innocence, and it is not legal advice.",
+              "text": "Status as of 5 December 2026: no final extradition decision; conditional release in force; asylum application pending. Rechecked on 31 December 2026: still no final extradition decision, and no decision on the asylum application had been reported. This page relies on published reporting and public law, not on the case documents, which are sealed or unpublished (see the evidence register). Reported court orders are quoted from press accounts. Craig Murray’s account is that of an observer and advocate. Outlets sometimes differ on detail (for example, whether the arrest came on holiday or during a move to Spain), and those differences are noted where they matter. No one named here has been asked for comment by Independent Tribunal, and no document requests have been sent. Nothing on this page is a court finding of guilt or innocence, and it is not legal advice.",
               "sources": []
             }
           ]
@@ -2329,6 +2352,24 @@
       "url": "https://www.craigmurray.org.uk/archives/2026/11/fergie-chambers-extradition/",
       "date": "2026-11-15",
       "checked": "2026-12-05"
+    },
+    {
+      "id": "ep-2026-12-12",
+      "title": "La AN celebrará una vista sobre los errores de traducción de EEUU antes de decidir si extradita al millonario Chambers (in Spanish)",
+      "publisher": "Europa Press",
+      "type": "News report",
+      "url": "https://www.europapress.es/nacional/noticia-an-celebrara-vista-errores-traduccion-eeuu-antes-decidir-si-extradita-millonario-chambers-20261212101949.html",
+      "date": "2026-12-12",
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "guardian-2026-12-23",
+      "title": "Lawyers for wealthy US activist ask Irish court to rule raid on Dublin home illegal",
+      "publisher": "The Guardian",
+      "type": "News report",
+      "url": "https://www.theguardian.com/world/2026/dec/23/james-fergie-chambers-dublin-raid-extradition",
+      "date": "2026-12-23",
+      "checked": "2026-12-31"
     }
   ]
 }
