@@ -148,7 +148,7 @@ export async function publishPalestineAction({ collection, records, put, page, e
   await put("research/palestine-action/index.html", page({
     title: "Palestine Action", path: palestineActionTile.href, description: palestineActionTile.summary, seo: { type: "CollectionPage", date: "2026-12-31", json: "/data/collections/palestine-action.json" }, card: { kicker: "Collection", stamp: "Updated 31 December 2026" },
     meta: '<p class="meta">Updated 31 December 2026 · One collection, with dated sources and a visible correction record</p>',
-    body: `<link rel="stylesheet" href="/palestine-action.css">
+    body: `<link rel="stylesheet" href="/palestine-action.css?v=switch-1">
       ${banksyHero}
       ${legalNotice}
       <div class="kicker"><a href="/research/">Research library</a> / UK collection</div>
@@ -176,6 +176,6 @@ ${shenstoneSale}
       <details><summary>Corrections · 19 October 2026</summary><p>${e(collection.corrections.scope)}</p><ul>${Object.keys(collection.corrections.records).map((id) => `<li><a href="#case-${id}">${e(cases.find((c) => c.id === id).nickname)}</a>: ${e(collection.corrections.records[id].note)}</li>`).join("")}</ul></details>
       <details><summary>Data quality and original files</summary><p>Unresolved citation tokens were removed to parse the second input; they are not verified references. Its original “verified” labels are not our verification and are rendered as “reported”. Record-level provenance identifies each input. Original downloads are archival and may contain claims corrected in the unified collection.</p><ul>${issues.map((i) => `<li>${e(i.date)}: reported arrests ${i.reported_total}; geographic subtotals add to ${i.subtotal_sum}. The discrepancy remains unresolved.</li>`).join("")}<li>Source counts are not an audit of independence: several articles may repeat the same account.</li><li>Corporate decisions do not establish causation by a campaign without further evidence.</li><li>Names, custody status and trial outcomes have not all been rechecked. Inclusion alone warrants no adverse inference.</li></ul><h3>Original compiler’s limits</h3>${renderValue(base.limits)}<ul><li><a href="${basePath}/original-cases.json" target="_blank" rel="noopener noreferrer">First input — original JSON ↗</a></li><li><a href="${basePath}/original-supplement.txt" target="_blank" rel="noopener noreferrer">Second input — original unrepaired text ↗</a></li></ul></details></section>
       <script src="/palestine-action.js" defer></script>
-      <script src="/flamingo-band.js?v=walk-1" defer></script>`,
+      <script src="/flamingo-band.js?v=switch-1" defer></script>`,
   }));
 }
