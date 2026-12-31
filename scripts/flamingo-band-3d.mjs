@@ -8,8 +8,6 @@ import {
   OrthographicCamera, Quaternion, Scene, SphereGeometry, Vector3, WebGLRenderer,
 } from "three";
 
-// Where each flamingo stands across the band, as a share of the free width (matches space-between in the CSS).
-const SLOTS = [0, 0.25, 0.5, 0.75, 1];
 // All five face right while walking. A common speed keeps the spacing between them.
 const WALK_SPEED = 30;
 const STRIDE = 18;
@@ -145,16 +143,13 @@ export function mountFlamingoBand(el) {
     still = reduce.matches;
     if (!still) time += Math.min(60, now - last) / 1000;
     last = now;
-    const scaleUnits = (camera.top - camera.bottom) / rect.height; // units per CSS pixel
-    const svg = el.querySelector("svg");
-    const birdUnits = svg ? svg.getBoundingClientRect().width * scaleUnits : 92;
-    const half = Math.max(30, birdUnits / 2 + 4);
-    const span = Math.max(0, camera.right - 2 * half);
+    // Space the five flamingos evenly around the loop, with every flamingo fully visible at the start
+    // and in the still pose for reduced motion.
     const loop = camera.right;
     const distance = (time - 0.9) * WALK_SPEED;
     count = 0;
     for (let i = 0; i < 5; i++) {
-      const x = (((half + SLOTS[i] * span + distance) % loop) + loop) % loop;
+      const x = (((((i + 0.5) / 5) * loop - 6 + distance) % loop) + loop) % loop;
       player(i, time, x);
       // As a flamingo leaves on the right, draw its leading part entering on the left.
       if (x + EDGE_MARGIN > loop) player(i, time, x - loop);
