@@ -7,8 +7,8 @@
   "card": {
     "takeaway": "Who was charged, who was convicted and who was acquitted: a dated register of UK speech cases, with the gaps marked."
   },
-  "updated": "2026-12-22",
-  "checked": "2026-11-27",
+  "updated": "2026-12-31",
+  "checked": "2026-12-31",
   "jurisdiction": "United Kingdom · England and Wales and Scotland · Jersey comparator separately identified",
   "tags": [
     "uk",
@@ -19,7 +19,7 @@
     "research"
   ],
   "scope": "A research register of Hamas-related proceedings and wider speech cases concerning Palestine, Israel and political expression. The legal provisions and outcomes differ. Jersey is outside the UK; no record is presented as proof that every intervention was justified or unjustified.",
-  "status_note": "Source review: 27 November 2026. 49 case records, including grouped defendants, separate events and anonymised appellate records. This is not a certified count of unique proceedings. Dates identify the last sourced position, not a guarantee of current status. Acquittals, dropped charges, procedural terminations, hung juries and convictions remain distinct. Current focus: Sarah Wilkinson; the cited June report is a dated account, not a current court-listing certificate. The separately tracked proscription appeal does not increase the 49-record count.",
+  "status_note": "Source review: 27 November 2026; links and later developments re-checked on 31 December 2026. 49 case records, including grouped defendants, separate events and anonymised appellate records. This is not a certified count of unique proceedings. Dates identify the last sourced position, not a guarantee of current status. Acquittals, dropped charges, procedural terminations, hung juries and convictions remain distinct. Current focus: Sarah Wilkinson; the cited June report is a dated account, not a current court-listing certificate. The separately tracked proscription appeal does not increase the 49-record count.",
   "related": [
     {
       "id": "acquittal-legal-certainty-paradox",
@@ -104,7 +104,7 @@
     {
       "label": "The wider register",
       "value": "49 case records",
-      "detail": "86 sources · grouped cases and coverage gaps identified",
+      "detail": "88 sources · grouped cases and coverage gaps identified",
       "target": "register-scope"
     },
     {
@@ -737,15 +737,18 @@
         },
         {
           "id": "second-soas-student",
-          "title": "The second student's latest status needs verification",
-          "kind": "Attributed campaign account · Last sourced position: date unverified · England and Wales",
+          "title": "The second SOAS student · no further action reported by the campaign, June 2026",
+          "kind": "Attributed campaign account · Last sourced position: 2026-06-18 · England and Wales",
           "paragraphs": [
             {
-              "text": "The SOAS 2 campaign distinguishes a student who was charged from another who was arrested under section 12. These materials establish the campaign’s account, not a current court status for the second student. The second student’s latest procedural position has not been independently verified for this review.",
+              "text": "The SOAS 2 campaign distinguishes a student who was charged from another who was arrested under section 12. On 18 June 2026 the Revolutionary Communist Group’s paper Fight Racism! Fight Imperialism!, writing with the Defend SOAS 2 campaign, reported that the police had announced that the member of the SOAS 2 who had potential charges pending under section 12 of the Terrorism Act would face no further action. This is the campaign’s account; we have not seen a police or CPS statement.",
               "sources": [
                 {
                   "id": "soas-campaign",
-                  "locator": "About text and 2025 campaign entries; subsequent individual status unverified"
+                  "locator": "About text and 2025 campaign entries"
+                },
+                {
+                  "id": "soas-rcg-nfa"
                 }
               ]
             }
@@ -757,9 +760,9 @@
               "Reported Terrorism Act 2000 s12 investigation"
             ],
             "scope": "hamas",
-            "last_sourced_position": "Arrest reported; latest status unverified",
-            "status_as_of": null,
-            "outcome_type": "investigation"
+            "last_sourced_position": "No further action reported by the campaign, 18 June 2026",
+            "status_as_of": "2026-06-18",
+            "outcome_type": "no-further-action"
           }
         }
       ]
@@ -1059,8 +1062,8 @@
         },
         {
           "id": "hanin-barghouthi",
-          "title": "Hanin Barghouthi · Brighton speech · Jury unable to agree; later retrial decision unverified",
-          "kind": "Case record · Jury unable to agree; later retrial decision unverified · Last sourced position: 2026-03-12 · England and Wales · Kingston Crown Court",
+          "title": "Hanin Barghouthi · Brighton speech · Jury unable to agree; retrial listed for 22 February 2027",
+          "kind": "Case record · Jury unable to agree; retrial listed for 22 February 2027 · Last sourced position: 2026-03-20 · England and Wales · Kingston Crown Court",
           "paragraphs": [
             {
               "text": "BBC News and Press Association reports of 12 March 2026 record that a Kingston Crown Court jury was discharged after failing to reach a verdict, following 15 hours of deliberations, on a single count of expressing an opinion or belief supportive of Hamas. The charge concerned a speech at a Brighton rally on 8 October 2023. Barghouthi denied the charge and told the jury she did not support Hamas and had not known the full details of the 7 October attacks when she spoke. The prosecutor told the court the CPS was expected to decide the following week whether there would be a retrial. A discharged jury is neither a conviction nor an acquittal.",
@@ -1074,8 +1077,11 @@
               ]
             },
             {
-              "text": "A later campaign article dated 21 October 2026 listed Barghouthi among defendants awaiting a second trial. That account is attributed; the formal CPS decision and any retrial listing have not been independently verified here.",
+              "text": "On 20 March 2026 Brighton and Hove News reported that the prosecutor, Michael Bisgrove, told Kingston Crown Court the case still passed the public interest test and sought a retrial, and that the judge said the case would be tried again on Monday 22 February 2027. A later campaign article dated 21 October 2026 listed Barghouthi among defendants awaiting a second trial. No verdict from the retrial can exist before that date.",
               "sources": [
+                {
+                  "id": "barghouthi-bhn"
+                },
                 {
                   "id": "barghouthi-rcg",
                   "locator": "Campaign list of defendants said to be awaiting retrial"
@@ -1091,7 +1097,7 @@
             ],
             "scope": "hamas",
             "last_sourced_position": "Jury unable to agree; later retrial decision unverified",
-            "status_as_of": "2026-03-12",
+            "status_as_of": "2026-03-20",
             "outcome_type": "hung-jury"
           }
         },
@@ -2813,7 +2819,13 @@
       "type": "Court and police reporting",
       "url": "https://www.itv.com/news/calendar/2024-04-10/man-sentenced-for-pro-hamas-posts-on-social-media",
       "checked": "2026-11-10",
-      "date": "2024-04-10"
+      "date": "2024-04-10",
+      "archives": [
+        {
+          "url": "https://web.archive.org/web/20240412231738/https://www.itv.com/news/calendar/2024-04-10/man-sentenced-for-pro-hamas-posts-on-social-media",
+          "captured": "2024-04-12"
+        }
+      ]
     },
     {
       "id": "hajsaad-sentence",
@@ -2822,7 +2834,13 @@
       "type": "Court reporting about an England and Wales prosecution",
       "url": "https://jerseyeveningpost.com/morenews/uknews/2024/06/21/man-who-wore-headband-in-support-of-hamas-spared-punishment/",
       "checked": "2026-11-10",
-      "date": "2024-06-21"
+      "date": "2024-06-21",
+      "archives": [
+        {
+          "url": "https://web.archive.org/web/20240622021003/https://jerseyeveningpost.com/morenews/uknews/2024/06/21/man-who-wore-headband-in-support-of-hamas-spared-punishment/",
+          "captured": "2024-06-22"
+        }
+      ]
     },
     {
       "id": "el-houssein-report",
@@ -2863,10 +2881,10 @@
     {
       "id": "ryan-cps",
       "title": "TikToker sentenced for grossly offensive antisemitic posts",
-      "publisher": "Crown Prosecution Service",
+      "publisher": "Crown Prosecution Service (CPS Wessex), archived copy",
       "type": "Official prosecution account; sentence wording internally inconsistent",
-      "url": "https://www.cps.gov.uk/cy/node/25340",
-      "checked": "2026-11-10",
+      "url": "https://web.archive.org/web/20260819205814/https://www.cps.gov.uk/wessex/news/tiktoker-sentenced-grossly-offensive-antisemitic-posts",
+      "checked": "2026-12-31",
       "date": "2024-11-14"
     },
     {
@@ -2920,7 +2938,13 @@
       "type": "Reporting of police decision",
       "url": "https://www.itv.com/news/westcountry/2025-12-23/no-futher-action-to-be-taken-over-bob-vylans-glastonbury-set",
       "checked": "2026-11-10",
-      "date": "2025-12-23"
+      "date": "2025-12-23",
+      "archives": [
+        {
+          "url": "https://web.archive.org/web/20251224103725/https://www.itv.com/news/westcountry/2025-12-23/no-futher-action-to-be-taken-over-bob-vylans-glastonbury-set",
+          "captured": "2025-12-24"
+        }
+      ]
     },
     {
       "id": "vylan-london",
@@ -2987,7 +3011,13 @@
       "type": "Reported police charging announcement",
       "url": "https://ctinsight.net/metropolitan-police-charge-man-for-hamas-social-media-posts/",
       "checked": "2026-11-10",
-      "date": "2024-03-08"
+      "date": "2024-03-08",
+      "archives": [
+        {
+          "url": "https://web.archive.org/web/20260928120846/https://ctinsight.net/metropolitan-police-charge-man-for-hamas-social-media-posts/",
+          "captured": "2026-09-28"
+        }
+      ]
     },
     {
       "id": "evans-pleas",
@@ -3220,7 +3250,13 @@
       "type": "Official report of charges, guilty pleas and sentence",
       "url": "https://www.counterterrorism.police.uk/news/man-from-harlow-jailed-for-posting-support-on-social-media-for-terrorist-groups/",
       "date": "2025-07-01",
-      "checked": "2026-11-10"
+      "checked": "2026-11-10",
+      "archives": [
+        {
+          "url": "https://web.archive.org/web/20260817200511/https://www.counterterrorism.police.uk/news/man-from-harlow-jailed-for-posting-support-on-social-media-for-terrorist-groups/",
+          "captured": "2026-08-17"
+        }
+      ]
     },
     {
       "id": "wilkinson-bbc-focus",
@@ -3369,15 +3405,33 @@
       "url": "https://www.lrb.co.uk/the-paper/v47/n14/david-renton/short-cuts",
       "date": "2025-08-14",
       "checked": "2026-11-27"
+    },
+    {
+      "id": "barghouthi-bhn",
+      "title": "Retrial for student charged with making speech in support of Hamas",
+      "publisher": "Brighton and Hove News · Frank le Duc",
+      "type": "Court reporting of the retrial listing",
+      "url": "https://www.brightonandhovenews.org/2026/03/20/retrial-for-student-charged-with-making-speech-in-support-of-hamas/",
+      "date": "2026-03-20",
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "soas-rcg-nfa",
+      "title": "State declines to prosecute one of SOAS 2",
+      "publisher": "Fight Racism! Fight Imperialism! · Revolutionary Communist Group",
+      "type": "Campaign-aligned report of a police decision",
+      "url": "https://revolutionarycommunist.org/britain/police-prisons/state-declines-to-prosecute-one-of-soas-2/",
+      "date": "2026-06-18",
+      "checked": "2026-12-31"
     }
   ],
   "register_metadata": {
     "record_count": 49,
     "unit": "case records; grouped defendants, separate events and anonymised appellate records explicitly identified",
-    "checked": "2026-11-27",
+    "checked": "2026-12-31",
     "exhaustive": false,
     "jersey_in_uk_count": false,
-    "source_count": 86,
+    "source_count": 88,
     "unique_proceedings_verified": false,
     "by_scope": {
       "hamas": 29,
@@ -3433,5 +3487,6 @@
       "caption": "Image supplied for this page, matching contemporaneous descriptions of the banner displayed outside University College London on 4 May 2024. Inclusion is not a finding about the meaning of the work, and it is not official police evidence.",
       "transcript": "A colour photograph of a painted banner. A white dove with red beak and spread wings holds a dark key at its feet. The word “Free” is written in green cursive script above the dove, against a clear blue sky. On either side are grey concrete wall sections with watchtowers; broken masonry and a strip of brown ground sit beneath the gap. No other wording is readable."
     }
-  ]
+  ],
+  "disclaimer": "This page draws only on publicly available sources and media reporting."
 }

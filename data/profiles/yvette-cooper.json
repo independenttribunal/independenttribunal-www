@@ -10,9 +10,16 @@
   ],
   "subtitle": "Career, the Palestine Action proscription and the contempt questions: a public accountability timeline",
   "summary": "A sourced biography and master chronology of Yvette Cooper’s public career, focused on her decisions as Home Secretary. It covers the proscription of Palestine Action and her Observer column during the Filton trials, the two reported CPS warnings, every contempt matter in that litigation, her statements claim by claim, and her registered donations. All of it is set against one question: are ministers held to the same standards of justice as everyone else?",
-  "card": {"takeaway": "She banned Palestine Action, then wrote about it after prosecutors reportedly warned it might prejudice a trial. The judge held a fair trial was still possible.", "facts": [0, 1, 5]},
-  "updated": "2026-12-22",
-  "checked": "2026-12-01",
+  "card": {
+    "takeaway": "She banned Palestine Action, then wrote about it after prosecutors reportedly warned it might prejudice a trial. The judge held a fair trial was still possible.",
+    "facts": [
+      0,
+      1,
+      5
+    ]
+  },
+  "updated": "2026-12-31",
+  "checked": "2026-12-31",
   "jurisdiction": "England and Wales (UK Parliament and Government)",
   "tags": [
     "uk",
@@ -24,7 +31,7 @@
     "courts"
   ],
   "scope": "A public-record profile, not a finding of misconduct. No court or other body has found that Yvette Cooper committed contempt of court or misled anyone. Reported warnings, campaign complaints, court rulings and her own stated reasons are labelled as what they are. No right of reply was sought for this review.",
-  "status_note": "Sources reviewed 1 December 2026; case status rechecked 22 December. Cooper has been Health and Social Care Secretary since 20 July 2026. The Supreme Court heard the appeal against Palestine Action’s proscription on 4–5 November 2026 and had not given judgment by 22 December. The Court of Appeal heard Rajiv Menon KC’s appeal against the contempt proceedings on 15 and 16 December 2026; no decision has been reported. No outcome of the August 2025 contempt complaint about Cooper has been published.",
+  "status_note": "Sources reviewed 1 December 2026; case status rechecked 31 December 2026. Cooper has been Health and Social Care Secretary since 20 July 2026. The Supreme Court heard the appeal against Palestine Action’s proscription on 4–5 November 2026 and had not given judgment by 31 December 2026; on 31 December the Press Association reported that the Supreme Court had confirmed it would give its ruling the following week, and the Court’s case page listed the judgment as scheduled. The Court of Appeal heard Rajiv Menon KC’s appeal against the contempt proceedings on 15 and 16 December 2026; the court reserved judgment, and no decision had been reported by 31 December 2026. No outcome of the August 2025 contempt complaint about Cooper has been published.",
   "related": [
     {
       "id": "rajiv-menon-kc",
@@ -1115,7 +1122,7 @@
               "evidence": "checked"
             },
             {
-              "text": "As of 22 December 2026 the case page still reads ‘Awaiting judgment’ and no judgment has been located. Some syndicated wire copy described the Supreme Court appeal as being on a ‘narrow procedural ground’ about the Home Office’s own criteria. That is wrong: the policy ground is the one the Supreme Court refused.",
+              "text": "As of 31 December 2026 no judgment had been given. On that day the Press Association reported that the Supreme Court had confirmed its ruling would be issued the following week, with the decision expected on 6 January 2027, and the Court’s case page listed the judgment as scheduled. Some syndicated wire copy described the Supreme Court appeal as being on a ‘narrow procedural ground’ about the Home Office’s own criteria. That is wrong: the policy ground is the one the Supreme Court refused.",
               "sources": [
                 {
                   "id": "uksc-case",
@@ -1124,6 +1131,9 @@
                 {
                   "id": "euronews",
                   "locator": "Paragraph on the ground of appeal"
+                },
+                {
+                  "id": "pa-uksc-scheduled"
                 }
               ],
               "evidence": "checked"
@@ -1533,7 +1543,7 @@
               "evidence": "found"
             },
             {
-              "text": "Position at 22 December 2026: no final decision. The Court of Appeal heard Menon’s appeal on 15 and 16 December 2026, and no ruling has been reported. The Law Gazette had reported him saying that if he loses there will be a trial. The Justice Gap reports that three UN special rapporteurs wrote to the government describing the proceedings as ‘exceptional and particularly harsh’.",
+              "text": "Position at 31 December 2026: no final decision. The Court of Appeal heard Menon’s appeal on 15 and 16 December 2026 and reserved judgment; no ruling has been reported. The Law Gazette had reported him saying that if he loses there will be a trial. The Justice Gap reports that three UN special rapporteurs wrote to the government describing the proceedings as ‘exceptional and particularly harsh’.",
               "sources": [
                 {
                   "id": "lawgazette-reblaw",
@@ -2951,7 +2961,7 @@
               "sources": []
             },
             {
-              "text": "Status as of 22 December 2026: the Supreme Court judgment is awaited; the Menon appeal has been heard and no ruling is reported; and the outcome of the August 2025 complaint is unknown.",
+              "text": "Status as of 31 December 2026: the Supreme Court judgment is awaited and is scheduled for the week beginning 4 January 2027; the Menon appeal has been heard, judgment was reserved and no ruling is reported; and the outcome of the August 2025 complaint is unknown.",
               "sources": []
             }
           ]
@@ -3530,7 +3540,13 @@
       "type": "News report of the Observer article",
       "url": "https://www.itv.com/news/2025-08-17/cooper-says-palestine-action-more-than-a-regular-protest-group",
       "checked": "2026-12-01",
-      "date": "2025-08-17"
+      "date": "2025-08-17",
+      "archives": [
+        {
+          "url": "https://web.archive.org/web/20250820023246/https://www.itv.com/news/2025-08-17/cooper-says-palestine-action-more-than-a-regular-protest-group",
+          "captured": "2025-08-20"
+        }
+      ]
     },
     {
       "id": "ft",
@@ -3575,7 +3591,13 @@
       "type": "Syndicated wire report",
       "url": "https://www.local10.com/news/world/2026/11/04/london-police-make-arrests-outside-court-hearing-palestine-action-ban-appeal/",
       "checked": "2026-12-01",
-      "date": "2026-11-04"
+      "date": "2026-11-04",
+      "archives": [
+        {
+          "url": "https://web.archive.org/web/20261119200004/https://www.local10.com/news/world/2026/11/04/london-police-make-arrests-outside-court-hearing-palestine-action-ban-appeal/",
+          "captured": "2026-11-19"
+        }
+      ]
     },
     {
       "id": "cage-retrial",
@@ -3709,6 +3731,15 @@
       "date": "2026-12-15",
       "url": "https://newcastletimes.co.uk/national/rajiv-menon-palestine-action-contempt-appeal/",
       "checked": "2026-12-22"
+    },
+    {
+      "id": "pa-uksc-scheduled",
+      "title": "Supreme Court to rule on Palestine Action ban next week",
+      "publisher": "Press Association · The Jewish Chronicle",
+      "type": "Court listing report",
+      "url": "https://www.thejc.com/news/uk/supreme-court-rule-palestine-action-ban-next-week-tb2jp8nb",
+      "date": "2026-12-31",
+      "checked": "2026-12-31"
     }
   ]
 }
