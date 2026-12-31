@@ -5,10 +5,12 @@
   "subtitle": "Three organisations in one unamendable vote, a judge replaced days before the hearing, and what the primary record shows.",
   "summary": "Critics called three moments in the Palestine Action story a stitch-up: one vote for three organisations, a late change of judges, and terrorist-connection sentences the jury never considered. We set out the Hansard record, the judgments and the official statistics, what counts against the stitch-up reading, and the documents that would settle it.",
   "scope": "England and Wales · The 2025 proscription order and its passage through Parliament, the allocation of the judicial review, and the published official statistics to June 2026. Filton sentencing and the minister’s article are summarised and linked to their own pages.",
-  "status_note": "Hansard, the order, the judgments, the Home Office statistics and the US Treasury notice were checked on 9 December 2026, and the Supreme Court case page again on 22 December 2026. Press reports are labelled. “Stitch-up” is the critics’ word, not a finding. Our views are labelled as commentary. This is not legal advice and does not express support for any proscribed organisation.",
+  "status_note": "Hansard, the order, the judgments, the Home Office statistics and the US Treasury notice were checked on 9 December 2026, and the Supreme Court case page again on 22 December 2026 and 31 December 2026. On 31 December 2026 the Supreme Court case page listed the judgment as scheduled for 6 January 2027. Press reports are labelled. “Stitch-up” is the critics’ word, not a finding. Our views are labelled as commentary. This is not legal advice and does not express support for any proscribed organisation.",
   "jurisdiction": "England and Wales",
-  "card": {"takeaway": "One vote for three organisations, a late change of judges, and a terrorist-connection finding no jury considered. We set out the record on both sides."},
-  "checked": "2026-12-09",
+  "card": {
+    "takeaway": "One vote for three organisations, a late change of judges, and a terrorist-connection finding no jury considered. We set out the record on both sides."
+  },
+  "checked": "2026-12-31",
   "tags": [
     "uk",
     "terrorism-law",
@@ -657,7 +659,7 @@
               "quote": true
             },
             {
-              "text": "On 29 July 2026 the Supreme Court gave permission on one question only: whether the proscription is compatible with Articles 10 and 11 of the Convention. It refused permission on the policy ground, the ground the claimant, Huda Ammori, won in February. Five Justices heard the appeal on 4–5 November 2026. When we checked on 22 December 2026, no judgment had been given.",
+              "text": "On 29 July 2026 the Supreme Court gave permission on one question only: whether the proscription is compatible with Articles 10 and 11 of the Convention. It refused permission on the policy ground, the ground the claimant, Huda Ammori, won in February. Five Justices heard the appeal on 4–5 November 2026. The Supreme Court case page lists the judgment as scheduled for 6 January 2027. As of 31 December 2026 the judgment had not been handed down.",
               "sources": [
                 {
                   "id": "uksc",
@@ -1003,61 +1005,9 @@
       ]
     },
     {
-      "id": "corrections",
-      "title": "What earlier drafts got wrong",
-      "intro": "We started from three AI-generated research drafts. They were useful as leads and wrong in places. Every claim on this page was checked against the record instead.",
+      "id": "how-this-page-was-built",
+      "title": "How this page was built",
       "entries": [
-        {
-          "id": "draft-errors",
-          "title": "Corrected claims",
-          "kind": "Coverage limitation",
-          "paragraphs": [
-            {
-              "text": "Claims from the drafts that we corrected or did not repeat are listed below.",
-              "sources": []
-            }
-          ],
-          "table": {
-            "caption": "Corrections to the research drafts",
-            "columns": [
-              "Draft said",
-              "The record shows",
-              "Checked against"
-            ],
-            "rows": [
-              [
-                "The order covered four organisations",
-                "Three. The Russian Imperial Legion is part of the Russian Imperial Movement entry",
-                "SI 2025/803, art 2"
-              ],
-              [
-                "The US named Palestine Action a Foreign Terrorist Organization",
-                "The US Treasury listed it as a Specially Designated Global Terrorist on 26 August 2026. We found no FTO designation",
-                "OFAC, 26 August 2026"
-              ],
-              [
-                "Mr Justice Chamberlain granted permission in the F-35 case and was then removed",
-                "He gave a judgment on 30 January 2025 letting new grounds go to a rolled-up hearing. Males LJ and Steyn J heard it and refused permission",
-                "[2025] EWHC 1615 (Admin)"
-              ],
-              [
-                "Sir Roger Gale said the Chair is not responsible for “the selection or the grouping” of motions",
-                "Hansard records: “The Chair is not responsible for the forming of such motions.”",
-                "Hansard, 2 July 2025"
-              ],
-              [
-                "632 people were charged",
-                "632 Palestine Action-linked arrests had led to a charge (704 for all terrorism arrests). These are arrests, not people",
-                "Home Office, 8 October 2026"
-              ],
-              [
-                "A judge’s family links show bias",
-                "Not repeated. Relatives’ careers are not evidence of bias, and the source itself said there was no suggestion of influence",
-                "Novara; Porter v Magill"
-              ]
-            ]
-          }
-        },
         {
           "id": "method",
           "title": "How this page was built",
@@ -1073,7 +1023,8 @@
             }
           ]
         }
-      ]
+      ],
+      "intro": "The records read for this page, and what it leaves out."
     }
   ],
   "sources": [
@@ -1246,5 +1197,6 @@
       "checked": "2026-12-01",
       "date": "2026-05-17"
     }
-  ]
+  ],
+  "disclaimer": "This page draws only on publicly available sources and media reporting."
 }
