@@ -94,3 +94,21 @@ section[id] { scroll-margin-top:1rem; }a:focus-visible,summary:focus-visible,inp
 @keyframes pa-bulbs { 0%,100% { opacity:1; } 50% { opacity:.3; } }
 @keyframes pa-dance { from { transform:rotate(-3deg); } to { transform:rotate(4deg); } }
 @media(max-width:760px) { .pa-index { grid-template-columns:repeat(2,minmax(0,1fr)); }.pa-index a { padding:.85rem .8rem 1rem; }.pa-index strong { font-size:1.12rem; }.pa-index span { font-size:.88rem; }.pa-index .pa-index-all { grid-column:auto; } }
+
+/* Banksy mural hero and attributed framing statement (December 2026). The hero is the first thing on the page, above the connected-pages link. */
+main:has(> .pa-banksy) { display:flex; flex-direction:column; }
+main:has(> .pa-banksy) > * { order:1; }
+main:has(> .pa-banksy) > .pa-banksy { order:0; }
+.pa-banksy { margin:0 0 2.5rem; }
+.pa-banksy-figure { margin:0; border:1px solid var(--it-ink); background:var(--it-paper); }
+.pa-banksy-figure img { display:block; width:100%; height:auto; }
+.pa-banksy-figure figcaption { padding:1rem clamp(1rem,3vw,1.6rem) 1.1rem; border-top:1px solid var(--it-line); }
+.pa-banksy-figure figcaption p { margin:0 0 .6rem; max-width:80ch; font-size:.95rem; }
+.pa-banksy-figure figcaption p:last-child { margin-bottom:0; }
+.pa-banksy-statement { margin-top:1.5rem; padding:1.6rem clamp(1.1rem,3vw,2rem); background:var(--it-paper-2); border:1px solid var(--it-ink); border-top:4px solid var(--it-ink); }
+.pa-banksy-statement h2 { margin:.6rem 0 1rem; text-wrap:balance; }
+.pa-banksy-statement h3 { margin:1.6rem 0 .4rem; font-size:1.2rem; }
+.pa-banksy-statement p { max-width:72ch; }
+.pa-banksy-statement a { overflow-wrap:anywhere; }
+.pa-banksy-statement p:last-child { margin-bottom:0; margin-top:1.2rem; }
+@media(max-width:650px) { .pa-banksy-statement { padding:1.2rem 1rem; } }

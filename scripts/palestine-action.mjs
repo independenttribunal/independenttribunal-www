@@ -142,13 +142,14 @@ export async function publishPalestineAction({ collection, records, put, page, e
   // Editorial section on the December 2026 sale of UAV Engines, Shenstone (sourced; kept separate from imported records).
   const shenstoneSale = (await readFile(new URL("../data/collections/palestine-action/shenstone-sale.html", import.meta.url), "utf8")).trim();
   const part = async (name) => (await readFile(new URL(`../data/collections/palestine-action/${name}.html`, import.meta.url), "utf8")).trim();
-  const [legalNotice, blipNote, films] = await Promise.all([part("legal-notice"), part("does-it-blip"), part("films")]);
+  const [legalNotice, blipNote, films, banksyHero] = await Promise.all([part("legal-notice"), part("does-it-blip"), part("films"), part("banksy-hero")]);
   const related = records.filter((r) => ["barclays5", "filton6", "terrorist-connection", "proscription-litigation", "hunger-strikes"].includes(r.id));
   const categories = [...new Set(cases.map((c) => c.category))];
   await put("research/palestine-action/index.html", page({
     title: "Palestine Action", path: palestineActionTile.href, description: palestineActionTile.summary, seo: { type: "CollectionPage", date: "2026-12-31", json: "/data/collections/palestine-action.json" }, card: { kicker: "Collection", stamp: "Updated 31 December 2026" },
     meta: '<p class="meta">Updated 31 December 2026 · One collection, with dated sources and a visible correction record</p>',
     body: `<link rel="stylesheet" href="/palestine-action.css">
+      ${banksyHero}
       ${legalNotice}
       <div class="kicker"><a href="/research/">Research library</a> / UK collection</div>
       <h1>Palestine Action</h1><p class="pa-deck">What is legal? What is normal? <em>What is real?</em></p>
