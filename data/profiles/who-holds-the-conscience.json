@@ -4,8 +4,10 @@
   "title": "Who Holds the Conscience of the Law? Jury Equity and Judicial Equity",
   "subtitle": "The jury’s power to acquit against the law, the Chancellor’s court of conscience, and whether either can soften a statutory water bill",
   "summary": "English law uses the word “equity” in two senses that are easy to confuse. Jury equity is a criminal jury’s practical power to acquit against the evidence or the judge’s directions; the High Court has called it an established constitutional feature, but not a right anyone may invite the jury to use. Judicial equity is the body of rules and remedies that grew in the Court of Chancery to soften the hardness of the common law, now administered in the same courts as the common law, with equity prevailing in a conflict. This study sets both out, asks who holds the “conscience of the law” — twelve jurors or one judge — and tests the second tradition against a live question: could a court, in the name of conscience or common sense, relieve a household of a statutory sewerage bill? It makes no finding that any verdict, or any county court decision on a water bill, was wrong.",
-  "card": {"takeaway": "Twelve jurors can acquit against the evidence. One judge can soften a harsh rule. Both powers are called equity, and they are not the same thing."},
-  "checked": "2026-12-01",
+  "card": {
+    "takeaway": "Twelve jurors can acquit against the evidence. One judge can soften a harsh rule. Both powers are called equity, and they are not the same thing."
+  },
+  "checked": "2026-12-31",
   "jurisdiction": "England and Wales (with comparative notes on the United States and Canada)",
   "tags": [
     "uk",
@@ -19,7 +21,7 @@
     "appeals"
   ],
   "scope": "A legal study of jury equity and of judicial equity in England and Wales, with short comparative notes and a worked example drawn from sewerage charging cases. It relies on judgments, legislation, judicial guidance, a published anthology of Selden, news reports of unreported county court hearings, and a solicitors’ case note. It is not legal advice, does not recommend withholding bills, and does not invite anyone to ask a jury to disregard the law.",
-  "status_note": "Checked 1 December 2026. The English Reports text of the Earl of Oxford’s Case (1615) was not obtained, so that case is not quoted. R v Morgentaler [1988] 1 SCR 30 could not be retrieved in full text, so it is not quoted either. Selden’s “Chancellor’s foot” is quoted from a later anthology, not a first edition of Table Talk. Bushell’s Case (1670) 124 ER 1006 has not been read in the English Reports; the names of the acquitted defendants, the Latin complaint and the Court of Appeal’s reading of the case are taken from Webster, and Warner’s account is also used. No written judgment was located for the Wassmer or Stanley county court hearings; those accounts rest on contemporaneous reporting and, for Stanley, a later solicitors’ note. The original text of the Judicature Acts 1873 and 1875 was not successfully retrieved; the living fusion rule is cited from the Senior Courts Act 1981, section 49.",
+  "status_note": "Checked 1 December 2026 and rechecked on 31 December 2026. The English Reports text of the Earl of Oxford’s Case (1615) was not obtained, so that case is not quoted. R v Morgentaler [1988] 1 SCR 30 could not be retrieved in full text, so it is not quoted either. Selden’s “Chancellor’s foot” is quoted from a later anthology, not a first edition of Table Talk. Bushell’s Case (1670) 124 ER 1006 has not been read in the English Reports; the names of the acquitted defendants, the Latin complaint and the Court of Appeal’s reading of the case are taken from Webster, and Warner’s account is also used. No written judgment was located for the Wassmer or Stanley county court hearings; those accounts rest on contemporaneous reporting and, for Stanley, a later solicitors’ note. The original text of the Judicature Acts 1873 and 1875 was not successfully retrieved; the living fusion rule is cited from the Senior Courts Act 1981, section 49.",
   "featured_source": "warner",
   "related": [
     {
@@ -1102,7 +1104,13 @@
       "type": "News report",
       "url": "https://www.itv.com/news/meridian/2026-03-26/court-orders-campaigner-to-pay-unpaid-southern-water-wastewater-bills",
       "checked": "2026-11-29",
-      "date": "2026-03-26"
+      "date": "2026-03-26",
+      "archives": [
+        {
+          "url": "https://web.archive.org/web/20260326193644/https://www.itv.com/news/meridian/2026-03-26/court-orders-campaigner-to-pay-unpaid-southern-water-wastewater-bills",
+          "captured": "2026-03-26"
+        }
+      ]
     },
     {
       "id": "bbc-wassmer",
@@ -1157,5 +1165,6 @@
       "checked": "2026-11-29",
       "date": "2026-06-29"
     }
-  ]
+  ],
+  "disclaimer": "This page draws only on publicly available sources and media reporting."
 }
