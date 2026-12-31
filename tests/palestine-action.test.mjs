@@ -109,3 +109,17 @@ test("the opening note is labelled opinion, keeps its caveats and points to the 
   assert.match(films, /did not tell the Quad to cancel/);
   assert.match(html, /Supreme Court heard a further appeal on 4 and 5 November 2026/);
 });
+
+test("the page opens with an index of headers, and every header leads somewhere", async () => {
+  const html = await read("public/research/palestine-action/index.html");
+  const index = html.slice(html.indexOf('class="pa-index"'), html.indexOf('id="does-it-blip"'));
+  const links = [...index.matchAll(/<a[^>]*href="([^"]+)"/g)].map((m) => m[1]);
+  assert.equal(links.length, 16);
+  for (const link of links) {
+    const [path, id] = link.split("#");
+    const target = path ? await read(`public${path}index.html`) : html;
+    if (id) assert.ok(target.includes(`id="${id}"`), link);
+  }
+  // One factory sale is not the headline: it comes after the index, the law, the history and the people.
+  for (const id of ["legal-status", "history", "films", "research"]) assert.ok(html.indexOf(`id="${id}"`) < html.indexOf('id="shenstone-sale"'), id);
+});
