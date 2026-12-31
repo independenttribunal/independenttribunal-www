@@ -5,11 +5,18 @@
   "subtitle": "Everyone needs water, nobody can switch network, and it began in 1989 with no debt. It now owes about £20bn and paid interest equal to about 22p of every £1 of revenue last year. Here is how that happened, in plain English.",
   "summary": "This page starts with the story in plain English: the rivers, the money and who was meant to stop it. A monopoly with one of the most predictable incomes in Britain ended up with debt of about 86% of its regulated value, on a one-star environmental rating, kept alive by emergency loans. A Commons committee blames “financial engineering and mismanagement”. The fuller record follows: the 178-page High Court judgment, the company’s criminal record, why no executive has been jailed, and who regulates the regulators. On 29 November 2026 the Guardian reported that the London & Valley Water creditor consortium was expected to offer the government a “golden share” in a revised rescue proposal; we have not found a company or government confirmation of that offer.",
   "scope": "England · Thames Water’s finances, regulation, pollution record and restructuring, and the legal routes to accountability, as at 30 November 2026. Contains marked commentary.",
-  "status_note": "Judgments, legislation, regulators’ decisions, the Commons committee report and the 2025/26 accounts were checked on 30 October 2026. The 29 November 2026 reporting of a creditor “golden share” proposal was checked on 30 November 2026; in the sources we found that day, the offer had not been confirmed by the company or the government. Creditors approved the structure for a larger rescue facility on 30 October, but the extra money is not yet committed. Sections marked as our analysis are commentary, not findings. No individual named here has been convicted of any offence connected with these events, and no person or company named here has been convicted of fraud over the group’s finances. We welcome scrutiny, including from the National Audit Office. This is research, not legal or financial advice.",
+  "status_note": "Judgments, legislation, regulators’ decisions, the Commons committee report and the 2025/26 accounts were checked on 30 October 2026. Updated 31 December 2026: on 1 December 2026 Thames Water’s board formally recommended the London & Valley Water consortium’s revised recapitalisation proposal to Ofwat, which confirmed it was reviewing it; on 18 December 2026 creditors voted for interim plans to push 2027 maturities to March 2028, subject to a High Court sanction hearing due on 13 January 2027. Creditors approved the structure for a larger rescue facility on 30 October, but the extra money is not yet committed. Sections marked as our analysis are commentary, not findings. No individual named here has been convicted of any offence connected with these events, and no person or company named here has been convicted of fraud over the group’s finances. We welcome scrutiny, including from the National Audit Office. This is research, not legal or financial advice.",
   "jurisdiction": "England and Wales",
-  "card": {"takeaway": "A monopoly with one of the most predictable incomes in Britain owes £19.8bn and is kept alive by emergency loans. No executive has been jailed.", "facts": [4, 1, 5]},
-  "updated": "2026-12-22",
-  "checked": "2026-11-30",
+  "card": {
+    "takeaway": "A monopoly with one of the most predictable incomes in Britain owes £19.8bn and is kept alive by emergency loans. No executive has been jailed.",
+    "facts": [
+      4,
+      1,
+      5
+    ]
+  },
+  "updated": "2026-12-31",
+  "checked": "2026-12-31",
   "pinned": true,
   "tags": [
     "uk",
@@ -2431,13 +2438,13 @@
     },
     {
       "id": "now",
-      "title": "Where it stands on 30 November 2026",
+      "title": "Where it stands on 31 December 2026",
       "intro": "This section will date quickly. Everything here is as reported on the date shown.",
       "entries": [
         {
           "id": "golden-share",
           "kind": "Published reporting — not a confirmed filing",
-          "title": "A reported “golden share” in a creditor rescue offer",
+          "title": "The 1 December 2026 London & Valley Water proposal and “golden share”",
           "paragraphs": [
             {
               "text": "On 29 November 2026 the Guardian reported, in an exclusive by Sarah Butler, that creditors in the London & Valley Water consortium were expected to offer the UK government a “golden share” in Thames Water, giving ministers influence over its future as part of a proposed “best and final” rescue package. The paper said the consortium was likely to file an enhanced deal as early as 30 November, and that the offer had first been reported by the Times. Writing on 30 November, we have not found a company, consortium or government confirmation that a revised offer was filed. This is press reporting of an expected proposal, not a record of a deal that has been lodged or accepted.",
@@ -2497,6 +2504,20 @@
                   "url": "https://www.instagram.com/reel/DgW6pj7OZlB/"
                 }
               ]
+            },
+            {
+              "text": "On 1 December 2026 Thames Water confirmed that its board had written to Ofwat recommending an updated recapitalisation proposal from the London & Valley Water consortium. Thames Water said the plan would provide over £10bn of new investment capital, write off £6.4bn (about 40%) of Class A debt and about £1bn of Class B debt in full, and support more than £12.7bn of capital investment within £21.1bn of total expenditure during AMP8. BBC News reported that the consortium had also offered the government a “golden share” with veto powers over major decisions such as mergers and acquisitions, and quoted Thames Water chairman Sir Adrian Montague calling the proposal the “fastest route” to turning the company around. Ofwat confirmed the same day that it had received the revised proposal and was reviewing it carefully to assess whether it addressed the concerns raised by Ofwat and the government.",
+              "sources": [
+                {
+                  "id": "tw-lvw-dec1"
+                },
+                {
+                  "id": "bbc-lvw-dec1"
+                },
+                {
+                  "id": "ofwat-lvw-dec1"
+                }
+              ]
             }
           ]
         },
@@ -2523,7 +2544,7 @@
               ]
             },
             {
-              "text": "On 16 October Thames Water announced a support agreement with certain Class A and Class B creditors, including holders of more than 60% of Class B debt. The proposed terms would write off about £1bn of Class B debt for a recovery of about 5.9%. The company says its board, Ofwat and other regulators have made no decision to take forward any London & Valley Water proposal, that there is no certainty a recapitalisation will be agreed, and that a further interim deal is planned to extend maturities beyond March 2027.",
+              "text": "On 16 October Thames Water announced a support agreement with certain Class A and Class B creditors, including holders of more than 60% of Class B debt. The proposed terms would write off about £1bn of Class B debt for a recovery of about 5.9%. At that time the company said its board, Ofwat and other regulators had made no decision to take forward any London & Valley Water proposal (the board later recommended a revised proposal on 1 December 2026, above), that there is no certainty a recapitalisation will be agreed, and that a further interim deal is planned to extend maturities beyond March 2027.",
               "sources": [
                 {
                   "id": "tw-classb",
@@ -2886,7 +2907,7 @@
           "kind": "Research method",
           "paragraphs": [
             {
-              "text": "Checked on 30 October 2026. We worked from the official text of the High Court and Court of Appeal judgments, the September 2026 Commons committee report, Ofwat’s decision and announcements, the Office for Environmental Protection’s notice, the Environment Agency’s annual reports and storm overflow returns, the Water (Special Measures) Act 2025 and the 2025/26 accounts, and checked each cited passage there. Where we relied on press or campaign material, the text says so.",
+              "text": "First checked on 30 October 2026; latest developments updated and re-checked on 31 December 2026. We worked from the official text of the High Court and Court of Appeal judgments, the September 2026 Commons committee report, Ofwat’s decision and announcements, the Office for Environmental Protection’s notice, the Environment Agency’s annual reports and storm overflow returns, the Water (Special Measures) Act 2025 and the 2025/26 accounts, and checked each cited passage there. Where we relied on press or campaign material, the text says so.",
               "sources": []
             },
             {
@@ -3526,6 +3547,33 @@
       "date": "2026-12-04",
       "url": "https://www.watermagazine.co.uk/2026/12/04/defra-rules-out-environmental-enforcement-exemptions-for-failing-water-companies/",
       "checked": "2026-12-22"
+    },
+    {
+      "id": "tw-lvw-dec1",
+      "title": "Recapitalisation Update — London & Valley Water consortium proposal recommendation",
+      "publisher": "Thames Water Utilities Limited",
+      "type": "Company announcement",
+      "url": "https://www.thameswater.co.uk/news/2026/dec/recapitalisation-update-lvw-proposal-recommendation",
+      "date": "2026-12-01",
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "bbc-lvw-dec1",
+      "title": "Thames Water’s lenders submit last ditch rescue plan",
+      "publisher": "BBC News",
+      "type": "News report",
+      "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o",
+      "date": "2026-12-01",
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "ofwat-lvw-dec1",
+      "title": "Ofwat response to latest Thames Water recapitalisation proposal",
+      "publisher": "Ofwat",
+      "type": "Regulator statement",
+      "url": "https://www.ofwat.gov.uk/ofwat-response-to-latest-thames-water-recapitalisation-proposal/",
+      "date": "2026-12-01",
+      "checked": "2026-12-31"
     }
   ],
   "evidence_image": {
@@ -3534,5 +3582,6 @@
     "height": 2890,
     "alt": "Infographic of Thames Water headline numbers for the year to 31 March 2026. Revenue £3.6bn. Interest paid £810m, about 22p of every £1. Profit before tax £226m after a £1.65bn loss the year before. Cash shortfall £1.13bn. New borrowing £1.57bn. Total net debt £19.8bn, about 86% of regulated value. Debt rose from £0 in 1989 to £3.4bn in 2006, £10.8bn in 2017 and £19.8bn in 2026, with Macquarie giving about £6bn and about £11bn for 2006 and 2017. Overflow spills 107,822 hours in 2025. 464 pollution incidents in 2025, 24 serious. 106 convictions of the company by 2015. No water executive jailed. No official total of people made ill was found. No court has found fraud by any person or company.",
     "caption": "The headline numbers. Every figure is sourced in the sections below. Open the image at full size to read or share it."
-  }
+  },
+  "disclaimer": "This page draws only on publicly available sources and media reporting."
 }

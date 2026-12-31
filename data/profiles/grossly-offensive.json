@@ -5,11 +5,13 @@
   "subtitle": "Section 127 of the Communications Act 2003 punishes sending a grossly offensive message over a public network. Nobody has to read it and nobody has to be offended. A private chat between friends is covered, and possibly a note that syncs to your own cloud.",
   "summary": "The offence is complete when the message is sent. In DPP v Collins (2006) the House of Lords said it is judged by “reasonably enlightened, but not perfectionist, contemporary standards”, and Lord Brown accepted that two racists chatting on the phone commit it although they would not in the street. In 2024 the High Court upheld the convictions of two Metropolitan Police officers over a private WhatsApp group with Wayne Couzens, found only because of an unrelated criminal investigation. The court said ordinary people messaging privately are “very likely” to have a reasonable expectation of privacy, and repeated the Law Commission’s warning that indecent material saved only in private online storage could still complete the offence.",
   "scope": "England and Wales, with one Scottish case (Meechan) under the same section. Covers section 127(1)(a) of the Communications Act 2003 and its sister offence, section 1 of the Malicious Communications Act 1988. Threats, deliberate lies, terrorism and defamation are covered in other chapters of the Speech offences category. Where a court quoted slurs or other abusive words, we describe them rather than repeat them, except where the exact words are the point of the case.",
-  "status_note": "Judgments and legislation read from the official text on 11 November 2026, including the full House of Lords text of Collins. The Gibbins verdict of 9 November 2026 comes from press reporting: reports differ on which offence he was convicted of, and his lawyers said he would appeal. What we say about phone notes and cloud backups is our analysis of what the courts and the Law Commission have said; we found no reported prosecution for material kept only in a person’s own cloud storage. This is legal research, not legal advice.",
+  "status_note": "Judgments and legislation read from the official text on 11 November 2026, including the full House of Lords text of Collins; sources re-checked on 31 December 2026. The Gibbins verdict and sentence of 9 November 2026 and his expulsion from Reform UK on 11 November 2026 come from press reporting: reports describe a malicious communication conviction over a “grossly offensive” post, and his lawyers said he intended to appeal. What we say about phone notes and cloud backups is our analysis of what the courts and the Law Commission have said; we found no reported prosecution for material kept only in a person’s own cloud storage. This is legal research, not legal advice.",
   "jurisdiction": "England and Wales · Scotland (one case)",
-  "card": {"takeaway": "The offence is complete when the message is sent. Nobody has to be offended, and a private group chat still counts."},
-  "updated": "2026-12-22",
-  "checked": "2026-11-11",
+  "card": {
+    "takeaway": "The offence is complete when the message is sent. Nobody has to be offended, and a private group chat still counts."
+  },
+  "updated": "2026-12-31",
+  "checked": "2026-12-31",
   "tags": [
     "uk",
     "speech-offences",
@@ -391,15 +393,13 @@
           "date": "2026-11-09",
           "paragraphs": [
             {
-              "text": "In March 2024 Glenn Gibbins, later elected a Reform UK councillor in Sunderland, posted on his public Facebook profile that he could not believe the number of Nigerians in town and that they should be melted down to fill in the potholes. In July 2026 ITV reported that he had been charged over a “grossly offensive comment” on social media.",
+              "text": "In March 2024 Glenn Gibbins, later elected a Reform UK councillor in Sunderland, posted on his public Facebook profile that he could not believe the number of Nigerians in town and that they should be melted down to fill in the potholes. The post came to light after he was elected to represent the Hylton Castle ward in May 2026, and he was prosecuted over the “grossly offensive” comment.",
               "sources": [
                 {
-                  "id": "gibbins-lbc",
-                  "locator": "the post"
+                  "id": "gibbins-lbc"
                 },
                 {
-                  "id": "gibbins-itv-charge",
-                  "locator": "headline and charge"
+                  "id": "gibbins-bbc-conviction"
                 }
               ]
             },
@@ -413,15 +413,16 @@
               ]
             },
             {
-              "text": "On 9 November 2026 District Judge Passfield convicted him. She considered his right to freedom of expression under Article 10 but found the post was not a genuine expression of political views. He avoided a prison sentence and his lawyers said he would appeal to the Crown Court; we found no report of that appeal’s outcome by 22 December 2026. LBC describes the conviction as one for “a malicious communication”, while the charge was reported as one of posting a grossly offensive comment; we record both until the court record is available.",
+              "text": "On 9 November 2026 District Judge Zoe Passfield convicted him and sentenced him to a 12-month community order with 150 hours of unpaid work. She considered his right to freedom of expression under Article 10 but found the post was not a genuine expression of political views. On 11 November 2026 BBC News reported that Reform UK had expelled him following the trial. His lawyers said he intended to appeal to the Crown Court; we found no report of that appeal’s outcome by 31 December 2026. Both BBC News and LBC describe the conviction as one for “a malicious communication” over a “grossly offensive” post; we record both until the court record is available.",
               "sources": [
                 {
-                  "id": "gibbins-lbc",
-                  "locator": "verdict, sentence and appeal"
+                  "id": "gibbins-lbc"
                 },
                 {
-                  "id": "gibbins-itv-charge",
-                  "locator": "charge"
+                  "id": "gibbins-bbc-conviction"
+                },
+                {
+                  "id": "gibbins-bbc-expelled"
                 }
               ]
             }
@@ -456,7 +457,7 @@
               ]
             },
             {
-              "text": "That afternoon the comedian John Cleese posted on X that it was “a very good joke”, retold it, added another about Muslim women, and wrote: “Come and arrest me, please”. We found no report of any police or prosecution response to his post by 22 December 2026. The full record is on the Stephen Gray page.",
+              "text": "That afternoon the comedian John Cleese posted on X that it was “a very good joke”, retold it, added another about Muslim women, and wrote: “Come and arrest me, please”. We found no report of any police or prosecution response to his post by 31 December 2026. The full record is on the Stephen Gray page.",
               "sources": [
                 {
                   "id": "cleese-x",
@@ -853,7 +854,7 @@
           "kind": "Research method",
           "paragraphs": [
             {
-              "text": "We read Collins in the full House of Lords text, and Chambers and Cobban from the National Archives. We took the Meechan and Gibbins facts from case summaries and court reporting, because neither decision is published as a written judgment. Bussetti, the Grenfell effigy case, is mentioned only through the CPS guidance; we have not yet read that judgment in full. Corrections are welcome.",
+              "text": "We read Collins in the full House of Lords text, and Chambers and Cobban from the National Archives. We took the Meechan and Gibbins facts from case summaries and court reporting, because neither decision is published as a written judgment. Corrections are welcome.",
               "sources": []
             }
           ]
@@ -976,13 +977,22 @@
       "checked": "2026-11-11"
     },
     {
-      "id": "gibbins-itv-charge",
-      "title": "Sunderland councillor charged with posting ‘grossly offensive comment’ on social media",
-      "publisher": "ITV News Tyne Tees",
-      "type": "News report of a charge",
-      "url": "https://www.itv.com/news/tyne-tees/2026-07-29/councillor-charged-with-posting-grossly-offensive-comment-on-social-media",
-      "date": "2026-07-29",
-      "checked": "2026-11-11"
+      "id": "gibbins-bbc-conviction",
+      "title": "Suspended Sunderland Reform councillor guilty over Facebook post",
+      "publisher": "BBC News (with PA)",
+      "type": "News report",
+      "url": "https://www.bbc.com/news/articles/cxdd8de0d099o",
+      "date": "2026-11-09",
+      "checked": "2026-12-31"
+    },
+    {
+      "id": "gibbins-bbc-expelled",
+      "title": "Reform expels Sunderland councillor after “grossly offensive” post trial",
+      "publisher": "BBC News (with PA)",
+      "type": "News report",
+      "url": "https://www.bbc.com/news/articles/c39w9j8edr18o",
+      "date": "2026-11-11",
+      "checked": "2026-12-31"
     }
   ],
   "artworks": [
@@ -1008,5 +1018,6 @@
       "transcript": "Live. Flamingo judge: “The appeal hearing is scheduled for November 2028.” Flamingo surgeon: “We will chop off your balls first.” Offence: posting a joke. Penalty: chop his balls off. Department of Sufficiently Inadequate Satire.",
       "after_entry": "stephen-gray-bacon"
     }
-  ]
+  ],
+  "disclaimer": "This page draws only on publicly available sources and media reporting."
 }
