@@ -39,7 +39,7 @@ test("uklfi-case-register JSON schema, permanent anchors and uniform 9-field rec
   const p = await json(`data/profiles/${slug}.json`);
   assert.equal(p.id, slug);
   assert.equal(p.disclaimer, "This page draws only on publicly available sources and media reporting.");
-  assert.equal(p.checked, "2026-12-25");
+  assert.equal(p.checked, "2026-12-31");
 
   const entries = p.sections.flatMap((s) => s.entries);
   const byId = new Map(entries.map((e) => [e.id, e]));
