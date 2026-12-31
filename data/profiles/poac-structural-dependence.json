@@ -3,9 +3,9 @@
   "category": "legal-study",
   "title": "POAC: structural dependence, not independence",
   "subtitle": "The government appoints, pays and schedules the body that reviews the Home Secretary’s refusals to lift a terrorism ban. When the body rules against the government, the win goes back to the government and Parliament to carry out.",
-  "summary": "The Proscribed Organisations Appeal Commission can find that the Home Secretary was wrong. It cannot take an organisation off the list. Its members are appointed and paid by the Lord Chancellor, with no statutory independent selection and no fixed term. A successful appeal produces only a duty to put an order to Parliament “as soon as is reasonably practicable”, and that duty is paused while the government appeals. Two Independent Reviewers called proscription a one-way street and recommended time limits; the government rejected them. We find a structural conflict of interest, not corruption. The Home Secretary’s application to strike out the Hamas appeal was heard on 15–16 December 2026; no ruling had been reported by 22 December.",
-  "updated": "2026-12-22",
-  "checked": "2026-12-11",
+  "summary": "The Proscribed Organisations Appeal Commission can find that the Home Secretary was wrong. It cannot take an organisation off the list. Its members are appointed and paid by the Lord Chancellor, with no statutory independent selection and no fixed term. A successful appeal produces only a duty to put an order to Parliament “as soon as is reasonably practicable”, and that duty is paused while the government appeals. Two Independent Reviewers called proscription a one-way street and recommended time limits; the government rejected them. We find a structural conflict of interest, not corruption. The Home Secretary’s application to strike out the Hamas appeal was heard on 15–16 December 2026; no ruling had been reported by 31 December.",
+  "updated": "2026-12-31",
+  "checked": "2026-12-31",
   "jurisdiction": "United Kingdom",
   "tags": [
     "uk",
@@ -17,7 +17,7 @@
     "reform"
   ],
   "scope": "United Kingdom · Terrorism Act 2000, sections 3–7, 10 and 123, and Schedule 3; the Constitutional Reform Act 2005; ECHR Article 6 case law; Independent Reviewer reports, 2012–2026; PMOI, LTTE and Palestine Action litigation.",
-  "status_note": "Statute read as revised on legislation.gov.uk on 11 December 2026. The Hamas hearing details come from the appellants’ lawyers and press reports, and were updated on 22 December 2026. Independent Tribunal and Planetary Council are affiliated projects, and Planetary Council is involved in the Hamas deproscription effort. Research, not legal advice.",
+  "status_note": "Statute read as revised on legislation.gov.uk on 11 December 2026. The Hamas hearing details come from the appellants’ lawyers and press reports, and were updated on 22 December 2026 and re-checked on 31 December 2026. Independent Tribunal and Planetary Council are affiliated projects, and Planetary Council is involved in the Hamas deproscription effort. Research, not legal advice.",
   "related": [
     {
       "id": "hamas-deproscription",
@@ -308,7 +308,7 @@
           "title": "A strike-out hearing, not a merits hearing: heard, ruling awaited",
           "paragraphs": [
             {
-              "text": "POAC sat on 15 and 16 December 2026 to hear the Home Secretary’s application to strike out the appeal brought by Dr Mousa Abu Marzouk on behalf of Hamas. Press reports say the hearing ended on 16 December without a ruling, and we had found none by 22 December. Riverway, the appellants’ law firm (now called Riverway to the Sea), says that if the strike-out succeeds, the appeal ends without the evidence being assessed. That is the appellants’ characterisation, not a ruling.",
+              "text": "POAC sat on 15 and 16 December 2026 to hear the Home Secretary’s application to strike out the appeal brought by Dr Mousa Abu Marzouk on behalf of Hamas. Press reports say the hearing ended on 16 December without a ruling, and we had found none by 31 December 2026. Riverway, the appellants’ law firm (now called Riverway to the Sea), says that if the strike-out succeeds, the appeal ends without the evidence being assessed. That is the appellants’ characterisation, not a ruling.",
               "sources": [
                 {
                   "id": "pc-hamas"
@@ -409,7 +409,7 @@
         },
         {
           "id": "jac-correction",
-          "kind": "Correction",
+          "kind": "Statutory check",
           "title": "The Judicial Appointments Commission is not in the statute",
           "paragraphs": [
             {
@@ -1887,5 +1887,6 @@
       "url": "https://www.wol.com/2026/12/16/hamas-lawyers-appeal-against-terror-designation-in-uk-condemn-barbaric-label/",
       "checked": "2026-12-22"
     }
-  ]
+  ],
+  "disclaimer": "This page draws only on publicly available sources and media reporting."
 }
