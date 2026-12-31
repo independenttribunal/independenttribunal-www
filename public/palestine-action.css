@@ -57,3 +57,27 @@ section[id] { scroll-margin-top:1rem; }a:focus-visible,summary:focus-visible,inp
 .pa-note p { max-width:70ch; }
 .pa-note p:last-child { margin-bottom:0; }
 @media(max-width:650px) { .pa-note { padding:1.2rem; } }
+
+/* Legal notice at the top: Broadway lights and a flamingo mariachi band (see "Exceptions" in DESIGN.md) */
+.pa-law { --bird:clamp(56px,11vw,104px); margin:0 0 2.5rem; padding-top:calc(var(--bird) * .98); position:relative; }
+.pa-band { position:absolute; inset:0 4% auto; display:flex; justify-content:space-between; pointer-events:none; }
+.pa-band svg { width:calc(var(--bird) * .89); height:var(--bird); overflow:visible; display:block; }
+.pa-band svg:nth-child(n+4) { transform:scaleX(-1); }
+.pa-law-lights { position:relative; background:var(--it-ink); padding:22px; }
+.pa-law-lights::before,.pa-law-lights::after { content:""; position:absolute; inset:0; border:22px solid transparent; pointer-events:none;
+  --on:var(--it-mark) 0 5px,transparent 6px; background:radial-gradient(circle at 25% 25%,var(--on)),radial-gradient(circle at 75% 75%,var(--on)); background-size:44px 44px; background-repeat:round; background-origin:border-box; background-clip:border-box;
+  -webkit-mask:linear-gradient(#000 0 0) padding-box,linear-gradient(#000 0 0); -webkit-mask-composite:xor; mask-composite:exclude; }
+.pa-law-lights::after { background-image:radial-gradient(circle at 75% 25%,var(--on)),radial-gradient(circle at 25% 75%,var(--on)); opacity:.3; }
+.pa-law-text { background:var(--it-paper); padding:1.6rem clamp(1.1rem,4vw,2.4rem); }
+.pa-law-text h2 { margin:.6rem 0 1rem; }
+.pa-law-text > p { max-width:68ch; }
+.pa-law-text ul { list-style:none; padding:0; margin:1.2rem 0 0; display:flex; flex-wrap:wrap; gap:.5rem 1.5rem; font:500 .85rem/1.6 var(--it-mono); }
+@media(prefers-reduced-motion:no-preference) {
+  .pa-law-lights::before { animation:pa-bulbs 2s steps(1) infinite; }
+  .pa-law-lights::after { animation:pa-bulbs 2s -1s steps(1) infinite; }
+  .pa-band .dance { transform-box:view-box; transform-origin:46px 109px; animation:pa-dance .5s ease-in-out infinite alternate; }
+  .pa-band svg:nth-child(even) .dance { animation-delay:-.25s; }
+  .pa-band .shake { transform-box:view-box; transform-origin:46px 62px; animation:pa-dance .25s ease-in-out infinite alternate; }
+}
+@keyframes pa-bulbs { 0%,100% { opacity:1; } 50% { opacity:.3; } }
+@keyframes pa-dance { from { transform:rotate(-3deg); } to { transform:rotate(4deg); } }

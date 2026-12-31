@@ -64,6 +64,7 @@ Every page has a 1200×630 JPEG in `/og/`, drawn at build time by `scripts/share
 ## Exceptions
 
 - `data/new-system/onepager.html` is synced from the New System repo and keeps its own scoped style. Restyle it there, not here.
+- The legal notice at the top of `/research/palestine-action/` has Broadway lights and a flamingo mariachi band, at the owner's request. The band keeps its own colours and the bulbs use a gradient. The legal text itself follows the normal rules and stays plain.
 - `templates/uk-timeline.html` keeps its scroll-driven era colours. Its paper, ink, accent and fonts come from the tokens.
 
 ## Checking a change
