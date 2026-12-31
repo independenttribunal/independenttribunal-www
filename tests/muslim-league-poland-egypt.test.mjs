@@ -10,7 +10,7 @@ test("the Poland–Egypt listing study keeps designation, identity and recogniti
   const p = await json("data/profiles/muslim-league-poland-egypt.json");
   validateProfile(p, (message) => assert.fail(message));
   assert.equal(p.category, "legal-study");
-  assert.equal(p.checked, "2026-12-09");
+  assert.equal(p.checked, "2026-12-31");
   const entries = new Map(p.sections.flatMap((s) => s.entries).map((e) => [e.id, e]));
   const text = (id) => entries.get(id).paragraphs.map((x) => x.text).join(" ");
   assert.match(text("four-questions"), /listing under that law is not a conviction/);

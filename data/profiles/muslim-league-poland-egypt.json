@@ -1,8 +1,10 @@
 {
   "id": "muslim-league-poland-egypt",
   "category": "legal-study",
-  "card": {"takeaway": "Egypt put a Polish Muslim organisation on its terrorist list, Polish media report. A listing abroad does not by itself change Polish law."},
-  "checked": "2026-12-09",
+  "card": {
+    "takeaway": "Egypt put a Polish Muslim organisation on its terrorist list, Polish media report. A listing abroad does not by itself change Polish law."
+  },
+  "checked": "2026-12-31",
   "tags": [
     "poland",
     "egypt",
@@ -14,11 +16,11 @@
   ],
   "title": "Liga Muzułmańska w RP and Egypt’s 2026 terrorist list",
   "subtitle": "A foreign listing, a reported Polish registration and a domestic security assessment are separate legal facts.",
-  "disclaimer": "This page draws on publicly available reporting and commentary. Independent Tribunal takes no position on whether any allegation against Liga Muzułmańska w RP is true. Reporting a designation is not support for any organisation.",
+  "disclaimer": "This page draws only on publicly available sources and media reporting.",
   "summary": "Polish media report that a Cairo criminal court placed Liga Muzułmańska w RP on an Egyptian list of terrorist entities in November 2026. Statistics Poland’s 2022 publication records that body as register number 158, entered on 6 January 2004. Egyptian state media, citing MENA, give the case as No. 11108 of 2026, 35 entities and 36 individuals, for five years, with a hearing on 10 November. Polish reports date the gazette to 9 November. The gazette itself, and the register file the Interior Ministry published for 27 October 2026, were not opened. OpenSanctions recorded the Arabic name on 12 November 2026 from one Egyptian list. A listing is a legal act. Copying it into a database is not a second finding, and it is not recognition by Poland.",
   "jurisdiction": "Egypt · Poland · a comparative note on EU terrorist listings",
   "scope": "Public-record research on one reported cross-border designation. It separates an Egyptian legal classification, the identity of the listed body, a Polish statistical record of registration, what Polish authorities have said, and what a database does when it copies the list. It is not a finding of guilt or innocence, not an inspection of the 27 October 2026 register file, and not legal advice.",
-  "status_note": "First reviewed on 8 December 2026 and updated on 9 December 2026. The Law and Democracy Support Foundation’s commentary of 13 November 2026 says it reviewed the operative part of Al-Waqa’i’ Al-Misriyya, Issue No. 250 (Supplement). This page has still not inspected that gazette or the original Arabic judgment. On 9 December it read Statistics Poland’s 2022 book Religious denominations in Poland 2019–2021, the Interior Ministry’s register page, the OpenSanctions entity and dataset pages, the Egyptian Gazette report of 10 November 2026, and Ahram Online’s MENA correction of 2 December 2026. The ministry’s file eRejestr_27102026.DOC was not opened. The 13 November and 3 December Rzeczpospolita articles were read only as far as the text in front of the paywall. No one named here was contacted, and no right of reply was sought. The satire clause at the foot of every legal study is the site’s general note. It is not a finding on this page.",
+  "status_note": "First reviewed on 8 December 2026 and updated on 9 December 2026. The Law and Democracy Support Foundation’s commentary of 13 November 2026 says it reviewed the operative part of Al-Waqa’i’ Al-Misriyya, Issue No. 250 (Supplement). This page has still not inspected that gazette or the original Arabic judgment. On 9 December it read Statistics Poland’s 2022 book Religious denominations in Poland 2019–2021, the Interior Ministry’s register page, the OpenSanctions entity and dataset pages, the Egyptian Gazette report of 10 November 2026, and Ahram Online’s MENA correction of 2 December 2026. The ministry’s file eRejestr_27102026.DOC was not opened. The 13 November and 3 December Rzeczpospolita articles were read only as far as the text in front of the paywall. No one named here was contacted, and no right of reply was sought. The satire clause at the foot of every legal study is the site’s general note. It is not a finding on this page. Rechecked on 31 December 2026. Independent Tribunal takes no position on whether any allegation against Liga Muzułmańska w RP is true. Reporting a designation is not support for any organisation.",
   "featured_source": "ldsf-commentary",
   "related": [
     {
@@ -700,7 +702,13 @@
       "type": "Official page",
       "url": "https://www.gov.pl/web/mswia/rejestr-kosciolow-i-innych-zwiazkow-wyznaniowych",
       "date": "2026-10-28",
-      "checked": "2026-12-09"
+      "checked": "2026-12-09",
+      "archives": [
+        {
+          "url": "https://web.archive.org/web/20261206174850/https://www.gov.pl/web/mswia/rejestr-kosciolow-i-innych-zwiazkow-wyznaniowych",
+          "captured": "2026-12-06"
+        }
+      ]
     },
     {
       "id": "opensanctions-entity",

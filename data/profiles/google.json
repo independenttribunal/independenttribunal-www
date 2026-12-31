@@ -3,7 +3,7 @@
   "category": "legal-study",
   "title": "Google: Project Nimbus, money and influence",
   "subtitle": "The company that most of the world looks things up on. What it earns, what it deletes, and the contract with Israel it reportedly cannot switch off.",
-  "disclaimer": "Figures are from official filings and budgets where we could find them. Much of the Nimbus section rests on leaked documents reported by newspapers. Opinion is marked as opinion.",
+  "disclaimer": "This page draws only on publicly available sources and media reporting.",
   "summary": "Alphabet, Google’s parent company, took in more money in 2025 than 144 of the 150 governments we could compare collected in tax. Its declared lobbying cost about half an hour of that income. According to leaked documents, its Project Nimbus contract does not let it cut Israel off, even if Israel breaks Google’s own rules. In 2025 YouTube kept Israeli government adverts saying there was food in Gaza, and deleted the channels of three Palestinian human rights groups after the US put sanctions on them. In November 2026 a US judge ruled that part of those sanctions breaks the right to free speech.",
   "card": {
     "takeaway": "It earns more than most governments collect in tax. Its Israel contract reportedly has no off switch.",
@@ -13,7 +13,7 @@
       2
     ]
   },
-  "checked": "2026-12-28",
+  "checked": "2026-12-31",
   "jurisdiction": "United States and Israel, with global effects",
   "tags": [
     "Google",
@@ -31,7 +31,7 @@
     "whistleblower"
   ],
   "scope": "Money, influence, one set of content decisions and one contract. It does not find that Google broke any law or took part in a crime.",
-  "status_note": "Status as of 28 December 2026. The US government still has time to appeal the sanctions judgment. Google’s search monopoly case is also under appeal. We found no report that the Nimbus contract has been ended or changed.",
+  "status_note": "Status as of 28 December 2026. The US government still has time to appeal the sanctions judgment. Google’s search monopoly case is also under appeal. We found no report that the Nimbus contract has been ended or changed. Rechecked on 31 December 2026. Figures are from official filings and budgets where we could find them. Much of the Nimbus section rests on leaked documents reported by newspapers. Opinion is marked as opinion.",
   "related": [
     {
       "id": "there-is-food-in-gaza",
@@ -1190,7 +1190,13 @@
       "type": "reporting",
       "url": "https://www.washingtonpost.com/technology/2025/10/15/israel-ads-youtube-famine-gaza/",
       "checked": "2026-12-28",
-      "date": "2025-10-15"
+      "date": "2025-10-15",
+      "archives": [
+        {
+          "url": "https://web.archive.org/web/20261214010240/https://www.washingtonpost.com/technology/2025/10/15/israel-ads-youtube-famine-gaza/",
+          "captured": "2026-12-14"
+        }
+      ]
     },
     {
       "id": "wcs",

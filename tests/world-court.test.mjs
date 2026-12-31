@@ -29,7 +29,7 @@ test("World Court study: verified texts, labelled analysis, no unverified record
   assert.match(sources.get("statute").url, /^https:\/\/www\.icj-cij\.org\//);
   assert.equal(sources.get("rules").url, "https://www.icj-cij.org/rules");
   assert.equal(sources.get("rules").type, "Official rules");
-  assert.equal(p.checked, "2026-11-12");
+  assert.equal(p.checked, "2026-12-31");
   const html = await read("public/research/who-speaks-at-the-world-court/index.html");
   assert.ok(html.includes('id="who-appoints"'));
   assert.ok(html.includes('href="https://www.icj-cij.org/rules" target="_blank" rel="noopener noreferrer"'));
