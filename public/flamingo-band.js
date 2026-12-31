@@ -11,7 +11,7 @@
   const start = () => {
     if (started) return;
     started = true;
-    import("/flamingo-band-3d.js").then((m) => m.mountFlamingoBand(band)).catch(() => {});
+    import("/flamingo-band-3d.js?v=walk-1").then((m) => m.mountFlamingoBand(band)).catch(() => {});
   };
   if ("IntersectionObserver" in window) {
     const io = new IntersectionObserver((entries) => {
