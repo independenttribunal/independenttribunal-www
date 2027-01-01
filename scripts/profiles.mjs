@@ -42,6 +42,10 @@ export function validateProfile(p, fail) {
   if (!safeId.test(p.id) || !date.test(p.checked)) fail("safe id and checked date required");
   if (p.reader_notice !== undefined && (typeof p.reader_notice !== "string" || !p.reader_notice.trim())) fail("reader notice must be nonempty text");
   if (p.disclaimer !== undefined && (typeof p.disclaimer !== "string" || !p.disclaimer.trim())) fail("disclaimer must be nonempty text");
+  if (p.signed_statement !== undefined) {
+    const st = p.signed_statement;
+    if (!st || typeof st.heading !== "string" || !st.heading.trim() || typeof st.body !== "string" || !st.body.trim()) fail("signed statement requires a heading and body");
+  }
   if (p.summary_links !== undefined) {
     if (!Array.isArray(p.summary_links) || !p.summary_links.length) fail("summary_links must be a nonempty array when set");
     const seen = new Set();
@@ -245,6 +249,7 @@ export function profileText(p) {
     ...(p.disclaimer ? [`Disclaimer: ${p.disclaimer}`] : []),
     ...(p.petition ? [`Petition: ${p.petition.title}\nWhat the petition asks the UK Government or Parliament to do: ${p.petition.action}\nMore information about the petition: ${p.petition.details}\nStatus: ${p.petition.status}\nSign the petition: ${p.petition.signUrl ?? "link pending (not yet added to this site)"}`] : []),
     `## ${p.title} — ${p.subtitle}\nURL: ${p.url}\nSource review: ${p.checked}${p.archived ? "\nArchived: not listed on the homepage. Listed at /research/archive/." : ""}\n${p.scope}\n${p.status_note}`,
+    ...(p.signed_statement ? [`### ${p.signed_statement.heading}\n${p.signed_statement.body}`] : []),
     ...(p.evidence_image ? [`Image: ${p.evidence_image.src}\n${p.evidence_image.alt}\n${p.evidence_image.caption}`] : []),
     ...(p.artworks ?? []).map((image) => `Artwork after ${image.after_entry || image.after_section}: ${image.src}\n${image.alt}\n${image.caption}\n${image.link ? `${image.link.text} <${image.link.url}>\n` : ""}${image.content_warning ? `Content warning: ${image.content_warning}\n` : ""}Text equivalent: ${image.transcript}`),
     ...p.highlights.map((h) => `${h.label}: ${h.value}. ${h.detail}.`),
@@ -483,7 +488,12 @@ export async function publishProfiles({ profiles, petitions = [], put, page, esc
         .profile-entry { border-top:1px solid var(--line); padding-top:1rem; margin-top:1.5rem; scroll-margin-top:1.5rem; }
         .profile-entry h3, .profile-entry h4 { margin-top:.6rem; }
         .profile-entry .meta { font-size:11px; }
-        .profile-quotation { margin:1.25rem 0; padding:1rem 1.25rem; border-left:3px solid var(--gold); background:var(--it-paper-2); }
+${p.signed_statement ? `
+        .profile-signed-statement { margin:1.5rem 0; padding:1.6rem clamp(1.1rem,3vw,2rem); background:var(--it-paper-2); border:1px solid var(--it-ink); border-top:4px solid var(--it-ink); }
+        .profile-signed-statement h2 { margin:0 0 1rem; padding:0; border:0; font:500 12px/1.5 var(--it-mono); letter-spacing:.06em; text-transform:uppercase; color:var(--it-accent-ink); }
+        .profile-signed-statement p { margin:0; max-width:72ch; }
+        @media(max-width:650px) { .profile-signed-statement { padding:1.2rem 1rem; } }
+        ` : ""}.profile-quotation { margin:1.25rem 0; padding:1rem 1.25rem; border-left:3px solid var(--gold); background:var(--it-paper-2); }
         .profile-quotation p { margin:0; white-space:pre-line; }
         .profile-video { margin:1.25rem 0; max-width:40rem; }
         .profile-video iframe { display:block; width:100%; aspect-ratio:16 / 9; height:auto; border:0; background:#111; }
@@ -538,6 +548,7 @@ ${wiseOwlCss}
       ${p.reader_notice ? `<aside class="profile-reader-notice" aria-label="Research reading notice"><p>${e(p.reader_notice)}</p></aside>` : ""}
       ${p.archived ? `<aside class="profile-archived" role="note"><p><strong>Archived study.</strong> This page stays at this address and is listed in the <a href="/research/archive/">research archive</a>. It is not shown on the homepage.</p></aside>` : ""}
       <div class="profile-hero"><a href="${p.path ? "/petitions/" : "/research/"}" class="kicker">Independent Tribunal · ${p.path ? "Petitions" : "Research"}</a><h1>${e(p.title)}</h1><p class="lede">${linkedText(p.subtitle, p.summary_links)}</p>${p.disclaimer ? `<aside class="profile-disclaimer" role="note"><p>${e(p.disclaimer)}</p></aside>` : ""}${p.evidence_image?.after_section ? "" : evidenceImage}<p>${linkedText(p.summary, p.summary_links)}</p><p class="meta">${e(p.jurisdiction)} · Sources reviewed <time datetime="${p.checked}">${e(p.checked)}</time>${p.updated && p.updated !== p.checked ? ` · Updated <time datetime="${p.updated}">${e(p.updated)}</time>` : ""}</p></div>
+      ${p.signed_statement ? `<section class="profile-signed-statement" id="signed-statement" aria-labelledby="signed-statement-title"><h2 id="signed-statement-title">${e(p.signed_statement.heading)}</h2><p>${e(p.signed_statement.body)}</p></section>` : ""}
       ${petitionBox}
       ${isBiography(p) && !p.petition_id ? '<p><a href="/people/">People &amp; public records →</a></p>' : ""}
       <aside class="profile-scope">${autolink(p.scope, e)}</aside>
