@@ -13,7 +13,7 @@
       3
     ]
   },
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "jurisdiction": "United Kingdom (BBC editorial standards and media coverage)",
   "tags": [
     "uk",
@@ -25,7 +25,7 @@
     "research"
   ],
   "scope": "A media-record study with an expressly labelled opinion section. The assessment at the top is the opinion of Mars Robertson and the Independent Tribunal. The sourced sections are not findings about the BBC, its journalists, Sir Robbie Gibb, Raffi Berg, Owen Jones, the Centre for Media Monitoring or any commentator; allegations are attributed to those who made them and set beside the denials and responses on record. A High Court judgment on preliminary issues in Berg v Jones is labelled as such; it did not decide whether the allegations about Raffi Berg are true.",
-  "status_note": "Sources reviewed 31 December 2026. The BBC Board confirmed the Stephens review on 2 December 2026 and estimates it will take about a year. In Berg v Jones the High Court ruled on preliminary issues on 12 March 2026; the claim continues and no trial date or final outcome was found as of 31 December 2026. The only BBC response found to the Centre for Media Monitoring study is the one it gave when the study was published on 16 June 2025.",
+  "status_note": "Sources reviewed 31 December 2026. The BBC Board confirmed the Stephens review on 2 December 2026 and estimates it will take about a year. In Berg v Jones the High Court ruled on preliminary issues on 12 March 2026; the claim continues and no trial date or final outcome was found as of 31 December 2026. The only BBC response found to the Centre for Media Monitoring study is the one it gave when the study was published on 16 June 2025. On 1 January 2027 an entry was added to the BBC coverage case studies linking the GHF aid-site crush case study and former GHF contractor Tony Aguilar’s account of a report made before the 16 July 2025 deaths.",
   "highlights": [
     {
       "label": "Independent Tribunal assessment",
@@ -1284,6 +1284,47 @@
               ]
             }
           ]
+        },
+        {
+          "id": "ghf-crush-aguilar",
+          "title": "The GHF aid-site crush article and Tony Aguilar’s account",
+          "kind": "BBC coverage case study · linked page",
+          "paragraphs": [
+            {
+              "text": "The BBC reported on 16 July 2025 that at least 20 people had been killed “in a crush” at a GHF aid site, and reported the GHF’s statement that it believed people “armed and affiliated with Hamas” fomented unrest, alongside the denial by Gaza’s Government Media Office, Nasser hospital’s account of tear gas inhalation and a crush, and witnesses’ accounts. The case study page compares the headline with the article’s own text. Case study: “Killed in crush”: the BBC on 20 deaths at a GHF aid site.",
+              "sources": [
+                {
+                  "id": "bbc-ghf-crush",
+                  "locator": "16 July 2025 article"
+                }
+              ],
+              "links": [
+                {
+                  "text": "“Killed in crush”: the BBC on 20 deaths at a GHF aid site",
+                  "url": "/research/bbc-ghf-aid-site-crush/"
+                }
+              ]
+            },
+            {
+              "text": "In a video published by Senator Bernie Sanders on 31 July 2025, former GHF security contractor Tony Aguilar says: “On the 28th of May, we submitted a report to the leadership of UGS and Safe Reach Solutions that site number three in particular was dangerous and that people would die if changes were not made. Those changes were not made and on the 16th of July, 20 people died.” The case study page sets the BBC article and Aguilar’s account side by side, with the GHF’s and Israel’s stated positions. The GHF has called Aguilar’s allegations “categorically false”. See: The BBC article beside Tony Aguilar’s account.",
+              "sources": [
+                {
+                  "id": "sanders-aguilar",
+                  "locator": "about 4:10–4:46"
+                },
+                {
+                  "id": "bbc-aguilar-video",
+                  "locator": "GHF response"
+                }
+              ],
+              "links": [
+                {
+                  "text": "The BBC article beside Tony Aguilar’s account",
+                  "url": "/research/bbc-ghf-aid-site-crush/#aguilar-contrast"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -1942,6 +1983,33 @@
       "url": "https://www.yahoo.com/news/bbc-staff-accuse-corporation-anti-131943203.html",
       "date": "2025-07-02",
       "checked": "2026-12-31"
+    },
+    {
+      "id": "bbc-ghf-crush",
+      "title": "At least 20 killed in crush at US-backed GHF aid site in Gaza",
+      "publisher": "BBC News (David Gritten)",
+      "type": "News report",
+      "url": "https://www.bbc.co.uk/news/articles/cg4rwrkdlzxo",
+      "date": "2025-07-16",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "sanders-aguilar",
+      "title": "Former U.S. Special Ops: What I Saw in Gaza | Sen. Bernie Sanders",
+      "publisher": "Senator Bernie Sanders (YouTube)",
+      "type": "Video interview; quotations from YouTube automatic English captions",
+      "url": "https://www.youtube.com/watch?v=uKpkZNAFwkc",
+      "date": "2025-07-31",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "bbc-aguilar-video",
+      "title": "‘I witnessed war crimes’ in Gaza, former worker at GHF aid site tells BBC",
+      "publisher": "BBC News",
+      "type": "BBC video report, with GHF and IDF responses added on 12 August 2025",
+      "url": "https://www.bbc.com/news/videos/cy8k8045nx9o",
+      "date": "2025-07-25",
+      "checked": "2027-01-01"
     }
   ],
   "summary_links": [

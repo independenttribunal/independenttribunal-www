@@ -5,8 +5,11 @@
   "disclaimer": "This page draws only on publicly available sources and media reporting.",
   "reader_notice": "The assessment at the top is the opinion of Mars Robertson and the Independent Tribunal. It is not a finding of any court or regulator. Everything after it is attributed to its source.",
   "summary": "On 16 July 2025 at least 20 Palestinians died at a Gaza Humanitarian Foundation (GHF) food distribution site in southern Gaza. The BBC’s headline was “At least 20 killed in crush at US-backed GHF aid site in Gaza”. The headline gives the one cause that the GHF and Nasser hospital agreed on, a crush. It leaves out the rest: the GHF blamed people “armed and affiliated with Hamas”; the hospital told the BBC that the 21 bodies it received died of suffocation from tear gas inhalation and the crush; and the Gaza authorities accused the GHF’s security contractors of closing the gates and firing tear gas and live rounds, which the GHF denied. The BBC article reports all of this, and the UN’s count of killings near GHF sites, in its body. The headline calls the GHF “US-backed”; the article’s first sentence calls it “US- and Israel-backed”.",
-  "card": {"kicker": "BBC case study", "takeaway": "At least 20 Palestinians died at a Gaza Humanitarian Foundation food site on 16 July 2025. We compare the BBC’s headline with what was reported."},
-  "checked": "2026-12-31",
+  "card": {
+    "kicker": "BBC case study",
+    "takeaway": "At least 20 Palestinians died at a Gaza Humanitarian Foundation food site on 16 July 2025. We compare the BBC’s headline with what was reported."
+  },
+  "checked": "2027-01-01",
   "jurisdiction": "United Kingdom (BBC editorial standards and media coverage)",
   "tags": [
     "uk",
@@ -20,7 +23,7 @@
     "research"
   ],
   "scope": "A case study of one BBC article and its headline. The assessment at the top is the opinion of Mars Robertson and the Independent Tribunal. The rest compares the headline with the article’s own text and with Human Rights Watch’s later account of the same incident. It is not a finding about the BBC, about David Gritten, who is credited with the report, or about who chose the headline, and it does not decide how the 20 people died.",
-  "status_note": "Sources read on 14 December 2026. The BBC article was read on the BBC site; it was published at 07:40 UTC on 16 July 2025 and last modified at 17:36 UTC the same day, so the headline may have changed during the day. Archived copies could not be opened from here. No published criticism of this specific headline was found in a brief search, and no BBC statement about it. Rechecked on 31 December 2026.",
+  "status_note": "Sources read on 14 December 2026. The BBC article was read on the BBC site; it was published at 07:40 UTC on 16 July 2025 and last modified at 17:36 UTC the same day, so the headline may have changed during the day. Archived copies could not be opened from here. No published criticism of this specific headline was found in a brief search, and no BBC statement about it. On 1 January 2027 a section was added setting the BBC article beside former GHF contractor Tony Aguilar’s account in a video published by Senator Bernie Sanders on 31 July 2025, quoted from YouTube’s automatic captions, with The New Arab’s October 2025 interview and the GHF, IDF and BBC positions. The written report Aguilar describes has not been seen.",
   "related": [
     {
       "id": "bbc-is-complicit",
@@ -209,6 +212,176 @@
       ]
     },
     {
+      "id": "aguilar-contrast",
+      "title": "The BBC article beside Tony Aguilar’s account",
+      "intro": "A side-by-side comparison of what the BBC article reports and what a former GHF security contractor says about the same site. Each statement is attributed to its source.",
+      "entries": [
+        {
+          "id": "side-by-side",
+          "title": "Side by side",
+          "kind": "Comparison of attributed statements",
+          "table": {
+            "caption": "The BBC article of 16 July 2025 and Tony Aguilar’s account, statement by statement",
+            "columns": [
+              "Question",
+              "BBC article, 16 July 2025",
+              "Tony Aguilar, Sanders video, 31 July 2025"
+            ],
+            "rows": [
+              [
+                "What happened",
+                "“At least 20 people have been killed in a crush at an aid distribution centre in southern Gaza run by the US- and Israel-backed Gaza Humanitarian Foundation (GHF), the organisation and a local hospital say.”",
+                "“Those changes were not made and on the 16th of July, 20 people died.” He adds: “Palestinians, human beings, trampled to death on a site that we could have prevented.”"
+              ],
+              [
+                "Who or what is blamed",
+                "The GHF “said 19 were trampled to death and one was stabbed ‘amid a chaotic and dangerous surge’” and “believed people ‘armed and affiliated with Hamas’ fomented unrest.” GHF spokesperson Chapin Fay said the incident was “instigated by armed Hamas operatives who infiltrated” the crowd and “deliberately incited chaos that led to 20 deaths”.",
+                "“On the 28th of May, we submitted a report to the leadership of UGS and Safe Reach Solutions that site number three in particular was dangerous and that people would die if changes were not made.”"
+              ],
+              [
+                "The other side’s denial",
+                "“But Gaza’s Hamas-run Government Media Office denied the claim and accused the GHF of trying to ‘cover up’ a crime.” It accused the contractors of closing the gates and firing tear gas and live rounds; the GHF called that “completely false”.",
+                "In the same video he says: “not one time ever did I feel a threat, assess a threat, see a threat, never saw a weapon, never saw a gun.” This is his account of the distributions he took part in, not a statement about 16 July, when he was no longer in Gaza."
+              ],
+              [
+                "Cause of death",
+                "Nasser hospital said it received the bodies of 21 people “who died from suffocation as a result of tear gas inhalation and a crush at the aid site.” The GHF said: “At no point was tear gas deployed, nor were shots fired into the crowd.”",
+                "He describes the deaths as people “trampled to death”. In a later interview with The New Arab he said: “Those who were crushed to death were killed because of the design of the aid sites.”"
+              ],
+              [
+                "Israel and the US",
+                "“Israel and the US say the system is necessary to stop Hamas from stealing aid.”",
+                "“The IDF controlled and directed every aspect of the delivery of aid.” He adds: “Those deaths are on us as Americans. We’re complicit in that.”"
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "The BBC article reports the GHF’s account that people “armed and affiliated with Hamas” fomented the unrest, and the GHF spokesperson’s statement that the incident was “instigated by armed Hamas operatives”. It also reports the denial by Gaza’s Government Media Office, Nasser hospital’s statement that the dead died from tear gas inhalation and a crush, and witnesses who said contractors were closing the gates and fired “pepper bombs”. The sentences quoted above are the BBC’s reporting of what others said, except the description of the Government Media Office as “Hamas-run”, which is the BBC’s own wording.",
+              "sources": [
+                {
+                  "id": "bbc-ghf",
+                  "locator": "GHF statements, Government Media Office, hospital and witnesses"
+                }
+              ]
+            },
+            {
+              "text": "Aguilar’s account places the cause in the site itself and in reports he says were made beforehand. He says that on 28 May a report was submitted to the leadership of UG Solutions and Safe Reach Solutions that site number three “in particular was dangerous and that people would die if changes were not made”, and that “those changes were not made and on the 16th of July, 20 people died.” He says in the same video that he terminated his contract on 14 June 2025, so he is describing a report made before the deaths, not something he witnessed on 16 July.",
+              "sources": [
+                {
+                  "id": "sanders-aguilar",
+                  "locator": "about 4:10–4:46; contract ended 14 June, about 7:05–7:38"
+                },
+                {
+                  "id": "wcs-ghf",
+                  "locator": "Tony Aguilar video on the War Crimes Safari page"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "aguilar-video",
+          "title": "The video: Senator Bernie Sanders, 31 July 2025",
+          "kind": "Video · YouTube automatic captions",
+          "date": "2025-07-31",
+          "video": {
+            "provider": "youtube",
+            "id": "uKpkZNAFwkc",
+            "title": "Former U.S. Special Ops: What I Saw in Gaza | Sen. Bernie Sanders",
+            "url": "https://www.youtube.com/watch?v=uKpkZNAFwkc",
+            "channel": "Senator Bernie Sanders"
+          },
+          "paragraphs": [
+            {
+              "text": "The War Crimes Safari page on killings at GHF aid sites embeds this video, “Former U.S. Special Ops: What I Saw in Gaza”, published on YouTube by Senator Bernie Sanders on 31 July 2025. In it Aguilar introduces himself as “Tony Aguilar”, a retired Lieutenant Colonel and Green Beret who spent 25 years in the US Army, and says he worked under contract to UG Solutions, “the security apparatus under the Gaza Humanitarian Foundation”. Full entry: War Crimes Safari: killings at GHF aid sites.",
+              "sources": [
+                {
+                  "id": "wcs-ghf",
+                  "locator": "Tony Aguilar — Sen. Bernie Sanders, 7:49"
+                },
+                {
+                  "id": "sanders-aguilar",
+                  "locator": "about 0:20–0:55"
+                }
+              ],
+              "links": [
+                {
+                  "text": "War Crimes Safari: killings at GHF aid sites",
+                  "url": "https://warcrimes.planetarycouncil.org/ghf-aid-shootings/"
+                }
+              ]
+            },
+            {
+              "text": "The passage about the earlier report, from YouTube’s automatic English captions, reads: “On the 28th of May, we submitted a report to the leadership of UGS and Safe Reach Solutions that site number three in particular was dangerous and that people would die if changes were not made. Those changes were not made and on the 16th of July, 20 people died.” A news clip in the video then says “20 Palestinians were killed Wednesday morning at its food distribution site in Kanunas [Khan Younis]”, and Aguilar continues: “Palestinians, human beings, trampled to death on a site that we could have prevented. Those deaths are on us as Americans. We’re complicit in that.” The captions are machine-generated; the written report he refers to has not been published in any source found for this page.",
+              "sources": [
+                {
+                  "id": "sanders-aguilar",
+                  "locator": "about 4:10–4:46"
+                }
+              ],
+              "quote": true
+            },
+            {
+              "text": "In an interview with The New Arab published on 26 October 2025, Aguilar said of the same incident: “One of these incidents was a crush at site 3 on 16 July, which resulted in the deaths of about 20 people. They died in the stampede. Those who were crushed to death were killed because of the design of the aid sites.” He also said: “When I was in Gaza and raised my concerns, UG Solutions’ leadership didn’t implement any changes.” In that interview he says he resigned in June 2025.",
+              "sources": [
+                {
+                  "id": "newarab-aguilar",
+                  "locator": "site 3 crush and concerns raised"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "aguilar-responses",
+          "title": "GHF, Israel and the BBC on Aguilar and the incident",
+          "kind": "Attributed responses",
+          "paragraphs": [
+            {
+              "text": "The BBC reported on 25 July 2025 that the GHF called Aguilar’s allegations “categorically false” and said he was “a disgruntled former contractor who was terminated for misconduct”, which he denies, and that the IDF said the incidents were “under review”. On the 16 July incident itself, the BBC article carries the GHF’s denial that tear gas or shots were used and its statement that people “armed and affiliated with Hamas” fomented the unrest.",
+              "sources": [
+                {
+                  "id": "bbc-aguilar-video",
+                  "locator": "GHF and IDF responses, added 12 August 2025"
+                },
+                {
+                  "id": "bbc-ghf",
+                  "locator": "GHF statements"
+                }
+              ]
+            },
+            {
+              "text": "The BBC article does not carry a statement from the Israeli military about the 16 July incident. It reports that “Israel and the US say the system is necessary to stop Hamas from stealing aid”, and that the Israeli military had said the previous week that it recognised there had been incidents in which civilians had been harmed and was working to minimise “possible friction between the population and the [Israeli] forces as much as possible”. ABC News reported that the IDF told it the previous Saturday that it “allows the American civilian organization (GHF) to distribute aid to Gaza residents independently, and operates in proximity to the new distribution zones”.",
+              "sources": [
+                {
+                  "id": "bbc-ghf",
+                  "locator": "Israel and US position; Israeli military statement"
+                },
+                {
+                  "id": "abc-crush",
+                  "locator": "IDF statement to ABC News"
+                }
+              ]
+            },
+            {
+              "text": "No BBC statement responding to Aguilar’s account of the 28 May report, or comparing it with this article, was found. The article was published on 16 July 2025, before Aguilar’s BBC interview of 25 July 2025 and the Sanders video of 31 July 2025.",
+              "sources": [
+                {
+                  "id": "bbc-ghf",
+                  "locator": "publication date"
+                },
+                {
+                  "id": "bbc-aguilar-video",
+                  "locator": "25 July 2025"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "the-record",
       "title": "The wider record",
       "intro": "What others reported about the same incident and the GHF sites.",
@@ -354,6 +527,42 @@
       "type": "Compiled incident record",
       "url": "https://warcrimes.planetarycouncil.org/ghf-aid-shootings/",
       "checked": "2026-12-14"
+    },
+    {
+      "id": "sanders-aguilar",
+      "title": "Former U.S. Special Ops: What I Saw in Gaza | Sen. Bernie Sanders",
+      "publisher": "Senator Bernie Sanders (YouTube)",
+      "type": "Video interview; quotations from YouTube automatic English captions",
+      "url": "https://www.youtube.com/watch?v=uKpkZNAFwkc",
+      "date": "2025-07-31",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "newarab-aguilar",
+      "title": "US contractor: This is how Israeli forces and American mercenaries killed Gaza aid seekers",
+      "publisher": "The New Arab (Mohammed Al-Badawi)",
+      "type": "Interview",
+      "url": "https://www.newarab.com/news/us-contractor-how-israel-us-forces-killed-gaza-aid-seekers",
+      "date": "2025-10-26",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "bbc-aguilar-video",
+      "title": "‘I witnessed war crimes’ in Gaza, former worker at GHF aid site tells BBC",
+      "publisher": "BBC News",
+      "type": "BBC video report, with GHF and IDF responses added on 12 August 2025",
+      "url": "https://www.bbc.com/news/videos/cy8k8045nx9o",
+      "date": "2025-07-25",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "abc-crush",
+      "title": "20 killed in stampede at Gaza aid site, GHF says",
+      "publisher": "ABC News",
+      "type": "News report, including an IDF statement",
+      "url": "https://abcnews.com/International/dozen-killed-stampede-gaza-aid-site-ghf/story?id=123792323",
+      "date": "2025-07-16",
+      "checked": "2027-01-01"
     }
   ]
 }
