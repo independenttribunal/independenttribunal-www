@@ -14,7 +14,7 @@ test("Site audit batch 11a (31 December 2026): fifteen pages carry the exact dis
     const p = await json("data/profiles/" + slug + ".json");
     validateProfile(p, (message) => assert.fail(slug + ": " + message));
     assert.equal(p.disclaimer, DISCLAIMER, slug + " disclaimer");
-    assert.equal(p.checked, "2026-12-31", slug + " checked date");
+    assert.equal(p.checked, slug === "bbc-ghf-aid-site-crush" ? "2027-01-01" : "2026-12-31", slug + " checked date");
     const html = await read(htmlPath(slug));
     assert.ok(html.includes(DISCLAIMER), slug + " rendered disclaimer");
   }

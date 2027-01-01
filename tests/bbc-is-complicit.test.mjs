@@ -247,7 +247,7 @@ test("BBC is complicit: Al Jazeera Journalism Review letter report is linked and
 
 test("BBC is complicit: audit fixes of 31 December 2026", async () => {
   const p = await json(`data/profiles/${id}.json`);
-  assert.equal(p.checked, "2026-12-31");
+  assert.equal(p.checked, "2027-01-01");
   assert.match(p.card.takeaway, /^Mars Robertson and the Independent Tribunal assess/);
   assert.doesNotMatch(JSON.stringify(p), /editors of Independent Tribunal/);
   assert.doesNotMatch(p.reader_notice, /Everything below the assessment is sourced reporting/);
