@@ -92,6 +92,14 @@
     {
       "id": "eastland-staveley",
       "title": "Dr Eastland Staveley: circulated Facebook comments, private-practice removal and an interim medical suspension"
+    },
+    {
+      "id": "reginald-d-hunter",
+      "title": "Reginald D. Hunter: private prosecution summons quashed, High Court challenge heard"
+    },
+    {
+      "id": "fahad-ansari",
+      "title": "Fahad Ansari"
     }
   ],
   "research_links": [
@@ -103,8 +111,8 @@
   "highlights": [
     {
       "label": "The wider register",
-      "value": "49 case records",
-      "detail": "88 sources · grouped cases and coverage gaps identified",
+      "value": "50 case records",
+      "detail": "98 sources · grouped cases and coverage gaps identified",
       "target": "register-scope"
     },
     {
@@ -658,6 +666,15 @@
                   "locator": "Defence evidence and linked blog"
                 }
               ]
+            },
+            {
+              "text": "In his 31 December 2026 Substack essay Wedging the Fence Open, solicitor Fahad Ansari listed Mr Greenstein’s acquittal among what he described as “recent victories”. Independent Tribunal maintains a full case study at /research/tony-greenstein/.",
+              "sources": [
+                {
+                  "id": "ansari-substack-2026",
+                  "locator": "Wedging the Fence Open (31 December 2026)"
+                }
+              ]
             }
           ],
           "case_record": {
@@ -719,6 +736,19 @@
                 {
                   "id": "cotte-chambers",
                   "locator": "R v Cotte [2026] Old Bailey"
+                },
+                {
+                  "id": "cotte-aljazeera",
+                  "locator": "18 September 2026 verdict report"
+                }
+              ]
+            },
+            {
+              "text": "In his 31 December 2026 Substack essay Wedging the Fence Open, solicitor Fahad Ansari (formerly principal solicitor at Riverway Law) listed Ms Cotte’s acquittal among what he described as “recent victories” in Palestine-related prosecutions.",
+              "sources": [
+                {
+                  "id": "ansari-substack-2026",
+                  "locator": "Wedging the Fence Open (31 December 2026)"
                 }
               ]
             }
@@ -1035,7 +1065,7 @@
           "kind": "Case record · Jury unable to agree; retrial reported · Last sourced position: 2026-05-12 · England and Wales · Birmingham Crown Court",
           "paragraphs": [
             {
-              "text": "BBC News reports that Freeman’s trial at Birmingham Crown Court ended with a hung jury: after more than 13 and a half hours of deliberation, jurors could not reach a majority decision on any of the charges, which Freeman denied. On 11 May 2026 prosecutors confirmed a retrial listed for 20 September 2027. Novara Media likewise reported the 11 May conclusion and a September 2027 retrial. A discharged jury is neither a conviction nor an acquittal. Verify the retrial order and count particulars.",
+              "text": "BBC News reports that the trial of Majid Novsarka, also known as Majid Freeman, at Birmingham Crown Court ended with a hung jury on 11 May 2026: after more than 13 and a half hours of deliberation, jurors could not reach a majority decision on any of the charges (encouraging terrorism, inviting support for Hamas, and expressing support for a proscribed organisation), which he denied. Prosecutors confirmed a retrial listed for 20 September 2027. Novara Media likewise reported the 11 May conclusion and September 2027 retrial. Solicitor Fahad Ansari included the hung jury among what he described as “recent victories” in his 31 December 2026 essay Wedging the Fence Open; Independent Tribunal notes that a discharged jury is neither a conviction nor an acquittal and that the retrial remains listed.",
               "sources": [
                 {
                   "id": "freeman-bbc",
@@ -1043,6 +1073,10 @@
                 },
                 {
                   "id": "freeman-retrial"
+                },
+                {
+                  "id": "ansari-substack-2026",
+                  "locator": "Attributed characterisation as a victory"
                 }
               ]
             }
@@ -1234,11 +1268,11 @@
         },
         {
           "id": "dylan-evans",
-          "title": "Dylan Evans · X posts · Not-guilty pleas reported; later disposal unverified",
-          "kind": "Case record · Not-guilty pleas reported; later disposal unverified · Last sourced position: 2025-05-23 · England and Wales",
+          "title": "Dylan Evans · X posts · Jury unable to reach a verdict (attributed report); later retrial position unverified",
+          "kind": "Case record · Jury unable to agree · Last sourced position: 2026-09-30 · England and Wales · Kingston Crown Court",
           "paragraphs": [
             {
-              "text": "Local reporting identifies a section 12(1) count and two racial-hatred publication counts relating to October 2023 posts. PA’s 23 May 2025 court report records Evans pleading not guilty to all three at Westminster Magistrates’ Court and receiving conditional bail. The later Old Bailey disposal has not been established here.",
+              "text": "Local reporting identifies one count under section 12(1) of the Terrorism Act 2000 and two racial-hatred publication counts under section 19 of the Public Order Act 1986 relating to October 2023 X posts. PA’s 23 May 2025 court report records Mr Evans pleading not guilty to all three counts at Westminster Magistrates’ Court and receiving conditional bail.",
               "sources": [
                 {
                   "id": "evans-charge"
@@ -1247,19 +1281,32 @@
                   "id": "evans-pleas"
                 }
               ]
+            },
+            {
+              "text": "On 2 October 2026 CAGE International reported that on 30 September 2026, after a four-week trial at Kingston Crown Court, the jury failed to reach a verdict. Solicitor Fahad Ansari cited the outcome among what he described as “recent victories” in his 31 December 2026 essay Wedging the Fence Open. A hung jury is neither a conviction nor an acquittal, and Independent Tribunal has not independently verified from court records or CPS statements whether prosecutors sought a retrial or offered no evidence after 30 September 2026.",
+              "sources": [
+                {
+                  "id": "evans-cage-2026",
+                  "locator": "30 September 2026 hung jury at Kingston Crown Court"
+                },
+                {
+                  "id": "ansari-substack-2026",
+                  "locator": "Attributed characterisation"
+                }
+              ]
             }
           ],
           "case_record": {
             "name": "Dylan Evans · X posts",
-            "jurisdiction": "England and Wales",
+            "jurisdiction": "England and Wales · Kingston Crown Court",
             "scope": "hamas",
             "provisions": [
               "Terrorism Act 2000 s12(1)",
               "Public Order Act 1986 s19"
             ],
-            "last_sourced_position": "Not-guilty pleas reported; later disposal unverified",
-            "status_as_of": "2025-05-23",
-            "outcome_type": "charged"
+            "last_sourced_position": "Jury unable to reach a verdict on 30 September 2026 (CAGE report); subsequent CPS retrial or discontinuance decision unverified",
+            "status_as_of": "2026-09-30",
+            "outcome_type": "hung-jury"
           }
         },
         {
@@ -1867,21 +1914,33 @@
         {
           "id": "palestine-action-proscription-appeal",
           "title": "Palestine Action proscription appeal: awaiting judgment",
-          "kind": "Separate legal process · checked 2026-11-10",
+          "kind": "Separate legal process · checked 2026-12-31",
           "paragraphs": [
             {
-              "text": "The Supreme Court’s official case page records that the proscription order took effect on 5 July 2025. It describes the Divisional Court finding the decision unlawful and the Court of Appeal reversing that decision. Permission was granted on 29 July 2026 only on compatibility with Articles 10 and 11 ECHR; the separate policy ground was refused.",
+              "text": "The Supreme Court’s official case page records that the proscription order took effect on 5 July 2025. The Divisional Court found the decision unlawful on 13 February 2026, and the Court of Appeal reversed that decision on 15 June 2026, holding the ban lawful. Permission to appeal to the Supreme Court was granted on 29 July 2026 only on compatibility with Articles 10 and 11 ECHR; the separate policy ground was refused.",
               "sources": [
                 {
                   "id": "ammori-supreme-appeal"
+                },
+                {
+                  "id": "pa-ca-bbc",
+                  "locator": "15 June 2026 Court of Appeal reversal"
                 }
               ]
             },
             {
-              "text": "The Court records the full hearing on 4–5 November 2026 and, as checked on 10 November, the case is awaiting judgment. This is a challenge to the proscription decision, separate from the trial of any person accused of a support offence. No individual acquittal, charge withdrawal or current trial position is inferred here from the appeal.",
+              "text": "The Supreme Court heard the appeal on 4–5 November 2026 and its case page lists judgment as scheduled (reported as 6 January 2027). In his 31 December 2026 Substack essay Wedging the Fence Open — based on a 24 February 2026 talk shortly after the Divisional Court ruling — solicitor Fahad Ansari listed Palestine Action among what he described as “recent victories”. This is a challenge to the proscription decision, separate from the trial of any person accused of a support offence, and Palestine Action remains proscribed pending the Supreme Court’s judgment. No individual acquittal, charge withdrawal or current trial position is inferred here from the appeal.",
               "sources": [
                 {
                   "id": "ammori-supreme-appeal"
+                },
+                {
+                  "id": "pa-uksc-mee",
+                  "locator": "Reported 6 January 2027 judgment date"
+                },
+                {
+                  "id": "ansari-substack-2026",
+                  "locator": "Attributed reference in 31 December 2026 essay"
                 }
               ]
             }
@@ -1889,7 +1948,7 @@
           "legal_process_record": {
             "case_reference": "UKSC/2026/0099",
             "name": "R (Ammori) v Secretary of State for the Home Department",
-            "status_as_of": "2026-11-10",
+            "status_as_of": "2026-12-31",
             "status": "awaiting-judgment",
             "hearing_dates": [
               "2026-11-04",
@@ -1906,6 +1965,23 @@
             {
               "text": "This page tracks expression, display and meeting allegations. Criminal-damage, burglary or assault cases belong in the Palestine Action collection and the terrorist-connection study linked below. A terrorism connection considered at sentence is a different legal question from a section 12 or 13 speech charge. Neither those direct-action defendants nor national arrest totals are added to this page’s named-record count.",
               "sources": []
+            },
+            {
+              "text": "In particular, the “Filton 24” prosecutions arising from the August 2024 break-in at Elbit Systems’ Filton site are direct-action cases rather than speech-offence prosecutions. The Guardian reported that on 4 February 2026 a jury at Woolwich Crown Court acquitted the first six defendants of aggravated burglary (and acquitted three of violent disorder, with no verdicts on remaining counts), and that on 18 February 2026 the CPS dropped aggravated burglary charges against the remaining 18 defendants while pursuing retrial and other counts. Solicitor Fahad Ansari listed those outcomes among what he described as “recent victories” in Wedging the Fence Open; later retrial and sentencing proceedings, including the June 2026 terrorist-connection sentencing of four defendants and their December 2026 sentence appeal, are tracked in Independent Tribunal’s separate Filton dossier (/research/filton6/).",
+              "sources": [
+                {
+                  "id": "filton-guardian-feb4",
+                  "locator": "4 February 2026 Woolwich Crown Court verdicts"
+                },
+                {
+                  "id": "filton-guardian-feb18",
+                  "locator": "18 February 2026 withdrawal of aggravated burglary charges against remaining 18"
+                },
+                {
+                  "id": "ansari-substack-2026",
+                  "locator": "Attributed reference to Filton 24"
+                }
+              ]
             }
           ]
         }
@@ -2295,6 +2371,50 @@
               "Benjamin Jamal",
               "Christopher Nineham"
             ]
+          }
+        },
+        {
+          "id": "reginald-d-hunter",
+          "title": "Reginald D. Hunter · X posts · Private prosecution summons quashed; High Court challenge heard",
+          "kind": "Case record · Summons quashed; High Court judgment awaited · Last sourced position: 2026-12-16 · England and Wales · Westminster Magistrates’ Court / High Court",
+          "paragraphs": [
+            {
+              "text": "On 23 December 2025 District Judge Michael Snow at Westminster Magistrates’ Court quashed a private prosecution summons brought by the Campaign Against Antisemitism (CAA) against comedian Reginald D. Hunter alleging three counts under sections 127(1)(a) and (3) of the Communications Act 2003 over August–September 2024 X posts to Heidi Bachram. Judge Snow held the prosecution to be an abuse of process, finding that the CAA breached its duty of candour and disclosure obligations and that its “true and sole motive” was to have Mr Hunter “cancelled”.",
+              "sources": [
+                {
+                  "id": "hunter-judgment",
+                  "locator": "23 December 2025 written judgment"
+                },
+                {
+                  "id": "hunter-bbc",
+                  "locator": "23 December 2025 report"
+                }
+              ]
+            },
+            {
+              "text": "The CAA denied any improper motive or breach of candour and brought a High Court judicial review challenge in London on 15–16 December 2026 seeking to reinstate the prosecution; Mr Hunter opposed the challenge and judgment was reserved in writing. Solicitor Fahad Ansari listed Mr Hunter’s case among what he described as “recent victories” in his 31 December 2026 essay Wedging the Fence Open. Independent Tribunal maintains a full case study at /research/reginald-d-hunter/.",
+              "sources": [
+                {
+                  "id": "hunter-rte-hc",
+                  "locator": "15–16 December 2026 High Court hearing"
+                },
+                {
+                  "id": "ansari-substack-2026",
+                  "locator": "Attributed reference"
+                }
+              ]
+            }
+          ],
+          "case_record": {
+            "name": "Reginald D. Hunter · X posts (private prosecution)",
+            "jurisdiction": "England and Wales · Westminster Magistrates’ Court / High Court",
+            "provisions": [
+              "Communications Act 2003 s127(1)(a) and (3)"
+            ],
+            "scope": "related-speech",
+            "last_sourced_position": "Private prosecution summons quashed as abuse of process on 23 December 2025; CAA High Court judicial review heard on 15–16 December 2026 (judgment reserved)",
+            "status_as_of": "2026-12-16",
+            "outcome_type": "procedural-termination"
           }
         }
       ]
@@ -3423,23 +3543,114 @@
       "url": "https://revolutionarycommunist.org/britain/police-prisons/state-declines-to-prosecute-one-of-soas-2/",
       "date": "2026-06-18",
       "checked": "2026-12-31"
+    },
+    {
+      "id": "ansari-substack-2026",
+      "title": "Wedging the Fence Open",
+      "publisher": "Riverway to the Sea (Fahad Ansari, Substack)",
+      "date": "2026-12-31",
+      "url": "https://riverwaytothesea.substack.com/p/wedging-the-fence-open",
+      "note": "First published in Socialist Lawyer #101 (2026-2), based on a 24 February 2026 talk.",
+      "type": "Attributed essay",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "cotte-aljazeera",
+      "title": "UK court clears woman of voicing support for Hamas in university speech",
+      "publisher": "Al Jazeera",
+      "date": "2026-09-18",
+      "url": "https://www.aljazeera.com/news/2026/9/18/uk-court-clears-woman-of-voicing-support-for-hamas-in-university-speech",
+      "type": "Contemporaneous court reporting",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "evans-cage-2026",
+      "title": "Jury’s refusal to convict Dylan Evans is another blow to the criminalisation of Palestine solidarity",
+      "publisher": "CAGE International",
+      "date": "2026-10-02",
+      "url": "https://www.cage.ngo/articles/jurys-refusal-to-convict-dylan-evans-is-another-blow-to-the-criminalisation-of-palestine-solidarity",
+      "type": "Campaign account of court proceedings; later retrial position unverified",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "hunter-judgment",
+      "title": "The Campaign Against Antisemitism v Reginald Hunter (written judgment)",
+      "publisher": "Courts and Tribunals Judiciary · Westminster Magistrates’ Court",
+      "date": "2025-12-23",
+      "url": "https://www.judiciary.uk/judgments/the-campaign-against-antisemitism-v-reginald-hunter/",
+      "type": "Published judgment",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "hunter-bbc",
+      "title": "Judge quashes antisemitism case against comedian Reginald D Hunter",
+      "publisher": "BBC News",
+      "date": "2025-12-23",
+      "url": "https://www.bbc.co.uk/news/articles/cq8d9lp5y9jo",
+      "type": "Contemporaneous court reporting",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "hunter-rte-hc",
+      "title": "Prosecution of Reginald D Hunter should be allowed to continue, High Court told",
+      "publisher": "RTÉ (Press Association)",
+      "date": "2026-12-15",
+      "url": "https://www.rte.ie/entertainment/2026/1215/1603006-caa-appeals-decision-to-quash-hunter-prosecution/",
+      "type": "Contemporaneous court reporting",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "filton-guardian-feb4",
+      "title": "Palestine Action activists cleared of aggravated burglary at Israeli defence firm site",
+      "publisher": "The Guardian",
+      "date": "2026-02-04",
+      "url": "https://www.theguardian.com/uk-news/2026/feb/04/palestine-action-activists-cleared-aggravated-burglary-israeli-defence-firm-elbit-systems-filton",
+      "type": "Contemporaneous court reporting",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "filton-guardian-feb18",
+      "title": "Aggravated burglary charges against 18 Palestine Action activists dropped",
+      "publisher": "The Guardian",
+      "date": "2026-02-18",
+      "url": "https://www.theguardian.com/uk-news/2026/feb/18/aggravated-burglary-charges-against-18-palestine-action-activists-dropped",
+      "type": "Contemporaneous court reporting",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "pa-ca-bbc",
+      "title": "Palestine Action ban is lawful, Court of Appeal rules",
+      "publisher": "BBC News",
+      "date": "2026-06-15",
+      "url": "https://www.bbc.com/news/articles/c4gy927jx88o",
+      "type": "Contemporaneous court reporting",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "pa-uksc-mee",
+      "title": "UK Supreme Court to rule on Palestine Action ban on 6 January",
+      "publisher": "Middle East Eye",
+      "date": "2026-12-22",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-supreme-court-rule-palestine-action-ban-6-january",
+      "type": "News reporting of scheduled judgment date",
+      "checked": "2027-01-01"
     }
   ],
   "register_metadata": {
-    "record_count": 49,
+    "record_count": 50,
     "unit": "case records; grouped defendants, separate events and anonymised appellate records explicitly identified",
     "checked": "2026-12-31",
     "exhaustive": false,
     "jersey_in_uk_count": false,
-    "source_count": 88,
+    "source_count": 98,
     "unique_proceedings_verified": false,
     "by_scope": {
       "hamas": 29,
-      "jersey-comparator": 1,
-      "other-proscribed-organisation": 2,
-      "palestine-action": 3,
       "press-freedom": 3,
-      "related-speech": 11
+      "palestine-action": 3,
+      "related-speech": 12,
+      "other-proscribed-organisation": 2,
+      "jersey-comparator": 1
     },
     "legal_process_count": 1
   },

@@ -3,7 +3,9 @@
   "title": "Fahad Ansari",
   "subtitle": "The Hamas deproscription solicitor, the Holyhead stop and the Schedule 7 challenge",
   "summary": "A sourced profile of Fahad Ansari, the solicitor whose work phone was seized and downloaded under Schedule 7 of the Terrorism Act 2000 after he acted in the Hamas deproscription application. It sets his challenge beside two other border device cases and a crossing guide.",
-  "card": {"takeaway": "Police stopped the solicitor at Holyhead and downloaded his work phone after he acted in the Hamas deproscription application. He challenged it in court."},
+  "card": {
+    "takeaway": "Police stopped the solicitor at Holyhead and downloaded his work phone after he acted in the Hamas deproscription application. He challenged it in court."
+  },
   "updated": "2026-12-31",
   "checked": "2026-12-31",
   "disclaimer": "This page draws only on publicly available sources and media reporting.",
@@ -30,6 +32,18 @@
     {
       "id": "ripa-2000-independent-disclosure",
       "title": "RIPA 2000 and compelled disclosure"
+    },
+    {
+      "id": "speech-offences",
+      "title": "Speech offences: the case register"
+    },
+    {
+      "id": "tony-greenstein",
+      "title": "Tony Greenstein: acquitted of inviting support for a proscribed organisation"
+    },
+    {
+      "id": "reginald-d-hunter",
+      "title": "Reginald D. Hunter: private prosecution summons quashed, High Court challenge heard"
     }
   ],
   "highlights": [
@@ -89,6 +103,10 @@
               "sources": [
                 {
                   "id": "new-arab"
+                },
+                {
+                  "id": "guardian-hamas-entry",
+                  "locator": "5 May 2026 report"
                 }
               ],
               "evidence": "reported_documentary"
@@ -153,6 +171,32 @@
                 }
               ],
               "evidence": "checked"
+            }
+          ]
+        },
+        {
+          "id": "un-rapporteurs-and-essay",
+          "title": "UN Special Rapporteurs’ letter and 31 December 2026 essay",
+          "kind": "Legal press and attributed essay",
+          "date": "2026-12-31",
+          "paragraphs": [
+            {
+              "text": "On 24 April 2026 the Law Society Gazette reported that five UN Special Rapporteurs had sent an 11-page letter to the UK government raising concerns over alleged harassment, intimidation and misuse of counter-terrorism powers against Mr Ansari, including his Schedule 7 stop and regulatory complaints made to the Solicitors Regulation Authority after Riverway Law filed the Hamas deproscription application.",
+              "sources": [
+                {
+                  "id": "law-gazette-un",
+                  "locator": "24 April 2026 report"
+                }
+              ]
+            },
+            {
+              "text": "On 31 December 2026 Mr Ansari published Wedging the Fence Open on his Substack Riverway to the Sea (first published in Socialist Lawyer #101, based on a 24 February 2026 talk at the Haldane Society of Socialist Lawyers’ AGM), reflecting on his Schedule 7 detention, closed material procedures, and what he described as “recent victories” in the cases of Palestine Action, members of the Filton 24, Sarah Cotte, Tony Greenstein, Reginald D. Hunter, Dylan Evans and Majid Freeman. Those cases are tracked individually in Independent Tribunal’s Speech offences register (/research/speech-offences/).",
+              "sources": [
+                {
+                  "id": "ansari-substack",
+                  "locator": "31 December 2026 Substack publication"
+                }
+              ]
             }
           ]
         }
@@ -401,6 +445,34 @@
       "date": "2026-10-20",
       "checked": "2026-12-04",
       "url": "https://www.404media.co/dhs-said-they-searched-man-who-wiped-grapheneos-phone-for-child-abuse-material-they-lied/"
+    },
+    {
+      "id": "guardian-hamas-entry",
+      "title": "Lawyer who represented Hamas in court says UK police falsely listed him as member of group",
+      "publisher": "The Guardian",
+      "date": "2026-05-05",
+      "url": "https://www.theguardian.com/law/2026/may/05/lawyer-fahad-ansari-represented-hamas-uk-police-falsely-listed-as-member",
+      "type": "Legal and police reporting",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "law-gazette-un",
+      "title": "UN rapporteurs demand answers on UK’s ‘intimidation’ of Hamas case solicitor",
+      "publisher": "Law Society Gazette",
+      "date": "2026-04-24",
+      "url": "https://www.lawgazette.co.uk/news/un-rapporteurs-demand-answers-on-uks-intimidation-of-hamas-case-lawyer/5126589.article",
+      "type": "Legal press reporting",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "ansari-substack",
+      "title": "Wedging the Fence Open",
+      "publisher": "Riverway to the Sea (Fahad Ansari, Substack)",
+      "date": "2026-12-31",
+      "url": "https://riverwaytothesea.substack.com/p/wedging-the-fence-open",
+      "note": "First published in Socialist Lawyer #101 (2026-2), based on a 24 February 2026 talk.",
+      "type": "Attributed essay",
+      "checked": "2027-01-01"
     }
   ],
   "artworks": [
