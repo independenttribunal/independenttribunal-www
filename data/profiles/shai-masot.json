@@ -239,6 +239,35 @@
           ]
         },
         {
+          "id": "may-government",
+          "title": "17 January · The response to Jeremy Corbyn",
+          "kind": "Contemporary reporting",
+          "paragraphs": [
+            {
+              "text": "Opposition leader Jeremy Corbyn wrote to Prime Minister Theresa May asking for an investigation. On 17 January, after all four episodes had aired, The Jewish Chronicle reported that a government spokesman again described the matter as closed.",
+              "sources": [
+                {
+                  "id": "may"
+                },
+                {
+                  "id": "ofcom"
+                }
+              ]
+            },
+            {
+              "text": "The distinction matters. The Foreign Office had already used that wording on 8 January. Neither statement establishes that May personally closed a formal investigation before broadcast.",
+              "sources": [
+                {
+                  "id": "itv"
+                },
+                {
+                  "id": "may"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "id": "inquiry",
           "title": "29 January · A separate parliamentary inquiry",
           "kind": "Committee record",
@@ -251,6 +280,21 @@
                 },
                 {
                   "id": "archive"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "expulsion-question",
+          "title": "31 January · Would the UK expel embassy staff?",
+          "kind": "House of Lords",
+          "paragraphs": [
+            {
+              "text": "Asked whether the UK intended to expel anyone following the documentary, the Foreign Office cited the ambassador’s apology and repeated that it considered the matter closed.",
+              "sources": [
+                {
+                  "id": "expulsion"
                 }
               ]
             }
@@ -315,6 +359,60 @@
                 },
                 {
                   "id": "film"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "later-debate",
+      "title": "Four years later in the Commons",
+      "intro": "Crispin Blunt raised the question of foreign influence in two different settings.",
+      "entries": [
+        {
+          "id": "blunt",
+          "title": "24 November 2021 · The debate on extending Hamas proscription",
+          "kind": "Parliamentary record",
+          "paragraphs": [
+            {
+              "text": "In 2017, as Foreign Affairs Committee chair, Blunt invited evidence on how foreign states sought to influence UK policy. In 2021 he quoted a statement he attributed to Israel’s Foreign Minister describing the UK announcement on Hamas as the outcome of “an intimate and successful dialogue” between the two countries.",
+              "sources": [
+                {
+                  "id": "committee"
+                },
+                {
+                  "id": "debate-pdf"
+                }
+              ]
+            },
+            {
+              "text": "In June 2020 the Home Office had told Parliament there was a “clear distinction” between Hamas’s military and political wings. In the November 2021 debate, the minister said the wings had grown closer and the distinction had become artificial. He said the decision rested solely on the UK’s assessment of Hamas and whether proscription was proportionate.",
+              "sources": [
+                {
+                  "id": "distinction"
+                },
+                {
+                  "id": "debate"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "limits",
+          "title": "What the comparison can establish",
+          "kind": "Independent Tribunal assessment",
+          "paragraphs": [
+            {
+              "text": "Diplomatic discussions and an independent UK decision are compatible. The parliamentary record leaves open what representations ministers received and what weight they gave them. We found no evidence linking Masot to the 2021 decision.",
+              "sources": [
+                {
+                  "id": "debate"
+                },
+                {
+                  "id": "debate-pdf"
                 }
               ]
             }
@@ -527,6 +625,51 @@
       "type": "Answer HL5278",
       "date": "2017-02-20",
       "url": "https://questions-statements.parliament.uk/written-questions/detail/2017-02-06/HL5278/",
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "may",
+      "publisher": "The Jewish Chronicle",
+      "title": "Government response to Jeremy Corbyn’s request to Theresa May for an investigation",
+      "type": "Reporting",
+      "date": "2017-01-17",
+      "url": "https://www.thejc.com/news/theresa-may-rejects-jeremy-corbyns-call-for-probe-into-israeli-influence-in-uk-politics-pguso35l",
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "expulsion",
+      "publisher": "UK Parliament",
+      "title": "Proposed expulsion of Israeli embassy staff",
+      "type": "Answer HL4722",
+      "date": "2017-01-31",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2017-01-17/HL4722",
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "distinction",
+      "publisher": "UK Parliament",
+      "title": "Home Office assessment of the two wings of Hamas",
+      "type": "Answer 58078",
+      "date": "2020-06-19",
+      "url": "https://questions-statements.parliament.uk/written-questions/detail/2020-06-10/58078/",
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "debate",
+      "publisher": "UK Parliament",
+      "title": "Prevention and Suppression of Terrorism, minister’s opening speech and Crispin Blunt’s contribution",
+      "type": "Hansard",
+      "date": "2021-11-24",
+      "url": "https://hansard.parliament.uk/commons/2021-11-24/debates/575EBB10-93BA-4D8C-8806-7504B5200AF2/UHJldmVudG",
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "debate-pdf",
+      "publisher": "UK Parliament",
+      "title": "Crispin Blunt quotes the Israeli Foreign Minister, col. 415",
+      "type": "Hansard PDF",
+      "date": "2021-11-24",
+      "url": "https://hansard.parliament.uk/pdf/commons/2021-11-24#page=45",
       "checked": "2027-01-02"
     }
   ],
