@@ -4,7 +4,7 @@
   "title": "Speech offences",
   "lede": "Words the state can punish, and words it cannot.",
   "intro": "A category on the law of saying things in the UK: what turns words into a crime, what makes them a civil wrong, and where the lines run. Each chapter is sourced to the statutes and the judgments, commentary is labelled as commentary, and acquittals get the same prominence as convictions. We work on one stated assumption: explaining what the law says is not itself an offence. The Crown Prosecution Service says so for one offence, encouraging suicide. We do not know whether the same holds for every other offence; we assume it does, and we say so openly. Nothing here supports any proscribed organisation or advises anyone on what to say. It is legal research, not legal advice.",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "chapters": [
     {
       "title": "Grossly offensive",
@@ -322,6 +322,25 @@
         {
           "label": "The US Embassy dispersal order",
           "href": "/uk-timeline/#section-35-us-embassy-2026"
+        }
+      ]
+    },
+    {
+      "title": "Information offences",
+      "href": "/research/information-offences/",
+      "summary": "Reading, keeping and linking. The section 58 research excuse that is “not limited to” academics, why it does not cover sharing, and what the law says when you act as Google.",
+      "links": [
+        {
+          "label": "“Include (but are not limited to)”",
+          "href": "/research/information-offences/#not-limited-to"
+        },
+        {
+          "label": "When does a link become a crime?",
+          "href": "/research/information-offences/#linking"
+        },
+        {
+          "label": "Acting as Google",
+          "href": "/research/information-offences/#acting-as-google"
         }
       ]
     },

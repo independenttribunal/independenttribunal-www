@@ -1,0 +1,576 @@
+{
+  "id": "information-offences",
+  "category": "legal-study",
+  "title": "Information offences: reading, keeping and linking",
+  "subtitle": "Google links to everything. What happens when you do?",
+  "summary": "“Information offence” is our label, not a legal term. It covers three different acts: looking something up, keeping it, and pointing other people to it. UK terrorism law treats each one differently. The research defence covers the first two. It does not cover the third.",
+  "scope": "A plain-words guide to UK terrorism law on viewing, collecting and linking to information, with comparisons from libel, copyright and human rights law. Education and legal research, not legal advice. It links to no terrorist material.",
+  "status_note": "Section 58 and sections 2 and 3 were read in archived copies of legislation.gov.uk, because the official site was offline on 2 January 2027; the 2007 Regulations in a copy generated in July 2023. Check the current text before relying on any of it. We found no reported judgment deciding when a bare link is an offence under section 2. That means we did not find one, not that none exists.",
+  "jurisdiction": "United Kingdom, with one European Court of Human Rights judgment",
+  "checked": "2027-01-02",
+  "tags": [
+    "uk",
+    "terrorism",
+    "section-58",
+    "freedom-of-expression",
+    "research",
+    "criminal-law"
+  ],
+  "related": [
+    {
+      "id": "speech-offences",
+      "title": "Speech offences: the wider record"
+    },
+    {
+      "id": "anarchist-cookbook-section-58",
+      "title": "The Anarchist Cookbook and section 58 of the Terrorism Act 2000"
+    },
+    {
+      "id": "tony-greenstein",
+      "title": "Tony Greenstein"
+    },
+    {
+      "id": "hamas-deproscription",
+      "title": "Hamas deproscription"
+    }
+  ],
+  "highlights": [
+    {
+      "label": "Research without a degree",
+      "value": "Not ruled out",
+      "detail": "The list of excuses says “include (but are not limited to)”.",
+      "target": "not-limited-to"
+    },
+    {
+      "label": "Linking",
+      "value": "A different law",
+      "detail": "The section 58 research excuse does not carry over to sharing.",
+      "target": "linking"
+    },
+    {
+      "label": "Acting as Google",
+      "value": "No named protection",
+      "detail": "The 2007 rules protect networks, caches and hosts. They do not mention search engines or links.",
+      "target": "acting-as-google"
+    }
+  ],
+  "disclaimer": "This page explains the law. It supports no proscribed organisation and advises nobody on what to publish.",
+  "sections": [
+    {
+      "id": "three-acts",
+      "title": "Three acts, three sets of rules",
+      "intro": "Most confusion comes from mixing these up.",
+      "entries": [
+        {
+          "id": "three-acts-table",
+          "title": "Read it, keep it, point to it",
+          "kind": "Statutory comparison",
+          "table": {
+            "caption": "What you do, and which law looks at it",
+            "columns": [
+              "What you do",
+              "The law",
+              "Is there a research defence?"
+            ],
+            "rows": [
+              [
+                "Look it up online, or keep a copy",
+                "Terrorism Act 2000, section 58. Only for information of a kind likely to be useful to someone committing or preparing terrorism, such as a manual.",
+                "Yes. “Reasonable excuse”, which includes journalism and academic research, and is not limited to them."
+              ],
+              [
+                "Share it, or help others get it",
+                "Terrorism Act 2006, section 2. Only for a “terrorist publication”, and only with intent or recklessness.",
+                "No research defence. There is a narrower one, if it was clear the material was not your view and did not have your endorsement."
+              ],
+              [
+                "Say something supportive of a banned group",
+                "Terrorism Act 2000, section 12.",
+                "No research defence in the section. Explaining or criticising is not the same as supporting, but context decides."
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "The same document can be treated differently depending on what you do with it. The maximum sentence for each of these offences is long: 15 years under section 58 and section 2, and 14 years under section 12.",
+              "sources": [
+                {
+                  "id": "s58"
+                },
+                {
+                  "id": "s2"
+                },
+                {
+                  "id": "s12"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "not-limited-to",
+      "title": "“Include (but are not limited to)”",
+      "intro": "Five words in brackets that matter to everyone without a university job.",
+      "entries": [
+        {
+          "id": "the-words",
+          "title": "What section 58(3A) says",
+          "kind": "Statute",
+          "paragraphs": [
+            {
+              "text": "The cases in which a person has a reasonable excuse for the purposes of subsection (3) include (but are not limited to) those in which […] the person’s action or possession was for the purposes of— (i) carrying out work as a journalist, or (ii) academic research.",
+              "quote": true,
+              "sources": [
+                {
+                  "id": "s58",
+                  "locator": "subsection (3A)"
+                }
+              ]
+            },
+            {
+              "text": "So journalism and academic research are examples, not the whole list. The section asks what the action was for. It does not ask for a degree, a press card or a university email address.",
+              "sources": [
+                {
+                  "id": "s58",
+                  "locator": "subsection (3A)"
+                }
+              ]
+            },
+            {
+              "text": "Once a defendant puts forward enough evidence to raise the excuse, the prosecution has to disprove it beyond reasonable doubt.",
+              "sources": [
+                {
+                  "id": "s118"
+                }
+              ]
+            },
+            {
+              "text": "It is not a free pass. Saying “I was doing research” does not settle it: a court looks at what was actually done, and why. The leading cases are on The Anarchist Cookbook and section 58.",
+              "links": [
+                {
+                  "text": "The Anarchist Cookbook and section 58",
+                  "url": "/research/anarchist-cookbook-section-58/"
+                }
+              ],
+              "sources": [
+                {
+                  "id": "s58"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "where-we-fit",
+          "title": "Where we fit",
+          "kind": "Independent Tribunal assessment",
+          "paragraphs": [
+            {
+              "text": "We do not have academic credentials. We do documentation and public-interest research: collecting sources, dating them, naming who is speaking, and setting the sides of a conflict next to each other. In our view that is the kind of purpose the words “not limited to” leave room for. No court has ruled on our work, and we do not claim that one would agree.",
+              "sources": []
+            },
+            {
+              "text": "Documenting alleged war crimes and reporting what each side says is not, in itself, an offence under any of the sections on this page. Each offence needs more than that: a particular kind of material, or support, or an intention or recklessness about encouraging terrorism.",
+              "sources": [
+                {
+                  "id": "s58"
+                },
+                {
+                  "id": "s2"
+                },
+                {
+                  "id": "s12"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "linking",
+      "title": "When does a link become a crime?",
+      "intro": "The word “link” is not in section 2. The idea may be.",
+      "entries": [
+        {
+          "id": "service-to-others",
+          "title": "“A service to others that enables them to obtain”",
+          "kind": "Statute",
+          "paragraphs": [
+            {
+              "text": "provides a service to others that enables them to obtain, read, listen to or look at such a publication",
+              "quote": true,
+              "sources": [
+                {
+                  "id": "s2",
+                  "locator": "subsection (2)(d)"
+                }
+              ]
+            },
+            {
+              "text": "That is one of the ways section 2 can be committed. Read plainly, it may be wide enough to cover some links. But three more things have to be true. The material must be a “terrorist publication”. The person must intend to encourage or assist terrorism, or be reckless about it. And the court must look at the whole publication and the circumstances.",
+              "sources": [
+                {
+                  "id": "s2",
+                  "locator": "subsections (1), (3) and (5)"
+                }
+              ]
+            },
+            {
+              "text": "Context matters, and here the statute says so: whether something is a terrorist publication is decided by looking at its contents as a whole and at “the circumstances in which that conduct occurs”.",
+              "sources": [
+                {
+                  "id": "s2",
+                  "locator": "subsection (5)(b)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "endorsement-defence",
+          "title": "The defence for people who do not agree with what they share",
+          "kind": "Statute",
+          "paragraphs": [
+            {
+              "text": "If the charge is about encouragement, and the person is not proved to have intended it, it is a defence to show that the material neither expressed their views nor had their endorsement, and that this was clear in all the circumstances.",
+              "sources": [
+                {
+                  "id": "s2",
+                  "locator": "subsections (9) and (10)"
+                }
+              ]
+            },
+            {
+              "text": "This is why a plain disclaimer is worth having, and why a joke alone may not be enough. The word that matters is “clear”. It does not help where the material is useful for carrying out terrorism.",
+              "sources": [
+                {
+                  "id": "s2",
+                  "locator": "subsections (3), (9) and (10)"
+                }
+              ]
+            },
+            {
+              "text": "There is also a notice procedure. A constable can give notice that material online is unlawfully terrorism-related. If it is not taken down or changed within two working days, without a reasonable excuse, the law treats the person as having endorsed it.",
+              "sources": [
+                {
+                  "id": "s3",
+                  "locator": "subsections (2) and (3)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cases-on-links",
+          "title": "Two cases that come close",
+          "kind": "Court reporting",
+          "paragraphs": [
+            {
+              "text": "Tobias Gleed was sentenced to five and a half years. Counter Terrorism Policing says his convictions included two offences of providing a service that enabled others to obtain, read or listen to a terrorist publication. Its release does not say the service was a link, so it shows that this part of section 2 is used, not how it applies to links.",
+              "sources": [
+                {
+                  "id": "gleed"
+                }
+              ]
+            },
+            {
+              "text": "Tony Greenstein was acquitted in August 2026 of inviting support for Hamas. The Press Association reported that the count concerned three posts and material linked from them. That was a section 12 case, and a jury gives no reasons, so the verdict does not tell us how much the links mattered.",
+              "links": [
+                {
+                  "text": "Tony Greenstein",
+                  "url": "/research/tony-greenstein/"
+                }
+              ],
+              "sources": [
+                {
+                  "id": "greenstein"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acting-as-google",
+      "title": "Acting as Google",
+      "intro": "A reading list and a search engine do a similar job. They find things and point to them. Is the law the same for both?",
+      "entries": [
+        {
+          "id": "the-2007-rules",
+          "title": "Who is protected",
+          "kind": "Statutory instrument",
+          "paragraphs": [
+            {
+              "text": "The 2007 Regulations protect internet companies from sections 1 and 2 in three situations: carrying data as a “mere conduit”, temporary caching, and hosting other people’s content without knowing it is unlawful, or removing it quickly once they do know.",
+              "sources": [
+                {
+                  "id": "regs-2007",
+                  "locator": "regulations 5, 6 and 7"
+                }
+              ]
+            },
+            {
+              "text": "Search engines and links are not mentioned in those three exceptions. In 2006 the Department of Trade and Industry considered protecting search engines and people who provide links under the general e-commerce rules, and decided there was “insufficient evidence” to justify it.",
+              "sources": [
+                {
+                  "id": "regs-2007"
+                },
+                {
+                  "id": "dti"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "google-and-you",
+          "title": "Google and you, side by side",
+          "kind": "Legal comparison",
+          "table": {
+            "caption": "How courts have treated pointing to other people’s content",
+            "columns": [
+              "Case",
+              "What happened",
+              "What it suggests"
+            ],
+            "rows": [
+              [
+                "Metropolitan International Schools v Designtechnica (2009)",
+                "The High Court held that Google was not the publisher of libellous words in its search results, even after being told about them. It was a “facilitator”.",
+                "A machine that answers any query is not choosing the words."
+              ],
+              [
+                "Tamiz v Google (2013)",
+                "The Court of Appeal held that Google might become a publisher of comments on its Blogger platform after being told about them.",
+                "Being told, and leaving it up, can change your position."
+              ],
+              [
+                "R v Rock and Overton, “TV-Links” (2010)",
+                "A site made of links to video streams was able to rely on the “mere conduit” defence at Gloucester Crown Court.",
+                "A site of links has been protected before. It was a Crown Court ruling, so it binds nobody else."
+              ]
+            ]
+          },
+          "paragraphs": [
+            {
+              "text": "These cases are about libel and copyright, not terrorism. They show how courts think about pointing to something, and they do not settle a terrorism case.",
+              "sources": [
+                {
+                  "id": "mis"
+                },
+                {
+                  "id": "tamiz"
+                },
+                {
+                  "id": "tvlinks"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "the-difference",
+          "title": "The difference: Google does not choose",
+          "kind": "Independent Tribunal assessment",
+          "paragraphs": [
+            {
+              "text": "A search engine answers automatically. A person who writes a list has picked every item. That cuts both ways. Choosing can look like recommending. But choosing also lets you do what a search engine does not: say who is speaking, say what is disputed, put the critics next to it, and say plainly that you do not endorse it.",
+              "sources": []
+            },
+            {
+              "text": "So “I am only doing what Google does” is a fair argument about fairness. We have found no authority that makes it a defence.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "five-questions",
+      "title": "The five questions from Strasbourg",
+      "intro": "The clearest guide to links we found comes from a libel case about a Hungarian news site.",
+      "entries": [
+        {
+          "id": "magyar-jeti",
+          "title": "Magyar Jeti Zrt v Hungary",
+          "kind": "Human rights judgment",
+          "date": "2018-12-04",
+          "citation": "Application no. 11257/16",
+          "paragraphs": [
+            {
+              "text": "A news site linked to a YouTube interview that turned out to be defamatory, and Hungarian courts held it liable just for linking. The European Court of Human Rights found that this violated freedom of expression. It refused to treat posting a link as the same thing as spreading what is behind it.",
+              "sources": [
+                {
+                  "id": "magyar",
+                  "locator": "paragraph 76"
+                }
+              ]
+            },
+            {
+              "text": "Instead, it asked five questions. Did the journalist endorse the content? Repeat it? Or merely link to it? Did they know, or could they reasonably have known, that it was unlawful? Did they act in good faith and with the care expected of responsible journalism?",
+              "sources": [
+                {
+                  "id": "magyar",
+                  "locator": "paragraph 77"
+                }
+              ]
+            },
+            {
+              "text": "This was a civil case about defamation, not terrorism. It does not create a defence to section 2.",
+              "sources": [
+                {
+                  "id": "magyar"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "what-we-do",
+      "title": "What we do with our own links",
+      "intro": "Our working rules. They lower the risk; they do not remove it.",
+      "entries": [
+        {
+          "id": "our-rules",
+          "title": "Six rules for a reading list",
+          "kind": "Independent Tribunal assessment",
+          "paragraphs": [
+            {
+              "text": "1. Say who is speaking, and for which side. 2. Link to the journalist who asked the questions before the group that gave the answers. 3. Put the critics on the same page. 4. Say plainly, at the top, that we do not endorse it. 5. Do not link to manuals, attack footage or texts that celebrate an attack: describe them, or link to analysis. 6. If someone tells us a link is unlawful, look at it straight away.",
+              "sources": []
+            }
+          ]
+        },
+        {
+          "id": "open-question",
+          "title": "The question we would like answered",
+          "kind": "Independent Tribunal assessment",
+          "paragraphs": [
+            {
+              "text": "The law protects academic research when you read. It says nothing about research when you share. But research that nobody may point to is hard to check. Should section 2 have a research and journalism defence like the one in section 58? We think so. Until it does, people outside universities carry the risk.",
+              "sources": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "s58",
+      "title": "Terrorism Act 2000, section 58 — Collection of information",
+      "publisher": "legislation.gov.uk",
+      "type": "Statute",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/11/section/58",
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "s118",
+      "title": "Terrorism Act 2000, section 118 — Defences",
+      "publisher": "legislation.gov.uk",
+      "type": "Statute",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/11/section/118",
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "s12",
+      "title": "Terrorism Act 2000, section 12 — Support",
+      "publisher": "legislation.gov.uk",
+      "type": "Statute",
+      "url": "https://www.legislation.gov.uk/ukpga/2000/11/section/12",
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "Terrorism Act 2006, section 2 — Dissemination of terrorist publications",
+      "publisher": "legislation.gov.uk",
+      "type": "Statute",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/11/section/2",
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "s3",
+      "title": "Terrorism Act 2006, section 3 — Application of sections 1 and 2 to internet activity",
+      "publisher": "legislation.gov.uk",
+      "type": "Statute",
+      "url": "https://www.legislation.gov.uk/ukpga/2006/11/section/3",
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "regs-2007",
+      "title": "The Electronic Commerce Directive (Terrorism Act 2006) Regulations 2007, SI 2007/1550",
+      "publisher": "legislation.gov.uk",
+      "type": "Statutory instrument",
+      "url": "https://www.legislation.gov.uk/uksi/2007/1550/contents",
+      "date": "2007-05-23",
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "gleed",
+      "title": "Devon man jailed for sharing right-wing terrorist content online",
+      "publisher": "Counter Terrorism Policing",
+      "type": "Police press release",
+      "url": "https://www.counterterrorism.police.uk/devon-man-jailed-for-sharing-right-wing-terrorist-content-online/",
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "greenstein",
+      "title": "Tony Greenstein cleared of inviting support for Hamas",
+      "publisher": "Press Association · The Jewish Chronicle",
+      "type": "Contemporaneous court reporting",
+      "url": "https://www.thejc.com/news/uk/tony-greenstein-cleared-inviting-support-hamas-bfbjrlik",
+      "date": "2026-08-21",
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "dti",
+      "title": "UK refuses to extend legal protections for search engines",
+      "publisher": "The Register (OUT-LAW)",
+      "type": "Legal news report quoting the DTI’s conclusions",
+      "url": "https://www.theregister.com/2007/01/18/uk_search_engine_protection",
+      "date": "2007-01-18",
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "mis",
+      "title": "Google is not liable for defamatory snippets in search results, rules High Court",
+      "publisher": "Pinsent Masons, Out-Law",
+      "type": "Law firm case report",
+      "url": "https://www.pinsentmasons.com/out-law/news/google-is-not-liable-for-defamatory-snippets-in-search-results-rules-high-court",
+      "date": "2009-07-17",
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "tamiz",
+      "title": "Case Law: Tamiz v Google Inc, Google may be a common law publisher",
+      "publisher": "Inforrm’s Blog (Gervase de Wilde)",
+      "type": "Legal commentary on a Court of Appeal judgment",
+      "url": "https://inforrm.org/2013/02/21/case-law-tamiz-v-google-inc-google-may-be-a-common-law-publisher-gervase-de-wilde/",
+      "date": "2013-02-21",
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "tvlinks",
+      "title": "R v Rock and Overton (2010), T20087573",
+      "publisher": "Stanford World Intermediary Liability Map",
+      "type": "Case summary",
+      "url": "https://wilmap.stanford.edu/node/30129",
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "magyar",
+      "title": "Magyar Jeti Zrt v Hungary, application no. 11257/16",
+      "publisher": "European Court of Human Rights, hosted by Columbia Global Freedom of Expression",
+      "type": "Published judgment",
+      "url": "https://globalfreedomofexpression.columbia.edu/wp-content/uploads/2016/07/CASE-OF-MAGYAR-JETI-ZRT-v.-HUNGARY.pdf",
+      "date": "2018-12-04",
+      "checked": "2027-01-02"
+    }
+  ]
+}
