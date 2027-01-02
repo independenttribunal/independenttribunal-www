@@ -102,7 +102,13 @@
             },
             {
               "text": "The basis of the assessment, in outline: the Centre for Media Monitoring’s measurement of the BBC’s coverage, the open letter from more than 100 BBC journalists who said the BBC had been “performing PR for the Israeli government and military”, the decision not to broadcast a documentary about doctors in Gaza, and the other accounts on this page. Readers can weigh each source and the BBC’s reply, and reach their own view.",
-              "sources": []
+              "sources": [],
+              "links": [
+                {
+                  "text": "a documentary about doctors in Gaza",
+                  "url": "https://warcrimes.planetarycouncil.org/doctors-under-fire/"
+                }
+              ]
             }
           ]
         },
@@ -673,6 +679,20 @@
                 },
                 {
                   "id": "open-letter-doc"
+                }
+              ]
+            },
+            {
+              "text": "What the film is about, and what happened to it next, is set out on War Crimes Safari: Doctors under fire. That page covers the attacks on Gaza’s health workers, including the 15 rescue workers killed in Rafah on 23 March 2025, and gives a dated account of the film: dropped by the BBC in June 2025, shown by Channel 4 on 2 July 2025, and winner of a BAFTA in May 2026.",
+              "sources": [
+                {
+                  "id": "wcs-doctors"
+                }
+              ],
+              "links": [
+                {
+                  "text": "War Crimes Safari: Doctors under fire",
+                  "url": "https://warcrimes.planetarycouncil.org/doctors-under-fire/"
                 }
               ]
             }
@@ -1650,6 +1670,14 @@
       "url": "https://www.bbc.com/news/articles/crenz9d3181o",
       "date": "2025-06-20",
       "checked": "2026-12-12"
+    },
+    {
+      "id": "wcs-doctors",
+      "title": "Doctors under fire: attacks on Gaza health workers, and the documentary “Gaza: Doctors Under Attack”",
+      "publisher": "War Crimes Safari (Planetary Council)",
+      "type": "Compiled incident record",
+      "url": "https://warcrimes.planetarycouncil.org/doctors-under-fire/",
+      "checked": "2027-01-02"
     },
     {
       "id": "mee-gibb",
