@@ -355,7 +355,7 @@ const elbit = {
   summary: "Mars Robertson on corporate responsibility, Gaza and the Home Office briefing prepared for a meeting with Elbit UK.",
   tags: ["uk", "palestine-action", "accountability"],
 };
-const elbitDate = "2026-12-30";
+const elbitDate = "2027-01-02";
 const tiles = [
   forensicTile(forensics),
   ...petitions.map(({ action, details, status, stage, submitted, signUrl, page, petitionNumber, ...p }) => ({ ...p, kind: "petition", external: page === undefined, uk: p.tags.includes("uk") })),
